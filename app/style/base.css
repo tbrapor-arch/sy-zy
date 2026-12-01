@@ -227,8 +227,8 @@ ruby.tok rt { font-family: var(--f-rom); font-size: .48em; font-weight: 600; col
 .mode-han ruby.tok rt { display: none; }
 span.tok { cursor: pointer; border-radius: 4px; }
 .tok:hover, .tok.sel { background: var(--brand-soft); }
-.tok.c-to { text-decoration: underline solid var(--brand) 2.5px; text-underline-offset: .3em; }
-.tok.c-ff { text-decoration: underline dotted var(--coral) 2.5px; text-underline-offset: .3em; }
+:root[data-ul] .tok.c-to { text-decoration: underline solid var(--brand) 2.5px; text-underline-offset: .3em; }
+:root[data-ul] .tok.c-ff { text-decoration: underline dotted var(--coral) 2.5px; text-underline-offset: .3em; }
 .punct { color: var(--sub); }
 .under { display: flex; gap: .4rem .8rem; flex-wrap: wrap; align-items: center; }
 .under.recap { margin: .6rem 0 0; }

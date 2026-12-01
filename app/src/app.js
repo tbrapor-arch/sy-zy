@@ -8,13 +8,15 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem('syzy:' + k); return v ? JSON.parse(v) : d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem('syzy:' + k, JSON.stringify(v)); } catch {} }
 };
-const prefs = Object.assign({ mode: 'both', chars: 'simp', rom: 'qian', tonenum: true, en: false, lit: true, skin: 'notebook' }, store.get('prefs', {}));
+const prefs = Object.assign({ mode: 'both', chars: 'simp', rom: 'qian', tonenum: true, en: false, lit: true, skin: 'notebook', ul: false }, store.get('prefs', {}));
 function applySkin() {
   // as in Tsheh-tû: always white paper unless the reader turns Night on, whatever the phone's dark mode.
   // The color-scheme meta says so to the browser too: Samsung Internet (and Chrome's auto-dark) otherwise
   // repaint the page dark themselves when the phone is in dark mode.
   const r = document.documentElement;
   if (prefs.skin === 'rose') r.dataset.skin = 'rose'; else delete r.dataset.skin; if (prefs.night) r.dataset.night = ''; else delete r.dataset.night;
+  // underlines for Shanghainese-only words and false friends: off unless the reader turned them on (only === true counts)
+  if (prefs.ul === true) r.dataset.ul = ''; else delete r.dataset.ul;
   let m = document.querySelector('meta[name=color-scheme]');
   if (!m) { m = document.createElement('meta'); m.name = 'color-scheme'; document.head.appendChild(m); }
   m.content = prefs.night ? 'only dark' : 'only light';
@@ -364,7 +366,7 @@ function toolbar() {
     <div class="seg" role="group" aria-label="Script">${[['both', '汉字 + spelling'], ['tap', 'Spelling on tap'], ['rom', 'Spelling'], ['han', '汉字']].map(([k, t]) => `<button data-mode="${k}" aria-pressed="${prefs.mode === k}">${t}</button>`).join('')}</div>
     <div class="seg" role="group" aria-label="Spelling system">${ROMS.map(([k, t]) => `<button data-rom="${k}" aria-pressed="${prefs.rom === k}">${t}</button>`).join('')}</div>
     <label class="toggle"><input type="checkbox" id="opt-en" ${prefs.en ? 'checked' : ''}> English</label>
-    <div class="legend"><span class="k-to">Shanghainese word</span><span class="k-ff">False friend</span></div></div>`;
+    ${prefs.ul === true ? '<div class="legend"><span class="k-to">Shanghainese word</span><span class="k-ff">False friend</span></div>' : ''}</div>`;
 }
 function wireToolbar(rerender) {
   $$('[data-mode]').forEach(b => b.onclick = () => { prefs.mode = b.dataset.mode; store.set('prefs', prefs); rerender(); });
@@ -797,6 +799,7 @@ function showSettings() {
       <span class="lab">Word tone number</span>${opt('tonenum', prefs.tonenum ? 'on' : 'off', [['on', 'On'], ['off', 'Off']])}
       <span class="lab">Literal translation</span>${opt('lit', prefs.lit ? 'on' : 'off', [['on', 'Show'], ['off', 'Hide']])}
       <span class="lab">Look</span>${opt('skin', prefs.skin, [['notebook', 'Notebook'], ['rose', 'Rose']])}
+      <span class="lab">Underline Shanghainese-only words &amp; false friends</span>${opt('ul', prefs.ul === true ? 'on' : 'off', [['off', 'Off'], ['on', 'On']])}
       <span class="lab">Night mode</span>${opt('night', prefs.night ? 'on' : 'off', [['off', 'Off'], ['on', 'On']])}
     </div>
     <p class="sub" style="margin:0;max-width:65ch;font-size:.9rem"><b>Spelling</b> changes how every word is written, everywhere: pick the system your book uses.
@@ -831,7 +834,7 @@ function showSettings() {
   };
   $$('[data-set]', m).forEach(b => b.onclick = () => {
     const k = b.dataset.set, v = b.dataset.val;
-    if (['night', 'tonenum', 'lit'].includes(k)) prefs[k] = v === 'on'; else prefs[k] = v;
+    if (['night', 'tonenum', 'lit', 'ul'].includes(k)) prefs[k] = v === 'on'; else prefs[k] = v;
     store.set('prefs', prefs); applySkin(); showSettings();
   });
 }

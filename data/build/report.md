@@ -1,6 +1,6 @@
-# Build report (2026-11-17)
+# Build report (2026-12-04)
 
-- lexicon: 96039 words · app dictionary: 6898 words · lessons: 100 · bridge: 220 characters
+- lexicon: 96038 words · app dictionary: 6898 words · lessons: 100 · bridge: 220 characters
 
 ## composed (80)
 

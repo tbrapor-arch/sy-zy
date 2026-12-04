@@ -57,6 +57,7 @@ jobs:
           if git diff --cached --quiet; then echo "No new audio"; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898708+github-actions[bot]@users.noreply.github.com" \
             commit -m "Lesson audio: synthetic wuu-CN voices"
-          git push
+          # another push may have landed while the audio was being made (it failed that way for lessons 92-100)
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
           # a push made with this token does not start other workflows: start the Pages build by hand
           gh workflow run pages.yml --ref main

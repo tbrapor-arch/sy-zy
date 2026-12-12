@@ -36,8 +36,15 @@ const done = new Set(Object.keys(doneAt).map(Number));
 const waveAt = store.get('waveAt', {});
 const WAVE_OFF = 49;       // 49 = 7 x 7, so a review's wave is brought by a review
 let WAVE = false;          // true on #wave-N: lesson N shown in active mode
-function setWave(id, on) { if (on) waveAt[id] = today(); else delete waveAt[id]; saveDone(); }
-function saveDone() { store.set('doneAt', doneAt); store.set('waveAt', waveAt); }
+// when each lesson / second wave was last marked done (+time) or undone (-time), as for the word lists: on a sync the
+// later change wins, so an Undo is not brought back by the copy on another device ('d<id>' lesson, 'w<id>' wave)
+const marks = store.get('marks', {});
+function setDone(id, on) {
+  if (on) { doneAt[id] = today(); done.add(id); } else { delete doneAt[id]; done.delete(id); }
+  marks['d' + id] = on ? Date.now() : -Date.now(); saveDone();
+}
+function setWave(id, on) { if (on) waveAt[id] = today(); else delete waveAt[id]; marks['w' + id] = on ? Date.now() : -Date.now(); saveDone(); }
+function saveDone() { store.set('doneAt', doneAt); store.set('waveAt', waveAt); store.set('marks', marks); }
 // the first lesson whose second wave is not done and whose lesson N+49 is done
 function nextWave() { for (const l of DATA.lessons) { if (waveAt[l.id]) continue; return done.has(l.id + WAVE_OFF) ? l : null; } return null; }
 let deck = store.get('deck', {});
@@ -347,7 +354,7 @@ function tokHTML(tok, key) {
   const cls = 'tok ' + (w.id ? cog(w.id)[2] : '');
   const a = `class="${cls}" tabindex="0" role="button" data-tok="${key}"`;
   if (prefs.mode === 'rom' || !HAN_RE.test(w.h)) return `<span ${a}>${esc(prefs.mode === 'rom' ? r : w.h)}</span>${prefs.mode === 'rom' ? ' ' : ''}`;
-  return `<ruby ${a}>${esc(H(w))}<rt>${esc(r)}</rt></ruby>`;
+  return `<span class="ruby-word"><ruby ${a}>${esc(H(w))}<rt>${esc(r)}</rt></ruby></span>`;
 }
 const HAN_RE = /[㐀-鿿\u{20000}-\u{3ffff}豈-﫿]/u;
 const TOKS = {};
@@ -476,8 +483,8 @@ function finishBlock(L) {
       ${nxt ? `<button class="btn ${d !== undefined ? '' : 'line'}" data-go="lesson-${nxt.id}">Lesson ${nxt.id} →</button>` : '<button class="btn line" data-go="lessons">Lessons</button>'}</div>`;
   wireGo(box);
   const mk = $('#mark', box), un = $('#undo', box);
-  if (mk) mk.onclick = () => { doneAt[L.id] = today(); done.add(L.id); saveDone(); studied(); const n = addToDeck(L.new_words); toast(CARDS && n ? `Lesson done · ${n} words added to review` : 'Lesson marked as done'); renderTabs('lessons'); finishBlock(L); };
-  if (un) un.onclick = () => { delete doneAt[L.id]; done.delete(L.id); saveDone(); toast(CARDS ? 'Undone · words stay in your review deck' : 'Undone'); finishBlock(L); };
+  if (mk) mk.onclick = () => { setDone(L.id, true); studied(); const n = addToDeck(L.new_words); toast(CARDS && n ? `Lesson done · ${n} words added to review` : 'Lesson marked as done'); renderTabs('lessons'); finishBlock(L); };
+  if (un) un.onclick = () => { setDone(L.id, false); toast(CARDS ? 'Undone · words stay in your review deck' : 'Undone'); finishBlock(L); };
 }
 async function copyText(txt, btn, okMsg) {
   try { await navigator.clipboard.writeText(txt); btn.textContent = '✓ Copied'; toast(okMsg); }

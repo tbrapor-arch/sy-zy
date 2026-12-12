@@ -72,12 +72,13 @@ const listIds = k => Object.entries((lists[k] || {}).w || {}).filter(([, t]) => 
 const inList = (k, id) => (((lists[k] || {}).w || {})[id] || 0) > 0;
 const LIST_TITLES = {};   // the private module adds its books' titles here
 function listBase(k) {
+  if (k.startsWith('custom:')) return 'Personal list';
   if (k === 'lessons') return 'Lessons';
   if (k === 'words') return 'From the dictionary';
   return LIST_TITLES[k] || (lists[k] && lists[k].t) || k.split(':')[1] || k;
 }
 function listTitle(k) { return (lists[k] && lists[k].nm) || listBase(k); }
-const LIST_KIND = { lessons: ['课', 'Lessons'], vid: ['剧', 'Drama'], book: ['书', 'Book'], bc: ['课', 'Book course'], words: ['词', 'Words'] };
+const LIST_KIND = { custom: ['詞', 'Personal'], lessons: ['课', 'Lessons'], vid: ['剧', 'Drama'], book: ['书', 'Book'], bc: ['课', 'Book course'], words: ['词', 'Words'] };
 const listKind = k => LIST_KIND[k.split(':')[0]] || ['词', ''];
 function listHere() {
   const h = location.hash.slice(1) || 'lessons';
@@ -287,6 +288,11 @@ function route() {
   if (!route.keepSheet) closeSheet();
   let m;
   WAVE = false;
+  if (h === 'study-hub') return showStudyHub();
+  if (h.startsWith('recall-')) {
+    const key = h.slice(7);
+    return showRecall(Object.keys(lists).find(k => encodeURIComponent(k) === key));
+  }
   if (h === 'course-find' || h.startsWith('course-find?')) return showExamples(h);
   if (h === 'lessons') return showLessons();
   if (h === 'lesson-0') return showLesson0();
@@ -325,6 +331,135 @@ function renderTabs(cur) {
 // ---------- lessons list
 // Course course-find use the same token renderer and word sheets as a lesson.
 // Keep the search in the fragment so Back restores it without writing study data.
+// Named lists use stable keys so renames and per-word removals survive a progress merge.
+function personalLists() {
+  return Object.keys(lists).filter(k => k.startsWith('custom:') && listIds(k).length)
+    .sort((a, b) => listTitle(a).localeCompare(listTitle(b)));
+}
+function listPicker(sheet, id) {
+  if (!id || !DATA.dict[id]) return;
+  const panel = document.createElement('details');
+  panel.style.cssText = 'margin-block:1rem;overflow-wrap:anywhere';
+  sheet.appendChild(panel);
+  function paint() {
+    const keys = personalLists();
+    const count = keys.filter(k => inList(k, id)).length;
+    panel.innerHTML = `<summary class="linkish" style="cursor:pointer">Personal lists · ${count}</summary>
+      <div class="col" style="padding-block:.75rem">
+      ${keys.map((k, i) => `<label><input type="checkbox" data-personal="${i}" ${inList(k,id) ? 'checked' : ''}> ${esc(listTitle(k))}</label>`).join('')}
+      <form class="row"><input aria-label="New list name" placeholder="New list name" required maxlength="60"
+        style="flex:1;min-width:7rem;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.5rem;padding:.55rem">
+        <button class="btn small" type="submit">Create &amp; add</button></form>
+      <button class="btn small line" data-go="study-hub">View personal lists</button></div>`;
+    $$('[data-personal]', panel).forEach(box => box.onchange = () => {
+      const key = keys[+box.dataset.personal];
+      listSet(key, [id], box.checked);
+      if (location.hash === '#list-' + encodeURIComponent(key)) {
+        closeSheet();
+        showList(key);
+        return;
+      }
+      paint();
+    });
+    $('form', panel).onsubmit = ev => {
+      ev.preventDefault();
+      const name = $('form input', panel).value.trim();
+      if (!name) return;
+      let key = keys.find(k => listTitle(k).toLowerCase() === name.toLowerCase());
+      if (!key) {
+        key = 'custom:' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2);
+        lists[key] = { nm: name, nmAt: Date.now(), w: {} };
+      }
+      listSet(key, [id], true);
+      paint();
+      toast('Saved to ' + name);
+    };
+    $('[data-go]', panel).onclick = () => { closeSheet(); go('study-hub'); };
+  }
+  paint();
+}
+
+function showStudyHub() {
+  renderTabs('review');
+  const main = $('#main'), keys = personalLists(), lessons = DATA.lessons;
+  const week = Array.from({ length: 7 }, (_, i) => {
+    const day = new Date();
+    day.setDate(day.getDate() - 6 + i);
+    return ymd(day);
+  });
+  const completed = lessons.filter(l => done.has(l.id)).length;
+  const waves = lessons.filter(l => Object.hasOwn(waveAt, l.id)).length;
+  const recent = field => lessons.filter(l => week.includes(field[l.id])).length;
+  const totalWords = new Set(keys.flatMap(listIds)).size;
+  main.innerHTML = `<div class="col" style="overflow-wrap:anywhere">
+    <div class="lbar"><button class="icon" data-go="lessons" aria-label="Back to lessons">←</button><span class="where">My study</span></div>
+    <div class="card raised">
+      <span class="eyebrow">Last 7 days</span>
+      <div class="stat"><b>${week.filter(day => studyDays.has(day)).length}/7</b> active days</div>
+      <span>${recent(doneAt)} lessons completed · ${recent(waveAt)} second-wave reviews</span>
+      <div class="row" style="justify-content:space-between">${week.map(day => `<span aria-label="${day} ${studyDays.has(day) ? 'active' : 'inactive'}" style="text-align:center">${studyDays.has(day) ? '●' : '○'}<br><small>${day.slice(-2)}</small></span>`).join('')}</div>
+      <span class="sub">${streak()}-day streak · ${studyDays.size} active days overall</span>
+    </div>
+    <div class="card">
+      <span class="eyebrow">Course progress</span>
+      <b>${completed} / ${lessons.length} lessons · ${waves} second-wave reviews</b>
+      <div class="bar"><i style="width:${100 * completed / lessons.length}%"></i></div>
+      <div class="row"><button class="btn small line" data-go="course-find?grammar=1">Grammar notes</button>
+      ${completed ? '<button class="btn small line" data-go="course-find?done=1">Review completed lessons</button>' : ''}</div>
+    </div>
+    <h2>Personal lists · ${totalWords} words</h2>
+    ${keys.map(k => `<div class="card"><b>${esc(listTitle(k))}</b>
+      <div class="row"><button class="btn small line" data-go="list-${encodeURIComponent(k)}">View ${listIds(k).length} words</button>
+      <button class="btn small" data-go="recall-${encodeURIComponent(k)}">Practise words</button></div></div>`).join('')}
+    <p class="sub">Open a word card and choose Personal lists to create a list or add the word to several lists. Removing the last word hides the list.</p>
+    <button class="btn line" data-go="lists">All word lists</button>
+  </div>`;
+  wireGo(main);
+}
+
+// An unscheduled drill leaves regular card due dates alone.
+function showRecall(k) {
+  renderTabs('review');
+  const main = $('#main');
+  const ids = listIds(k).filter(id => DATA.dict[id]);
+  if (!ids.length) return showStudyHub();
+  for (let i = ids.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [ids[i], ids[j]] = [ids[j], ids[i]];
+  }
+  function round(batch) {
+    let i = 0;
+    const missed = [];
+    function render(reveal) {
+      const c = DATA.dict[batch[i]];
+      const [han, reading, meaning] = c ? [H(c), spell(c), c.gloss || c.mandarin] : [];
+      main.innerHTML = `<div class="col" style="overflow-wrap:anywhere">
+        <div class="lbar"><button class="icon" data-go="list-${encodeURIComponent(k)}" aria-label="Back to list">←</button><span class="where">${esc(listTitle(k))}</span></div>
+        ${c ? `<div class="card raised">
+          <span class="eyebrow">Say the reading and meaning · ${i + 1} / ${batch.length}</span>
+          <h1 class="han">${esc(han)}</h1>
+          ${reveal ? `<span class="rom">${esc(reading)}</span><div>${esc(meaning)}</div>
+          <div class="row"><button id="wordMiss" class="btn line">Again</button><button id="wordOK" class="btn">Got it</button></div>`
+          : '<button class="btn" id="wordShow">Show answer</button>'}
+        </div>` : `<div class="card"><h2>${i - missed.length} / ${i} recalled</h2>
+          ${missed.length ? '<button class="btn" id="wordRetry">Retry missed words</button>' : ''}
+          <button class="btn line" data-go="recall-${encodeURIComponent(k)}">New round</button></div>`}
+        <span class="sub">Up to 20 words per round. Your review schedule stays unchanged.</span></div>`;
+      wireGo(main);
+      if (!c) {
+        if (missed.length) $('#wordRetry').onclick = () => round(missed);
+      } else if (!reveal) $('#wordShow').onclick = () => render(true);
+      else {
+        const gradeWord = ok => { if (!ok) missed.push(batch[i]); studied(); i++; render(false); };
+        $('#wordMiss').onclick = () => gradeWord(false);
+        $('#wordOK').onclick = () => gradeWord(true);
+      }
+    }
+    render(false);
+  }
+  round(ids.slice(0, 20));
+}
+
 function showExamples(hash) {
   renderTabs('lessons');
   const params = new URLSearchParams(hash.split('?')[1] || '');
@@ -336,7 +471,8 @@ function showExamples(hash) {
       <input id="findQuery" type="search" autocomplete="off" placeholder="Characters, Qian, Wugniu or English"
         style="box-sizing:border-box;width:100%;min-width:0;background:transparent;color:inherit;border:1px solid currentColor;border-radius:10px;font:inherit;padding:.7rem">
       <div class="row"><label><input id="findDone" type="checkbox"> Completed lessons only</label>
-        <label><input id="findNotes" type="checkbox"> Notes only</label></div>
+        <label><input id="findNotes" type="checkbox"> Notes only</label>
+        <label><input id="findGrammar" type="checkbox"> Grammar only</label></div>
       <div class="row"><span id="findCount" class="sub" role="status"></span><button class="btn small" id="findQuiz"></button></div>
     </div>
     <div class="col" id="findRows"></div>
@@ -346,6 +482,9 @@ function showExamples(hash) {
   input.value = params.get('q') || '';
   studiedOnly.checked = params.has('done');
   notesOnly.checked = params.has('notes');
+  const grammar = $('#findGrammar');
+  grammar.checked = params.has('grammar');
+  grammar.onchange = search;
   const rows = $('#findRows'), quiz = $('#findQuiz'), controls = $('#findControls');
   const fold = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036fˊˋˇˍ]/g, '').replace(/[-‐‑]+/g, ' ').replace(/\s+/g, ' ').trim();
   const index = [];
@@ -359,17 +498,20 @@ function showExamples(hash) {
       index.push({ L, line, block, accent, name: name + ' · ' + line.n + suffix,
         key: fold([...fields, line.en, line.zh].join(' | ')) });
     }
-    L.notes.forEach((note, i) => index.push({ L, note, name: name + ' · Note ' + (i + 1),
+    const references = new Map(index.slice(-L.lines.length).filter(x => x.L === L && x.line).map(x => [x.line.n, x]));
+    L.notes.forEach((note, i) => index.push({ L, note, example: note.topic === 'grammar' && references.get(note.ref), name: name + ' · Note ' + (i + 1),
       key: fold([note.topic, note.text].join(' | ')) }));
   }
   let matches, pool, limit;
   function card(row, i) {
-    const { L, line, note, block } = row;
+    const { L, note } = row;
+    const { line, block, accent, name } = (grammar.checked && row.example) || row;
     
     return `<div class="card">
-      <div class="row"><button class="linkish" data-go="lesson-${L.id}">${esc(row.name)}</button>
+      <div class="row"><button class="linkish" data-go="lesson-${L.id}">${esc(name)}</button>
         ${line && block.audio ? `<button class="btn small line" data-listen="${i}">▶ Listen</button>` : ''}</div>
-      ${note ? `<div style="white-space:pre-line">${esc(note.text)}</div>` :
+      ${note ? `<div style="white-space:pre-line">${esc(note.text)}</div>` : ''}
+      ${!line ? '' :
         `<div class="sent"><div class="txt">${sentence(line.tokens, 'find' + i)}</div></div><div class="sub">${esc(line.en)}</div>`}
     </div>`;
   }
@@ -377,7 +519,7 @@ function showExamples(hash) {
     wireGo(rows);
     wireTokens(rows);
     $$('[data-listen]', rows).forEach(b => b.onclick = () => {
-      const row = items[+b.dataset.listen];
+      const item = items[+b.dataset.listen], row = (grammar.checked && item.example) || item;
       stopAudio(); playLine(row.L, row.L.lines.indexOf(row.line));
     });
   }
@@ -396,12 +538,14 @@ function showExamples(hash) {
     const p = new URLSearchParams();
     if (input.value) p.set('q', input.value);
     if (studiedOnly.checked) p.set('done', '1');
+    if (grammar.checked) p.set('grammar', '1');
     if (notesOnly.checked) p.set('notes', '1');
     history.replaceState(history.state, '', '#course-find' + (p.size ? '?' + p : ''));
     const q = fold(input.value);
     matches = index.filter(x => (!studiedOnly.checked || done.has(x.L.id)) &&
-      (!notesOnly.checked || x.note) && x.key.includes(q));
-    pool = matches.filter(x => x.line && x.line.en);
+      (!notesOnly.checked || x.note) && (!grammar.checked || x.note?.topic === 'grammar') &&
+      (x.key.includes(q) || (grammar.checked && x.example?.key.includes(q))));
+    pool = [...new Set(matches.map(x => x.line ? x : grammar.checked && x.example).filter(x => x && x.line.en))];
     $('#findCount').textContent = matches.length + (matches.length === 1 ? ' result' : ' results');
     quiz.style.display = pool.length ? '' : 'none';
     quiz.textContent = 'Practise ' + Math.min(10, pool.length) + (pool.length === 1 ? ' line' : ' lines');
@@ -465,7 +609,7 @@ function showLessons() {
     <div class="head"><span class="eyebrow">Course</span><h1>${esc(hzt('课程'))}</h1>
       <span class="rom">${esc(spell(DATA.dict[idOf('课程')] || null) || 'Lessons')} · ${done.size} done · ${DATA.lessons.length} written</span></div>
     <div class="bar" aria-hidden="true"><i style="width:${Math.round(100 * done.size / DATA.lessons.length)}%"></i></div>
-    <div class="row"><button class="btn small line" data-go="course-find">Search lines &amp; notes</button>${done.size ? `<button class="btn small quiet" data-go="course-find?done=1">Practise completed lessons</button>` : ""}</div>
+    <div class="row"><button class="btn small line" data-go="course-find">Search lines &amp; notes</button><button class="btn small line" data-go="study-hub">My study</button>${done.size ? `<button class="btn small quiet" data-go="course-find?done=1">Practise completed lessons</button>` : ""}</div>
     ${next ? `<div class="card raised nextcard">
       <span class="eyebrow">${last === next.id ? 'Carry on' : 'Next lesson'}${dt ? ` · ${dt} done today` : ''}${st > 1 ? ` · ${st}-day streak` : ''}</span>
       <div class="nc-main"><span class="nc-n">${next.id}</span><span class="nc-t"><span class="han">${esc(T(next.title))}</span><span class="rom sub">${esc(lineRom(next.title.tokens))} · ${esc(next.title.en)}</span></span>
@@ -764,6 +908,7 @@ function openCard(id, w) {
     $('#add-list', sh).onclick = () => { const on = !inList(lk, id); listSet(lk, [id], on); openCard(id, w); toast(on ? `Added to ${listTitle(lk)}` : `Removed from ${listTitle(lk)}`); };
   }
   $('.x', sh).onclick = closeSheet;
+  listPicker(sh, id);
   const query = (w && H(w)) || (e && H(e));
   if (query) {
     const find = document.createElement('button');
@@ -808,7 +953,7 @@ document.addEventListener('click', e => {
   if (!sh.classList.contains('open') || !e.target.isConnected || sh.contains(e.target) || e.target.closest('.tok, [data-note], [data-word], [data-ann], [data-sheet], .tab')) return;
   closeSheet();
 });
-function currentTab() { const h = location.hash.slice(1) || 'lessons'; return /^(course-find|lesson|wave|bookcourse)/.test(h) ? 'lessons' : /^(dict|lists?|list-|drills|bridge|review)/.test(h) ? 'review' : /^(video|vid-)/.test(h) ? 'video' : /^books/.test(h) ? 'books' : Module.tabOf(h) || h; }
+function currentTab() { const h = location.hash.slice(1) || 'lessons'; return /^(study-hub|recall-)/.test(h) ? 'review' : /^(course-find|lesson|wave|bookcourse)/.test(h) ? 'lessons' : /^(dict|lists?|list-|drills|bridge|review)/.test(h) ? 'review' : /^(video|vid-)/.test(h) ? 'video' : /^books/.test(h) ? 'books' : Module.tabOf(h) || h; }
 
 // ---------- review deck (Leitner boxes, kept in this browser)
 function addToDeck(ids) { let n = 0; ids.forEach(id => { if (id && DATA.dict[id] && !deck[id]) { deck[id] = { box: 0, due: Date.now(), at: Date.now() }; n++; } }); store.set('deck', deck); return n; }
@@ -858,6 +1003,7 @@ function showLists() {
   const m = $('#main');
   m.innerHTML = `<div class="col">
     ${pracHead('lists', 'your word lists')}
+    <button class="btn small line" data-go="study-hub">My study &amp; personal lists</button>
     ${ks.length ? ks.map(k => { const [z, kind] = listKind(k), n = listIds(k).length;
       return `<button class="item" data-go="list-${encodeURIComponent(k)}"><span class="no han">${esc(hzt(z))}</span><span><span class="tt">${esc(listTitle(k))}</span><br><span class="ts">${kind ? kind + ' · ' : ''}${n} word${n === 1 ? '' : 's'}</span></span><span class="chev">›</span></button>`; }).join('')
       : `<div class="card"><b>No words yet</b><span class="sub">Tap a word, then <b>Add to my list</b> on its card. It goes to the list of where you are: one list for all the lessons, one per book.</span></div>`}
@@ -872,7 +1018,7 @@ function showList(k) {
     <div class="head"><span class="eyebrow"><button class="xback" data-go="lists" aria-label="Back to my lists">‹</button> My lists${kind ? ' · ' + kind : ''}</span>
       <div class="lname"><h1>${esc(listTitle(k))}</h1><button class="icon sq" id="lren" aria-label="Rename this list" title="Rename">✎</button></div>
       <span class="rom">${ids.length} word${ids.length === 1 ? '' : 's'}${lists[k] && lists[k].nm ? ` · ${esc(listBase(k))}` : ''}</span></div>
-    ${ids.length ? `<div class="row">${CARDS ? '<button class="btn" id="lfc">Flashcards →</button>' : ''}<button class="btn small quiet" id="lanki">Copy for Anki</button></div>
+    ${ids.length ? `<div class="row">${CARDS ? '<button class="btn" id="lfc">Flashcards →</button>' : ''}<button class="btn small line" data-go="recall-${encodeURIComponent(k)}">Practise words</button><button class="btn small quiet" id="lanki">Copy for Anki</button></div>
     <div class="vwrap"><table class="vtable"><tbody>${ids.map(id => { const c = DATA.dict[id];
       return `<tr class="${cog(id)[2]}" data-word="${esc(id)}" tabindex="0"><td class="vh">${esc(H(c))}</td><td class="vr">${esc(spell(c))}</td><td class="ve">${esc(c.gloss || '')}</td>
         <td><button class="icon" data-rm="${esc(id)}" aria-label="Remove ${esc(H(c))} from this list">×</button></td></tr>`; }).join('')}</tbody></table></div>`

@@ -287,6 +287,7 @@ function route() {
   if (!route.keepSheet) closeSheet();
   let m;
   WAVE = false;
+  if (h === 'course-find' || h.startsWith('course-find?')) return showExamples(h);
   if (h === 'lessons') return showLessons();
   if (h === 'lesson-0') return showLesson0();
   if ((m = h.match(/^(lesson|wave)-(\d+)$/))) { const L = DATA.lessons.find(l => l.id === +m[2]); if (L) { WAVE = m[1] === 'wave'; store.set('last', L.id); return showLesson(L); } }
@@ -322,6 +323,133 @@ function renderTabs(cur) {
 }
 
 // ---------- lessons list
+// Course course-find use the same token renderer and word sheets as a lesson.
+// Keep the search in the fragment so Back restores it without writing study data.
+function showExamples(hash) {
+  renderTabs('lessons');
+  const params = new URLSearchParams(hash.split('?')[1] || '');
+  const main = $('#main');
+  main.innerHTML = `<div class="col mode-${prefs.mode}" style="overflow-wrap:anywhere">
+    <div class="lbar"><button class="icon" data-go="lessons" aria-label="Back to lessons">←</button><span class="where">Course search</span></div>
+    <div class="card" id="findControls">
+      <label for="findQuery" class="eyebrow">Search lines and notes</label>
+      <input id="findQuery" type="search" autocomplete="off" placeholder="Characters, Qian, Wugniu or English"
+        style="box-sizing:border-box;width:100%;min-width:0;background:transparent;color:inherit;border:1px solid currentColor;border-radius:10px;font:inherit;padding:.7rem">
+      <div class="row"><label><input id="findDone" type="checkbox"> Completed lessons only</label>
+        <label><input id="findNotes" type="checkbox"> Notes only</label></div>
+      <div class="row"><span id="findCount" class="sub" role="status"></span><button class="btn small" id="findQuiz"></button></div>
+    </div>
+    <div class="col" id="findRows"></div>
+  </div>`;
+  wireGo(main);
+  const input = $('#findQuery'), studiedOnly = $('#findDone'), notesOnly = $('#findNotes');
+  input.value = params.get('q') || '';
+  studiedOnly.checked = params.has('done');
+  notesOnly.checked = params.has('notes');
+  const rows = $('#findRows'), quiz = $('#findQuiz'), controls = $('#findControls');
+  const fold = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036fˊˋˇˍ]/g, '').replace(/[-‐‑]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const index = [];
+  for (const L of DATA.lessons) {
+    const name = 'Lesson ' + L.id;
+    for (const line of L.lines) {
+      const block = line, accent = '', suffix = '';
+      const forms = fn => line.tokens.map(t => t.w ? fn(t.w, DATA.dict[t.w.id]) : t.p);
+      const fields = [forms(w => w.h).join(''), forms(w => w.t || [...w.h].map(c => DATA.s2t[c] || c).join('')).join(''), lineRom(line.tokens),
+        ...['qian', 'wugniu'].map(sys => forms((w, entry) => spell(entry, sys, false) || w.h).join(' '))];
+      index.push({ L, line, block, accent, name: name + ' · ' + line.n + suffix,
+        key: fold([...fields, line.en, line.zh].join(' | ')) });
+    }
+    L.notes.forEach((note, i) => index.push({ L, note, name: name + ' · Note ' + (i + 1),
+      key: fold([note.topic, note.text].join(' | ')) }));
+  }
+  let matches, pool, limit;
+  function card(row, i) {
+    const { L, line, note, block } = row;
+    
+    return `<div class="card">
+      <div class="row"><button class="linkish" data-go="lesson-${L.id}">${esc(row.name)}</button>
+        ${line && block.audio ? `<button class="btn small line" data-listen="${i}">▶ Listen</button>` : ''}</div>
+      ${note ? `<div style="white-space:pre-line">${esc(note.text)}</div>` :
+        `<div class="sent"><div class="txt">${sentence(line.tokens, 'find' + i)}</div></div><div class="sub">${esc(line.en)}</div>`}
+    </div>`;
+  }
+  function bind(items) {
+    wireGo(rows);
+    wireTokens(rows);
+    $$('[data-listen]', rows).forEach(b => b.onclick = () => {
+      const row = items[+b.dataset.listen];
+      stopAudio(); playLine(row.L, row.L.lines.indexOf(row.line));
+    });
+  }
+  function list() {
+    controls.style.display = '';
+    rows.innerHTML = matches.length ? matches.slice(0, limit).map(card).join('') :
+      '<p class="empty">No matches. Try a shorter search or remove a filter.</p>';
+    if (limit < matches.length) {
+      rows.insertAdjacentHTML('beforeend', '<button class="btn line" id="findMore">Show more</button>');
+      $('#findMore').onclick = () => { limit += 20; list(); };
+    }
+    bind(matches);
+  }
+  function search() {
+    if (!input.isConnected) return;
+    const p = new URLSearchParams();
+    if (input.value) p.set('q', input.value);
+    if (studiedOnly.checked) p.set('done', '1');
+    if (notesOnly.checked) p.set('notes', '1');
+    history.replaceState(history.state, '', '#course-find' + (p.size ? '?' + p : ''));
+    const q = fold(input.value);
+    matches = index.filter(x => (!studiedOnly.checked || done.has(x.L.id)) &&
+      (!notesOnly.checked || x.note) && x.key.includes(q));
+    pool = matches.filter(x => x.line && x.line.en);
+    $('#findCount').textContent = matches.length + (matches.length === 1 ? ' result' : ' results');
+    quiz.style.display = pool.length ? '' : 'none';
+    quiz.textContent = 'Practise ' + Math.min(10, pool.length) + (pool.length === 1 ? ' line' : ' lines');
+    limit = 20;
+    list();
+  }
+  // Self-assessment only. Neither lesson completion nor the spaced repetition queue changes.
+  function practise(batch) {
+    controls.style.display = 'none';
+    const missed = [];
+    let i = 0;
+    function next() {
+      if (i === batch.length) {
+        rows.innerHTML = `<div class="card"><h2>${i - missed.length} / ${i} recalled</h2>
+          ${missed.length ? '<button class="btn" id="findRetry">Retry missed lines</button>' : ''}
+          <button class="btn line" id="findStop">Back to results</button></div>`;
+        if (missed.length) $('#findRetry').onclick = () => practise(missed);
+      } else {
+        const row = batch[i];
+        rows.innerHTML = `<div class="card raised"><span class="eyebrow">Say it aloud · ${i + 1} / ${batch.length}</span>
+          <h2>${esc(row.line.en)}</h2><button class="btn" id="findReveal">Show answer</button></div>
+          <div id="findAnswer"></div><button class="btn small quiet" id="findStop">Back to results</button>`;
+        $('#findReveal').onclick = () => {
+          $('#findReveal').remove();
+          $('#findAnswer').innerHTML = card(row, 0) + '<div class="row"><button class="btn line" id="findAgain">Again</button><button class="btn" id="findGood">Got it</button></div>';
+          bind([row]);
+          $('#findAgain').onclick = () => { missed.push(row); i++; next(); };
+          $('#findGood').onclick = () => { i++; next(); };
+          $('#findGood').focus();
+        };
+      }
+      $('#findStop').onclick = list;
+    }
+    next();
+  }
+  quiz.onclick = () => {
+    const sample = pool.slice();
+    for (let i = 0; i < Math.min(sample.length, 10); i++) {
+      const j = i + Math.floor(Math.random() * (sample.length - i));
+      [sample[i], sample[j]] = [sample[j], sample[i]];
+    }
+    practise(sample.slice(0, 10));
+  };
+  input.oninput = e => { if (!e.isComposing) search(); };
+  input.oncompositionend = studiedOnly.onchange = notesOnly.onchange = search;
+  search();
+}
+
 function showLessons() {
   renderTabs('lessons');
   const next = DATA.lessons.find(l => !done.has(l.id));
@@ -337,6 +465,7 @@ function showLessons() {
     <div class="head"><span class="eyebrow">Course</span><h1>${esc(hzt('课程'))}</h1>
       <span class="rom">${esc(spell(DATA.dict[idOf('课程')] || null) || 'Lessons')} · ${done.size} done · ${DATA.lessons.length} written</span></div>
     <div class="bar" aria-hidden="true"><i style="width:${Math.round(100 * done.size / DATA.lessons.length)}%"></i></div>
+    <div class="row"><button class="btn small line" data-go="course-find">Search lines &amp; notes</button>${done.size ? `<button class="btn small quiet" data-go="course-find?done=1">Practise completed lessons</button>` : ""}</div>
     ${next ? `<div class="card raised nextcard">
       <span class="eyebrow">${last === next.id ? 'Carry on' : 'Next lesson'}${dt ? ` · ${dt} done today` : ''}${st > 1 ? ` · ${st}-day streak` : ''}</span>
       <div class="nc-main"><span class="nc-n">${next.id}</span><span class="nc-t"><span class="han">${esc(T(next.title))}</span><span class="rom sub">${esc(lineRom(next.title.tokens))} · ${esc(next.title.en)}</span></span>
@@ -635,6 +764,15 @@ function openCard(id, w) {
     $('#add-list', sh).onclick = () => { const on = !inList(lk, id); listSet(lk, [id], on); openCard(id, w); toast(on ? `Added to ${listTitle(lk)}` : `Removed from ${listTitle(lk)}`); };
   }
   $('.x', sh).onclick = closeSheet;
+  const query = (w && H(w)) || (e && H(e));
+  if (query) {
+    const find = document.createElement('button');
+    find.className = 'btn small line';
+    find.id = 'findWord';
+    find.textContent = 'Find in course';
+    find.onclick = () => { closeSheet(); go('course-find?q=' + encodeURIComponent(query)); };
+    sh.appendChild(find);
+  }
   sh.classList.add('open'); sh.setAttribute('aria-hidden', 'false');
 }
 function rerenderCurrent() { const keep = window.scrollY; const h = location.hash.slice(1); if (/^(lesson|wave)-[1-9]/.test(h) || h === 'dict' || /^read-\d+$/.test(h)) { route.keepSheet = true; route(); route.keepSheet = false; window.scrollTo(0, keep); } }
@@ -670,7 +808,7 @@ document.addEventListener('click', e => {
   if (!sh.classList.contains('open') || !e.target.isConnected || sh.contains(e.target) || e.target.closest('.tok, [data-note], [data-word], [data-ann], [data-sheet], .tab')) return;
   closeSheet();
 });
-function currentTab() { const h = location.hash.slice(1) || 'lessons'; return /^(lesson|wave|bookcourse)/.test(h) ? 'lessons' : /^(dict|lists?|list-|drills|bridge|review)/.test(h) ? 'review' : /^(video|vid-)/.test(h) ? 'video' : /^books/.test(h) ? 'books' : Module.tabOf(h) || h; }
+function currentTab() { const h = location.hash.slice(1) || 'lessons'; return /^(course-find|lesson|wave|bookcourse)/.test(h) ? 'lessons' : /^(dict|lists?|list-|drills|bridge|review)/.test(h) ? 'review' : /^(video|vid-)/.test(h) ? 'video' : /^books/.test(h) ? 'books' : Module.tabOf(h) || h; }
 
 // ---------- review deck (Leitner boxes, kept in this browser)
 function addToDeck(ids) { let n = 0; ids.forEach(id => { if (id && DATA.dict[id] && !deck[id]) { deck[id] = { box: 0, due: Date.now(), at: Date.now() }; n++; } }); store.set('deck', deck); return n; }

@@ -227,6 +227,7 @@ ruby.tok.var rt .rw, span.tok.var { text-decoration: underline dotted var(--cora
 .txt { font-family: var(--f-han); font-size: 1.6rem; line-height: 2.5; }
 .mode-rom .txt { font-family: var(--f-ui); font-size: 1.3rem; line-height: 1.7; }
 .mode-han .txt { line-height: 1.75; }
+.ruby-word { display: inline-block; }
 ruby.tok { ruby-position: over; cursor: pointer; border-radius: 6px; padding-inline: .05em; }
 rt .rw { display: inline-block; white-space: nowrap; }
 ruby.tok rt { font-family: var(--f-rom); font-size: .48em; font-weight: 600; color: var(--sub); }

@@ -46,7 +46,21 @@ function setDone(id, on) {
 function setWave(id, on) { if (on) waveAt[id] = today(); else delete waveAt[id]; marks['w' + id] = on ? Date.now() : -Date.now(); saveDone(); }
 function saveDone() { store.set('doneAt', doneAt); store.set('waveAt', waveAt); store.set('marks', marks); }
 // the first lesson whose second wave is not done and whose lesson N+49 is done
-function nextWave() { for (const l of DATA.lessons) { if (waveAt[l.id]) continue; return done.has(l.id + WAVE_OFF) ? l : null; } return null; }
+function nextWave() {
+  const courses = [DATA.lessons];
+  // Scheduled reviews take priority whenever another course is still in progress.
+  let extra = null;
+  for (const course of courses) {
+    const first = course.find(l => !waveAt[l.id]);
+    if (!first) continue;
+    const trigger = first.id + WAVE_OFF;
+    if (course.some(l => l.id === trigger) && done.has(trigger)) return { ...first, extra: false };
+    if (!extra && trigger > course[course.length - 1].id && course.every(l => done.has(l.id))) {
+      extra = { ...first, extra: true };
+    }
+  }
+  return extra;
+}
 let deck = store.get('deck', {});
 // the flashcard system (Leitner review deck) is switched off for now: its code and the saved deck stay, finished lessons
 // still add their words to the deck, but nothing about it is shown. Set to true to bring it back.
@@ -328,7 +342,7 @@ function showLessons() {
       <div class="nc-main"><span class="nc-n">${next.id}</span><span class="nc-t"><span class="han">${esc(T(next.title))}</span><span class="rom sub">${esc(lineRom(next.title.tokens))} · ${esc(next.title.en)}</span></span>
         <button class="btn" data-go="lesson-${next.id}">${last === next.id ? 'Resume' : 'Start'} →</button></div></div>`
       : `<div class="card raised"><span class="eyebrow">All written lessons are done</span><span>New lessons will appear here as they are written.</span></div>`}
-    ${wv ? `<div class="card wave"><span class="eyebrow">${wv.review ? 'Review · second wave' : 'Second wave'}</span>
+    ${wv ? `<div class="card wave"><span class="eyebrow">${wv.extra ? 'Optional · finish the second wave' : wv.review ? 'Review · second wave' : 'Second wave'}</span>
       <div class="nc-main"><span class="nc-n">${wv.id}</span><span class="nc-t"><span class="han">${esc(T(wv.title))}</span><span class="rom sub">${esc(wv.title.en)} · English first, say it in Shanghainese</span></span>
         <button class="btn line" data-go="wave-${wv.id}">Do it →</button></div></div>` : ''}
     <button class="item" data-go="lesson-0"><span class="no">0</span><span><span class="tt">${esc(hzt('读拼音'))}</span><br><span class="ts">The spellings · start here</span></span><span class="chev">›</span></button>
@@ -388,6 +402,26 @@ function wireReveal(root) { $$('[data-reveal]', root).forEach(b => b.onclick = (
 function fmt(t, sp) { return esc(hzt(t)).replace(/([㐀-鿿\u{20000}-\u{3ffff}豈-﫿]+)/gu, '<span class="han">$1</span>').replace(/\{(\d+)\}/g, (m, k) => sp && sp[k] ? `<i class="rom">${esc(spell(sp[k]))}</i>` : m); }
 
 // ---------- lesson
+// The opening week keeps the full word list for lookup and export.
+const firstWeek = [
+  '侬早 侬 是 个 伐 是个 我 叫 上海闲话 讲 一眼眼 再会',
+  '吃 过 了 呒没 搿搭 啥 要 搭 好个 老 烫 早饭',
+  '几钿 搿个 忒 贵 便宜 一眼 买 廿 拨 勿 覅客气 下趟',
+  '哪能 走 请问 坐 辣 啥地方 前头 一直 跑 落车 勿客气 白相',
+  '阿拉 屋里 搿 啥人 伊 老早 做 小人 嗲 爷 姆妈 阿姐 伊拉',
+  '空 做啥 一道 去 几点钟 早浪 等 中饭 灵 欢喜 覅 晓得 见',
+];
+function wordGroups(L) {
+  const grid = ids => `<div class="wgrid">${ids.map(id => { const e = DATA.dict[id]; return `<button class="wchip ${cog(id)[2]} ${CARDS && deck[id] ? 'indeck' : ''}" data-word="${esc(id)}"><b>${esc(H(e))}</b><span class="r">${esc(spell(e))}</span><span class="g">${esc((L.new_en || {})[id] || e.gloss || '')}</span></button>`; }).join('')}</div>`;
+  if (L.id > 7) return grid(L.new_words);
+  const focus = new Set((firstWeek[L.id - 1] || '').split(' '));
+  const primary = L.new_words.filter(id => focus.has(DATA.dict[id].h));
+  const extra = L.new_words.filter(id => !focus.has(DATA.dict[id].h));
+  const label = L.review ? 'Reading help' : 'More words from the dialogue';
+  const main = primary.length ? `<p>Learn these ${primary.length} first</p>${grid(primary)}` : '';
+  return main + `<details><summary>${label} (${extra.length})</summary>${grid(extra)}</details>`;
+}
+
 function showLesson(L) {
   renderTabs('lessons');
   const notesBy = {};
@@ -419,8 +453,8 @@ function showLesson(L) {
     ${WAVE ? `<div class="row"><button class="btn small quiet" id="show-all">Show all the Shanghainese</button></div>` : `
     <details class="allnotes" id="sec-notes"><summary><span class="han">${esc(hzt('注解'))}</span> All notes (${L.notes.length})</summary>
     <ol class="notes">${L.notes.map((n, i) => `<li class="note" id="note-${i + 1}"><span class="nn">${i + 1}</span><p><span class="tag">Line ${n.ref}</span>${fmt(n.text, n.sp)}</p></li>`).join('')}</ol></details>
-    <h2 id="sec-words"><span class="han">${esc(hzt('新词'))}</span> New words</h2>
-    <div class="wgrid">${L.new_words.map(id => { const e = DATA.dict[id]; return `<button class="wchip ${cog(id)[2]} ${CARDS && deck[id] ? 'indeck' : ''}" data-word="${esc(id)}"><b>${esc(H(e))}</b><span class="r">${esc(spell(e))}</span><span class="g">${esc((L.new_en || {})[id] || e.gloss || '')}</span></button>`; }).join('')}</div>
+    <h2 id="sec-words"><span class="han">${esc(hzt('新词'))}</span> ${L.id === 7 ? 'Review vocabulary' : 'New words'}</h2>
+    ${wordGroups(L)}
     <div class="row"><button class="btn small quiet" id="anki">Copy for Anki</button>${CARDS ? `<span class="sub" style="font-size:.85rem">${L.new_words.filter(w => deck[w]).length} of ${L.new_words.length} in your review deck</span>` : ''}</div>
     <h2 id="sec-ex"><span class="han">${esc(hzt('练习'))}</span> Practice</h2>
     <p class="sub" style="margin:0;font-size:.85rem">Type the answer in characters or in any of the three spellings; hyphens, spaces and tone numbers do not matter.</p>
@@ -723,7 +757,7 @@ function showList(k) {
     inp.onblur = () => save(true);
   };
   const fc = $('#lfc', m); if (fc) fc.onclick = () => { startSession('V:' + k, 'all'); if (sess) { sess.back = 'list-' + encodeURIComponent(k); if (location.hash !== '#review') location.hash = 'review'; else showReview(); } };
-  const ak = $('#lanki', m); if (ak) ak.onclick = () => copyText(ids.map(id => { const d = DATA.dict[id]; return [d.h, d.wugniu, d.qian, d.ipa, (L.new_en || {})[id] || d.gloss || '', (d.zh || []).join('、'), listTitle(k)].join('\t'); }).join('\n'), ak, 'Copied · in Anki: File › Import, fields separated by Tab');
+  const ak = $('#lanki', m); if (ak) ak.onclick = () => copyText(ids.map(id => { const d = DATA.dict[id]; return [d.h, d.wugniu, d.qian, d.ipa, d.gloss || '', (d.zh || []).join('、'), listTitle(k)].join('\t'); }).join('\n'), ak, 'Copied · in Anki: File › Import, fields separated by Tab');
 }
 function showDrills() {
   renderTabs('review');

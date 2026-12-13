@@ -27,6 +27,11 @@ css += (ROOT / 'app/style/extra.css').read_text(encoding='utf8')
 
 data = (ROOT / 'app/build/data.js').read_text(encoding='utf8')
 js = (ROOT / 'app/src/app.js').read_text(encoding='utf8') + (ROOT / 'app/src/sync.js').read_text(encoding='utf8') + (ROOT / 'app/src/module.js').read_text(encoding='utf8')
+# Keep the release self-contained. No remote script or runtime fetch.
+core = (ROOT / 'app/src/sinitic-core.js').read_text(encoding='utf8')
+if js.count('/*__SINITIC_CORE__*/') != 1:
+    raise ValueError('Missing or duplicated Sinitic core marker')
+js = js.replace('/*__SINITIC_CORE__*/', core)
 def tailo_font_css():
     """Tsheh-tû's embedded Noto Sans (app/fonts/tailo-noto-sans.woff2), same name, same use."""
     b64 = base64.b64encode((ROOT / 'app/fonts/tailo-noto-sans.woff2').read_bytes()).decode()

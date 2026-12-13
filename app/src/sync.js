@@ -4,11 +4,12 @@
 const HOSTED = !!document.querySelector('link[rel=manifest]');
 const SYNC_KEYS = new Set(['doneAt', 'waveAt', 'marks', 'deck', 'days', 'bookNotes', 'lists', 'bookRead', 'modSync']);   // modSync: the private module's own progress, { key: { at, … } }
 const _set = store.set.bind(store);
-store.set = (k, v) => { _set(k, v); if (SYNC_KEYS.has(k) && typeof Sync !== 'undefined') Sync.soon(); };
+store.set = (k, v) => { if (!_set(k, v)) return false; if (SYNC_KEYS.has(k) && typeof Sync !== 'undefined') Sync.soon(); return true; };
 
 function progressData() { return { app: 'syzy', v: 2, at: new Date().toISOString(), doneAt, waveAt, marks, deck, lists, bookNotes, days: [...studyDays], bookRead: store.get('bookRead', {}), modSync: store.get('modSync', {}), last: store.get('last', null) }; }
 // merge another copy into this one: earliest finish dates, the most recently reviewed card, the latest book note
 function mergeProgress(d) {
+  checkProgress(d);
   if (!d || d.app !== 'syzy') throw new Error('not a progress file');
   Object.entries(d.marks || {}).forEach(([k, t]) => { if (Math.abs(t) > Math.abs(marks[k] || 0)) marks[k] = t; });
   Object.entries(d.doneAt || {}).forEach(([k, v]) => { if (!(k in doneAt) || (v && (!doneAt[k] || v < doneAt[k]))) doneAt[k] = v; done.add(+k); });

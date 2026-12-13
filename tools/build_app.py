@@ -6,6 +6,7 @@ from LXGW WenKai, the same Klee One design, subset to what the app uses and embe
 Tsheh-tû's 'TaigiExt'). Pieces only this app has are in app/style/extra.css.
 Fonts: `sh data/fetch_fonts.sh` (pinned, not committed); without them the build warns and falls back to Noto Sans SC.
 """
+import json
 import base64, io, pathlib, unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -32,6 +33,11 @@ core = (ROOT / 'app/src/sinitic-core.js').read_text(encoding='utf8')
 if js.count('/*__SINITIC_CORE__*/') != 1:
     raise ValueError('Missing or duplicated Sinitic core marker')
 js = js.replace('/*__SINITIC_CORE__*/', core)
+modules = '\n'.join((ROOT / 'app/src' / name).read_text(encoding='utf8')
+                    for name in ('reader-data.js', 'course-search.js'))
+if js.count('/*__READER_MODULES__*/') != 1:
+    raise ValueError('Missing or duplicated reader module marker')
+js = js.replace('/*__READER_MODULES__*/', modules)
 def tailo_font_css():
     """Tsheh-tû's embedded Noto Sans (app/fonts/tailo-noto-sans.woff2), same name, same use."""
     b64 = base64.b64encode((ROOT / 'app/fonts/tailo-noto-sans.woff2').read_bytes()).decode()
@@ -70,6 +76,26 @@ def ext_font_css(text):
 
 css = css.replace('/*__FONTS__*/', tailo_font_css() + '\n' + ext_font_css(data + js), 1)
 
+data = json.loads(data.strip().removeprefix('const DATA = ').removesuffix(';'))
+# The home page only needs readings for the course heading and lesson titles.
+def title_readings(dictionary, lessons):
+    ids = {token['w']['id'] for lesson in lessons for token in lesson['title']['tokens']
+           if token.get('w', {}).get('id')}
+    return {key: {k: entry[k] for k in ('ipa', 'contour', 'qian', 'tone', 'wugniu') if k in entry}
+            for key, entry in dictionary.items() if key in ids}
+
+
+data['courseTitle'] = next((entry for key, entry in data['dict'].items() if key.startswith('课程|')), None)
+data['titleReadings'] = title_readings(data['dict'], data['lessons'])
+# Independent inert JSON blocks. Escape every '<' to keep script boundaries intact.
+def reader_json(value):
+    return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+
+
+course = dict(data)
+lexicon = course.pop('dict')
+payload = reader_json(course)
+dictionary_json = reader_json(lexicon)
 html = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>书橱 Sy-zy</title>
@@ -89,8 +115,9 @@ html = f'''<!doctype html>
 </div>
 <aside class="sheet" id="sheet" aria-label="Word" aria-hidden="true"></aside>
 <div class="toast" id="toast" hidden></div>
+<script type="application/json" id="app-data">{payload}</script>
+<script type="application/json" id="reader-lexicon">{dictionary_json}</script>
 <script>
-{data}
 {js}
 </script>
 </body></html>

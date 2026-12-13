@@ -8,6 +8,23 @@ from playwright.sync_api import sync_playwright
 def check(page):
     find = page.locator
     page.goto("https://localhost/")
+    # The dictionary is embedded for offline use, but not parsed on a fresh home page.
+    assert page.evaluate("typeof Object.getOwnPropertyDescriptor(DATA, 'dict').get === 'function'")
+    assert find("#reader-lexicon").count() == 1
+    assert page.evaluate("dictionaryIndex === undefined")
+    assert page.evaluate("""() => {
+      const current = prefs.rom;
+      try {
+        return ['qian', 'wugniu', 'ipa'].every(mode => {
+          prefs.rom = mode;
+          return DATA.lessons.every(l => lineRom(l.title.tokens, DATA.titleReadings) === lineRom(l.title.tokens));
+        });
+      } finally { prefs.rom = current; }
+    }""")
+    page.evaluate("go('dict')")
+    find("#q").fill("侬早")
+    assert "侬早" in find("#res").inner_text()
+    page.evaluate("go('lessons')")
     find('[data-go="course-find"]').click()
     query = find("#findQuery")
     query.fill("侬早")
@@ -38,6 +55,8 @@ def check(page):
     assert page.evaluate("JSON.stringify(localStorage)") == before
     find("#findRows [data-go]").first.click()
     page.wait_for_url("**/#lesson-1")
+    assert page.evaluate("Object.keys(DATA.dict).length > 0 && DATA.dict === DATA.dict")
+    assert find('#reader-lexicon').count() == 0
     page.go_back()
     find("#findDone").wait_for()
     assert find("#findDone").is_checked()

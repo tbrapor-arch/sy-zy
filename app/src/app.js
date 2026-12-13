@@ -1,3 +1,4 @@
+const DATA = readCourse();
 // 书橱 Sy-zy · Shanghainese. Same bones as 冊櫥 Tsheh-tû (Taigi) and Mainichi (Japanese).
 // Every word is stored once, in IPA; Wugniu, Qian's pinyin and the spoken tune are generated from it (build/romanize.py).
 const $ = (s, el = document) => el.querySelector(s);
@@ -5,6 +6,7 @@ const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 /*__SINITIC_CORE__*/
+/*__READER_MODULES__*/
 const store = progressStore('syzy:');
 const prefs = Object.assign({ mode: 'both', chars: 'simp', rom: 'qian', tonenum: true, en: false, lit: true, skin: 'notebook', ul: false }, store.get('prefs', {}));
 function applySkin() {
@@ -345,138 +347,20 @@ function showStudyHub() {
   wireGo(main);
 }
 
-function showExamples(hash) {
-  renderTabs('lessons');
-  const params = new URLSearchParams(hash.split('?')[1] || '');
-  const main = $('#main');
-  main.innerHTML = `<div class="col mode-${prefs.mode}" style="overflow-wrap:anywhere">
-    <div class="lbar"><button class="icon" data-go="lessons" aria-label="Back to lessons">←</button><span class="where">Course search</span></div>
-    <div class="card" id="findControls">
-      <label for="findQuery" class="eyebrow">Search lines and notes</label>
-      <input id="findQuery" type="search" autocomplete="off" placeholder="Characters, Qian, Wugniu or English"
-        style="box-sizing:border-box;width:100%;min-width:0;background:transparent;color:inherit;border:1px solid currentColor;border-radius:10px;font:inherit;padding:.7rem">
-      <div class="row"><label><input id="findDone" type="checkbox"> Completed lessons only</label>
-        <label><input id="findNotes" type="checkbox"> Notes only</label>
-        <label><input id="findGrammar" type="checkbox"> Grammar only</label></div>
-      <div class="row"><span id="findCount" class="sub" role="status"></span><button class="btn small" id="findQuiz"></button></div>
-    </div>
-    <div class="col" id="findRows"></div>
-  </div>`;
-  wireGo(main);
-  const input = $('#findQuery'), studiedOnly = $('#findDone'), notesOnly = $('#findNotes');
-  input.value = params.get('q') || '';
-  studiedOnly.checked = params.has('done');
-  notesOnly.checked = params.has('notes');
-  const grammar = $('#findGrammar');
-  grammar.checked = params.has('grammar');
-  grammar.onchange = search;
-  const rows = $('#findRows'), quiz = $('#findQuiz'), controls = $('#findControls');
-  const fold = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036fˊˋˇˍ]/g, '').replace(/[-‐‑]+/g, ' ').replace(/\s+/g, ' ').trim();
-  const index = [];
-  for (const L of DATA.lessons) {
-    const name = 'Lesson ' + L.id;
-    for (const line of L.lines) {
+function courseLanguage() {
+  return {
+    reading: 'Qian, Wugniu',
+    label: id => 'Lesson ' + id,
+    line(L, line) {
       const block = line, accent = '', suffix = '';
       const forms = fn => line.tokens.map(t => t.w ? fn(t.w, DATA.dict[t.w.id]) : t.p);
       const fields = [forms(w => w.h).join(''), forms(w => w.t || [...w.h].map(c => DATA.s2t[c] || c).join('')).join(''), lineRom(line.tokens),
         ...['qian', 'wugniu'].map(sys => forms((w, entry) => spell(entry, sys, false) || w.h).join(' '))];
-      index.push({ L, line, block, accent, name: name + ' · ' + line.n + suffix,
-        key: fold([...fields, line.en, line.zh].join(' | ')) });
-    }
-    const references = new Map(index.slice(-L.lines.length).filter(x => x.L === L && x.line).map(x => [x.line.n, x]));
-    L.notes.forEach((note, i) => index.push({ L, note, example: note.topic === 'grammar' && references.get(note.ref), name: name + ' · Note ' + (i + 1),
-      key: fold([note.topic, note.text].join(' | ')) }));
-  }
-  let matches, pool, limit;
-  function card(row, i) {
-    const { L, note } = row;
-    const { line, block, accent, name } = (grammar.checked && row.example) || row;
-    
-    return `<div class="card">
-      <div class="row"><button class="linkish" data-go="lesson-${L.id}">${esc(name)}</button>
-        ${line && block.audio ? `<button class="btn small line" data-listen="${i}">▶ Listen</button>` : ''}</div>
-      ${note ? `<div style="white-space:pre-line">${esc(note.text)}</div>` : ''}
-      ${!line ? '' :
-        `<div class="sent"><div class="txt">${sentence(line.tokens, 'find' + i)}</div></div><div class="sub">${esc(line.en)}</div>`}
-    </div>`;
-  }
-  function bind(items) {
-    wireGo(rows);
-    wireTokens(rows);
-    $$('[data-listen]', rows).forEach(b => b.onclick = () => {
-      const item = items[+b.dataset.listen], row = (grammar.checked && item.example) || item;
-      stopAudio(); playLine(row.L, row.L.lines.indexOf(row.line));
-    });
-  }
-  function list() {
-    controls.style.display = '';
-    rows.innerHTML = matches.length ? matches.slice(0, limit).map(card).join('') :
-      '<p class="empty">No matches. Try a shorter search or remove a filter.</p>';
-    if (limit < matches.length) {
-      rows.insertAdjacentHTML('beforeend', '<button class="btn line" id="findMore">Show more</button>');
-      $('#findMore').onclick = () => { limit += 20; list(); };
-    }
-    bind(matches);
-  }
-  function search() {
-    if (!input.isConnected) return;
-    const p = new URLSearchParams();
-    if (input.value) p.set('q', input.value);
-    if (studiedOnly.checked) p.set('done', '1');
-    if (grammar.checked) p.set('grammar', '1');
-    if (notesOnly.checked) p.set('notes', '1');
-    history.replaceState(history.state, '', '#course-find' + (p.size ? '?' + p : ''));
-    const q = fold(input.value);
-    matches = index.filter(x => (!studiedOnly.checked || done.has(x.L.id)) &&
-      (!notesOnly.checked || x.note) && (!grammar.checked || x.note?.topic === 'grammar') &&
-      (x.key.includes(q) || (grammar.checked && x.example?.key.includes(q))));
-    pool = [...new Set(matches.map(x => x.line ? x : grammar.checked && x.example).filter(x => x && x.line.en))];
-    $('#findCount').textContent = matches.length + (matches.length === 1 ? ' result' : ' results');
-    quiz.style.display = pool.length ? '' : 'none';
-    quiz.textContent = 'Practise ' + Math.min(10, pool.length) + (pool.length === 1 ? ' line' : ' lines');
-    limit = 20;
-    list();
-  }
-  // Self-assessment only. Neither lesson completion nor the spaced repetition queue changes.
-  function practise(batch) {
-    controls.style.display = 'none';
-    const missed = [];
-    let i = 0;
-    function next() {
-      if (i === batch.length) {
-        rows.innerHTML = `<div class="card"><h2>${i - missed.length} / ${i} recalled</h2>
-          ${missed.length ? '<button class="btn" id="findRetry">Retry missed lines</button>' : ''}
-          <button class="btn line" id="findStop">Back to results</button></div>`;
-        if (missed.length) $('#findRetry').onclick = () => practise(missed);
-      } else {
-        const row = batch[i];
-        rows.innerHTML = `<div class="card raised"><span class="eyebrow">Say it aloud · ${i + 1} / ${batch.length}</span>
-          <h2>${esc(row.line.en)}</h2><button class="btn" id="findReveal">Show answer</button></div>
-          <div id="findAnswer"></div><button class="btn small quiet" id="findStop">Back to results</button>`;
-        $('#findReveal').onclick = () => {
-          $('#findReveal').remove();
-          $('#findAnswer').innerHTML = card(row, 0) + '<div class="row"><button class="btn line" id="findAgain">Again</button><button class="btn" id="findGood">Got it</button></div>';
-          bind([row]);
-          $('#findAgain').onclick = () => { missed.push(row); i++; next(); };
-          $('#findGood').onclick = () => { i++; next(); };
-          $('#findGood').focus();
-        };
-      }
-      $('#findStop').onclick = list;
-    }
-    next();
-  }
-  quiz.onclick = () => {
-    const sample = pool.slice();
-    for (let i = 0; i < Math.min(sample.length, 10); i++) {
-      const j = i + Math.floor(Math.random() * (sample.length - i));
-      [sample[i], sample[j]] = [sample[j], sample[i]];
-    }
-    practise(sample.slice(0, 10));
+      return { block, accent, suffix, fields };
+    },
+    sentence(line, block, accent, key) { return sentence(line.tokens, key); },
+    listen(row, button) { stopAudio(); playLine(row.L, row.L.lines.indexOf(row.line)); }
   };
-  input.oninput = e => { if (!e.isComposing) search(); };
-  input.oncompositionend = studiedOnly.onchange = notesOnly.onchange = search;
-  search();
 }
 
 function showLessons() {
@@ -492,12 +376,12 @@ function showLessons() {
   const byId = Object.fromEntries(DATA.lessons.map(l => [l.id, l]));
   $('#main').innerHTML = `<div class="col">
     <div class="head"><span class="eyebrow">Course</span><h1>${esc(hzt('课程'))}</h1>
-      <span class="rom">${esc(spell(DATA.dict[idOf('课程')] || null) || 'Lessons')} · ${done.size} done · ${DATA.lessons.length} written</span></div>
+      <span class="rom">${esc(spell(DATA.courseTitle || null) || 'Lessons')} · ${done.size} done · ${DATA.lessons.length} written</span></div>
     <div class="bar" aria-hidden="true"><i style="width:${Math.round(100 * done.size / DATA.lessons.length)}%"></i></div>
     <div class="row"><button class="btn small line" data-go="course-find">Search lines &amp; notes</button><button class="btn small line" data-go="study-hub">Personal lists</button>${done.size ? `<button class="btn small quiet" data-go="course-find?done=1">Practise completed lessons</button>` : ""}</div>
     ${next ? `<div class="card raised nextcard">
       <span class="eyebrow">${last === next.id ? 'Carry on' : 'Next lesson'}</span>
-      <div class="nc-main"><span class="nc-n">${next.id}</span><span class="nc-t"><span class="han">${esc(T(next.title))}</span><span class="rom sub">${esc(lineRom(next.title.tokens))} · ${esc(next.title.en)}</span></span>
+      <div class="nc-main"><span class="nc-n">${next.id}</span><span class="nc-t"><span class="han">${esc(T(next.title))}</span><span class="rom sub">${esc(lineRom(next.title.tokens, DATA.titleReadings))} · ${esc(next.title.en)}</span></span>
         <button class="btn" data-go="lesson-${next.id}">${last === next.id ? 'Resume' : 'Start'} →</button></div></div>`
       : `<div class="card raised"><span class="eyebrow">All written lessons are done</span><span>New lessons will appear here as they are written.</span></div>`}
     ${wv ? `<div class="card wave"><span class="eyebrow">${wv.extra ? 'Optional · finish the second wave' : wv.review ? 'Review · second wave' : 'Second wave'}</span>
@@ -514,7 +398,7 @@ function showLessons() {
   wireGo($('#main'));
 }
 function idOf(h) { return Object.keys(DATA.dict).find(k => k.startsWith(h + '|')); }
-function lineRom(tokens) { return tokens.map(t => t.p ? (PUNCT[t.p] || t.p).trim() : (t.w.id ? spell(DATA.dict[t.w.id]) : t.w.h)).join(' ').replace(/ ([,.!?:;])/g, '$1'); }
+function lineRom(tokens, dictionary = DATA.dict) { return tokens.map(t => t.p ? (PUNCT[t.p] || t.p).trim() : (t.w.id ? spell(dictionary[t.w.id]) : t.w.h)).join(' ').replace(/ ([,.!?:;])/g, '$1'); }
 
 // ---------- tokenised sentence
 function tokHTML(tok, key) {
@@ -731,7 +615,7 @@ function showLesson0() {
 
 // ---------- dictionary: search by characters, any spelling, English or pinyin
 let dictQ = '';
-const SEARCH = Object.entries(DATA.dict).map(([id, e]) => ({ id, e, keys: [e.h, e.t || '', e.wugniu, e.qian, e.ipa, e.mand ? e.mand.py : ''].map(canon), en: (e.gloss || '').toLowerCase() }));
+let dictionaryIndex;
 function showDict() {
   renderTabs('review');
   $('#main').innerHTML = `<div class="col">
@@ -745,6 +629,7 @@ function showDict() {
   renderResults(); if (!matchMedia('(pointer: coarse)').matches) q.focus();
 }
 function renderResults() {
+  const SEARCH = dictionaryIndex || (dictionaryIndex = Object.entries(DATA.dict).map(([id, e]) => ({ id, e, keys: [e.h, e.t || '', e.wugniu, e.qian, e.ipa, e.mand ? e.mand.py : ''].map(canon), en: (e.gloss || '').toLowerCase() })));
   const raw = dictQ.trim(), c = canon(raw), box = $('#res');
   if (!raw) { box.innerHTML = '<p class="sub">Most common words first. Lesson words are marked with their lesson.</p>' + resultList(SEARCH.filter(x => x.e.type === 'sh').slice(0, 40)); wireRes(box); return; }
   const hits = [], seen = new Set();

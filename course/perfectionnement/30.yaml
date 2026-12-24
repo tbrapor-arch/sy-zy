@@ -1,0 +1,251 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 30
+title:
+  en: Nothing like it was
+  hanzi: 两样生
+genre: play
+review: false
+setting: The first day of the painters upstairs. The family on the floor above is doing up its flat, and for one day the
+  auntie has offered to take in some of the furniture. "Some" was the word she used.
+dialogue:
+- n: 1
+  speaker: 楼浪娘
+  hanzi: 阿姨 ， 对勿起 ， 麻烦 侬 了 ！ 就 摆 一 日天 ， 物事 勿 多 个 。
+  en: I'm so sorry to trouble you, Auntie! It's just for a day, and there isn't much.
+- n: 2
+  speaker: 阿姨
+  hanzi: 邻舍 隔壁 ， 应该 个 。 只[ʦᴀʔ55] 沙发 先 搬 进来 ， 靠 墙头 摆 。
+  en: What are neighbours for? Bring the sofa in first, against the wall.
+- n: 3
+  speaker: Sam
+  hanzi: 只[ʦᴀʔ55] 沙发 比 门 还 大 ， 哪能 进得来 ？
+  en: The sofa's bigger than the door. How's it going to get in?
+- n: 4
+  speaker: 小李
+  hanzi: 侧 过来 ， 侧 过来 ！ 侬 头 抬 高 ， 脚 朝 里向 …… 沙发 个 脚 ， 勿 是 侬 个 脚 ！
+  en: Tilt it, tilt it! Head up, feet inside… The sofa's feet, not yours!
+- n: 5
+  speaker: Sam
+  hanzi: 进来 了 ！ 喔唷 ， 我 腰 扭伤 了 ！
+  en: It's in! Ow, I've twisted my back!
+- n: 6
+  speaker: 楼浪娘
+  hanzi: 本 照相簿 拨 我 ， 我 自家 拿 。 还 有 ， 条 毯子 下头 ， 垫 一 张 报纸 。
+  en: Give me the photo album, I'll carry it myself. And put a newspaper under the blanket.
+- n: 7
+  speaker: 阿姨
+  hanzi: 张 台子 呢 ？ 台子 摆 辣 沙发 高头 ， 只[ʦᴀʔ55] 书架 靠 门 。
+  en: And the table? Put it on top of the sofa, and the bookshelf by the door.
+- n: 8
+  speaker: Sam
+  hanzi: 阿姨 ， 搿 是 搭积木 啊 ？
+  en: Auntie, are we playing with building blocks?
+- n: 9
+  speaker: 楼浪囡
+  hanzi: 婆婆 ， 宝贝 也 要 寄 辣 侬 搿搭 。 伊 听见 声音 要 怕 个 。
+  en: Granny, Baobei has to stay with you too. The noise frightens him.
+- n: 10
+  speaker: 阿姨
+  hanzi: 只[ʦᴀʔ55] 猫 啊 ？ 好 ， 抱 进来 ， 门 关关好 ， 覅 再 爬 到 树 浪 去 ！
+  en: The cat? All right, bring him in, and shut the door properly. We don't want him up a tree again!
+- n: 11
+  speaker: 楼浪娘
+  hanzi: 我 搭 装修 个 师傅 讲 了 三日两头 ， 总算 讲定 今朝 开工 。
+  en: I've been on at the decorators every other day, and at last they agreed to start today.
+- n: 12
+  speaker: 阿姨
+  hanzi: 侬 当心 ， 有 种 师傅 是 三脚猫 ， 样样 侪 会得 ， 样样 侪 勿 灵 。
+  en: 'Be careful. Some of them are jacks of all trades: they can do everything, and none of it well.'
+- n: 13
+  speaker: 楼浪娘
+  hanzi: 勿 会得 个 ， 是 上趟 帮 侬 修 天花板 个 师傅 。
+  en: Oh no, it's the man who did your ceiling last time.
+- n: 14
+  speaker: Sam
+  hanzi: 侬 是 讲 修 我 个 天花板 搿 个 ？ 头一趟 拿 灯 也 修坏 个 搿 个 ？
+  en: You mean the one who did my ceiling? The one who broke my lamp the first time round?
+- n: 15
+  speaker: 楼浪娘
+  hanzi: 勿 是 搿 个 ， 是 后首来 来 个 小伙子 。
+  en: Not that one, the young man who came afterwards.
+- n: 16
+  speaker: 阿姨
+  hanzi: 葛末 好 个 ， 搿 个 小伙子 生活 灵 个 。
+  en: That's all right then. He does good work.
+- n: 17
+  speaker: 小李
+  hanzi: 阿姨 ， 三家头 再 搬 一 趟 就 好 了 。 只[ʦᴀʔ55] 冰箱 要 伐 ？
+  en: One more trip for the three of us and we're done, Auntie. The fridge as well?
+- n: 18
+  speaker: 阿姨
+  hanzi: 冰箱 ？ 再 搬 进来 ， 我 自家 要 困 到 阳台 浪 去 了 ！
+  en: The fridge? If that comes in too, I'll be sleeping on the balcony!
+- n: 19
+  speaker: Text
+  hanzi: 夜到 五 点钟 ， 物事 侪 搬 转去 了 。
+  en: At five in the evening everything was carried back up.
+- n: 20
+  speaker: 阿姨
+  hanzi: 总算 好 了 ， 肩胛 也 酸 了 。 咦 ， 我 屋里 哪能 有眼 两样生 ？
+  en: That's that. My shoulders ache. Hm, why does my place look different?
+- n: 21
+  speaker: Sam
+  hanzi: 啥 两样生 ？ 我 看 是 一样生 个 。
+  en: Different? It looks just the same to me.
+- n: 22
+  speaker: 阿姨
+  hanzi: 勿 对 。 凳子 只 有 三 只[ʦᴀʔ55] ， 钟 也 呒没 了 …… 啊呀 ， 㑚 搬 过头 了 ！
+  en: No. There are only three stools, and the clock's gone… Oh no, you've carried off too much!
+- n: 23
+  speaker: 小李
+  hanzi: 哈哈 ！ 阿拉 拿 侬 个 物事 ， 也 搬 到 楼上 去 了 ！
+  en: Ha ha! We've taken your things upstairs too!
+- n: 24
+  speaker: 楼浪娘
+  hanzi: 阿姨 ！ 我 屋里 多 了 一 只[ʦᴀʔ55] 钟 ！ 还 有 ， 宝贝 呢 ？
+  en: Auntie! I've got a clock too many! And where's Baobei?
+- n: 25
+  speaker: 楼浪囡
+  hanzi: 婆婆 ， 宝贝 辣 侬 眠床 浪 ， 困着 了 ！
+  en: Granny, Baobei's on your bed, fast asleep!
+- n: 26
+  speaker: 阿姨
+  hanzi: 十三点 ！ 我 刚刚 换 个 被头 …… 覅 叫醒 伊 ， 让 伊 困 伐 。
+  en: Silly creature! And I've only just changed the sheets… Don't wake him, let him sleep.
+- n: 27
+  speaker: 楼浪娘
+  hanzi: 阿姨 ， 谢谢 侬 ！ 等 房子 弄 好 ， 初一 我 请 大家 吃 饭 ！
+  en: Thank you, Auntie! When the flat's ready, on the first of the month, you're all invited to dinner!
+- n: 28
+  speaker: Sam
+  hanzi: 初一 啊 ？ 好 个 ！ 不过 ， 只[ʦᴀʔ55] 沙发 啥人 去 坐 ， 啥人 搬 ！
+  en: On the first? Lovely! But whoever sits on that sofa carries it!
+notes:
+- ref: 2
+  topic: grammar
+  text: '只沙发先搬进来: a measure word standing first, with no 搿 and no number, makes "the": the sofa, the one we both know about.
+    This whole lesson is about it. See also 本照相簿 "the album", 条毯子 "the blanket", 张台子 "the table".'
+- ref: 4
+  topic: vocab
+  text: 侧 {侧} "to tilt, to turn sideways".
+- ref: 6
+  topic: vocab
+  text: 垫 {垫} "to put something underneath", to keep a thing clean or steady.
+- ref: 8
+  topic: vocab
+  text: '搭积木 "to play with building blocks": 搭 "to put up" (进修 26).'
+- ref: 9
+  topic: grammar
+  text: 婆婆 {婆婆} "granny", what a little girl calls an old neighbour. 寄 {寄} "to leave in someone's care"; also "to post"
+    (lesson 34).
+- ref: 11
+  topic: vocab
+  text: 三日两头 {三日两头} "every two or three days", always too often or with too much trouble. 开工 {开工} "to start work".
+- ref: 12
+  topic: vocab
+  text: '三脚猫 {三脚猫} "a cat on three legs": someone who knows a little of every trade and none of them well.'
+- ref: 14
+  topic: grammar
+  text: '搿个 at the end, "that one, the one we know": 帮侬修天花板搿个. The noun need not be said. 头一趟 {头一趟} "the first time" (lesson
+    94).'
+- ref: 17
+  topic: grammar
+  text: '三家头 {三家头} "the three of us": 两家头, 三家头, 四家头 count people who belong together.'
+- ref: 20
+  topic: vocab
+  text: 两样生 {两样生} "different, not as it was"; 一样生 {一样生} "just the same" (line 21).
+- ref: 22
+  topic: grammar
+  text: '搬过头 "to carry too much, too far": verb + 过头 {过头} "to overdo".'
+- ref: 25
+  topic: vocab
+  text: 眠床 {眠床} "bed", the older word.
+- ref: 26
+  topic: vocab
+  text: '十三点 {十三点} "silly, a silly creature": between women it is almost a caress; from a stranger, an insult. Nobody is
+    sure where it comes from: one story is a clock that strikes thirteen.'
+- ref: 27
+  topic: vocab
+  text: '初一 {初一} "the first of the lunar month": the auntie''s generation still arranges dinners by the old calendar.'
+new_words:
+- hanzi: 两样生
+  en: different
+- hanzi: 侧
+  en: to tilt
+- hanzi: 照相簿
+  en: photo album
+- hanzi: 毯子
+  en: blanket
+- hanzi: 搭积木
+  en: to play with building blocks
+- hanzi: 婆婆
+  en: granny
+- hanzi: 三日两头
+  en: every two or three days
+- hanzi: 开工
+  en: to start work
+- hanzi: 三脚猫
+  en: jack of all trades
+- hanzi: 头一趟
+  en: the first time
+- hanzi: 三家头
+  en: the three of us
+- hanzi: 一样生
+  en: just the same
+- hanzi: 过头
+  en: too far, too much
+- hanzi: 扭伤
+  en: to twist, to sprain
+- hanzi: 垫
+  en: to put underneath
+- hanzi: 书架
+  en: bookshelf
+- hanzi: 肩胛
+  en: shoulder
+- hanzi: 酸
+  en: sour; aching
+- hanzi: 眠床
+  en: bed
+- hanzi: 十三点
+  en: silly
+- hanzi: 叫醒
+  en: to wake (someone)
+- hanzi: 初一
+  en: first of the lunar month
+- hanzi: 进得来
+  en: able to get in
+exercises:
+  translate:
+  - hanzi: 把 伞 侬 摆 辣 啥地方 了 ？
+    en: Where have you put the umbrella?
+  - hanzi: 伊 三日两头 感冒 ， 要 多 运动 运动 。
+    en: 'He has a cold every other day: he should take more exercise.'
+  - hanzi: 双胞胎 面孔 一样生 ， 我 总归 弄错 。
+    en: 'The twins look just the same: I always mix them up.'
+  - hanzi: 阿拉 三家头 一道 去 吃 饭 。
+    en: The three of us are going out to eat together.
+  - hanzi: 覅 吃 过头 ， 肚皮 要 痛 个 。
+    en: Don't overeat, you'll get a stomach ache.
+  fill:
+  - hanzi: 我 修 电脑 是 ＿ ， 侬 还是 去 寻 专家 伐 。
+    en: 'I only know a little about computers: better find an expert.'
+    answer: 三脚猫
+  - hanzi: 房间 装修 好 ， 看 上去 ＿ 了 。
+    en: Now it's been done up the room looks quite different.
+    answer: 两样生
+  - hanzi: 盐 摆 ＿ 了 ， 咸 得来 吃勿落 。
+    en: 'Too much salt went in: it''s so salty that I can''t eat it.'
+    answer: 过头
+  - hanzi: 明朝 早浪 六 点钟 ， 侬 ＿ 我 好 伐 ？
+    en: Would you wake me at six tomorrow morning?
+    answer: 叫醒
+  - hanzi: 我 ＿ 看见 雪 ， 开心 煞 了 。
+    en: It was the first time I'd seen snow, and I was thrilled.
+    answer: 头一趟
+  say:
+  - hanzi: 侧 过来 ， 侧 过来 ！
+    en: Tilt it, tilt it!
+  - hanzi: 让 伊 困 伐 。
+    en: Let him sleep.
+  - hanzi: 邻舍 隔壁 ， 应该 个 。
+    en: What are neighbours for?

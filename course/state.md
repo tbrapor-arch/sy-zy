@@ -188,3 +188,15 @@ his first Shanghainese novel (100).
   Remember: the bicycle across the gateway was the speaker's own.
 - **P28** (review) Before Qingming: Xiao Lin meets Xiao Li's grandmother (92) in Songjiang and makes wontons.
   Remember: the grandfather is dead; the grandmother has accepted Xiao Lin.
+- **P29** Mid-April: the old city with the auntie: wool, dried goods, and a house with the snowball tree of her childhood.
+  Remember: Sam calls her "my teacher"; the tree is still there.
+- **P30** The family upstairs has its flat done up; for a day its furniture stands in the auntie's flat, with the cat.
+  Remember: the workman is the good young one of L94; dinner is promised for the first of the month.
+- **P31** Sam's essay on number idioms for a learners' newsletter. Remember: Old Wang's theory of six, seven, eight and nine.
+- **P32** Sam's driving diary, March–April: Mr Jiang (蒋教练), who seldom smiles; Sam passes by stopping for a pigeon.
+  Remember: Sam now has a licence.
+- **P33** Sam's bad Monday: the wallet comes home with the breakfast-stall man; the auntie has Sam's spare key.
+  Remember: 告 / 脱 "with" are heard here; the course keeps 搭.
+- **P34** Radio quiz on body idioms: Sam and the boy win two boat tickets for Zhujiajiao.
+- **P35** (review) May Day at Zhujiajiao, Sam driving Xiao Li's father's car, with the auntie, Old Wang and the boy.
+  Remember: Old Wang's telephone is full of pictures of the auntie (nobody has said anything).

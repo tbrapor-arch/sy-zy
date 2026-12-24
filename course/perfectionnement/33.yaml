@@ -1,0 +1,243 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 33
+title:
+  en: A run of bad luck
+  hanzi: 触霉头
+genre: story
+review: false
+setting: Monday, the last week of April. Sam tells what happened, and the auntie has the last word on it. Some of the older
+  speakers here say 告 or 脱 for "with", as many Shanghainese do.
+dialogue:
+- n: 1
+  speaker: 我
+  hanzi: 礼拜一 早浪 ， 闹钟 呒没 响 。 急绷绷 起来 ， 牙齿 也 呒没 刷 好 ， 就 冲 出去 。
+  en: On Monday morning the alarm didn't go off. I got up in a mad rush, hardly brushed my teeth, and dashed out.
+- n: 2
+  speaker: 我
+  hanzi: 地铁 轧 得 动勿动 。 出来 一 摸 ， 皮夹子 呒没 了 ！
+  en: The metro was so packed one couldn't move. I got out, felt in my pocket, and my wallet was gone!
+- n: 3
+  speaker: 爷叔
+  hanzi: 小伙子 ， 碰着 三只手 了 伐 ？ 侬 去 告 警察 讲 一声 ， 不过 …… 难 个 。
+  en: Met a three-handed man, did you, young fellow? Go and tell the police. But I wouldn't hope for much.
+- n: 4
+  speaker: 我
+  hanzi: 皮夹子 里 有 六百 块 洋钿 ， 还 有 我 刚刚 拿 着 个 驾驶证 ！
+  en: In the wallet were six hundred yuan, and the driving licence I'd only just got!
+- n: 5
+  speaker: 我
+  hanzi: 我 走 到 公司 ， 天 一 暗 ， 大雨 倒 下来 。 伞 末 ， 辣 屋里 。
+  en: I walked to the office. The sky went dark and the rain came pouring down. As for my umbrella, it was at home.
+- n: 6
+  speaker: 经理
+  hanzi: Sam ， 十 点钟 了 ！ 客户 等 侬 半 个 钟头 了 ！ 侬 哪能 像 只[ʦᴀʔ55] 落汤鸡 ？
+  en: Ten o'clock, Sam! The client's been waiting for you for half an hour! And why do you look like a drowned chicken?
+- n: 7
+  speaker: 我
+  hanzi: 中浪向 小李 讲 请 我 吃 面 ， 压压惊 。 面 端 上来 ， 我 手 一 滑 ， 一 碗 面 侪 倒 辣 裤子 浪 。
+  en: At noon Xiao Li said he'd stand me a bowl of noodles to calm my nerves. The noodles came, my hand slipped, and the
+    whole bowl went over my trousers.
+- n: 8
+  speaker: 小李
+  hanzi: 葛 侬 今朝 真 是 额角头 碰着 天花板 了 …… 倒 过来 讲 ！
+  en: Well then, today your forehead has really hit the ceiling… the wrong way round!
+- n: 9
+  speaker: 我
+  hanzi: 下半日 ， 电脑 坏脱 了 。 我 坐 辣海 ， 一声勿响 ， 勿 敢 再 碰 啥 物事 。
+  en: In the afternoon the computer broke down. I just sat there without a word, and didn't dare touch another thing.
+- n: 10
+  speaker: 我
+  hanzi: 夜里 转来 ， 电梯 勿 开 ， 断命 钥匙 又 寻勿着 。 我 坐 辣 楼梯 浪 ， 真 想 哭 。
+  en: When I got home that night the lift wasn't working, and I couldn't find my blasted key. I sat down on the stairs and
+    really felt like crying.
+- n: 11
+  speaker: 阿姨
+  hanzi: Sam ？ 侬 哪能 坐 辣 搿搭 ？ 啊呀 ， 浑身 湿脱 ！ 进来 进来 ， 先 脱脱 鞋子 。
+  en: Sam? What are you doing sitting there? Goodness, you're soaked! Come in, come in, and get those shoes off.
+- n: 12
+  speaker: 我
+  hanzi: 我 从 早浪 讲 到 夜里 ， 一 桩 一 桩 讲 拨 伊 听 。
+  en: I told her all of it, from morning to night, one thing after another.
+- n: 13
+  speaker: 阿姨
+  hanzi: 葛是 ！ 今朝 几 号 ？ 初四 ！ 我 姆妈 从前 讲 ， 初四 勿 好 急绷绷 出门 个 。
+  en: Well, of course! What's the date today? The fourth of the month! My mother used to say one mustn't rush out of the
+    house on the fourth.
+- n: 14
+  speaker: Sam
+  hanzi: 阿姨 ， 搿 个 是 迷信 。
+  en: That's superstition, Auntie.
+- n: 15
+  speaker: 阿姨
+  hanzi: 迷信 勿 迷信 ， 侬 自家 看 ！ 触霉头 个 日脚 ， 勿 好 告 伊 硬 来 ， 要 坐 下来 ， 吃 碗 热 汤 。
+  en: Superstition or not, look at yourself! You can't fight a day of bad luck. You have to sit down and have some hot soup.
+- n: 16
+  speaker: 老王
+  hanzi: 阿姨 ， Sam 辣 侬 搿搭 伐 ？ 有 人 来 寻 伊 ， 是 早点 摊头 个 爷叔 。
+  en: Auntie, is Sam with you? Somebody's looking for him, the man from the breakfast stall.
+- n: 17
+  speaker: 摊主
+  hanzi: 小法国 ， 侬 个 皮夹子 ！ 早浪 买 粢饭团 ， 侬 付 好 钞票 就 跑 ， 我 喊 也 喊勿牢 ！
+  en: Little France, your wallet! You bought a rice roll this morning, paid, and ran. I shouted and shouted, but there was
+    no stopping you!
+- n: 18
+  speaker: 我
+  hanzi: 我 一 看 ， 六百 块 洋钿 ， 一 块 也 勿 少 。 驾驶证 也 辣海 。
+  en: I looked. Six hundred yuan, and not one missing. The licence was there too.
+- n: 19
+  speaker: Sam
+  hanzi: 爷叔 ， 我 …… 我 还 当仔 碰着 三只手 了 ！ 侬 等 到 介 晏 啊 ？
+  en: Uncle, I… I thought it was a pickpocket! And you waited till this late?
+- n: 20
+  speaker: 摊主
+  hanzi: 我 告 侬 是 老 主顾 了 ， 拨 侬 送 上门 ， 应该 个 。 粢饭团 侬 还 呒没 吃 ， 我 吃脱 了 噢 ！
+  en: You're an old customer of mine, of course I'd bring it round. You never ate your rice roll, by the way. I did!
+- n: 21
+  speaker: 阿姨
+  hanzi: 侬 看 ， 霉头 触 到 底 ， 就 要 转弯 了 。
+  en: You see? When your luck hits the bottom, it turns.
+- n: 22
+  speaker: 老王
+  hanzi: 我 脱 侬 讲 ， 侬 今朝 是 额角头 高 ！ 皮夹子 落脱 了 会得 自家 走 转来 ， 上海滩 有 几化 ？
+  en: 'Let me tell you, you''re a lucky man today! A lost wallet that walks home by itself: how many of those are there
+    in Shanghai?'
+- n: 23
+  speaker: Sam
+  hanzi: 搿 碗 汤 真 好吃 。 阿姨 ， 我 个 钥匙 ， 会得 也 自家 走 转来 伐 ？
+  en: This soup's delicious. Do you think my key will walk home too, Auntie?
+- n: 24
+  speaker: 阿姨
+  hanzi: 钥匙 ？ 侬 屋里 个 备用 钥匙 ， 勿 是 辣 我 抽斗 里 啊 ！
+  en: Your key? Haven't I got your spare one in my drawer!
+- n: 25
+  speaker: 我
+  hanzi: 我 坐 辣 楼梯 浪 哭 个 辰光 ， 钥匙 离 我 ， 碰顶 五 米 。
+  en: While I was sitting on the stairs crying, the key was five metres away from me at the very most.
+notes:
+- ref: 1
+  topic: vocab
+  text: 急绷绷 {急绷绷} "in a tearing hurry", with no time to spare.
+- ref: 2
+  topic: vocab
+  text: 皮夹子 {皮夹子} "wallet".
+- ref: 3
+  topic: vocab
+  text: '三只手 {三只手} "a pickpocket": a man with a third hand.'
+- ref: 3
+  topic: grammar
+  text: '告警察讲 "to tell the police": 告 {告} "with, to" is one of three words for the same thing. The course says 搭; Qian prefers
+    脱 {脱}, which Old Wang uses in line 22; the novels write 告 and 帮. Understand all of them, choose one.'
+- ref: 6
+  topic: vocab
+  text: '落汤鸡 {落汤鸡} "a chicken fallen into the soup": soaked to the skin.'
+- ref: 7
+  topic: vocab
+  text: 压压惊 {压压惊} "to settle one's nerves after a fright", with food or drink.
+- ref: 8
+  topic: vocab
+  text: 葛 {葛} "well then", a shorter 葛末. In line 13, 葛是 {葛是} "but of course!", when the explanation is found.
+- ref: 8
+  topic: vocab
+  text: '额角头碰着天花板 "to bump one''s forehead on the ceiling": to be so lucky that one''s luck can go no higher. 额角头 "forehead"
+    is also "luck" (进修 32).'
+- ref: 10
+  topic: vocab
+  text: 断命 {断命} "blasted, wretched", said of things that make one's life a misery.
+- ref: 13
+  topic: culture
+  text: 初四 "the fourth of the lunar month". Four sounds like 死 "to die". The mother's rule is invented for the lesson, but
+    there were hundreds like it.
+- ref: 15
+  topic: vocab
+  text: 触霉头 {触霉头} "to have bad luck", or, of a remark, "to bring it on someone". 霉头 {霉头} can be used alone (line 21).
+- ref: 15
+  topic: grammar
+  text: '硬来 "to try to force it". 迷信勿迷信 "superstition or no superstition": A 勿 A for "whether or not".'
+- ref: 17
+  topic: grammar
+  text: '喊勿牢 "cannot stop by shouting": 牢 "to hold", as in 立勿牢.'
+- ref: 22
+  topic: vocab
+  text: 上海滩 {上海滩} "the Shanghai shore", the city as a stage where everything can happen.
+new_words:
+- hanzi: 触霉头
+  en: to have bad luck
+- hanzi: 闹钟
+  en: alarm clock
+- hanzi: 急绷绷
+  en: in a tearing hurry
+- hanzi: 皮夹子
+  en: wallet
+- hanzi: 三只手
+  en: pickpocket
+- hanzi: 告
+  en: with, to
+- hanzi: 驾驶证
+  en: driving licence
+- hanzi: 大雨
+  en: heavy rain
+- hanzi: 落汤鸡
+  en: a drowned rat
+- hanzi: 压压惊
+  en: to settle one's nerves
+- hanzi: 葛
+  en: well then
+- hanzi: 触
+  en: to touch, to run into
+- hanzi: 断命
+  en: blasted
+- hanzi: 湿脱
+  en: to get wet through
+- hanzi: 葛是
+  en: but of course
+- hanzi: 初四
+  en: fourth of the lunar month
+- hanzi: 迷信
+  en: superstition
+- hanzi: 喊勿牢
+  en: cannot stop by shouting
+- hanzi: 霉头
+  en: bad luck
+- hanzi: 脱
+  en: with, to; and
+- hanzi: 上海滩
+  en: Shanghai, the big stage
+- hanzi: 备用
+  en: spare
+- hanzi: 上门
+  en: to one's door
+exercises:
+  translate:
+  - hanzi: 皮夹子 摆 好 ， 当心 三只手 ！
+    en: 'Put your wallet away: mind the pickpockets!'
+  - hanzi: 我 脱 侬 一道 去 ， 好 伐 ？
+    en: I'll go with you, shall I?
+  - hanzi: 雨 大 ， 伞 末 忘记 带 ， 我 像 只[ʦᴀʔ55] 落汤鸡 。
+    en: 'It was pouring and I''d forgotten my umbrella: I looked like a drowned rat.'
+  - hanzi: 今朝 触霉头 ， 样样 侪 勿 对 。
+    en: 'I''m out of luck today: everything goes wrong.'
+  - hanzi: 出门 忒 晏 ， 弄 得 急绷绷 。
+    en: I left the house too late and had to rush.
+  fill:
+  - hanzi: 今朝 ＿ 高 ， 着末脚 两 张 票子 拨 我 拿 着 了 。
+    en: 'I''m lucky today: I got the last two tickets.'
+    answer: 额角头
+  - hanzi: 搿 只[ʦᴀʔ55] ＿ 电脑 ， 又 坏脱 了 ！
+    en: This blasted computer's broken down again!
+    answer: 断命
+  - hanzi: 侬 勿 想 去 ， ＿ 就 勿 去 。
+    en: If you don't want to go, well then, don't.
+    answer: 葛
+  - hanzi: 早浪 ＿ 响 了 三 趟 ， 伊 还是 呒没 听见 。
+    en: The alarm went off three times this morning, and he still didn't hear it.
+    answer: 闹钟
+  - hanzi: 吃 杯 热 茶 ， ＿ 。
+    en: Have a cup of hot tea to settle your nerves.
+    answer: 压压惊
+  say:
+  - hanzi: 今朝 真 触霉头 ！
+    en: What rotten luck today!
+  - hanzi: 浑身 湿脱 ！
+    en: I'm soaked!
+  - hanzi: 先 坐 下来 。
+    en: Sit down first.

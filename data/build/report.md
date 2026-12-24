@@ -1,8 +1,8 @@
 # Build report (2026-12-24)
 
-- lexicon: 96298 words · app dictionary: 7379 words · lessons: 128 · bridge: 220 characters
+- lexicon: 96348 words · app dictionary: 7501 words · lessons: 135 · bridge: 220 characters
 
-## composed (89)
+## composed (91)
 
 - 有名 → yeu-min (lesson 8 line 3)
 - 米饭 → mi-ve (lesson 8 line 7)
@@ -93,8 +93,10 @@
 - 三千 → se-chi (lesson 123 line 15)
 - 五十八 → ng-zeq-paq (lesson 124 line 24)
 - 九十二 → cieu-zeq-gni (lesson 128 line 22)
+- 廿九 → gnie-cieu (lesson 132 line 11)
+- 六百 → loq-paq (lesson 133 line 4)
 
-## no gloss (8)
+## no gloss (10)
 
 - 六七十 (lesson 104 line 9)
 - 两百五 (lesson 104 line 20)
@@ -104,10 +106,6 @@
 - 五十八 (lesson 124 line 24)
 - 五百 (lesson 126 line 14)
 - 九十二 (lesson 128 line 22)
-
-## stale audio (3)
-
-- lesson 112 line 12 (run tools/tts.py)
-- lesson 118 line 9 (run tools/tts.py)
-- lesson 120 line 10 (run tools/tts.py)
+- 廿九 (lesson 132 line 11)
+- 六百 (lesson 133 line 4)
 

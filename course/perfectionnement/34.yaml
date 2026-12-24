@@ -1,0 +1,273 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 34
+title:
+  en: Ears at a discount
+  hanzi: 粉皮耳朵
+genre: quiz
+review: false
+setting: The Shanghainese radio programme has a quiz evening. The theme is sayings about the body. Sam and the auntie's
+  grandson are one team, two sisters from Hongkou the other.
+dialogue:
+- n: 1
+  speaker: 主持人
+  hanzi: 欢迎 大家 ！ 今朝 个 题目 是 “ 从 头 到 脚 ” 。 我 讲 意思 ， 㑚 讲 词 。 先 揿 铃 个 先 讲 ！
+  en: Welcome! Tonight's theme is "from head to foot". I give you the meaning, you give me the word. First to ring the bell
+    answers!
+- n: 2
+  speaker: 外孙
+  hanzi: 爷叔 ， 揿 铃 我 来 ， 我 快手快脚 。
+  en: I'll do the bell, Uncle, I'm the quick one.
+- n: 3
+  speaker: Sam
+  hanzi: 好 个 ， 随 侬 便 。
+  en: All right, just as you like.
+- n: 4
+  speaker: 主持人
+  hanzi: 第 一 题 ： 有 个 人 ， 自家 呒没 主意 ， 人家 讲 啥 就 是 啥 。 伊 个 耳朵 是 啥 做 个 ？
+  en: 'Question one: a man with no mind of his own, who agrees with whatever he''s told. What are his ears made of?'
+- n: 5
+  speaker: 外孙
+  hanzi: 我 晓得 ！ 粉皮 ！ 粉皮耳朵 ！
+  en: I know! Bean-starch noodles! "Noodle ears"!
+- n: 6
+  speaker: 主持人
+  hanzi: 对 个 ！ 加 十 分 ！ 侬 哪能 晓得 个 ？
+  en: Correct! Ten points! How did you know that?
+- n: 7
+  speaker: 外孙
+  hanzi: 阿拉 外婆 日日 搿能 讲 阿拉 外公 …… 讲 从前 个 外公 。
+  en: Grandma says it all the time about Grandpa… I mean, she used to.
+- n: 8
+  speaker: 主持人
+  hanzi: 第 二 题 ： 两 个 人 头 碰 头 ， 声音 轻 得 人家 听勿见 。 伊拉 辣 做 啥 ？
+  en: 'Question two: two people, heads together, speaking so low that nobody can hear. What are they doing?'
+- n: 9
+  speaker: 姐姐
+  hanzi: 咬耳朵 ！
+  en: Biting ears!
+- n: 10
+  speaker: Sam
+  hanzi: 咬 耳朵 ？ 勿 痛 啊 ？
+  en: Biting ears? Doesn't it hurt?
+- n: 11
+  speaker: 主持人
+  hanzi: 哈哈 ， 勿 痛 个 ！ 第 三 题 ： 有 桩 事体 要 人 担 ， 伊 肩胛 一 滑 ， 就 逃脱 了 。
+  en: 'Ha ha, not a bit! Question three: something needs a pair of shoulders, his slip, and he''s off.'
+- n: 12
+  speaker: 妹妹
+  hanzi: 豆腐肩胛 ！ 阿拉 姐夫 就是 ！
+  en: Bean-curd shoulders! That's my brother-in-law!
+- n: 13
+  speaker: 姐姐
+  hanzi: 侬 覅 辣 收音机 里 讲 呀 ！
+  en: You can't say that on the radio!
+- n: 14
+  speaker: 主持人
+  hanzi: 十 分 ！ 第 四 题 ， 听 好 ： 问路 ， 人家 讲 “ 笔直 走 ， 碰鼻头 …… ” 下头 呢 ？
+  en: 'Ten points! Question four, listen carefully: you ask the way, and someone says "straight on, and when you bump your
+    nose…" What comes next?'
+- n: 15
+  speaker: Sam
+  hanzi: 碰鼻头 …… 看 医生 ？
+  en: When you bump your nose… see a doctor?
+- n: 16
+  speaker: 外孙
+  hanzi: 爷叔 ！ 是 碰鼻头 转弯 ！
+  en: Uncle! When you bump your nose, turn the corner!
+- n: 17
+  speaker: 主持人
+  hanzi: 小朋友 对 了 ！ 第 五 题 ： 暑假 白相 了 两 个 号头 ， 开学 前头 ， 爷娘 要 做 啥 ？
+  en: 'The young man''s right! Question five: after two months of summer holidays, what do parents do just before school
+    begins?'
+- n: 18
+  speaker: 外孙
+  hanzi: …… 收骨头 。 搿 题 我 勿 欢喜 。
+  en: … They tighten your bones. I don't like that question.
+- n: 19
+  speaker: 主持人
+  hanzi: 哈哈 哈哈 ！ 现在 问 大人 ： 一 个 人 想 发财 ， 日日 做梦 ， 事体 一 桩 也 勿 做 ？
+  en: 'Ha ha ha! Now one for the grown-ups: somebody dreams every day of getting rich and never lifts a finger?'
+- n: 20
+  speaker: Sam
+  hanzi: 我 晓得 ！ 热大头昏 ！ 小李 日日 讲 我 ！
+  en: I know! "Hot-headed and dizzy"! Xiao Li tells me so every day!
+- n: 21
+  speaker: 主持人
+  hanzi: 对 个 ！ 现在 两 队 侪 是 三十 分 。 着末脚 一 题 ， 二十 分 ！
+  en: Correct! Now both teams have thirty points. The last question is worth twenty!
+- n: 22
+  speaker: 主持人
+  hanzi: 一 个 人 倒 茶 ， 杯子 打碎 ； 关 门 ， 手 轧痛 ； 拿 只[ʦᴀʔ55] 鸡蛋 ， 鸡蛋 也 落脱 。 搿 叫 啥 ？
+  en: Someone pours tea and breaks the cup, shuts a door and catches his hand, picks up an egg and drops it. What do we
+    call him?
+- n: 23
+  speaker: 外孙
+  hanzi: 爷叔 ， 搿 个 勿 就是 侬 ……
+  en: Uncle, isn't that just you…
+- n: 24
+  speaker: Sam
+  hanzi: 覅 响 ！ 我 想 …… 重手重脚 ？ 勿 对 …… 毛手毛脚 ！
+  en: Quiet! I'm thinking… "Heavy hands and feet"? No… "Hairy hands and feet"!
+- n: 25
+  speaker: 主持人
+  hanzi: 毛手毛脚 ， 完全 正确 ！ 小法国 队 赢 了 ！
+  en: '"Hairy hands and feet": quite right! The Little France team has won!'
+- n: 26
+  speaker: 姐姐
+  hanzi: 恭喜 㑚 ！ 阿拉 帮 㑚 忙 ， 是 特为 让 㑚 个 噢 ！
+  en: Congratulations! We were helping you, you know, we let you win on purpose!
+- n: 27
+  speaker: 主持人
+  hanzi: 奖品 是 两 张 船票 ， 五一 去 朱家角 ！
+  en: And the prize is two boat tickets, for Zhujiajiao on the first of May!
+- n: 28
+  speaker: 外孙
+  hanzi: 爷叔 ， 侬 勿 是 有 驾驶证 了 ？ 阿拉 三脚两步 就 到 ！
+  en: Uncle, haven't you got your driving licence now? We'll be there in three steps!
+- n: 29
+  speaker: Sam
+  hanzi: 开 去 是 好 开 去 个 ， 不过 侬 覅 看我勿起 ， 路 浪 勿 许 讲 我 毛手毛脚 ！
+  en: 'I can drive us there, all right. But don''t you look down on me: nobody''s to talk about hairy hands and feet on
+    the way!'
+notes:
+- ref: 3
+  topic: grammar
+  text: '随侬便 "as you please": 随便 opens to let the person in: 随侬便, 随伊便. In line 26, 帮㑚忙 "to do you a favour" opens in the
+    same way, and in line 29, 看我勿起 "to look down on me" from 看勿起.'
+- ref: 5
+  topic: vocab
+  text: '粉皮耳朵 {粉皮耳朵} "easily talked round": 粉皮 {粉皮} is a soft sheet of bean starch, eaten cold.'
+- ref: 7
+  topic: grammar
+  text: '从前个外公: the boy corrects himself. His grandfather is dead.'
+- ref: 9
+  topic: vocab
+  text: 咬耳朵 {咬耳朵} "to whisper in someone's ear".
+- ref: 11
+  topic: vocab
+  text: 担 {担} "to bear, to shoulder". 肩胛 {肩胛} is in 进修 30.
+- ref: 12
+  topic: vocab
+  text: '豆腐肩胛 {豆腐肩胛} "shoulders of bean curd", which bear no load: someone who will not take responsibility.'
+- ref: 14
+  topic: vocab
+  text: 碰鼻头转弯 {碰鼻头} "turn where the street ends", where your nose meets the wall.
+- ref: 18
+  topic: vocab
+  text: '收骨头 {收骨头} "to bring to heel after a time of freedom": bones that have grown loose are tightened.'
+- ref: 20
+  topic: vocab
+  text: 热大头昏 {热大头昏} "to have wild dreams, to be out of one's mind with hope".
+- ref: 24
+  topic: vocab
+  text: 毛手毛脚 {毛手毛脚} "clumsy, careless with one's hands". Said of a man with women, it is something worse.
+- ref: 25
+  topic: vocab
+  text: 正确 {正确} "correct", the quizmaster's word; everyone else says 对.
+- ref: 27
+  topic: culture
+  text: 朱家角 {朱家角} is a water town in Qingpu, west of the city, with a high arched bridge of 1571. 五一 {五一} "May Day".
+- ref: 28
+  topic: vocab
+  text: 三脚两步 {三脚两步} "in a few quick steps".
+- ref: 29
+  topic: grammar
+  text: '开去是好开去个: a copy with 是 that grants the point (进修 9).'
+new_words:
+- hanzi: 粉皮耳朵
+  en: easily talked round
+- hanzi: 铃
+  en: bell
+- hanzi: 随
+  en: to follow, as (one likes)
+- hanzi: 便
+  en: convenience
+- hanzi: 题
+  en: question
+- hanzi: 粉皮
+  en: sheet of bean starch
+- hanzi: 咬耳朵
+  en: to whisper
+- hanzi: 担
+  en: to shoulder
+- hanzi: 发财
+  en: to get rich
+- hanzi: 姐夫
+  en: elder sister's husband
+- hanzi: 豆腐肩胛
+  en: someone who shirks responsibility
+- hanzi: 问路
+  en: to ask the way
+- hanzi: 碰鼻头
+  en: to bump one's nose
+- hanzi: 小朋友
+  en: child
+- hanzi: 暑假
+  en: summer holidays
+- hanzi: 开学
+  en: school begins
+- hanzi: 收骨头
+  en: to bring to heel
+- hanzi: 做梦
+  en: to dream
+- hanzi: 热大头昏
+  en: to have wild dreams
+- hanzi: 队
+  en: team
+- hanzi: 打碎
+  en: to break
+- hanzi: 轧痛
+  en: to pinch, to crush
+- hanzi: 毛手毛脚
+  en: clumsy
+- hanzi: 完全
+  en: completely
+- hanzi: 正确
+  en: correct
+- hanzi: 奖品
+  en: prize
+- hanzi: 船票
+  en: boat ticket
+- hanzi: 五一
+  en: May Day
+- hanzi: 朱家角
+  en: Zhujiajiao
+- hanzi: 看我勿起
+  en: to look down on me
+- hanzi: 三脚两步
+  en: in a few quick steps
+exercises:
+  translate:
+  - hanzi: 笔直 走 ， 碰鼻头 转弯 ， 就 到 了 。
+    en: Straight on, turn where the street ends, and you're there.
+  - hanzi: 去 勿 去 ， 随 侬 便 。
+    en: Go or don't go, as you please.
+  - hanzi: 伊 是 豆腐肩胛 ， 出 了 事体 就 寻勿着 人 。
+    en: 'He won''t take responsibility: when something goes wrong he''s nowhere to be found.'
+  - hanzi: 开学 了 ， 小囡 要 收骨头 了 。
+    en: 'School''s starting: time to bring the children to heel.'
+  - hanzi: 帮 我 个 忙 ， 拿 门 关 好 。
+    en: Do me a favour and shut the door.
+  fill:
+  - hanzi: 侬 做 事体 ＿ ， 杯子 又 拨 侬 打碎 了 ！
+    en: 'You''re so clumsy: you''ve broken another cup!'
+    answer: 毛手毛脚
+  - hanzi: 㑚 两家头 辣 ＿ ， 讲 啥 ？
+    en: What are you two whispering about?
+    answer: 咬耳朵
+  - hanzi: 伊 听见 落雨 ， ＿ 跑 出去 收 衣裳 。
+    en: Hearing the rain, she ran out in a few quick steps to bring in the washing.
+    answer: 三脚两步
+  - hanzi: 事体 勿 做 就 想 发财 ， 侬 ＿ ！
+    en: Get rich without doing any work? You're dreaming!
+    answer: 热大头昏
+  - hanzi: 伊 ＿ ， 啥人 讲 啥 伊 侪 听 。
+    en: 'He''s easily talked round: he listens to whatever anyone says.'
+    answer: 粉皮耳朵
+  say:
+  - hanzi: 随 侬 便 ！
+    en: As you please!
+  - hanzi: 我 晓得 ！
+    en: I know!
+  - hanzi: 搿 题 我 勿 欢喜 。
+    en: I don't like that question.

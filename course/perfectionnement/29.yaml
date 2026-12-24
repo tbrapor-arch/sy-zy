@@ -1,0 +1,273 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 29
+title:
+  en: In the old city
+  hanzi: 老城厢
+genre: dialogue
+review: false
+setting: Mid-April. The auntie is going to buy wool in the old walled city, which has no wall any more, and takes Sam along
+  to carry the bags.
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: Sam ， 搿搭 就 是 老城厢 。 从前 有 城墙 个 ， 现在 只 剩 一 段 了 。
+  en: This is the old city, Sam. It used to have a wall. Only one stretch of it is left.
+- n: 2
+  speaker: Sam
+  hanzi: 马路 介 小 ， 两 部 脚踏车 就 塞车 了 ！
+  en: The streets are so narrow! Two bicycles make a traffic jam.
+- n: 3
+  speaker: 阿姨
+  hanzi: 小 是 小 ， 样样 侪 有 。 喏 ， 前头 搿 爿 店 ， 我 买 了 三十 年 绒线 了 。
+  en: Narrow they are, but they have everything. You see that shop ahead? I've been buying wool there for thirty years.
+- n: 4
+  speaker: 店主
+  hanzi: 阿姐 ， 侬 来 啦 ！ 今年 颜色 多 ， 侬 看 ， 一 坒 一 坒 侪 是 新 货色 。
+  en: Hello, sister! We've lots of colours this year. Look, row upon row, all new in.
+- n: 5
+  speaker: 阿姨
+  hanzi: 我 要 六 绞 灰 个 ， 再 加 两 绞 红 个 。 摸 上去 哪能 介 硬 ？
+  en: I want six skeins of grey and two of red. Why does it feel so stiff?
+- n: 6
+  speaker: 店主
+  hanzi: 汏 一 汏 就 软 了 。 侬 要 软 个 ， 搿搭 还 有 ， 贵 五 块 一 绞 。
+  en: It softens in the wash. If you want it soft, there's this one, five yuan more a skein.
+- n: 7
+  speaker: 阿姨
+  hanzi: 贵 五 块 ！ 我 是 老 主顾 了 ， 侬 好意思 啊 ？
+  en: Five more! I'm an old customer. You should be ashamed of yourself!
+- n: 8
+  speaker: 店主
+  hanzi: 好 好 好 ， 勿 加 侬 钞票 。 小伙子 ， 侬 外婆 门槛精 ！
+  en: All right, all right, same price. Your grandmother knows how to bargain, young man!
+- n: 9
+  speaker: Sam
+  hanzi: 伊 勿 是 我 外婆 ， 伊 是 我 师傅 。
+  en: She's not my grandmother. She's my teacher.
+- n: 10
+  speaker: 阿姨
+  hanzi: 嘴巴 倒 甜 ！ 走 ， 阿拉 去 南货店 。 当心 ， 搿搭 有 两 级 石头 ， 覅 踏空 。
+  en: What a flatterer! Come on, to the dried-goods shop. Careful, there are two stone steps here, don't miss one.
+- n: 11
+  speaker: Sam
+  hanzi: 喔唷 ， 地浪 一 沰 啥 物事 ？ 我 踏 辣 高头 了 ！
+  en: Oh no, what's this blob on the ground? I've trodden in it!
+- n: 12
+  speaker: 阿姨
+  hanzi: 是 面浆 ， 做 大饼 个 滴 下来 个 。 勿碍啥 ， 干 了 一 刮 就 呒没 了 。
+  en: 'It''s batter, the flatbread man''s dripped it. Never mind: it''ll scrape off when it''s dry.'
+- n: 13
+  speaker: Sam
+  hanzi: 南货店 是 卖 啥 个 ？
+  en: What does a "southern goods" shop sell?
+- n: 14
+  speaker: 阿姨
+  hanzi: 香菇 、 笋干 、 咸肉 、 红枣 ， 侪 是 干 个 物事 。 侬 闻 一 闻 ， 香 伐 ？
+  en: 'Dried mushrooms, dried bamboo shoots, salt pork, red dates: everything that keeps. Smell that. Good, isn''t it?'
+- n: 15
+  speaker: 店员
+  hanzi: 阿姨 ， 香菇 刚刚 到 ， 一 朵 一 朵 侪 蛮 厚 个 。 剩 得 勿 多 了 ， 早浪 来 了 一 泼 人 ， 抢 得 快 来 死 。
+  en: 'The mushrooms have just come in, Auntie, lovely thick ones. There aren''t many left: a crowd came in this morning
+    and snapped them up.'
+- n: 16
+  speaker: 阿姨
+  hanzi: 拨 我 半 斤 。 红枣 尝 一 粒 可以 伐 ？
+  en: Give me half a jin. May I try a date?
+- n: 17
+  speaker: 店员
+  hanzi: 尝 伐 尝 伐 ！ 搿 两 瓣 橘子 也 尝 一 尝 ， 今朝 刚刚 剥 个 。
+  en: 'Go ahead! And try these two pieces of tangerine: I''ve only just peeled it.'
+- n: 18
+  speaker: Sam
+  hanzi: 阿姨 ， “ 一 瓣 橘子 ” 还是 “ 一 囊 橘子 ” ？ 我 听见 过 两 种 讲法 。
+  en: Auntie, is it 一瓣橘子 or 一囊橘子? I've heard both.
+- n: 19
+  speaker: 阿姨
+  hanzi: 侪 好 讲 。 阿拉 小 辰光 讲 “ 囊 ” ， 现在 讲 “ 瓣 ” 个 多 。 侬 耳朵 倒 灵 ！
+  en: Either will do. When I was small we said 囊. Now it's more often 瓣. You've got sharp ears!
+- n: 20
+  speaker: Sam
+  hanzi: 搿 宅 房子 真 漂亮 ！ 门口 还 有 一 蓬 竹头 。
+  en: What a beautiful house! There's even a clump of bamboo by the door.
+- n: 21
+  speaker: 阿姨
+  hanzi: 搿 是 老早 有 铜钿 人家 个 。 我 同学 个 外婆 就 住 辣 里向 。
+  en: It belonged to rich people once. My schoolmate's grandmother lived there.
+- n: 22
+  speaker: 阿姨
+  hanzi: 花园 里 有 棵 树 ， 开 花 个 辰光 一 毬 一 毬 ， 雪白 。 阿拉 小囡 立 辣 下头 ， 抬 头 看 ， 看 得 帽子 也 落脱 。
+  en: There was a tree in the garden, and when it flowered it was all balls of white. We children would stand under it looking
+    up, till our hats fell off.
+- n: 23
+  speaker: Sam
+  hanzi: 现在 啥人 住 辣海 ？
+  en: Who lives there now?
+- n: 24
+  speaker: 阿姨
+  hanzi: 十几 家 人家 。 再 过 两 年 ， 大概 也 要 动迁 了 。
+  en: A dozen families. In a couple of years they'll probably be moved out too.
+- n: 25
+  speaker: Sam
+  hanzi: 葛末 搿 棵 树 呢 ？
+  en: And the tree?
+- n: 26
+  speaker: 阿姨
+  hanzi: …… 走 ， 阿拉 进去 看看 。 有 人 问 ， 就 讲 阿拉 走错 门 了 。
+  en: … Come on, let's go in and see. If anyone asks, we came in at the wrong door.
+- n: 27
+  speaker: Sam
+  hanzi: 阿姨 ， 侬 看 ！ 还 辣海 ！
+  en: Look, Auntie! It's still there!
+- n: 28
+  speaker: 阿姨
+  hanzi: …… 喔 。 花 也 开 了 。
+  en: … Oh. And it's in flower.
+notes:
+- ref: 1
+  topic: culture
+  text: 老城厢 {老城厢} is the old Chinese city, south of the former concessions. Its wall, built in 1553 against pirates, was
+    pulled down from 1912; the round road that follows its line is still there.
+- ref: 3
+  topic: vocab
+  text: 绒线 {绒线} "knitting wool".
+- ref: 4
+  topic: grammar
+  text: '坒 {坒} counts things laid in neat rows or layers: bricks, boxes, shelves of wool. This lesson collects measure words
+    that Mandarin lacks or uses otherwise. A measure word twice, 一坒一坒, is "row upon row".'
+- ref: 5
+  topic: grammar
+  text: '绞 {绞} counts skeins of yarn, twisted. 摸上去 "to the touch": verb + 上去 "when one V-s it", as in 看上去.'
+- ref: 7
+  topic: grammar
+  text: '侬好意思啊？ "aren''t you ashamed?": the positive of 勿好意思 is used only in reproach.'
+- ref: 10
+  topic: vocab
+  text: '南货店 {南货店} "southern-goods shop": dried and salted food from the southern provinces. 级 {级} counts steps. 踏空 {踏空}
+    "to miss one''s footing".'
+- ref: 11
+  topic: grammar
+  text: '沰 {沰} counts blobs and drops of something thick: mud, paint, batter.'
+- ref: 15
+  topic: grammar
+  text: 泼 {泼} counts batches and waves of people or goods, arriving all together.
+- ref: 17
+  topic: grammar
+  text: 瓣 {瓣} counts petals, cloves and segments. 囊 {囊} (line 18) counts segments of fruit only.
+- ref: 20
+  topic: grammar
+  text: 宅 {宅} counts whole houses, with their yard. 蓬 {蓬} counts clumps of growing things, and puffs of smoke or flame.
+- ref: 22
+  topic: grammar
+  text: 毬 {毬} counts flowers that grow in balls.
+- ref: 22
+  topic: culture
+  text: The city flower of Shanghai, 白玉兰 the magnolia, opens in March. A tree that is all balls in April is 绣球 the snowball
+    tree.
+- ref: 24
+  topic: vocab
+  text: '动迁 (lesson 96): to be rehoused when a quarter is to be rebuilt. Much of the old city has been emptied since 2017.'
+- ref: 26
+  topic: vocab
+  text: 走错门 "to go in at the wrong door".
+new_words:
+- hanzi: 老城厢
+  en: the old walled city
+- hanzi: 城墙
+  en: city wall
+- hanzi: 段
+  en: stretch
+- hanzi: 绒线
+  en: knitting wool
+- hanzi: 坒
+  en: (counts neat rows, layers)
+- hanzi: 灰
+  en: grey
+- hanzi: 绞
+  en: (counts skeins)
+- hanzi: 南货店
+  en: dried-goods shop
+- hanzi: 级
+  en: (counts steps)
+- hanzi: 踏空
+  en: to miss one's footing
+- hanzi: 沰
+  en: (counts blobs)
+- hanzi: 面浆
+  en: batter
+- hanzi: 刮
+  en: to scrape
+- hanzi: 好意思
+  en: not to be ashamed
+- hanzi: 摸
+  en: to touch, to feel
+- hanzi: 花园
+  en: garden
+- hanzi: 香菇
+  en: dried mushroom
+- hanzi: 笋干
+  en: dried bamboo shoots
+- hanzi: 红枣
+  en: red date
+- hanzi: 朵
+  en: (counts flowers, mushrooms)
+- hanzi: 泼
+  en: (counts batches, waves)
+- hanzi: 抢
+  en: to snatch
+- hanzi: 橘子
+  en: tangerine
+- hanzi: 瓣
+  en: (counts segments, petals)
+- hanzi: 囊
+  en: (counts fruit segments)
+- hanzi: 宅
+  en: (counts houses)
+- hanzi: 蓬
+  en: (counts clumps)
+- hanzi: 竹头
+  en: bamboo
+- hanzi: 棵
+  en: (counts trees)
+- hanzi: 毬
+  en: (counts balls of blossom)
+- hanzi: 雪白
+  en: snow-white
+- hanzi: 帽子
+  en: hat
+- hanzi: 走错
+  en: to go the wrong way
+exercises:
+  translate:
+  - hanzi: 楼梯 有 十 级 ， 侬 慢慢叫 走 。
+    en: 'There are ten steps: take your time.'
+  - hanzi: 我 买 了 三 绞 绒线 ， 要 结 一 条 围巾 。
+    en: I bought three skeins of wool to knit a scarf.
+  - hanzi: 刚刚 进来 一 泼 客人 ， 我 忙 煞 了 。
+    en: 'A whole wave of customers has just come in: I''m run off my feet.'
+  - hanzi: 橘子 剥 开 来 ， 一 人 吃 两 瓣 。
+    en: Peel the tangerine, and we'll have two pieces each.
+  - hanzi: 衣裳 浪 哪能 有 一 沰 油 ？
+    en: How did this blob of oil get on your clothes?
+  fill:
+  - hanzi: 门口头 种 了 一 ＿ 竹头 。
+    en: A clump of bamboo has been planted by the door.
+    answer: 蓬
+  - hanzi: 书 一 ＿ 一 ＿ 摆 得 蛮 登样 。
+    en: The books are nicely arranged, row upon row.
+    answer: 坒
+  - hanzi: 香菇 咾 红枣 咾 ， 要 到 ＿ 去 买 。
+    en: For mushrooms, dates and so on, go to the dried-goods shop.
+    answer: 南货店
+  - hanzi: 楼梯 浪 灯 坏脱 了 ， 当心 ＿ ！
+    en: 'The light on the stairs is broken: mind you don''t miss a step!'
+    answer: 踏空
+  - hanzi: 冬天 出门 ， 外婆 总归 叫 我 戴 ＿ 。
+    en: When I go out in winter, Grandma always makes me wear a hat.
+    answer: 帽子
+  say:
+  - hanzi: 侬 好意思 啊 ？
+    en: Aren't you ashamed?
+  - hanzi: 可以 尝 一 粒 伐 ？
+    en: May I try some?
+  - hanzi: 阿拉 进去 看看 。
+    en: Let's go in and have a look.

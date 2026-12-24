@@ -3,6 +3,9 @@
   python3 tools/lint.py            # schema errors fail; curve differences are warnings
   python3 tools/lint.py --strict   # curve differences fail too (use once a lesson is final)
 
+Part 2 (进修, course/perfectionnement/NN.yaml, id N; here n = 100 + N): 24–34 lines, a median line of 14–21 syllables,
+23–37 new words (none in a review), a genre, exercises 5 translate + 5 fill + 3 say, 14 notes or more (reviews 6).
+
 Curve (docs/course-plan.md §3):
   lines     6 at L1–5, +1 every 5 lessons → 15 at L46–50, plus 1 from L8 on (4 Nov 2026: one line added to every
             lesson 8–35 to bring in frequent words); a review lesson has 2 fewer lines
@@ -27,6 +30,7 @@ import yaml
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import plan_check
+from cards import lesson_files
 try:
     LEX = plan_check.load_lexicon()
 except FileNotFoundError as e:
@@ -36,8 +40,12 @@ HAN = re.compile(r'[㐀-鿿\U00020000-\U0003ffff]')
 PUNCT = re.compile(r'^[，。！？：、；…＿,.!?“”"「」（）()]+$')
 
 
+PART2 = 100
+GENRES = {'dialogue', 'play', 'interview', 'story', 'letter', 'essay', 'diary', 'document', 'speech', 'quiz', 'news', 'review'}
+
+
 def is_review(n):
-    return n % 7 == 0
+    return (n - PART2 if n > PART2 else n) % 7 == 0
 
 
 def target_lines(n):
@@ -93,8 +101,12 @@ def check(path, strict):
             errors.append(f'missing "{k}"')
     if errors:
         return n, errors, warns
-    if int(os.path.basename(path)[:3]) != n:
+    if int(os.path.basename(path).split('.')[0]) != n:
         errors.append(f'id {n} does not match the file name')
+    if 'perfectionnement' in path:
+        n += PART2
+        if y.get('genre') not in GENRES:
+            errors.append(f'genre {y.get("genre")} is not one of {sorted(GENRES)}')
     if not {'en', 'hanzi'} <= set(y['title']):
         errors.append('title needs en and hanzi')
     if bool(y.get('review')) != is_review(n):
@@ -154,6 +166,21 @@ def check(path, strict):
         got = [len(ex.get(k) or []) for k in ('translate', 'fill', 'say')]
         if got != [3, 3, 3]:
             warns.append('exercises: {} translate + {} fill + {} say, want 3 + 3 + 3'.format(*got))
+    if n > PART2:
+        nn, nw_ = len(y.get('notes') or []), len(nw or [])
+        med = statistics.median(syllables(d['hanzi']) for d in y['dialogue'])
+        if not 24 <= lines <= 34:
+            warns.append(f'{lines} lines, part 2 wants 24–34')
+        if not 14 <= med <= 21:
+            warns.append(f'median {med:g} syllables per line, part 2 wants 14–21')
+        if nw_ != 0 if is_review(n) else not 23 <= nw_ <= 37:
+            warns.append(f'{nw_} new words, part 2 wants 23–37 (none in a review)')
+        if nn < (6 if is_review(n) else 14):
+            warns.append(f'only {nn} notes')
+        ex = y.get('exercises') or {}
+        got = [len(ex.get(k) or []) for k in ('translate', 'fill', 'say')]
+        if got != [5, 5, 3]:
+            warns.append('exercises: {} translate + {} fill + {} say, want 5 + 5 + 3'.format(*got))
     for k, items in (y.get('exercises') or {}).items():
         for e in items or []:
             src = e['hanzi'].replace('＿', ' ' + (e.get('answer') or '') + ' ')
@@ -170,11 +197,17 @@ def check(path, strict):
     return n, errors, warns
 
 
+def lab(n):
+    return n if isinstance(n, str) else f'L{n}'
+
+
 def main():
     strict = '--strict' in sys.argv
     bad = 0
-    for p in sorted(glob.glob(os.path.join(ROOT, 'course/lessons/[0-9][0-9][0-9].yaml'))):
+    files = lesson_files(ROOT)
+    for lid, p in files:
         y = yaml.safe_load(open(p, encoding='utf8'))
+        y['id'] = lid
         seen = set(SEEN.get(max(SEEN), set())) if SEEN else set()
         seen |= set(words(y['title']['hanzi']))
         for d in y.get('dialogue', []):
@@ -183,12 +216,13 @@ def main():
         SEEN[y['id']] = seen
         DECLARED[y['id']] = set(acc) if (acc := DECLARED.get('_all', set())) else set()
         DECLARED['_all'] = acc | {w['hanzi'] for w in (y.get('new_words') or [])}
-    for p in sorted(glob.glob(os.path.join(ROOT, 'course/lessons/[0-9][0-9][0-9].yaml'))):
-        n, errors, warns = check(p, strict)
+    for lid, p in files:
+        n, errors, warns = check(str(p), strict)
+        n = f'P{lid - PART2}' if lid > PART2 else n
         for e in errors:
-            print(f'L{n}: ERROR {e}')
+            print(f'{lab(n)}: ERROR {e}')
         for w in warns:
-            print(f'L{n}: warning {w}')
+            print(f'{lab(n)}: warning {w}')
         bad += bool(errors)
     print('lint:', 'ok' if not bad else f'{bad} lesson(s) with errors')
     sys.exit(1 if bad else 0)

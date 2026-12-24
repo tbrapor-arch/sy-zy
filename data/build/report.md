@@ -1,8 +1,8 @@
-# Build report (2026-12-04)
+# Build report (2026-12-24)
 
-- lexicon: 96038 words · app dictionary: 6898 words · lessons: 100 · bridge: 220 characters
+- lexicon: 96129 words · app dictionary: 7020 words · lessons: 107 · bridge: 220 characters
 
-## composed (80)
+## composed (83)
 
 - 有名 → yeu-min (lesson 8 line 3)
 - 米饭 → mi-ve (lesson 8 line 7)
@@ -84,36 +84,20 @@
 - 离开 → li-khe (lesson 97 line 1)
 - 三百六十五 → se-paq-loq-zeq-ng (lesson 97 line 20)
 - 经常 → cin-zan (lesson 99 line 10)
+- 两百五 → lian-paq-ng (lesson 104 line 20)
+- 两百六 → lian-paq-loq (lesson 104 line 21)
+- 勿搭界 → veq-taq-ka (lesson 105 line 18)
 
-## no gloss (29)
+## stale audio (4)
 
-- 一万 (lesson 24 line 6)
-- 廿五 (lesson 25 line 8)
-- 廿二 (lesson 25 line 10)
-- 四百 (lesson 32 line 4)
-- 一百 (lesson 32 line 8)
-- 两百 (lesson 34 line 7)
-- 一千 (lesson 58 line 5)
-- 八百 (lesson 59 line 4)
-- 三百五 (lesson 59 line 10)
-- 三百八 (lesson 59 line 11)
-- 三百六 (lesson 59 line 12)
-- 四五 (lesson 71 line 8)
-- 七八 (lesson 73 line 5)
-- 一百五十 (lesson 74 line 7)
-- 九十一 (lesson 76 line 4)
-- 冰冰冷 (lesson 78 line 7)
-- 血血红 (lesson 78 line 11)
-- 两千 (lesson 79 line 8)
-- 老老 (lesson 79 line 14)
-- 三四 (lesson 79 line 17)
-- 看勿起 (lesson 81 line 9)
-- 七十八 (lesson 85 line 1)
-- 三十八 (lesson 86 line 20)
-- 了勿起 (lesson 89 line 17)
-- 宁波 (lesson 92 line 10)
-- 别人家 (lesson 92 line 16)
-- 六十五 (lesson 96 line 1)
-- 三百六十五 (lesson 97 line 20)
-- 阿毛 (lesson 100 line 10)
+- lesson 25 line 1 (run tools/tts.py)
+- lesson 34 line 3 (run tools/tts.py)
+- lesson 44 line 8 (run tools/tts.py)
+- lesson 44 line 11 (run tools/tts.py)
+
+## no gloss (3)
+
+- 六七十 (lesson 104 line 9)
+- 两百五 (lesson 104 line 20)
+- 两百六 (lesson 104 line 21)
 

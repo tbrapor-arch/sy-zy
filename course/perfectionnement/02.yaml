@@ -1,0 +1,279 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 2
+title:
+  en: Say that again?
+  hanzi: 嚡
+genre: play
+review: false
+setting: A Tuesday evening, by telephone. Old Wang, who is hard of hearing, rings Sam from the auntie's kitchen table to
+  arrange a game of chess. The line is bad, and the auntie is listening.
+dialogue:
+- n: 1
+  speaker: 老王
+  hanzi: 喂 ， 喂 ！ 是 Sam 伐 ？ 我 是 老王 ！ 侬 听得见 伐 ？
+  en: Hello, hello! Is that Sam? This is Old Wang! Can you hear me?
+- n: 2
+  speaker: Sam
+  hanzi: 听得见 ， 听得见 。 老伯伯 ， 侬 讲 得 忒 响 了 ， 我 耳朵 也 痛 了 。
+  en: I can hear you, I can hear you. Mr Wang, you're so loud that my ear hurts.
+- n: 3
+  speaker: 老王
+  hanzi: 嚡 ？ 侬 讲 啥 ？ 再 讲 一 遍 ！
+  en: Eh? What did you say? Say it again!
+- n: 4
+  speaker: Sam
+  hanzi: 我 讲 ， 侬 声音 轻 一眼 好唻 ， 我 听得见 个 ！
+  en: 'I said you can speak more softly: I can hear you!'
+- n: 5
+  speaker: 老王
+  hanzi: 喔 ， 听得见 就 好 。 明朝 下半日 四 点 ， 阿拉 着棋 ， 侬 来 伐 ？
+  en: 'Oh, you can hear me, good. Tomorrow at four we''re playing chess: are you coming?'
+- n: 6
+  speaker: Sam
+  hanzi: 四 点 啊 ？ 唉 ， 四 点钟 我 还 辣 公司 里 开会 。
+  en: At four? Oh dear, at four I'll still be in a meeting at the office.
+- n: 7
+  speaker: 老王
+  hanzi: 嚡 ？ 开 啥 ？ 开车 ？ 侬 又 勿 会得 开车 ！
+  en: Eh? Driving what? A car? You can't even drive!
+- n: 8
+  speaker: Sam
+  hanzi: 开会 ！ 勿 是 开车 ！ 啊呀呀 ， 搿 只[ʦᴀʔ55] 电话 真 勿 灵 ！
+  en: A meeting! Not driving! Oh for heaven's sake, this phone is hopeless!
+- n: 9
+  speaker: 阿姨
+  hanzi: 老王 ， 侬 辣 搭 啥人 吵相骂 ？ 一 条 弄堂 侪 听见 了 。
+  en: Old Wang, who are you quarrelling with? The whole lane can hear you.
+- n: 10
+  speaker: 老王
+  hanzi: 嘘 ！ 侬 覅 响 ， 我 辣辣 打 电话 ， 是 Sam 。
+  en: Shh! Be quiet, I'm on the phone. It's Sam.
+- n: 11
+  speaker: 阿姨
+  hanzi: 唷 ， 是 打 电话 啊 ！ 我 当仔 侬 辣辣 唱 京戏 。
+  en: Oh, a phone call, is it! I thought you were singing Peking opera.
+- n: 12
+  speaker: 老王
+  hanzi: 哼 ！ 侬 懂 啥 ， 打 电话 就是 要 讲 得 响 。
+  en: Hmph! What do you know? On the phone you have to speak up.
+- n: 13
+  speaker: Sam
+  hanzi: 喂 ？ 老伯伯 ， 侬 还 辣海 伐 ？ 啥人 辣 旁边 讲 闲话 ？
+  en: Hello? Mr Wang, are you still there? Who's that talking next to you?
+- n: 14
+  speaker: 老王
+  hanzi: 呒没 人 ， 是 阿姨 。 伊 样样 事体 侪 要 管 。
+  en: Nobody, it's the auntie. She has to have a hand in everything.
+- n: 15
+  speaker: 阿姨
+  hanzi: 嚎 ？ 我 样样 要 管 ？ 搿 只[ʦᴀʔ55] 手机 是 啥人 陪 侬 去 买 个 ？
+  en: Oh, do I? And who went with you to buy that phone?
+- n: 16
+  speaker: 老王
+  hanzi: 去去去 ， 侬 去 烧 侬 个 夜饭 ！ Sam ， 四 点 勿 来三 ， 葛末 几 点 ？
+  en: Go on, off with you, go and cook your dinner! Sam, if four's no good, what time then?
+- n: 17
+  speaker: Sam
+  hanzi: 七 点 好 伐 ？ 我 下班 了 ， 直接 到 侬 屋里 来 。
+  en: How about seven? I'll come straight to yours after work.
+- n: 18
+  speaker: 老王
+  hanzi: 一 点 ？ 一 点钟 我 还 辣 困 中觉 ！
+  en: At one? At one o'clock I'm still having my nap!
+- n: 19
+  speaker: Sam
+  hanzi: 勿 是 一 点 ， 是 七 点 ！ 五 、 六 、 七 个 七 ！
+  en: Not one, seven! Seven as in five, six, seven!
+- n: 20
+  speaker: 老王
+  hanzi: 嚎 ， 七 点 ！ 侬 早点 讲 末 好 了 ！
+  en: Ohh, seven! Why didn't you say so?
+- n: 21
+  speaker: 阿姨
+  hanzi: 呶 ， 侬 看 ， 我 立 得 介 远 也 听见 了 ， 就是 侬 听勿见 。
+  en: 'There, you see: I''m standing right over here and I heard it. You''re the only one who didn''t.'
+- n: 22
+  speaker: 老王
+  hanzi: 咳 ， 年纪 大 了 ， 耳朵 勿 听 闲话 了 。
+  en: True enough. I'm getting old, and my ears no longer do as they're told.
+- n: 23
+  speaker: Sam
+  hanzi: 葛末 讲定 了 ， 明朝 夜到 七 点 。 我 带 一 瓶 酒 来 。
+  en: 'That''s settled, then: tomorrow evening at seven. I''ll bring a bottle of wine.'
+- n: 24
+  speaker: 老王
+  hanzi: 嚡 ？ 带 啥 ？
+  en: Eh? Bring what?
+- n: 25
+  speaker: Sam
+  hanzi: 酒 ！ 法国 带 转来 个 红酒 ！
+  en: Wine! Red wine I brought back from France!
+- n: 26
+  speaker: 老王
+  hanzi: 嗨 ， 搿 句 闲话 ， 我 听 得 煞煞 清爽 ！
+  en: Ha, that I heard perfectly clearly!
+- n: 27
+  speaker: 阿姨
+  hanzi: 喔唷唷 ， 一 听见 有 酒 吃 ， 耳朵 就 好 了 ！
+  en: Well, well! The moment there's wine to drink, his ears are cured!
+- n: 28
+  speaker: 老王
+  hanzi: 喏 ， 电话 拨 侬 ， 侬 自家 搭 伊 讲 。
+  en: Here, take the phone, talk to him yourself.
+- n: 29
+  speaker: 阿姨
+  hanzi: Sam 啊 ， 下酒菜 我 来 烧 。 明朝 七 点 ， 覅 迟到 ！
+  en: Sam? I'll make something to go with the wine. Seven tomorrow, and don't be late!
+notes:
+- ref: 1
+  topic: grammar
+  text: '听得见 "can hear" / 听勿见 "cannot hear" (line 21): verb + 得 / 勿 + result, as in 听得懂.'
+- ref: 3
+  topic: vocab
+  text: '嚡 {嚡}, with a rising, questioning voice, stands for a whole sentence: "pardon? what did you say?" It is said like
+    鞋 in 鞋子, not like 啊. Among friends and neighbours only; to a stranger say 对勿起，侬讲啥？'
+- ref: 5
+  topic: vocab
+  text: '喔 {喔} "oh, I see": something has just become clear.'
+- ref: 6
+  topic: vocab
+  text: 唉 {唉} is a sigh, "oh dear". Sam says 开会 "to be in a meeting"; Old Wang catches only the 开, and hears 开车.
+- ref: 8
+  topic: vocab
+  text: '啊呀呀 {啊呀呀}: 啊呀 with one more syllable, for alarm or impatience.'
+- ref: 10
+  topic: vocab
+  text: '嘘 {嘘} "shh!" 覅响 "be quiet": 响 is "to make a sound" as well as "loud" (line 2), as in 勿响.'
+- ref: 11
+  topic: vocab
+  text: '唷 {唷} mocks a little: "oh, is that so!" It can also show plain surprise. Tone of voice decides.'
+- ref: 11
+  topic: grammar
+  text: 当仔 {当仔} "to take for, to think wrongly that". The older 仔 (lesson 66) lives on in this word.
+- ref: 12
+  topic: vocab
+  text: '哼 {哼} "hmph!": anger or contempt.'
+- ref: 14
+  topic: vocab
+  text: '样样 {样样} "every kind of thing, everything": 样样事体侪要管 "she wants a hand in everything".'
+- ref: 15
+  topic: vocab
+  text: 嚎 {嚎} has two uses here. With a questioning tone (line 15) it is "oh, really?", surprised or ironic. Drawn out (line
+    20) it is the "ohh!" of someone who finally understands.
+- ref: 16
+  topic: vocab
+  text: '去去去 {去去去} "go on, off with you!": rude to a stranger, teasing between old neighbours.'
+- ref: 18
+  topic: pronunciation
+  text: 七 {七} and 一 {一} rhyme, and on a bad line only the puff of air at the start of 七 tells them apart. Hence Sam's counting
+    in line 19.
+- ref: 18
+  topic: vocab
+  text: '困中觉 "to take a midday nap": 中觉 {中觉}.'
+- ref: 20
+  topic: grammar
+  text: '早点讲末好了 "you should have said so earlier": condition + 末 + 好了, a mild reproach.'
+- ref: 21
+  topic: vocab
+  text: 呶 {呶} "look!" points something out; 喏 {喏} (line 28) goes with handing something over, "here you are". 呶 rises, 喏
+    falls.
+- ref: 22
+  topic: vocab
+  text: 咳 {咳} "yes, true enough" agrees with what has just been said. It is said like 咸 "salty", and has nothing to do with
+    咳嗽.
+- ref: 22
+  topic: vocab
+  text: 听闲话 "to do as one is told", used of children, and here of ears.
+- ref: 23
+  topic: vocab
+  text: '讲定 {讲定} "to settle, to agree on": verb + 定.'
+- ref: 26
+  topic: vocab
+  text: '嗨 {嗨} "ha!", pleased. 煞煞清爽 {煞煞} "perfectly clear": 煞煞 before an adjective pushes it to the limit.'
+- ref: 29
+  topic: vocab
+  text: 下酒菜 {下酒菜} "a dish to go with wine or spirits".
+new_words:
+- hanzi: 听得见
+  en: can hear
+- hanzi: 嚡
+  en: pardon?
+- hanzi: 喔
+  en: oh, I see
+- hanzi: 唉
+  en: oh dear
+- hanzi: 啊呀呀
+  en: oh no! for heaven's sake!
+- hanzi: 嘘
+  en: shh!
+- hanzi: 唷
+  en: oh, is that so!
+- hanzi: 当仔
+  en: to take for, to think wrongly
+- hanzi: 哼
+  en: hmph!
+- hanzi: 样样
+  en: everything
+- hanzi: 嚎
+  en: oh really? ohh!
+- hanzi: 去去去
+  en: off with you!
+- hanzi: 中觉
+  en: midday nap
+- hanzi: 呶
+  en: look!
+- hanzi: 听勿见
+  en: cannot hear
+- hanzi: 咳
+  en: yes, true
+- hanzi: 讲定
+  en: to settle, to agree on
+- hanzi: 瓶
+  en: bottle (of)
+- hanzi: 红酒
+  en: red wine
+- hanzi: 嗨
+  en: ha!
+- hanzi: 煞煞
+  en: utterly
+- hanzi: 喔唷唷
+  en: well, well!
+- hanzi: 喏
+  en: here you are
+- hanzi: 下酒菜
+  en: dish to go with drinks
+exercises:
+  translate:
+  - hanzi: 喔 ， 原来 侬 辣 开会 ， 我 等歇 再 打 。
+    en: 'Oh, so you''re in a meeting: I''ll ring again later.'
+  - hanzi: 嘘 ， 小囡 辣 困 中觉 ， 声音 轻 一眼 。
+    en: 'Shh, the child''s having a nap: keep your voice down.'
+  - hanzi: 伊 样样 侪 会 ， 就是 勿 会得 烧 饭 。
+    en: He can do everything except cook.
+  - hanzi: 我 当仔 侬 是 苏州 人 ！
+    en: I took you for someone from Suzhou!
+  - hanzi: 讲定 了 ， 礼拜五 夜到 ， 侬 覅 忘记 。
+    en: 'It''s settled: Friday evening, don''t forget.'
+  fill:
+  - hanzi: ＿ ？ 我 听勿见 ， 侬 再 讲 一 遍 。
+    en: Pardon? I can't hear you, say it again.
+    answer: 嚡
+  - hanzi: ＿ ， 搿 是 侬 个 钥匙 ， 拿 好 。
+    en: Here you are, your keys. Hold on to them.
+    answer: 喏
+  - hanzi: 外头 忒 吵 了 ， 我 ＿ 。
+    en: It's too noisy outside, I can't hear.
+    answer: 听勿见
+  - hanzi: 伊 汏 得 ＿ 清爽 。
+    en: He washed it perfectly clean.
+    answer: 煞煞
+  - hanzi: ＿ ， 侬 讲 得 对 ， 是 搿能 个 。
+    en: Yes, you're right, that's how it is.
+    answer: 咳
+  say:
+  - hanzi: 嚎 ， 原来 是 侬 ！
+    en: Ohh, so it's you!
+  - hanzi: 侬 听得见 伐 ？
+    en: Can you hear me?
+  - hanzi: 侬 早点 讲 末 好 了 ！
+    en: You should have said so earlier!

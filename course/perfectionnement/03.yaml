@@ -1,0 +1,275 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 3
+title:
+  en: A birthday at the auntie's
+  hanzi: 作孽
+genre: dialogue
+review: false
+setting: The third week of October. The auntie's grandson is ten today. Mrs Chen, Old Wang and Sam have come with presents;
+  the boy cannot wait.
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: 来 来 来 ， 大家 坐 好 ， 蛋糕 来 唻 ！
+  en: Come on, everybody sit down, here comes the cake!
+- n: 2
+  speaker: 外孙
+  hanzi: 外婆 ， 先 拆 礼物 好 勿啦 ？ 我 等勿及 了 ！
+  en: Grandma, can't we open the presents first? I can't wait!
+- n: 3
+  speaker: 阿姨
+  hanzi: 急 啥 ！ 先 谢谢 大家 ， 再 拆 。 侬 十 岁 了噢 ！
+  en: What's the hurry! Say thank you first, then open them. You're ten now, remember!
+- n: 4
+  speaker: 外孙
+  hanzi: 谢谢 大家 ！ 好了 好了 ， 我 好 拆 了 伐 ？
+  en: Thank you, everybody! There, done. Can I open them now?
+- n: 5
+  speaker: 陈师母
+  hanzi: 先 拆 我 个 。 搿 条 围巾 是 我 自家 结 个 ， 结 了 一 个 号头 。
+  en: 'Open mine first. I knitted this scarf myself: it took me a month.'
+- n: 6
+  speaker: 外孙
+  hanzi: 嗯 …… 谢谢 陈师母 ， 蛮 暖热 个呀 。
+  en: Mm… Thank you, Mrs Chen. It's quite warm, I suppose.
+- n: 7
+  speaker: Sam
+  hanzi: 陈师母 ， 侬 看 伊 只[ʦᴀʔ55] 面孔 ， 搿 就是 勿大 欢喜 个 意思 。
+  en: 'Mrs Chen, look at his face: that means he doesn''t like it much.'
+- n: 8
+  speaker: 阿姨
+  hanzi: 小囡 真 勿 懂 事体 个啦 ！ 陈师母 ， 侬 覅 摆 辣 心浪 。
+  en: Children just have no manners! Don't take it to heart, Mrs Chen.
+- n: 9
+  speaker: 老王
+  hanzi: 拆 我 个 ， 拆 我 个 ！ 一 副 象棋 ， 跟 了 我 三十 年 ， 今朝 送 拨 侬 。
+  en: 'Open mine, open mine! A chess set: it''s been with me for thirty years, and today it''s yours.'
+- n: 10
+  speaker: 外孙
+  hanzi: 啊 ？ 是 旧 个啊 ？
+  en: What? It's a used one?
+- n: 11
+  speaker: 陈师母
+  hanzi: 作孽 ， 小囡 过 生日 ， 收着 一 副 旧 象棋 。
+  en: 'Poor little thing: it''s his birthday, and he gets a second-hand chess set.'
+- n: 12
+  speaker: 老王
+  hanzi: 啥个 旧 ！ 搿 副 棋 是 老 料作 ， 值 铜钿 唻 ！
+  en: 'Second-hand, indeed! These pieces are made of fine old wood: they''re worth money!'
+- n: 13
+  speaker: 阿姨
+  hanzi: 老王 ， 侬 拿 顶 宝贝 个 物事 送脱 了 ， 自家 用 啥 ？
+  en: Old Wang, you've given away your dearest possession. What will you play with yourself?
+- n: 14
+  speaker: 老王
+  hanzi: 我 末 ， 日日 过来 搭 伊 着 好唻 。
+  en: Me? I'll just come round and play with him every day.
+- n: 15
+  speaker: 陈师母
+  hanzi: 喔唷 ， 侬 真 是 老鬼 ！ 送 出去 个 物事 ， 自家 还 有得 用 。
+  en: My, you're a crafty old hand! You give a thing away and still get to use it.
+- n: 16
+  speaker: Sam
+  hanzi: 挨下来 是 我 个 。 侬 猜猜看 ， 是 啥 物事 ？
+  en: Mine's next. Guess what it is!
+- n: 17
+  speaker: 外孙
+  hanzi: 游戏机 ！ 一定 是 游戏机 ！
+  en: A games console! It must be a games console!
+- n: 18
+  speaker: Sam
+  hanzi: 勿 是 ， 是 一 本 英文 小说 。 不过 侬 翻开 来 看看 ， 里向 还有 物事 。
+  en: 'No, it''s a novel in English. But open it and look: there''s something else inside.'
+- n: 19
+  speaker: 外孙
+  hanzi: 是 足球 票 ！ 礼拜六 夜里 个 ！ 爷叔 ， 侬 顶顶 好 唻 ！
+  en: Football tickets! For Saturday night! Uncle, you're the best!
+- n: 20
+  speaker: 阿姨
+  hanzi: 慢 一 慢 。 礼拜六 之前 ， 功课 要 侪 做 好 个噢 。
+  en: Not so fast. Your homework has to be all done before Saturday, mind you.
+- n: 21
+  speaker: 外孙
+  hanzi: 晓得 个啊 ， 晓得 个啊 ， 我 礼拜五 就 做 好 伊 。
+  en: Yes, yes, I know. I'll finish it on Friday.
+- n: 22
+  speaker: 陈师母
+  hanzi: 侬 看 ， 外婆 讲 十 遍 也 呒没 用 ， Sam 两 张 票子 ， 伊 就 一帖药 了 。
+  en: 'You see: his grandma can say it ten times and it''s no use; two tickets from Sam and he''s as good as gold.'
+- n: 23
+  speaker: 阿姨
+  hanzi: 是 呀 ， 我 搿 个 外婆 ， 做 得 老 吃力 个嚎 ！
+  en: Exactly. It's hard work being this boy's grandmother, isn't it!
+- n: 24
+  speaker: 老王
+  hanzi: 小囡 侪 是 搿能 个 。 我 小辰光 也 戆搭搭 个 ， 人家 讲 啥 就 相信 啥 。
+  en: 'All children are like that. I was a silly thing too when I was little: I believed whatever people told me.'
+- n: 25
+  speaker: 外孙
+  hanzi: 侬 现在 也 有眼 戆搭搭 ， 顶 好 个 象棋 送 拨 我 。
+  en: 'You''re still a bit silly: giving me your very best chess set.'
+- n: 26
+  speaker: 阿姨
+  hanzi: 吃侬 ！ 对 老 人家 好 搿能 讲 闲话 个啊 ？
+  en: Well, I have to hand it to you! Is that any way to talk to an old man?
+- n: 27
+  speaker: 老王
+  hanzi: 勿碍啥 ， 伊 讲 得 对 ！ 来 ， 吹 蜡烛 ， 蛋糕 我 要 大 块 个 ！
+  en: Never mind, he's right! Come on, blow out the candles, and I want a big piece of cake!
+notes:
+- ref: 1
+  topic: grammar
+  text: '唻 {唻} is one of the commonest final particles in the city, and it has several colours. In line 1 it announces a
+    change, a livelier 了: 蛋糕来唻 "here comes the cake!" In line 12 it stresses how much: 值铜钿唻 "worth real money". In line
+    19 it praises: 侬顶顶好唻.'
+- ref: 2
+  topic: grammar
+  text: 'A question with 勿啦 {勿啦} presses for an answer: 好勿啦 "can''t we? please?" 好伐 only asks. Children and people in a
+    hurry use 勿啦; to an older stranger use 伐.'
+- ref: 2
+  topic: vocab
+  text: 等勿及 {等勿及} "cannot wait". The pattern verb + 勿及 is that of 来勿及.
+- ref: 3
+  topic: grammar
+  text: '了噢 {了噢} "…now, remember!": 了 with a reminder or warning, 噢 {噢}. After an adjective or in a rule it is 个噢 {个噢} (line
+    20): 要侪做好个噢 "…has to be done, mind you".'
+- ref: 4
+  topic: vocab
+  text: 好了好了 {好了} "all right, enough, there". Alone it can also cut someone short.
+- ref: 5
+  topic: vocab
+  text: 结 {结} "to knit, to tie". 号头 "month" (lesson 30).
+- ref: 6
+  topic: grammar
+  text: '个呀 {个呀} here is half-hearted approval: "it''s warm, I suppose". The boy finds something nice to say, and the particle
+    gives him away. In other sentences 个呀 is just a lively 个, "as you know".'
+- ref: 6
+  topic: vocab
+  text: '暖热 {暖热} "warm" (of clothes, a bed, a room): the everyday word beside 暖 (lesson 97).'
+- ref: 8
+  topic: grammar
+  text: '个啦 {个啦} complains: 小囡真勿懂事体个啦 "children, honestly!"'
+- ref: 8
+  topic: vocab
+  text: 摆辣心浪 "to take to heart", literally "to put it on one's heart".
+- ref: 10
+  topic: grammar
+  text: '个啊 {个啊} in a question shows that one did not expect it: 是旧个啊？ In an answer (line 21) it is just the opposite: 晓得个啊
+    "yes, yes", said to be left in peace.'
+- ref: 11
+  topic: vocab
+  text: 作孽 {作孽} "poor thing, pitiable" is its everyday sense. As a verb it keeps its first sense, "to do something wicked".
+- ref: 12
+  topic: vocab
+  text: '料作 {料作} "material": cloth for a tailor, wood for a cabinet-maker.'
+- ref: 13
+  topic: grammar
+  text: '送脱 {送脱} "to give away (for good)": 脱 as in 忘记脱, 卖脱.'
+- ref: 15
+  topic: vocab
+  text: '老鬼 {老鬼} is praise with a wink: "an old hand, someone who knows every trick". It is not "ghost": 鬼 is read as in
+    小鬼.'
+- ref: 16
+  topic: grammar
+  text: '猜猜看 {猜猜看} "have a guess": doubled verb + 看, as in 试试看.'
+- ref: 22
+  topic: vocab
+  text: '一帖药 {一帖药}, literally "one dose of medicine", is said of someone who gives in completely to a person: the boy will
+    now do whatever Sam says.'
+- ref: 23
+  topic: grammar
+  text: '个嚎 {个嚎} asks for sympathy or agreement: "it is, isn''t it?" The auntie is only half joking. 吃力 "tiring" (lesson
+    60).'
+- ref: 24
+  topic: vocab
+  text: '戆搭搭 {戆搭搭} "a bit simple, silly": the ending 搭搭 softens 戆 (lesson 41), so it can be affectionate.'
+- ref: 26
+  topic: vocab
+  text: 吃侬 {吃侬} "I have to hand it to you!" It has nothing to do with eating. It can be sincere admiration; here the auntie
+    means the opposite.
+new_words:
+- hanzi: 唻
+  en: (final particle) here it is! so…
+- hanzi: 勿啦
+  en: won't you? can't we?
+- hanzi: 等勿及
+  en: cannot wait
+- hanzi: 了噢
+  en: …now, remember!
+- hanzi: 好了
+  en: all right, there
+- hanzi: 结
+  en: to knit, to tie
+- hanzi: 暖热
+  en: warm
+- hanzi: 个呀
+  en: (half-hearted yes)
+- hanzi: 个啦
+  en: (complaint) honestly!
+- hanzi: 心浪
+  en: in one's heart, on one's mind
+- hanzi: 个啊
+  en: (surprise, or an impatient yes)
+- hanzi: 作孽
+  en: poor thing
+- hanzi: 收着
+  en: to receive
+- hanzi: 棋
+  en: chess
+- hanzi: 料作
+  en: material (cloth, wood)
+- hanzi: 送脱
+  en: to give away
+- hanzi: 老鬼
+  en: crafty old hand
+- hanzi: 猜猜看
+  en: have a guess
+- hanzi: 游戏机
+  en: games console
+- hanzi: 个噢
+  en: …, mind you
+- hanzi: 一帖药
+  en: completely won over
+- hanzi: 个嚎
+  en: (asks for sympathy)
+- hanzi: 戆搭搭
+  en: a bit silly
+- hanzi: 有眼
+  en: a bit
+- hanzi: 吃侬
+  en: I have to hand it to you!
+exercises:
+  translate:
+  - hanzi: 阿哥 辣 网浪 买 了 一 只[ʦᴀʔ55] 新 个 游戏机 。
+    en: My brother bought a new games console online.
+  - hanzi: 搿 件 棉袄 料作 蛮 好 ， 着 辣 身浪 老 暖热 。
+    en: 'This padded jacket is good material: it''s really warm to wear.'
+  - hanzi: 伊 一家头 蹲 辣 医院 里 ， 真 作孽 。
+    en: He's all alone in hospital, poor thing.
+  - hanzi: 伊 对 囡儿 是 一帖药 ， 囡儿 讲 啥 就是 啥 。
+    en: 'His daughter has him round her little finger: whatever she says goes.'
+  - hanzi: 覅 吵 了噢 ， 隔壁 已经 困 了 。
+    en: 'Stop that noise now: next door have gone to bed.'
+  fill:
+  - hanzi: 快点 去 ＿ ？ 飞机 要 起飞 了 ！
+    en: Will you hurry up? The plane's about to take off!
+    answer: 勿啦
+  - hanzi: 下 趟 要 早点 来 ＿ 。
+    en: Come earlier next time, mind you.
+    answer: 个噢
+  - hanzi: 伊 着 象棋 着 了 五十 年 ， 是 只[ʦᴀʔ55] ＿ 。
+    en: 'He''s played chess for fifty years: he''s a wily old hand.'
+    answer: 老鬼
+  - hanzi: ＿ ， 㑚 两 个 人 覅 吵 了 ！
+    en: That's enough, stop arguing, you two!
+    answer: 好了
+  - hanzi: 外头 落雪 ＿ ！
+    en: It's snowing outside!
+    answer: 唻
+  say:
+  - hanzi: 我 等勿及 了 ！
+    en: I can't wait!
+  - hanzi: 侬 猜猜看 ！
+    en: Have a guess!
+  - hanzi: 覅 摆 辣 心浪 。
+    en: Don't take it to heart.

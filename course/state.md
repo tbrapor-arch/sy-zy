@@ -130,3 +130,19 @@ his first Shanghainese novel (100).
 - **98** (review) September: Sam's email to Xiao Zhang. Remember: Sam walks in the park every Sunday with Old Wang.
 - **99** (narrated by Sam) Sam's story: Paris, the offer, the lane, the auntie's 侬早; he signs on for two more years.
 - **100** Sam reads his first Shanghainese novel with the auntie (a page written for the course): other writers' spellings.
+
+## 进修 (part 2), P1 on (two lines each; the third year begins)
+- **P1** October: Sam is back from two weeks in Paris; the auntie has missed him; dinner is fixed for Sunday.
+  Remember: he brought chocolates; the course writes 葛末 (not 介末), 不过 (not 必过) and 茄山河 from here on.
+- **P2** Old Wang arranges a chess evening by telephone, half deaf, with the auntie listening in.
+  Remember: the auntie went with him to buy his phone; he likes red wine; 一 / 七 on a bad line.
+- **P3** The grandson is ten: a scarf from Mrs Chen, Old Wang's own chess set, football tickets inside a novel from Sam.
+  Remember: Old Wang now plays chess with the boy; Mrs Chen knits.
+- **P4** Second-hand market: a bookcase for 260 (never 250); the stallholder reads Shanghainese novels and gives Sam one.
+  Remember: the bookcase is Sam's; the stallholder may come back.
+- **P5** Breakfast-stall gossip about a thrown bowl; it was the fourth floor's cat and a flowerpot.
+  Remember: the 老娘舅 (new character) was a boss at a factory, has two daughters and no son.
+- **P6** Old Wang rings a Shanghainese radio programme and puts Sam on air: "to laugh along with everyone".
+  Remember: the presenter is a woman; Sam sings badly.
+- **P7** (review) November: Old Wang's seventy-ninth birthday in the courtyard; the programme is repeated.
+  Remember: the boy gives him a new chess set, half paid by Sam.

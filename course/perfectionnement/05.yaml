@@ -1,0 +1,266 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 5
+title:
+  en: They say…
+  hanzi: 伊讲
+genre: dialogue
+review: false
+setting: Early morning at the breakfast stall. The man who sells the flatbread has news of a quarrel in the lane; the auntie
+  and Mrs Chen know more; Sam only wants to know what is true.
+dialogue:
+- n: 1
+  speaker: 爷叔
+  hanzi: 㑚 听说 伐 ？ 昨日 夜里 ， 三 楼 搭 四 楼 吵 得 一天世界 。
+  en: Have you heard? Last night the third floor and the fourth floor had a terrible row.
+- n: 2
+  speaker: 陈师母
+  hanzi: 人家讲 ， 是 四 楼 晒 衣裳 ， 水 侪 滴 到 三 楼 个 被头 浪 。
+  en: People say the fourth floor hung out their washing, and the water dripped all over the third floor's quilt.
+- n: 3
+  speaker: 阿姨
+  hanzi: 伊拉讲 还 掼 物事 唻 ！ 有 一 只[ʦᴀʔ55] 碗 从 窗门 里 飞 出来 ， 碎 得 一塌糊涂 。
+  en: They say things were thrown, too! A bowl came flying out of the window and smashed to bits.
+- n: 4
+  speaker: Sam
+  hanzi: 真个 啊 ？ 阿姨 ， 是 侬 自家 看见 个 ？
+  en: Really? Auntie, did you see it yourself?
+- n: 5
+  speaker: 阿姨
+  hanzi: 我 呒没 看见 ， 是 隔壁 讲 拨 我 听 个 。
+  en: I didn't see it. Next door told me.
+- n: 6
+  speaker: 爷叔
+  hanzi: 隔壁 也 呒没 看见 ， 伊 是 听 我 讲 个 ！
+  en: Next door didn't see it either. They heard it from me!
+- n: 7
+  speaker: Sam
+  hanzi: 葛末 侬 是 听 啥人 讲 个 ？
+  en: Then who did you hear it from?
+- n: 8
+  speaker: 爷叔
+  hanzi: 我 啊 ？ 我 也 是 听 买 大饼 个 人 讲 个 。
+  en: Me? I heard it from someone who was buying flatbread.
+- n: 9
+  speaker: 陈师母
+  hanzi: 后首来 老娘舅 来 了 ， 讲 了 半 个 钟头 ， 两 家 人家 总算 讲和 了 。
+  en: Then the lane's Uncle came and talked for half an hour, and in the end the two families made peace.
+- n: 10
+  speaker: Sam
+  hanzi: 老娘舅 ？ 伊 是 啥人 个 娘舅 ？
+  en: Uncle? Whose uncle is he?
+- n: 11
+  speaker: 阿姨
+  hanzi: 啥人 个 娘舅 也 勿 是 。 弄堂 里 有 人 吵相骂 ， 总归 是 伊 来 劝 。
+  en: Nobody's. Whenever people in the lane quarrel, he's always the one who comes and calms them down.
+- n: 12
+  speaker: 陈师母
+  hanzi: 伊 老早 辣 厂 里 做 头头 ， 讲 闲话 有 份量 个 。
+  en: 'He used to be a boss at a factory: when he speaks, people listen.'
+- n: 13
+  speaker: 爷叔
+  hanzi: 伊 最近 忙煞 ， 儿子 要 结婚 了 ， 伊讲 。
+  en: He's been terribly busy lately. His son's getting married, apparently.
+- n: 14
+  speaker: 阿姨
+  hanzi: 真个 啊 ？ 小姑娘 哪能 样子 ？
+  en: Really? What's the girl like?
+- n: 15
+  speaker: 陈师母
+  hanzi: 人家讲 是 四川 人 ， 卖相 蛮 好 ， 就是 ……
+  en: They say she's from Sichuan, and good-looking, only…
+- n: 16
+  speaker: 阿姨
+  hanzi: 就是 啥 ？ 侬 讲 呀 ！
+  en: Only what? Go on, say it!
+- n: 17
+  speaker: 陈师母
+  hanzi: 就是 比 伊 儿子 大 五 岁 。 我 勿 是 戳壁脚 噢 ， 是 人家讲 个 。
+  en: 'Only she''s five years older than his son. I''m not speaking ill of anyone, mind: it''s what people say.'
+- n: 18
+  speaker: Sam
+  hanzi: 大 五 岁 也 呒没 啥 ， 搭 阿拉 勿搭界 个呀 。
+  en: What if she is? It's nothing to do with us.
+- n: 19
+  speaker: 爷叔
+  hanzi: 听见 伐 ？ Sam 讲 得 对 。 有 闲话 当面 讲 ， 辣 背后头 嚼舌头 ， 勿作兴 个 。
+  en: 'Hear that? Sam''s right. Say it to their face: gossiping behind people''s backs just isn''t done.'
+- n: 20
+  speaker: 陈师母
+  hanzi: 嚎 ？ 今朝 是 啥人 先 讲 个 ？ 现在 倒 讲 我 是 长舌头 ！
+  en: Oh, really? And who started it this morning? Now I'm supposed to be the gossip!
+- n: 21
+  speaker: 阿姨
+  hanzi: 上趟 我 屋里 个 事体 ， 也 是 侬 讲 出去 个 。
+  en: 'And that business in my family last time: that got out through you, too.'
+- n: 22
+  speaker: 爷叔
+  hanzi: 搿 是 旧年 个 事体 唻 ， 侬 还要 牵头皮 ！ 我 末 ， 不过 是 欢喜 轧闹猛 。
+  en: That was last year! And you're still bringing it up! I just like to be where things are happening, that's all.
+- n: 23
+  speaker: Sam
+  hanzi: 老实 讲 ， 我 只 想 晓得 一 桩 事体 ： 搿 只[ʦᴀʔ55] 碗 到底 飞 出来 呒没 ？
+  en: 'To be honest, there''s only one thing I want to know: did that bowl come flying out or not?'
+- n: 24
+  speaker: 老娘舅
+  hanzi: 早 ！ 两 副 大饼 油条 ， 带走 。 介 闹猛 ， 㑚 辣 讲 啥 ？
+  en: Morning! Two flatbreads with dough sticks, to take away. Quite a crowd! What are you talking about?
+- n: 25
+  speaker: 爷叔
+  hanzi: 呒没 啥 ， 呒没 啥 ， 阿拉 辣 讲 …… 天气 。
+  en: Nothing, nothing. We were talking about… the weather.
+- n: 26
+  speaker: 阿姨
+  hanzi: 老娘舅 ， 恭喜 侬 ！ 听说 侬 儿子 要 讨 新妇 了 ？
+  en: Uncle, congratulations! I hear your son's getting married?
+- n: 27
+  speaker: 老娘舅
+  hanzi: 我 儿子 ？ 我 只 有 两 个 囡儿 ， 啥地方 来 个 儿子 ？
+  en: My son? I've only got two daughters. Where would I get a son from?
+- n: 28
+  speaker: Sam
+  hanzi: 葛末 昨日 夜里 个 碗 呢 ？
+  en: And last night's bowl?
+- n: 29
+  speaker: 老娘舅
+  hanzi: 啥个 碗 ！ 是 四 楼 个 猫 ， 拿 一 只[ʦᴀʔ55] 花盆 弄 下来 了 。
+  en: What bowl? The fourth floor's cat knocked down a flowerpot.
+notes:
+- ref: 2
+  topic: grammar
+  text: '人家讲 {人家讲} and 伊拉讲 {伊拉讲} (line 3) at the start of a sentence mean "people say, they say". They name nobody, and
+    that is the point: the speaker takes no responsibility.'
+- ref: 2
+  topic: vocab
+  text: 滴 "to drip" (lesson 69 has it as a measure, "a drop of").
+- ref: 3
+  topic: vocab
+  text: 飞 "to fly" (lesson 97).
+- ref: 5
+  topic: grammar
+  text: '是…个 stresses who did it: 是隔壁讲拨我听个 "it was next door who told me". 隔壁 alone can mean the people next door.'
+- ref: 9
+  topic: vocab
+  text: '总算 {总算} "at last, in the end", with relief. 讲和 {讲和} "to make peace". 两家人家 "two families": the first 家 counts, 人家
+    is the household.'
+- ref: 10
+  topic: culture
+  text: 老娘舅 {老娘舅}, "old uncle", is the person who settles quarrels. In an old Shanghai family the mother's brother, 娘舅,
+    had the last word in a dispute. It is also said of anyone who likes to meddle. A long-running Shanghai television comedy
+    bears the name.
+- ref: 11
+  topic: grammar
+  text: '啥人个娘舅也勿是 "nobody''s uncle": question word + 也 + 勿 "no…at all".'
+- ref: 12
+  topic: vocab
+  text: '头头 {头头} "boss, the one in charge": informal, a little irreverent. 厂 {厂} "factory", short for 工厂 (lesson 96).'
+- ref: 13
+  topic: grammar
+  text: '伊讲 {伊讲} after a sentence no longer means "he says": it is "apparently, so I hear", often with some surprise. The
+    voice drops on it.'
+- ref: 17
+  topic: vocab
+  text: 戳壁脚 {戳壁脚} "to run someone down behind their back", literally "to poke the foot of the wall". 我勿是戳壁脚噢 is what people
+    say just before doing it.
+- ref: 18
+  topic: vocab
+  text: 勿搭界 {勿搭界} "to have nothing to do with". In 进修 1 勿搭界个 was a polite "it's nothing"; with 搭 + person it draws a line.
+- ref: 19
+  topic: vocab
+  text: '嚼舌头 {嚼舌头} "to gossip", literally "to chew one''s tongue". 勿作兴 {勿作兴} "it isn''t done, it isn''t right": 作兴 alone
+    is "perhaps" (lesson 68).'
+- ref: 20
+  topic: vocab
+  text: '长舌头 {长舌头} "long tongue": a gossip.'
+- ref: 22
+  topic: vocab
+  text: '牵头皮 {牵头皮} "to bring up someone''s old faults again". 轧闹猛 {轧闹猛} "to go where the crowd is, to join in the fun":
+    轧 is to push one''s way in, as in a crowded bus.'
+- ref: 23
+  topic: grammar
+  text: '老实讲 "to be honest" opens a frank remark: 老实 {老实} "honest, well-behaved". 飞出来呒没 "did it fly out or not?": verb +
+    呒没 at the end is the question of the past.'
+- ref: 26
+  topic: vocab
+  text: '讨新妇 "to take a daughter-in-law": what parents say when a son marries. The man himself 讨娘子 or 结婚.'
+new_words:
+- hanzi: 人家讲
+  en: people say
+- hanzi: 伊拉讲
+  en: they say
+- hanzi: 老娘舅
+  en: the one who settles quarrels
+- hanzi: 厂
+  en: factory
+- hanzi: 头头
+  en: boss
+- hanzi: 伊讲
+  en: apparently, so I hear
+- hanzi: 戳壁脚
+  en: to run someone down
+- hanzi: 四川
+  en: Sichuan
+- hanzi: 飞
+  en: to fly
+- hanzi: 碎
+  en: broken to pieces
+- hanzi: 总算
+  en: in the end, at last
+- hanzi: 讲和
+  en: to make peace
+- hanzi: 当面
+  en: to someone's face
+- hanzi: 带走
+  en: to take away
+- hanzi: 讨
+  en: to take (a wife)
+- hanzi: 勿搭界
+  en: to have nothing to do with
+- hanzi: 嚼舌头
+  en: to gossip
+- hanzi: 勿作兴
+  en: it isn't done
+- hanzi: 长舌头
+  en: a gossip
+- hanzi: 牵头皮
+  en: to bring up old faults
+- hanzi: 轧闹猛
+  en: to join the crowd
+- hanzi: 老实
+  en: honest
+- hanzi: 花盆
+  en: flowerpot
+exercises:
+  translate:
+  - hanzi: 人家讲 今年 冬天 要 特别 冷 。
+    en: They say this winter is going to be especially cold.
+  - hanzi: 小张 寻着 新 工作 了 ， 伊讲 。
+    en: Xiao Zhang has found a new job, apparently.
+  - hanzi: 搿 桩 事体 搭 侬 勿搭界 ， 侬 覅 管 。
+    en: 'This has nothing to do with you: keep out of it.'
+  - hanzi: 我 已经 讲 过 对勿起 了 ， 侬 覅 再 牵头皮 了 ！
+    en: 'I''ve already said I''m sorry: stop bringing it up!'
+  - hanzi: 外滩 人 老 多 ， 我 勿 想 去 轧闹猛 。
+    en: 'There are so many people on the Bund: I don''t feel like going to join the crowd.'
+  fill:
+  - hanzi: 两 家 人家 吵 得 结棍 ， 大家 去 请 ＿ 来 劝 。
+    en: The two families were quarrelling so badly that people went to fetch the mediator.
+    answer: 老娘舅
+  - hanzi: 拿 了 人家 个 物事 勿 还 ， ＿ 个 。
+    en: Taking people's things and not giving them back just isn't done.
+    answer: 勿作兴
+  - hanzi: 有 闲话 直接 搭 伊 讲 ， 覅 辣 背后头 ＿ 。
+    en: 'If you''ve got something to say, tell him directly: don''t run him down behind his back.'
+    answer: 戳壁脚
+  - hanzi: 搿 个 小囡 老 ＿ ， 从来 勿 骗 人 。
+    en: 'This child is very honest: he never fools anyone.'
+    answer: 老实
+  - hanzi: 伊 辣 ＿ 里 做 了 三十 年 。
+    en: He worked in a factory for thirty years.
+    answer: 厂
+  say:
+  - hanzi: 搭 侬 勿搭界 ！
+    en: It's none of your business!
+  - hanzi: 老实 讲 ， 我 勿 欢喜 。
+    en: To be honest, I don't like it.
+  - hanzi: 侬 是 听 啥人 讲 个 ？
+    en: Who did you hear it from?

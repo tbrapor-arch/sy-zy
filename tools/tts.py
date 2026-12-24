@@ -27,6 +27,9 @@ from xml.sax.saxutils import escape
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from cards import lesson_files
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'audio'
 INDEX = OUT / 'index.json'
@@ -112,7 +115,7 @@ def edge(text, voice, rate):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
-    ap.add_argument('--lesson', type=int, action='append', help='only these lessons (repeatable)')
+    ap.add_argument('--lesson', type=int, action='append', help='only these lessons (repeatable); part 2: 101 = P1')
     ap.add_argument('--force', action='store_true', help='make again even when unchanged')
     ap.add_argument('--dry-run', action='store_true', help='print what would be sent, call nothing')
     ap.add_argument('--backend', choices=('azure', 'edge'), default='azure')
@@ -126,8 +129,7 @@ def main():
     who, fixes = tsv('course/voices.tsv'), tsv('course/tts_fix.tsv')
     index = json.loads(INDEX.read_text()) if INDEX.exists() else {}
     made = kept = chars = 0
-    for p in sorted((ROOT / 'course/lessons').glob('[0-9][0-9][0-9].yaml')):
-        n = int(p.stem)
+    for n, p in lesson_files(ROOT):   # part 2: P1 = 101
         if a.lesson and n not in a.lesson:
             continue
         y = yaml.safe_load(p.read_text(encoding='utf8'))

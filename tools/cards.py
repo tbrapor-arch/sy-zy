@@ -15,6 +15,14 @@ PUNCT = re.compile(r'^[，。！？：、；…＿,.!?“”‘’"「」『』�
 FORCED = re.compile(r'^(.+?)\[(.+)\]$')
 
 
+def lesson_files(root):
+    """(app id, path) of every lesson: course/lessons/NNN.yaml, then part 2 (进修), course/perfectionnement/NN.yaml,
+    whose lesson N has the app id 100 + N."""
+    root = pathlib.Path(root)
+    return [(int(p.stem), p) for p in sorted((root / 'course/lessons').glob('[0-9][0-9][0-9].yaml'))] + \
+           [(100 + int(p.stem), p) for p in sorted((root / 'course/perfectionnement').glob('[0-9]*.yaml'))]
+
+
 def split(src):
     """Cut a line into ('p', text) punctuation, ('plain', text) a non-Chinese word or a chant syllable,
     and ('word', word, forced) a Chinese word with its forced reading (raw, with _) or None."""

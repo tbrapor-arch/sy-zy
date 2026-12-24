@@ -12,6 +12,14 @@ characters as Mandarin are learned as pronunciation; teaching time goes to false
   median line of 12 → 14 syllables, 20 ±2 new words; lessons 85–100 move towards narrated passages (a line is then a
   numbered sentence); review lessons 2 lines shorter, no new words. Exercises: 3 translate + 3 fill + 3 say, new sentences (never a dialogue line), words already met only.
 
+## Part 2, 进修 (`perfectionnement/NN.yaml`)
+- 100 lessons after lesson 100, numbered from 1 again (`id: 1`), stored in the app as 100 + N; a review every 7th; second
+  wave from 进修 50 (N−49). Same file format, plus `genre:` (dialogue, play, interview, story, letter, essay, diary,
+  document, speech, quiz, news, review).
+- 24–34 lines, a median line of 14–21 syllables, 23–37 new words, 14 notes or more, exercises 5 translate + 5 fill + 3 say.
+- Spellings from here on: 葛末 (not 介末), 不过 (not 必过), 茄山河 (not 嘎讪胡).
+- Notes refer to base lessons as "lesson N" and to this part as "进修 N".
+
 ## Rules for content
 1. Everything here is original. No sentences, dialogues or notes from published courses or from the books in the
    private repository: those books only confirm readings and inform word choice.

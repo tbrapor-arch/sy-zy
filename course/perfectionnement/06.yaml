@@ -1,0 +1,274 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 6
+title:
+  en: On the air
+  hanzi: 阿晓得
+genre: interview
+review: false
+setting: A radio phone-in about life in the lanes, in Shanghainese (a programme invented for the course). Old Wang gets
+  through at last, and he is not alone in the room.
+dialogue:
+- n: 1
+  speaker: 主持人
+  hanzi: 听众 朋友 ， 大家 好 ！ 搿搭 是 弄堂 节目 ， 用 上海闲话 陪 侬 茄山河 。
+  en: Hello, listeners! This is the lane programme, here to keep you company with a chat in Shanghainese.
+- n: 2
+  speaker: 主持人
+  hanzi: 今朝 想 问 问 大家 ， 㑚 搭 隔壁邻舍 ， 现在 阿[ᴀʔ55] 还 来往 个 ？
+  en: 'Today we''d like to ask you: do you still have dealings with your neighbours?'
+- n: 3
+  speaker: 主持人
+  hanzi: 第 一 个 电话 来 了 。 喂 ， 侬 好 ， 请问 哪能 称呼 ？
+  en: Here's our first call. Hello, and what may I call you?
+- n: 4
+  speaker: 老王
+  hanzi: 喂 ！ 听得见 伐 ？ 我 姓 王 ， 就 蹲 辣 静安寺 旁边 ！
+  en: Hello! Can you hear me? My name's Wang, I live right by Jing'an Temple!
+- n: 5
+  speaker: 主持人
+  hanzi: 听得见 ， 王 先生 声音 老 响亮 个 。 侬 阿有 故事 讲 拨 阿拉 听 ？
+  en: We can hear you, Mr Wang, loud and clear. Have you got a story for us?
+- n: 6
+  speaker: 老王
+  hanzi: 有 个 ， 有 个 ！ 阿拉 弄堂 里 有 个 法国人 ， 上海闲话 讲 得 比 现在 个 小囡 还 好 。
+  en: I have, I have! There's a Frenchman in our lane who speaks Shanghainese better than children do nowadays.
+- n: 7
+  speaker: 主持人
+  hanzi: 嚎 ？ 有 搿种 事体 啊 ？ 伊 阿会得 唱 沪剧 ？
+  en: Really? Fancy that! Can he sing Shanghai opera?
+- n: 8
+  speaker: 老王
+  hanzi: 唱 戏 勿 来三 ， 难听 煞 了 。 但是 伊 陪 我 散步 、 着棋 ， 每 个 礼拜 侪 来 。
+  en: 'He''s no good at singing: it''s dreadful. But he walks with me and plays chess with me; he comes every week.'
+- n: 9
+  speaker: 主持人
+  hanzi: 搿 是 真 勿容易 个 。 王 先生 ， 伊 现在 阿[ᴀʔ55] 辣海 ？
+  en: That's truly remarkable. Mr Wang, is he there now?
+- n: 10
+  speaker: 老王
+  hanzi: 辣海 ， 就 坐 辣 我 旁边 。 伊 难为情 ， 勿 肯 讲 。 来 呀 ， 难道 侬 吓 伐 ？
+  en: 'He is, sitting right beside me. He''s shy, he won''t talk. Come on: don''t tell me you''re scared!'
+- n: 11
+  speaker: Sam
+  hanzi: 喂 ， 大家 好 ， 我 …… 我 叫 Sam 。
+  en: Hello, everyone, I'm… I'm Sam.
+- n: 12
+  speaker: 主持人
+  hanzi: Sam ， 侬 好 ！ 侬 阿晓得 ， 搿歇 有 几化 人 辣 听 侬 讲 闲话 ？
+  en: Hello, Sam! Do you know how many people are listening to you right now?
+- n: 13
+  speaker: Sam
+  hanzi: 勿 晓得 。 侬 顶 好 覅 讲 拨 我 听 ， 否则 我 要 讲勿出 了 。
+  en: No. You'd better not tell me, or I won't be able to get a word out.
+- n: 14
+  speaker: 主持人
+  hanzi: 哈哈 ， 覅 紧张 。 侬 为啥 要 学 上海闲话 ？ 难道 普通话 勿 够 用 伐 ？
+  en: Ha ha, don't be nervous. Why learn Shanghainese? Isn't Mandarin enough?
+- n: 15
+  speaker: Sam
+  hanzi: 普通话 够 用 个 。 不过 弄堂 里 个 人 一 讲 笑话 ， 我 就 听勿懂 了 。
+  en: Mandarin is enough. But the moment people in the lane told a joke, I was lost.
+- n: 16
+  speaker: Sam
+  hanzi: 为来为去 ， 就是 为了 搭 大家 一道 笑 。
+  en: 'It all comes down to that: I wanted to laugh along with everyone.'
+- n: 17
+  speaker: 主持人
+  hanzi: 讲 得 真 好 ！ 葛末 现在 ， 人家 讲 笑话 ， 侬 句句 侪 懂 了 ？
+  en: Beautifully put! So now, when people tell jokes, you understand every word?
+- n: 18
+  speaker: Sam
+  hanzi: 呒没噢 ！ 有常时 还是 要 问 阿姨 。 伊 讲 好 ， 笑话 就 勿 好笑 了 。
+  en: Far from it! Sometimes I still have to ask the auntie. And once she's explained it, the joke isn't funny any more.
+- n: 19
+  speaker: 主持人
+  hanzi: 侬 觉着 顶 难 个 是 啥 ？ 阿是 发音 ？
+  en: What do you find hardest? The pronunciation?
+- n: 20
+  speaker: Sam
+  hanzi: 勿 是 发音 ， 是 胆子 。 一 开始 ， 人家 搭 我 讲 闲话 ， 我 勿 敢 搭腔 。
+  en: 'Not the pronunciation: the courage. At first, when people spoke to me, I didn''t dare to answer.'
+- n: 21
+  speaker: 老王
+  hanzi: 伊 现在 胆子 大 唻 ！ 前两日 买 一 只[ʦᴀʔ55] 书橱 ， 还 会得 搭 人家 还价 ！
+  en: He's got plenty of courage now! The other day he bought a bookcase, and he even bargained for it!
+- n: 22
+  speaker: 主持人
+  hanzi: 王 先生 ， 侬 先 覅 搭嘴 ， 阿可以 让 Sam 讲 光 ？
+  en: Mr Wang, don't cut in just yet. Could we let Sam finish?
+- n: 23
+  speaker: 老王
+  hanzi: 噢 ， 对勿起 ， 对勿起 ， 我 勿响 了 。
+  en: Oh, sorry, sorry, I'll keep quiet.
+- n: 24
+  speaker: Sam
+  hanzi: 勿碍啥 。 伊 是 我 个 老师 ， 弄堂 里 个 人 侪 是 我 个 老师 。
+  en: That's all right. He's my teacher. Everyone in the lane is my teacher.
+- n: 25
+  speaker: 主持人
+  hanzi: 着末脚 ， 侬 阿有 一 句 闲话 ， 要 讲 拨 学 上海闲话 个 朋友 听 ？
+  en: Finally, have you got a word for those who are learning Shanghainese?
+- n: 26
+  speaker: Sam
+  hanzi: 有 个 。 覅 怕 讲错 。 讲错 了 ， 人家 会得 笑 ， 笑 好 ， 大家 就 是 朋友 了 。
+  en: I have. Don't be afraid of getting it wrong. You get it wrong, people laugh, and once they've laughed you're friends.
+- n: 27
+  speaker: 主持人
+  hanzi: 谢谢 Sam ， 谢谢 王 先生 ！ 好 ， 听众 朋友 ， 阿拉 来 接 下 一 个 电话 。
+  en: Thank you, Sam, thank you, Mr Wang! Now, listeners, let's take our next call.
+- n: 28
+  speaker: 老王
+  hanzi: 慢 ， 慢 ！ 搿个 节目 几时 再 放 一 遍 ？ 我 要 叫 一 条 弄堂 侪 来 听 ！
+  en: Wait, wait! When will you repeat the programme? I want the whole lane to hear it!
+notes:
+- ref: 1
+  topic: vocab
+  text: 听众 {听众} "listener, audience"; 听众朋友 is how a presenter addresses them. 主持人 "presenter". Radio Shanghainese is careful
+    and close to written words; the callers are not.
+- ref: 2
+  topic: grammar
+  text: '阿 {阿[ᴀʔ55]} before the verb or adverb makes a yes–no question on its own, without 伐 at the end: 阿还来往个？ You know
+    阿是 and 阿要; here it goes with other words. Today it lives on with a handful of words (是, 要, 有, 会得, 晓得) and sounds older
+    or more polite; 伐 is the everyday question.'
+- ref: 3
+  topic: vocab
+  text: '哪能称呼 "how should I address you?": the polite way to ask a name. 称呼 {称呼}.'
+- ref: 5
+  topic: grammar
+  text: '阿有 {阿有} "is there, have you got?": the same as 有伐, a little more formal.'
+- ref: 7
+  topic: grammar
+  text: 阿会得 {阿会得} "can he, does he know how to?" 沪剧 {沪剧} is Shanghai's own opera, sung in Shanghainese.
+- ref: 8
+  topic: grammar
+  text: '难听煞了 "dreadful to listen to": adjective + 煞 + 了 (lessons 26, 33). The opposite of 好听.'
+- ref: 9
+  topic: grammar
+  text: '阿辣海 "is he there, is he in?": 辣海 alone, "to be there".'
+- ref: 10
+  topic: grammar
+  text: '难道…伐 {难道} "don''t tell me that…, surely it isn''t that…": a question that expects "no". In line 14 the presenter
+    uses it politely.'
+- ref: 12
+  topic: grammar
+  text: 阿晓得 {阿晓得} "do you know?" often opens a piece of news.
+- ref: 13
+  topic: grammar
+  text: '讲勿出 "to be unable to say a word": verb + 勿出.'
+- ref: 16
+  topic: vocab
+  text: 为来为去 {为来为去} "when all is said and done, it all comes down to". The pattern A 来 A 去 also gives 想来想去 "after much thought".
+- ref: 17
+  topic: grammar
+  text: '句句 "every sentence": a doubled measure word means "every", like 人人 and 样样.'
+- ref: 18
+  topic: grammar
+  text: '呒没噢 {呒没噢} "not at all, far from it": a lively denial of what has just been said. 讲好 "once she had finished explaining".'
+- ref: 20
+  topic: vocab
+  text: '胆子 {胆子} "courage, nerve": 胆子大 "bold", 胆子小 "timid". 搭腔 {搭腔} "to answer, to join in a conversation". 搭嘴 {搭嘴} (line
+    22) is to cut in when nobody asked you.'
+- ref: 21
+  topic: vocab
+  text: 前两日 {前两日} "the other day, a few days ago".
+- ref: 22
+  topic: grammar
+  text: '阿可以 "may we?" is correct but careful, a presenter''s phrase; in the lane one says 好伐. 讲光 "to finish saying": verb
+    + 光, as in 吃光.'
+- ref: 26
+  topic: vocab
+  text: '讲错 "to say wrongly" and, in line 28, 放一遍 "to broadcast once": 遍 counts a whole run from beginning to end.'
+new_words:
+- hanzi: 王
+  en: Wang (surname)
+- hanzi: 煞
+  en: (after an adjective) terribly
+- hanzi: 听众
+  en: listener, audience
+- hanzi: 阿[ᴀʔ55]
+  en: (question before a verb)
+- hanzi: 来往
+  en: to have dealings with
+- hanzi: 称呼
+  en: to address (someone)
+- hanzi: 响亮
+  en: loud and clear
+- hanzi: 阿有
+  en: have you got? is there?
+- hanzi: 阿会得
+  en: can…?
+- hanzi: 沪剧
+  en: Shanghai opera
+- hanzi: 难听
+  en: unpleasant to hear
+- hanzi: 勿容易
+  en: not easy, remarkable
+- hanzi: 难道
+  en: surely not…?
+- hanzi: 吓
+  en: to be scared
+- hanzi: 阿晓得
+  en: do you know?
+- hanzi: 讲勿出
+  en: cannot get a word out
+- hanzi: 哈哈
+  en: ha ha
+- hanzi: 紧张
+  en: nervous
+- hanzi: 笑话
+  en: joke
+- hanzi: 为来为去
+  en: it all comes down to
+- hanzi: 句句
+  en: every sentence
+- hanzi: 呒没噢
+  en: far from it!
+- hanzi: 好笑
+  en: funny
+- hanzi: 胆子
+  en: courage
+- hanzi: 搭腔
+  en: to answer, to join in
+- hanzi: 前两日
+  en: the other day
+- hanzi: 搭嘴
+  en: to cut in
+- hanzi: 阿可以
+  en: may…?
+- hanzi: 讲错
+  en: to say wrongly
+exercises:
+  translate:
+  - hanzi: 侬 阿晓得 ， 伊拉 已经 搬场 了 ？
+    en: Do you know that they've already moved?
+  - hanzi: 难道 侬 忘记 了 伐 ？ 今朝 是 侬 生日 呀 ！
+    en: Don't tell me you've forgotten? It's your birthday today!
+  - hanzi: 阿拉 两家头 辣 讲 闲话 ， 侬 覅 搭嘴 。
+    en: 'The two of us are talking: don''t cut in.'
+  - hanzi: 伊 胆子 老 小 个 ， 夜里 勿 敢 一家头 出门 。
+    en: 'He''s very timid: at night he doesn''t dare to go out alone.'
+  - hanzi: 我 叫 伊 ， 伊 勿 搭腔 ， 阿是 动气 了 ？
+    en: I called him and he didn't answer. Is he angry?
+  fill:
+  - hanzi: 侬 搿搭 ＿ 开水 ？
+    en: Have you got any boiled water here?
+    answer: 阿有
+  - hanzi: ＿ ， 就是 因为 呒没 铜钿 。
+    en: It all comes down to having no money.
+    answer: 为来为去
+  - hanzi: 明朝 要 面试 ， 我 老 ＿ 个 。
+    en: I've got an interview tomorrow, and I'm very nervous.
+    answer: 紧张
+  - hanzi: 伊 讲 个 ＿ ， 大家 侪 笑 煞 了 。
+    en: The joke he told had everyone in stitches.
+    answer: 笑话
+  - hanzi: 侬 ＿ 游泳 ？
+    en: Can you swim?
+    answer: 阿会得
+  say:
+  - hanzi: 侬 阿晓得 伊 蹲 辣 啥地方 ？
+    en: Do you know where he lives?
+  - hanzi: 覅 紧张 ！
+    en: Don't be nervous!
+  - hanzi: 呒没噢 ！
+    en: Far from it!

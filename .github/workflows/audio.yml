@@ -9,11 +9,11 @@ name: Lesson audio
 on:
   push:
     branches: [main]
-    paths: ['course/lessons/*.yaml', 'course/voices.tsv', 'course/tts_fix.tsv', 'tools/tts.py']
+    paths: ['course/lessons/*.yaml', 'course/perfectionnement/*.yaml', 'course/voices.tsv', 'course/tts_fix.tsv', 'tools/tts.py']
   workflow_dispatch:
     inputs:
       lessons:
-        description: 'Only these lessons, e.g. "3 4" (empty = all)'
+        description: 'Only these lessons, e.g. "3 4", P1 = 101 (empty = all)'
         required: false
       force:
         description: 'Make again even if unchanged'

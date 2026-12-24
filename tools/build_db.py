@@ -7,6 +7,7 @@ Inputs (paths relative to the repo root):
   course/core.tsv          hand-written core words: type, gloss, Mandarin equivalent, corrected IPA
   course/overrides.tsv     corrections from checking books (word, IPA, book, note)
   course/lessons/*.yaml  the lessons
+  course/perfectionnement/*.yaml  part 2 (进修, P1–P100): id N in the file, stored in the app as 100 + N
 
 Outputs:
   data/build/lexicon.jsonl       every simplified-character word, with all spellings generated from IPA
@@ -171,7 +172,7 @@ def parse_lesson(path):
     """course/lessons/NNN.yaml -> the shape the rest of this script uses"""
     y = yaml.safe_load(open(path, encoding='utf8'))
     L = {'title': f"{y['title']['hanzi']} | {y['title']['en']}", 'setting': y.get('setting', '').strip(),
-         'review': 'yes' if y.get('review') else 'no',
+         'review': 'yes' if y.get('review') else 'no', 'genre': y.get('genre'),
          'lines': [{'speaker': d['speaker'], 'src': d['hanzi'], 'en': d['en'], 'lit': d.get('lit', '')} for d in y['dialogue']],
          'notes': [note(nt, path) for nt in y.get('notes', [])],
          'exercises': [], 'declared': y.get('new_words')}
@@ -210,9 +211,8 @@ AUDIO = json.loads((ROOT / 'audio/index.json').read_text()) if (ROOT / 'audio/in
 TTS_FIX = tts.tsv('course/tts_fix.tsv')
 
 lessons = []
-for p in sorted((ROOT / 'course/lessons').glob('[0-9][0-9][0-9].yaml')):
+for n, p in cards.lesson_files(ROOT):
     L = parse_lesson(p)
-    n = int(p.stem)
     seen, new_words = set(), []
     lines = []
     for i, ln in enumerate(L['lines']):
@@ -250,6 +250,7 @@ for p in sorted((ROOT / 'course/lessons').glob('[0-9][0-9][0-9].yaml')):
     lessons.append({'id': n, 'title': {'hanzi': hz, 't': trad(hz), 'en': en, 'tokens': title_toks}, 'new_en': new_en,
                     'review': L.get('review') == 'yes', 'setting': L.get('setting', ''), 'lines': lines,
                     'notes': L['notes'], 'exercises': exercises, 'all_words': new_words,
+                    **({'genre': L['genre']} if L['genre'] else {}),
                     'new_words': [w for w in new_words if w not in earlier]})
 for l in lessons:
     del l['all_words']

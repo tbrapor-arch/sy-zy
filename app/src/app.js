@@ -35,6 +35,13 @@ const done = new Set(Object.keys(doneAt).map(Number));
 // second wave (as in Tsheh-tû): from lesson 50, each lesson brings back lesson N-49 in active mode. lesson id -> date done
 const waveAt = store.get('waveAt', {});
 const WAVE_OFF = 49;       // 49 = 7 x 7, so a review's wave is brought by a review
+// Part 2, Perfectionnement (进修): lessons stored with ids 101–200, shown as 进修 1–100; a review every 7th; the same
+// second wave (进修 50 brings back 进修 1)
+const TOTAL = 100, PART2 = 100, PTOTAL = 100;
+const isP = id => id > PART2;
+const lnum = id => isP(id) ? 'P' + (id - PART2) : String(id);
+const lname = id => isP(id) ? `${hzt('进修')} ${id - PART2}` : `Lesson ${id}`;
+const GENRES = { dialogue: 'Dialogue', play: 'Play', interview: 'Interview', story: 'Story', letter: 'Letter', essay: 'Essay', diary: 'Diary', document: 'Document', speech: 'Speech', quiz: 'Quiz', news: 'News', review: 'Review' };
 let WAVE = false;          // true on #wave-N: lesson N shown in active mode
 // when each lesson / second wave was last marked done (+time) or undone (-time), as for the word lists: on a sync the
 // later change wins, so an Undo is not brought back by the copy on another device ('d<id>' lesson, 'w<id>' wave)
@@ -47,7 +54,7 @@ function setWave(id, on) { if (on) waveAt[id] = today(); else delete waveAt[id];
 function saveDone() { store.set('doneAt', doneAt); store.set('waveAt', waveAt); store.set('marks', marks); }
 // the first lesson whose second wave is not done and whose lesson N+49 is done
 function nextWave() {
-  const courses = [DATA.lessons];
+  const courses = [DATA.lessons.filter(l => !isP(l.id)), DATA.lessons.filter(l => isP(l.id))];
   // Scheduled reviews take priority whenever another course is still in progress.
   let extra = null;
   for (const course of courses) {
@@ -350,7 +357,7 @@ function showStudyHub() {
 function courseLanguage() {
   return {
     reading: 'Qian, Wugniu',
-    label: id => 'Lesson ' + id,
+    label: lname,
     line(L, line) {
       const block = line, accent = '', suffix = '';
       const forms = fn => line.tokens.map(t => t.w ? fn(t.w, DATA.dict[t.w.id]) : t.p);
@@ -363,9 +370,31 @@ function courseLanguage() {
   };
 }
 
+// Part 2 on the lessons home, as in Tsheh-tû: a notebook-cover card, then a grid of the planned lessons
+function partTwo(next) {
+  const byId = Object.fromEntries(DATA.lessons.map(l => [l.id, l])), ids = [...Array(PTOTAL)].map((_, i) => PART2 + i + 1);
+  const written = ids.filter(id => byId[id]).length, pdone = ids.filter(id => done.has(id)).length;
+  if (!written) return '';
+  const tile = id => {
+    const l = byId[id], n = id - PART2, rev = n % 7 === 0;
+    if (!l) return `<button class="lt soon ${rev ? 'rev' : ''}" disabled aria-label="${lname(id)}, not written yet"><span class="ln"><small>P</small>${n}</span><span class="lh">${rev ? esc(hzt('复习')) : ''}</span></button>`;
+    const st = done.has(id) ? 'done' : (next && next.id === id ? 'next' : '');
+    return `<button class="lt ${st} ${rev ? 'rev' : ''}" data-go="lesson-${id}" aria-label="${lname(id)}: ${esc(l.title.en)}${done.has(id) ? ', done' : ''}${waveAt[id] ? ', second wave done' : ''}"><span class="ln">${done.has(id) ? '✓ ' : ''}<small>P</small>${n}</span><span class="lh">${esc(T(l.title))}</span></button>`;
+  };
+  return `<div class="pbreak" aria-hidden="true"></div>
+    <section class="pcover" id="part2" aria-label="Part 2, Perfectionnement"><span class="ptag">Part 2</span>
+      <span class="eyebrow">Perfectionnement</span><h1>${esc(hzt('进修'))}</h1>
+      <span class="rom">After the 100 lessons</span>
+      <p class="sub" style="margin:0">Longer lessons, and not only dialogues: letters, interviews, plays, stories, diaries. The particles, set phrases and expressions that make Shanghainese sound like itself. A review every 7th lesson; from ${esc(hzt('进修'))} 50 each lesson also brings back ${esc(hzt('进修'))} N−49.</p>
+      <div class="bar" aria-hidden="true"><i style="width:${Math.round(100 * pdone / PTOTAL)}%"></i></div>
+      <span class="sub" style="font-size:.85rem">${pdone} done · ${written} of ${PTOTAL} written</span></section>
+    <div class="lgrid pgrid">${ids.map(tile).join('')}</div>`;
+}
+
 function showLessons() {
   renderTabs('lessons');
   const next = DATA.lessons.find(l => !done.has(l.id));
+  const main = DATA.lessons.filter(l => !isP(l.id)), mdone = main.filter(l => done.has(l.id)).length;
   const last = store.get('last', null), wv = nextWave();
   const tile = l => {
     const st = done.has(l.id) ? 'done' : (next && next.id === l.id ? 'next' : '');
@@ -376,24 +405,25 @@ function showLessons() {
   const byId = Object.fromEntries(DATA.lessons.map(l => [l.id, l]));
   $('#main').innerHTML = `<div class="col">
     <div class="head"><span class="eyebrow">Course</span><h1>${esc(hzt('课程'))}</h1>
-      <span class="rom">${esc(spell(DATA.courseTitle || null) || 'Lessons')} · ${done.size} done · ${DATA.lessons.length} written</span></div>
-    <div class="bar" aria-hidden="true"><i style="width:${Math.round(100 * done.size / DATA.lessons.length)}%"></i></div>
+      <span class="rom">${esc(spell(DATA.courseTitle || null) || 'Lessons')} · ${mdone} done · ${main.length} written</span></div>
+    <div class="bar" aria-hidden="true"><i style="width:${Math.round(100 * mdone / main.length)}%"></i></div>
     <div class="row"><button class="btn small line" data-go="course-find">Search lines &amp; notes</button><button class="btn small line" data-go="study-hub">Personal lists</button>${done.size ? `<button class="btn small quiet" data-go="course-find?done=1">Practise completed lessons</button>` : ""}</div>
     ${next ? `<div class="card raised nextcard">
       <span class="eyebrow">${last === next.id ? 'Carry on' : 'Next lesson'}</span>
-      <div class="nc-main"><span class="nc-n">${next.id}</span><span class="nc-t"><span class="han">${esc(T(next.title))}</span><span class="rom sub">${esc(lineRom(next.title.tokens, DATA.titleReadings))} · ${esc(next.title.en)}</span></span>
+      <div class="nc-main"><span class="nc-n">${lnum(next.id)}</span><span class="nc-t"><span class="han">${esc(T(next.title))}</span><span class="rom sub">${esc(lineRom(next.title.tokens, DATA.titleReadings))} · ${esc(next.title.en)}</span></span>
         <button class="btn" data-go="lesson-${next.id}">${last === next.id ? 'Resume' : 'Start'} →</button></div></div>`
       : `<div class="card raised"><span class="eyebrow">All written lessons are done</span><span>New lessons will appear here as they are written.</span></div>`}
     ${wv ? `<div class="card wave"><span class="eyebrow">${wv.extra ? 'Optional · finish the second wave' : wv.review ? 'Review · second wave' : 'Second wave'}</span>
-      <div class="nc-main"><span class="nc-n">${wv.id}</span><span class="nc-t"><span class="han">${esc(T(wv.title))}</span><span class="rom sub">${esc(wv.title.en)} · English first, say it in Shanghainese</span></span>
+      <div class="nc-main"><span class="nc-n">${lnum(wv.id)}</span><span class="nc-t"><span class="han">${esc(T(wv.title))}</span><span class="rom sub">${esc(wv.title.en)} · English first, say it in Shanghainese</span></span>
         <button class="btn line" data-go="wave-${wv.id}">Do it →</button></div></div>` : ''}
     <button class="item" data-go="lesson-0"><span class="no">0</span><span><span class="tt">${esc(hzt('读拼音'))}</span><br><span class="ts">The spellings · start here</span></span><span class="chev">›</span></button>
     ${Module.bookcourse ? `<button class="item" data-go="bookcourse"><span class="no han">${esc(hzt('课'))}</span><span><span class="tt">Book course</span><br><span class="ts">Your course book, with its audio</span></span><span class="chev">›</span></button>` : ''}
-    <div class="lgrid">${DATA.lessons.map(tile).join('')}</div>
+    <div class="lgrid">${main.map(tile).join('')}</div>
     <p class="sub" style="margin:0;font-size:.85rem">Every 7th lesson (复习) is a review. From lesson 50 the second wave starts: each lesson you finish brings back lesson N−49 in active mode (English first, you say the Shanghainese). Each lesson: a short dialogue to read and understand (passive phase), notes, the new words and a few exercises. ${CARDS ? 'Mark it done and its words go into your review deck.' : 'Mark it done when you have finished it.'}</p>
     <details class="journal"><summary><span class="han">${esc(hzt('日记'))}</span> Journal (${journal.length})</summary>
-      ${journal.length ? `<ul>${journal.map(([d, n, k]) => `<li><time>${fmtDate(d)}</time><button class="linkish" data-go="${k}-${n}">${k === 'wave' ? 'Second wave · ' : ''}Lesson ${n} · ${esc(byId[n] ? byId[n].title.en : '')}</button></li>`).join('')}</ul>`
+      ${journal.length ? `<ul>${journal.map(([d, n, k]) => `<li><time>${fmtDate(d)}</time><button class="linkish" data-go="${k}-${n}">${k === 'wave' ? 'Second wave · ' : ''}${lname(n)} · ${esc(byId[n] ? byId[n].title.en : '')}</button></li>`).join('')}</ul>`
         : '<p class="sub">Lessons you finish show up here with their date.</p>'}</details>
+    ${partTwo(next)}
   </div>`;
   wireGo($('#main'));
 }
@@ -471,19 +501,19 @@ function showLesson(L) {
   const speakers = [...new Set(L.lines.map(l => l.speaker))];
   const ids = DATA.lessons.map(l => l.id), at = ids.indexOf(L.id);
   const prev = ids[at - 1], nxt = ids[at + 1];
-  const chips = WAVE ? [] : [['dlg', 'Dialogue'], ['sec-notes', 'Notes'], ['sec-words', 'New words'], ['sec-ex', 'Practice']];
+  const chips = WAVE ? [] : [['dlg', !L.genre || ['dialogue', 'play', 'review'].includes(L.genre) ? 'Dialogue' : 'Text'], ['sec-notes', 'Notes'], ['sec-words', 'New words'], ['sec-ex', 'Practice']];
   const wback = L.id - WAVE_OFF, kind = WAVE ? 'wave' : 'lesson';
   $('#main').innerHTML = `<div class="col mode-${prefs.mode}">
     <div class="lbar"><button class="icon" data-go="lessons" aria-label="Back to lessons">←</button>
-      <span class="where">${WAVE ? '2nd wave · ' : ''}Lesson ${L.id} · ${esc(L.title.en)}</span>
+      <span class="where">${WAVE ? '2nd wave · ' : ''}${lname(L.id)} · ${esc(L.title.en)}</span>
       <button class="icon" data-go="${kind}-${prev}" aria-label="Previous lesson" ${prev ? '' : 'disabled'}>‹</button>
       <button class="icon" data-go="${kind}-${nxt}" aria-label="Next lesson" ${nxt ? '' : 'disabled'}>›</button></div>
-    <div class="head"><span class="eyebrow">${WAVE ? (L.review ? 'Review · second wave' : 'Second wave') + ` · Lesson ${L.id}` : `Lesson ${L.id}${L.review ? ' · Review' : ''}`}</span>
+    <div class="head"><span class="eyebrow">${WAVE ? (L.review ? 'Review · second wave' : 'Second wave') + ` · ${lname(L.id)}` : `${lname(L.id)}${L.review ? ' · Review' : L.genre && L.genre !== 'dialogue' ? ' · ' + (GENRES[L.genre] || L.genre) : ''}`}</span>
       <h1>${esc(T(L.title))}</h1><span class="rom">${esc(lineRom(L.title.tokens))} · ${esc(L.title.en)}</span></div>
     ${chips.length ? `<nav class="lnav" aria-label="Sections">${chips.map(([id, t]) => `<button data-jump="${id}">${t}</button>`).join('')}</nav>` : ''}
     ${WAVE ? `<p class="wave-intro">Each line shows the English. Say it in Shanghainese out loud, then tap <b>Show Shanghainese</b> to check. Tap a word to open its card; the notes are in the normal lesson.</p>`
       : `<p class="setting" style="margin:0">${esc(L.setting)}</p>`}
-    ${!WAVE && DATA.lessons.some(l => l.id === wback) ? `<button class="card wave" data-go="wave-${wback}"><span class="eyebrow">${L.review ? 'Review · second wave' : 'Second wave'}${waveAt[wback] ? ' · done ✓' : ''}</span><span>With this lesson, also redo <b>lesson ${wback}</b> in active mode: read the English, say it in Shanghainese.</span></button>` : ''}
+    ${!WAVE && isP(L.id) === isP(wback) && DATA.lessons.some(l => l.id === wback) ? `<button class="card wave" data-go="wave-${wback}"><span class="eyebrow">${L.review ? 'Review · second wave' : 'Second wave'}${waveAt[wback] ? ' · done ✓' : ''}</span><span>With this lesson, also redo <b>${isP(wback) ? lname(wback) : 'lesson ' + wback}</b> in active mode: read the English, say it in Shanghainese.</span></button>` : ''}
     ${!WAVE && L.lines.some(l => l.audio) ? `<div class="row listen"><button class="btn small line" id="playall">▶ Listen to the dialogue</button><span class="sub">Synthetic voice (Microsoft, Wu): a guide to the rhythm, not a native speaker</span></div>` : ''}
     ${toolbar()}
     <div class="lines" id="dlg">${L.lines.map((ln, li) => `
@@ -510,7 +540,7 @@ function showLesson(L) {
   $$('[data-word]', main).forEach(b => b.onclick = () => openCard(b.dataset.word));
   $$('[data-tw]', main).forEach(b => b.onclick = () => { $('#tw-' + b.dataset.tw).hidden = false; b.remove(); });
   const sa = $('#show-all', main); if (sa) sa.onclick = () => { $$('[data-tw]', main).forEach(b => b.click()); sa.remove(); };
-  if (!WAVE) $('#anki', main).onclick = e => copyText(L.new_words.map(id => { const d = DATA.dict[id]; return [d.h, d.wugniu, d.qian, d.ipa, (L.new_en || {})[id] || d.gloss || '', (d.zh || []).join('、'), `Lesson ${L.id}`].join('\t'); }).join('\n'), e.target, 'Copied · in Anki: File › Import, fields separated by Tab');
+  if (!WAVE) $('#anki', main).onclick = e => copyText(L.new_words.map(id => { const d = DATA.dict[id]; return [d.h, d.wugniu, d.qian, d.ipa, (L.new_en || {})[id] || d.gloss || '', (d.zh || []).join('、'), lname(L.id)].join('\t'); }).join('\n'), e.target, 'Copied · in Anki: File › Import, fields separated by Tab');
   wireAudio(L, main);
   if (!WAVE) wireExercises(L.exercises, main);
   finishBlock(L);
@@ -556,7 +586,7 @@ function finishBlock(L) {
   box.innerHTML = `<div><b>${d !== undefined ? `✓ Lesson done${d ? ' ' + fmtDate(d) : ''}` : 'Finished with this lesson?'}</b>
       <div class="sub" style="font-size:.9rem">${d !== undefined ? (CARDS ? 'Its new words are in your review deck. Come back to it any time.' : 'Come back to it any time.') : (CARDS ? 'Read, reveal, check the notes and do the practice. Then mark it done: its new words go into your review deck.' : 'Read, reveal, check the notes and do the practice. Then mark it done.')}</div></div>
     <div class="row">${d !== undefined ? '<button class="btn small quiet" id="undo">Undo</button>' : '<button class="btn" id="mark">Mark as done</button>'}
-      ${nxt ? `<button class="btn ${d !== undefined ? '' : 'line'}" data-go="lesson-${nxt.id}">Lesson ${nxt.id} →</button>` : '<button class="btn line" data-go="lessons">Lessons</button>'}</div>`;
+      ${nxt ? `<button class="btn ${d !== undefined ? '' : 'line'}" data-go="lesson-${nxt.id}">${lname(nxt.id)} →</button>` : '<button class="btn line" data-go="lessons">Lessons</button>'}</div>`;
   wireGo(box);
   const mk = $('#mark', box), un = $('#undo', box);
   if (mk) mk.onclick = () => { setDone(L.id, true); studied(); const n = addToDeck(L.new_words); toast(CARDS && n ? `Lesson done · ${n} words added to review` : 'Lesson marked as done'); renderTabs('lessons'); finishBlock(L); };
@@ -645,7 +675,7 @@ const LESSON_OF = {};
 DATA.lessons.forEach(l => l.new_words.forEach(id => { if (!LESSON_OF[id]) LESSON_OF[id] = l.id; }));
 function resultList(list) {
   return `<div class="dres">${list.map(({ id, e }) => `<button class="drow ${cog(id)[2]}" data-word="${esc(id)}"><span class="han dh">${esc(H(e))}</span>
-    <span class="dm"><span class="r">${esc(spell(e))}</span>${LESSON_OF[id] ? `<span class="pill p-same">L${LESSON_OF[id]}</span>` : ''}<br><span class="sub">${esc(e.gloss || (e.mand ? e.mand.en : ''))}</span></span>${tune(e)}</button>`).join('')}</div>`;
+    <span class="dm"><span class="r">${esc(spell(e))}</span>${LESSON_OF[id] ? `<span class="pill p-same">${isP(LESSON_OF[id]) ? '' : 'L'}${lnum(LESSON_OF[id])}</span>` : ''}<br><span class="sub">${esc(e.gloss || (e.mand ? e.mand.en : ''))}</span></span>${tune(e)}</button>`).join('')}</div>`;
 }
 function wireRes(box) { $$('[data-word]', box).forEach(b => b.onclick = () => openCard(b.dataset.word)); }
 
@@ -663,7 +693,7 @@ function openCard(id, w) {
     const lk = listHere(), onL = inList(lk, id);
     const addBtn = `<button class="wc-add ${onL ? 'on' : ''}" id="add-list" aria-pressed="${onL}" aria-label="${onL ? `In ${esc(listTitle(lk))}: tap to remove` : `Add to ${esc(listTitle(lk))}`}" title="${onL ? 'In' : 'Add to'} ${esc(listTitle(lk))}"><svg viewBox="0 0 24 24" fill="${onL ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>${esc(listTitle(lk))}</span></button>`;
     sh.innerHTML = top(H(e), spell(e, cur), `<div class="wc-tune">${tune(e, true)}<span class="sub">${e.contour.filter(Boolean).join(' – ')}${e.ipa.split(' ').length > 1 ? ' · the first syllable sets the tune' : ''}</span></div>`, addBtn) + `
-      ${pt || e.rank ? `<div class="row">${pt ? `<span class="pill ${pc}">${pt}</span>` : ''}${LESSON_OF[id] ? `<span class="pos">Lesson ${LESSON_OF[id]}</span>` : ''}</div>` : ''}
+      ${pt || e.rank ? `<div class="row">${pt ? `<span class="pill ${pc}">${pt}</span>` : ''}${LESSON_OF[id] ? `<span class="pos">${lname(LESSON_OF[id])}</span>` : ''}</div>` : ''}
       ${e.gloss ? `<div class="wc-sec"><h3>English</h3><div class="wc-gloss">${esc(e.gloss)}</div></div>` : ''}
       <div class="wc-sec"><h3>Spellings</h3><table class="spl"><tbody>
         ${CR.map(([k, t]) => `<tr${k === cur ? ' class="cur"' : ''}><th>${t}</th><td>${esc(spell(e, k, true))}</td></tr>`).join('')}</tbody></table>
@@ -729,7 +759,7 @@ function currentTab() { const h = location.hash.slice(1) || 'lessons'; return /^
 function addToDeck(ids) { let n = 0; ids.forEach(id => { if (id && DATA.dict[id] && !deck[id]) { deck[id] = { box: 0, due: Date.now(), at: Date.now() }; n++; } }); store.set('deck', deck); return n; }
 function dueCards() { const now = Date.now(); return Object.keys(deck).filter(id => deck[id].due <= now && DATA.dict[id]); }
 function segments() {
-  const segs = DATA.lessons.map(l => ({ key: 'L' + l.id, title: `Lesson ${l.id} · ${l.title.en}`, han: T(l.title), ids: l.new_words }));
+  const segs = DATA.lessons.map(l => ({ key: 'L' + l.id, title: `${lname(l.id)} · ${l.title.en}`, han: T(l.title), ids: l.new_words }));
   const own = Object.keys(deck).filter(id => !LESSON_OF[id] && DATA.dict[id]);
   if (own.length) segs.push({ key: 'OWN', title: 'Added from the word list', han: '自家', ids: own });
   return segs;

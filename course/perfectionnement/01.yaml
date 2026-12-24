@@ -1,0 +1,283 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 1
+title:
+  en: Long time no see
+  hanzi: 长远勿见
+genre: dialogue
+review: false
+setting: Early October. Sam came back last night from two weeks with his parents in Paris. In the lane he runs into Mrs
+  Chen and Old Wang, then he calls on the auntie.
+dialogue:
+- n: 1
+  speaker: 陈师母
+  hanzi: 喔唷 ， Sam ， 长远勿见 ！ 搿抢 侬 到 啥地方 去 了 ？
+  en: Goodness, Sam, long time no see! Where have you been these days?
+- n: 2
+  speaker: Sam
+  hanzi: 陈师母 ， 长远勿见 。 我 转去 法国 两 个 礼拜 ， 昨日 夜里 刚刚 到 。
+  en: Mrs Chen, long time no see. I went back to France for two weeks and only got in last night.
+- n: 3
+  speaker: 陈师母
+  hanzi: 怪勿得 ！ 阿姨 牵记 侬 ， 日日 立 辣 弄堂口 望 。
+  en: 'No wonder! The auntie has been missing you: every day she stood at the end of the lane looking out.'
+- n: 4
+  speaker: Sam
+  hanzi: 真个 啊 ？ 我 也 牵记 大家 ， 特别 牵记 阿姨 烧 个 小菜 。
+  en: Really? I missed everyone too, and especially the auntie's cooking.
+- n: 5
+  speaker: 老王
+  hanzi: Sam 啊 ， 侬 勿 辣海 ， 呒没 人 陪 我 散步 ， 我 一家头 老 冷清 个 。
+  en: Ah, Sam. With you away there was nobody to walk with me; I was quite lonely on my own.
+- n: 6
+  speaker: Sam
+  hanzi: 老伯伯 ， 明朝 早浪 五 点 半 ， 我 一定 来 陪 侬 。
+  en: Mr Wang, half past five tomorrow morning, I'll be there without fail.
+- n: 7
+  speaker: 老王
+  hanzi: 明朝 覅 来 。 侬 刚刚 落 飞机 ， 先 困 两 日天 好唻 。
+  en: 'Don''t come tomorrow. You''re just off the plane: sleep for a couple of days first, why don''t you.'
+- n: 8
+  speaker: 陈师母
+  hanzi: 㑚 两家头 覅 立 辣 弄堂口 吹 风 ， 当心 伤风 。
+  en: Don't stand in the wind at the end of the lane, you two, or you'll catch cold.
+- n: 9
+  speaker: Sam
+  hanzi: 葛末 我 先 去 看 阿姨 。 陈师母 ， 晏歇会 ！
+  en: Then I'll go and see the auntie first. See you later, Mrs Chen!
+- n: 10
+  speaker: 陈师母
+  hanzi: 晏歇会 ！ 阿姨 辣 屋里 ， 侬 敲 门 敲 得 响 一眼 。
+  en: See you later! She's at home; knock good and loud.
+- n: 11
+  speaker: Sam
+  hanzi: 阿姨 ， 我 来 了 ！ 打搅 侬 了 ， 侬 辣辣 忙 伐 ？
+  en: 'Auntie, it''s me! Sorry to disturb you: are you busy?'
+- n: 12
+  speaker: 阿姨
+  hanzi: 啊呀 ， 侬 转来 啦 ！ 啥个 打搅 勿 打搅 ， 快点 进来 坐 。
+  en: 'Oh, you''re back! Disturb me, nonsense: come in and sit down, quick.'
+- n: 13
+  speaker: Sam
+  hanzi: 请原谅 ， 昨日 到 得 忒 晏 了 ， 呒没 过来 招呼 一声 。
+  en: 'Please forgive me: I got in too late yesterday and didn''t come round to say hello.'
+- n: 14
+  speaker: 阿姨
+  hanzi: 勿碍啥 。 飞机 坐 了 十几 个 钟头 ， 总归 要 先 困 一 困 。
+  en: It doesn't matter. After ten-odd hours on a plane you need to sleep first, of course.
+- n: 15
+  speaker: 阿姨
+  hanzi: 爷娘 身体 好 伐 ？ 阿姐 呢 ？ 屋里向 侪 太平 伐 ？
+  en: Are your parents well? And your sister? Is all well at home?
+- n: 16
+  speaker: Sam
+  hanzi: 侪 蛮 好 。 姆妈 叫 我 带 一 盒 巧克力 拨 侬 ， 讲 要 谢谢 侬 。
+  en: They're all fine. Mum had me bring you a box of chocolates; she says she wants to thank you.
+- n: 17
+  speaker: 阿姨
+  hanzi: 介 客气 做啥 ！ 麻烦侬 了 ， 介 远 个 路 ， 还要 拎 过来 。
+  en: There was no need! All that trouble for you, carrying it such a long way.
+- n: 18
+  speaker: Sam
+  hanzi: 勿搭界个 ， 我 箱子 里 一半 侪 是 巧克力 。
+  en: 'No trouble at all: half of my suitcase was chocolate.'
+- n: 19
+  speaker: 阿姨
+  hanzi: 侬 瘦 了 ， 阿是 胃口 勿 好 ？ 今朝 夜饭 就 辣 搿搭 吃 好唻 。
+  en: You've got thinner. Have you lost your appetite? Just have dinner here tonight.
+- n: 20
+  speaker: Sam
+  hanzi: 今朝 勿 来三 ， 我 搭 小李 约 好 了 。 改日 好 伐 ？
+  en: Not today, I've arranged to meet Xiao Li. Could we make it another day?
+- n: 21
+  speaker: 阿姨
+  hanzi: 葛末 礼拜天 。 拜托侬 一 桩 事体 ， 叫 老王 也 一道 来 。
+  en: 'Sunday, then. And do me a favour: ask Old Wang to come along too.'
+- n: 22
+  speaker: Sam
+  hanzi: 呒没 问题 ， 包 辣 我 身浪 。 阿姨 ， 我 要 走 了 。
+  en: No problem, leave it to me. Auntie, I must be going.
+- n: 23
+  speaker: 阿姨
+  hanzi: 介 快 就 走 啦 ？ 茶 也 呒没 吃 一 口 。
+  en: Leaving so soon? You haven't had so much as a sip of tea.
+- n: 24
+  speaker: Sam
+  hanzi: 茶 礼拜天 再 吃 。 阿姨 ， 侬 留步 ， 勿要 送 了 。
+  en: I'll have the tea on Sunday. Please, Auntie, don't see me out.
+- n: 25
+  speaker: 阿姨
+  hanzi: 送 到 门口 末 ， 应该 个 。 慢走 慢走 ， 楼梯 浪 老 暗 个 。
+  en: To the door at least, that's only right. Take care now, it's very dark on the stairs.
+- n: 26
+  speaker: Sam
+  hanzi: 晓得 了 。 阿姨 ， 改日会 ！
+  en: I know. See you another day, Auntie!
+- n: 27
+  speaker: 阿姨
+  hanzi: 啥个 改日会 ！ 讲 好 礼拜天 个 ， 侬 覅 忘记脱 ！
+  en: 'What do you mean, another day! We said Sunday: don''t you forget!'
+notes:
+- ref: 1
+  topic: vocab
+  text: '长远勿见 {长远勿见} "long time no see": 长远 "a long time" (lesson 73) + 勿见. It is said as one block, and the usual answer
+    is simply the same words back.'
+- ref: 1
+  topic: vocab
+  text: 搿抢 {搿抢} "these days, lately", or "around that time" when the time is already clear. Lesson 100 had the novel's form
+    搿抢里.
+- ref: 3
+  topic: vocab
+  text: 牵记 {牵记} "to miss someone, to have them on one's mind". 想念 (lesson 97) belongs to letters; 牵记 is what neighbours
+    say.
+- ref: 7
+  topic: grammar
+  text: '好唻 {好唻} at the end of a sentence makes a suggestion or gives permission: "why don''t you…, just…, go ahead and…".
+    It is lighter than an order. In line 19 the auntie invites with it: 就辣搿搭吃好唻.'
+- ref: 7
+  topic: vocab
+  text: '日天 {日天} counts days as a length of time: 两日天 "two days", 三日天 "three days". 落飞机 "to get off a plane", like 落车 (lesson
+    5).'
+- ref: 8
+  topic: vocab
+  text: 两家头 {两家头} "the two (of you)", built like 一家头 "on one's own" (lesson 75). 吹风 "to be out in the wind"; at the hairdresser's
+    it is "to blow-dry" (lesson 17).
+- ref: 9
+  topic: grammar
+  text: 葛末 {葛末} "well then". From here on the course writes 葛末, the form of 钱乃荣's dictionaries, for the word you have known
+    as 介末 since lesson 19 (lesson 50 showed both).
+- ref: 9
+  topic: vocab
+  text: '晏歇会 {晏歇会} "see you later (today)": 晏 is "late", 歇 "a while". Compare 改日会 {改日会} (line 26), "see you another day".
+    That is why the auntie protests at the end: Sunday is already fixed.'
+- ref: 11
+  topic: vocab
+  text: 打搅 {打搅} "to disturb", said on entering someone's home or interrupting them.
+- ref: 12
+  topic: grammar
+  text: '啥个 X 勿 X "what do you mean, X?": the host waves the politeness away. 啥个打搅勿打搅 "disturb me, nonsense!" The same 啥个
+    returns in line 27.'
+- ref: 13
+  topic: vocab
+  text: '请原谅 {请原谅} "please forgive me" is formal; between friends 对勿起 is enough. 招呼一声 "to say a word of greeting, to let
+    someone know": 招呼 {招呼}.'
+- ref: 14
+  topic: vocab
+  text: '勿碍啥 {勿碍啥} "it doesn''t matter, no harm done": 碍 is "to be in the way". 勿搭界个 {勿搭界个} (line 18) answers an apology
+    or thanks in the same way: "it''s nothing". With a person, 搭侬勿搭界 is much sharper: "it''s none of your business".'
+- ref: 15
+  topic: vocab
+  text: '太平 {太平} "at peace, all well": 屋里向侪太平伐 is an older person''s way to ask after a family.'
+- ref: 16
+  topic: grammar
+  text: '叫我带 "had me bring": 叫 + person + verb. 一盒 {盒} "a box of".'
+- ref: 17
+  topic: vocab
+  text: '麻烦侬 {麻烦侬} "sorry to trouble you, thank you for the trouble": thanks and apology in one.'
+- ref: 19
+  topic: vocab
+  text: '胃口 {胃口} "appetite": 胃口好 "to eat well", 呒没胃口 "to have no appetite". 阿是 asks "is it that…?" (lesson 75).'
+- ref: 21
+  topic: vocab
+  text: 拜托侬 {拜托侬} "do me a favour, I'm counting on you", before or after the request. It is stronger than 麻烦侬.
+- ref: 22
+  topic: vocab
+  text: '包辣我身浪 "leave it to me, I guarantee it": literally "it is guaranteed on my person". 身浪 {身浪} "on the body".'
+- ref: 24
+  topic: culture
+  text: 'Leaving takes several steps. The guest says he must go, the host protests, the guest says 留步 {留步} ("stay your steps":
+    don''t see me out), the host sees him out anyway and says 慢走 {慢走} ("go slowly": take care). Leaving without this exchange
+    feels abrupt.'
+new_words:
+- hanzi: 陈师母
+  en: Mrs Chen
+- hanzi: 响
+  en: loud; to make a sound
+- hanzi: 口
+  en: mouthful (of)
+- hanzi: 长远勿见
+  en: long time no see
+- hanzi: 搿抢
+  en: these days
+- hanzi: 牵记
+  en: to miss (someone)
+- hanzi: 日天
+  en: days (length of time)
+- hanzi: 好唻
+  en: why don't you, go ahead
+- hanzi: 两家头
+  en: the two of …
+- hanzi: 晏歇会
+  en: see you later
+- hanzi: 打搅
+  en: to disturb
+- hanzi: 快点
+  en: quick, hurry
+- hanzi: 请原谅
+  en: please forgive me
+- hanzi: 招呼
+  en: to greet, to let know
+- hanzi: 勿碍啥
+  en: it doesn't matter
+- hanzi: 十几
+  en: ten-odd
+- hanzi: 太平
+  en: at peace, all well
+- hanzi: 盒
+  en: box (of)
+- hanzi: 麻烦侬
+  en: sorry to trouble you
+- hanzi: 还要
+  en: on top of that
+- hanzi: 勿搭界个
+  en: it's nothing
+- hanzi: 胃口
+  en: appetite
+- hanzi: 约
+  en: to arrange to meet
+- hanzi: 改日
+  en: another day
+- hanzi: 拜托侬
+  en: do me a favour
+- hanzi: 身浪
+  en: on one's person
+- hanzi: 留步
+  en: don't see me out
+- hanzi: 慢走
+  en: take care (to a guest leaving)
+- hanzi: 改日会
+  en: see you another day
+exercises:
+  translate:
+  - hanzi: 阿娘 老 牵记 侬 ， 侬 有 空 去 看看 伊 。
+    en: 'Your grandmother misses you a lot: go and see her when you have time.'
+  - hanzi: 勿碍啥 ， 我 自家 来 好唻 。
+    en: It doesn't matter, I'll just do it myself.
+  - hanzi: 搿抢 天气 勿 好 ， 我 胃口 也 勿 好 。
+    en: The weather's been bad lately, and I've had no appetite either.
+  - hanzi: 伊拉 两家头 约 好 了 ， 礼拜六 去 爬山 。
+    en: The two of them have arranged to go hiking on Saturday.
+  - hanzi: 打搅 侬 了 ， 我 想 问 一声 路 。
+    en: Sorry to disturb you, I'd like to ask the way.
+  fill:
+  - hanzi: 小菜 侪 冷脱 了 ， 侬 先 吃 ＿ 。
+    en: 'The food is getting cold: you start, go ahead.'
+    answer: 好唻
+  - hanzi: 外头 冷 ， 侬 ＿ ， 我 自家 下去 。
+    en: It's cold out; don't see me out, I'll go down on my own.
+    answer: 留步
+  - hanzi: ＿ 我 忙煞 ， 下个月 再 碰头 。
+    en: 'I''m terribly busy these days: let''s meet next month.'
+    answer: 搿抢
+  - hanzi: ＿ ， 帮 我 去 寄 搿 只 包裹 。
+    en: Do me a favour, go and post this parcel for me.
+    answer: 拜托侬
+  - hanzi: 我 辣 苏州 蹲 了 三 ＿ 。
+    en: I stayed in Suzhou for three days.
+    answer: 日天
+  say:
+  - hanzi: 长远勿见 ， 侬 身体 好 伐 ？
+    en: Long time no see. How are you?
+  - hanzi: 我 要 走 了 ， 改日会 ！
+    en: I must be going. See you another day!
+  - hanzi: 麻烦侬 了 ， 谢谢 ！
+    en: Sorry for the trouble, thank you!

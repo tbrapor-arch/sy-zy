@@ -1,0 +1,274 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 4
+title:
+  en: This one or that one?
+  hanzi: 阿里个
+genre: dialogue
+review: false
+setting: A Sunday at a second-hand furniture market, an hour before closing. Sam's novels are piling up on the floor, and
+  the auntie is helping him to choose a bookcase.
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: 搿搭 就是 旧货 市场 。 侬 要 买 书橱 ， 搿个辰光 来 顶 好 。
+  en: This is the second-hand market. If you want a bookcase, this is the best time to come.
+- n: 2
+  speaker: Sam
+  hanzi: 为啥 搿个辰光 顶 好 ？ 摊头 侪 要 收 了 。
+  en: Why is this the best time? The stalls are all about to close.
+- n: 3
+  speaker: 阿姨
+  hanzi: 就是 因为 要 收 了 。 伊拉 勿 想 搬 转去 ， 价钿 就 好 谈 了 。
+  en: That's exactly why. They don't want to carry it all back, so you can talk about the price.
+- n: 4
+  speaker: Sam
+  hanzi: 介 许多 书橱 ， 侬 看 阿里个 好 ？
+  en: So many bookcases! Which one do you think is good?
+- n: 5
+  speaker: 摊主
+  hanzi: 先生 ， 看 搿个 ！ 搿种 书橱 ， 搿歇 已经 买勿着 了 。
+  en: Look at this one, sir! You can't buy bookcases like this any more.
+- n: 6
+  speaker: 阿姨
+  hanzi: 啥体 背后头 有 一 个 洞 ？ 介 大 ， 老虫 也 好 蹲 进去 了 。
+  en: Why is there a hole in the back? It's so big that a mouse could move in.
+- n: 7
+  speaker: 摊主
+  hanzi: 搿 是 小 毛病 呀 ， 书橱 靠 墙头 摆 ， 背后头 啥人 看得见 ？
+  en: 'That''s a trifle! A bookcase stands against the wall: who''s going to see the back?'
+- n: 8
+  speaker: Sam
+  hanzi: 埃个 呢 ？ 就是 小 一眼 、 矮 一眼 个 埃个 。
+  en: And that one? The smaller one, the lower one.
+- n: 9
+  speaker: 摊主
+  hanzi: 埃个 是 几时 做 个 ， 我 也 讲勿清爽 ， 总有 六七十 年 了 。
+  en: When that one was made I couldn't tell you. It must be sixty or seventy years old.
+- n: 10
+  speaker: 阿姨
+  hanzi: 搿个 忒 大 ， 埃个 忒 小 。 咦 ， 角角 里 还有个 呢 ？
+  en: This one's too big and that one's too small. Hey, what about the other one, in the corner?
+- n: 11
+  speaker: 摊主
+  hanzi: 阿姨 眼睛 真 灵 ！ 还有个 是 今朝 早浪 刚刚 收 进来 个 ， 还 呒没 揩 过 。
+  en: You've got sharp eyes, madam! The other one only came in this morning; I haven't even wiped it yet.
+- n: 12
+  speaker: Sam
+  hanzi: 搿个 颜色 我 欢喜 。 上头 埃面一眼 书 ， 也 是 一道 卖 个啊 ？
+  en: 'I like the colour. And those books on top, over there: are they for sale with it?'
+- n: 13
+  speaker: 摊主
+  hanzi: 埃眼 书 勿 卖 个 ， 是 我 呒没 生意 个 辰光 自家 看 个 。
+  en: Those books aren't for sale. They're what I read when there's no business.
+- n: 14
+  speaker: Sam
+  hanzi: 上海闲话 个 小说 ！ 搿种 书 ， 搿歇 书店 里 老 少 看见 个 。
+  en: Novels in Shanghainese! You hardly ever see books like these in the shops now.
+- n: 15
+  speaker: 摊主
+  hanzi: 啊呀 ， 侬 看得懂 啊 ？ 外国人 看 搿种 书 ， 我 是 第 一 趟 碰着 。
+  en: What, you can read them? It's the first time I've met a foreigner who reads books like these.
+- n: 16
+  speaker: 阿姨
+  hanzi: 看得懂 个 。 侬 听 ， 伊 闲话 也 讲 得 搿能样子 好 ， 价钿 便宜 眼 呀 。
+  en: He can. And listen how well he speaks! So make it a bit cheaper.
+- n: 17
+  speaker: 摊主
+  hanzi: 阿姨 ， 侬 真 会得 讲 ！ 本来 四百 ， 近抢把 生意 推板 ， 三百 拿 去 。
+  en: 'You''ve got a way with words, madam! It was four hundred, but business has been poor lately: three hundred and it''s
+    yours.'
+- n: 18
+  speaker: 阿姨
+  hanzi: 三百 ？ 隔壁 埃个 摊头 ， 还要 大 一眼 个 ， 只 要 两百 。
+  en: Three hundred? At that other stall next door there's a bigger one for only two hundred.
+- n: 19
+  speaker: 摊主
+  hanzi: 隔壁 埃个 我 晓得 个 ， 橱门 关 也 关勿牢 ， 㑚 去 买 好唻 ！
+  en: I know the one next door. The doors won't even stay shut. Go ahead and buy it!
+- n: 20
+  speaker: 阿姨
+  hanzi: 好了 ， 覅 动气 ， 葛末 两百五 。
+  en: All right, don't get cross. Two hundred and fifty, then.
+- n: 21
+  speaker: 摊主
+  hanzi: 两百五 勿 好听 ， 两百六 ！
+  en: Two hundred and fifty doesn't sound nice. Two hundred and sixty!
+- n: 22
+  speaker: Sam
+  hanzi: 阿姨 ， 两百五 为啥 勿 好听 ？
+  en: Auntie, why doesn't two hundred and fifty sound nice?
+- n: 23
+  speaker: 阿姨
+  hanzi: 等歇 转去 我 讲 拨 侬 听 。 师傅 ， 两百六 就 两百六 ， 侬 要 送 到 屋里 个噢 。
+  en: I'll tell you when we get home. Two hundred and sixty it is, then, but you deliver it, mind.
+- n: 24
+  speaker: 摊主
+  hanzi: 送 个 ， 送 个 。 几时 送 ？ 礼拜三 夜里 好 伐 ？
+  en: We deliver, of course. When? Would Wednesday evening do?
+- n: 25
+  speaker: Sam
+  hanzi: 好个 ， 礼拜三 搿个辰光 ， 我 已经 辣 屋里 了 。
+  en: Fine. At this time on Wednesday I'll already be home.
+- n: 26
+  speaker: 摊主
+  hanzi: 喏 ， 埃面 搿 本 小说 ， 我 送 拨 侬 ， 我 有 两 本 一样 个 。
+  en: 'Here, that novel over there: it''s a present. I''ve got two copies of it.'
+- n: 27
+  speaker: 阿姨
+  hanzi: 侬 看 ， 埃眼 书 勿 卖 个 ， 倒是 送 个 ！
+  en: 'You see: those books aren''t for sale, but he gives them away!'
+notes:
+- ref: 1
+  topic: vocab
+  text: '旧货 {旧货} "second-hand goods": 旧货市场 "flea market, second-hand market". 书橱 {书橱} "bookcase": 橱 is any cupboard with
+    shelves, as in 大橱 (lesson 64).'
+- ref: 1
+  topic: grammar
+  text: 搿个辰光 {搿个辰光} "this time, at this time", and also "at that time" when the listener knows which time is meant (line
+    25). 埃个辰光 is "back then".
+- ref: 3
+  topic: grammar
+  text: '好谈 "open to discussion": 好 + verb "can be …-ed" (lesson 19 and since).'
+- ref: 4
+  topic: grammar
+  text: 阿里个 {阿里个} "which one?" asks for a choice among things in sight. The course has used 阿里搭 for "where" since lesson
+    52.
+- ref: 5
+  topic: vocab
+  text: '搿歇 {搿歇} "now, at this moment, these days". 搿种 {搿种} "this kind of". 买勿着 "cannot be bought anywhere": verb + 勿着,
+    "not manage to get hold of".'
+- ref: 6
+  topic: vocab
+  text: '啥体 {啥体} "why? what for?" is 啥事体 worn down. It has an edge: it asks for a justification. 为啥 is neutral.'
+- ref: 7
+  topic: vocab
+  text: 背后头 {背后头} "the back, behind".
+- ref: 8
+  topic: grammar
+  text: '埃个 {埃个} "that one" only appears when two things are set against each other: 搿个…埃个 "this one… that one". For a single
+    thing, near or far, Shanghainese normally says 搿个, where English would say "that".'
+- ref: 9
+  topic: vocab
+  text: 几时 {几时} "when?" is another way to say 啥辰光. 讲勿清爽 "cannot say for sure". 总有 "at least, must be" before a number.
+- ref: 10
+  topic: grammar
+  text: '还有个 {还有个} "the other one, the remaining one": once 搿个 and 埃个 are used up, a third thing is 还有个.'
+- ref: 11
+  topic: vocab
+  text: '收进来 "to buy in": what a dealer does with old furniture. 揩 "to wipe" (lesson 30).'
+- ref: 12
+  topic: grammar
+  text: '埃面一眼 {埃面一眼} "those over there": 埃面 + 一眼 "some". Shorter: 埃眼 {埃眼} (line 13), against 搿眼 "these". 个啊 marks surprise,
+    as in 进修 3.'
+- ref: 16
+  topic: vocab
+  text: '搿能样子 {搿能样子} "like this, to such a degree": the fuller form of 搿能. 便宜眼 "a bit cheaper": after an adjective 一眼 often
+    drops its 一.'
+- ref: 17
+  topic: vocab
+  text: '近抢把 {近抢把} "lately": the same 抢 as in 搿抢 (进修 1).'
+- ref: 19
+  topic: grammar
+  text: '关也关勿牢 "won''t even shut": verb + 也 + the same verb with 勿 (lesson 65). 㑚去买好唻 is a permission meant as a dare.'
+- ref: 21
+  topic: culture
+  text: '两百五 "two hundred and fifty": in Mandarin and in Shanghai, 二百五 is a word for a fool, so nobody likes to pay or be
+    paid that sum. That is why the price goes up by ten.'
+- ref: 23
+  topic: grammar
+  text: '两百六就两百六 "two hundred and sixty it is, then": X 就 X accepts something without enthusiasm.'
+- ref: 27
+  topic: grammar
+  text: 倒是 "on the contrary, actually" (lesson 89) brings the surprise.
+new_words:
+- hanzi: 旧货
+  en: second-hand goods
+- hanzi: 市场
+  en: market
+- hanzi: 书橱
+  en: bookcase
+- hanzi: 搿个辰光
+  en: at this (that) time
+- hanzi: 谈
+  en: to discuss
+- hanzi: 许多
+  en: many
+- hanzi: 阿里个
+  en: which one?
+- hanzi: 搿种
+  en: this kind of
+- hanzi: 搿歇
+  en: now, these days
+- hanzi: 买勿着
+  en: cannot be bought
+- hanzi: 啥体
+  en: why? what for?
+- hanzi: 背后头
+  en: behind, the back
+- hanzi: 洞
+  en: hole
+- hanzi: 看得见
+  en: can see
+- hanzi: 埃个
+  en: that one (of two)
+- hanzi: 几时
+  en: when?
+- hanzi: 讲勿清爽
+  en: cannot say for sure
+- hanzi: 总有
+  en: must be, at least
+- hanzi: 还有个
+  en: the other one
+- hanzi: 埃面一眼
+  en: those over there
+- hanzi: 埃眼
+  en: those
+- hanzi: 书店
+  en: bookshop
+- hanzi: 看得懂
+  en: can read and understand
+- hanzi: 搿能样子
+  en: like this, so
+- hanzi: 近抢把
+  en: lately
+- hanzi: 橱门
+  en: cupboard door
+- hanzi: 关勿牢
+  en: won't stay shut
+- hanzi: 眼
+  en: some, a bit
+exercises:
+  translate:
+  - hanzi: 侬 几时 有 空 ？ 我 想 搭 侬 谈 一 桩 事体 。
+    en: When are you free? There's something I'd like to discuss with you.
+  - hanzi: 搿个 是 我 个 ， 埃个 是 侬 个 ， 还有个 是 啥人 个 ？
+    en: 'This one''s mine, that one''s yours: whose is the other one?'
+  - hanzi: 我 刚 到 上海 搿个辰光 ， 一 句 也 听勿懂 。
+    en: When I'd just arrived in Shanghai, at that time, I couldn't understand a word.
+  - hanzi: 搿种 天气 ， 侬 啥体 勿 带 伞 ？
+    en: In this weather, why don't you bring an umbrella?
+  - hanzi: 近抢把 菜场 里 个 小菜 侪 涨价 了 。
+    en: Lately everything at the market has gone up in price.
+  fill:
+  - hanzi: 两 件 衣裳 侪 好看 ， 侬 欢喜 ＿ ？
+    en: 'Both of them look nice: which one do you like?'
+    answer: 阿里个
+  - hanzi: 搿眼 菜 吃光 了 ， ＿ 菜 明朝 再 吃 。
+    en: We've finished these dishes; we'll eat those tomorrow.
+    answer: 埃眼
+  - hanzi: 我 ＿ 辣 开会 ， 等歇 打 电话 拨 侬 。
+    en: I'm in a meeting right now, I'll ring you later.
+    answer: 搿歇
+  - hanzi: 侬 ＿ 勿响 ？ 阿是 动气 了 ？
+    en: Why aren't you saying anything? Are you cross?
+    answer: 啥体
+  - hanzi: 钥匙 落 辣 书橱 ＿ 了 。
+    en: The key has fallen behind the bookcase.
+    answer: 背后头
+  say:
+  - hanzi: 阿里个 便宜 ？
+    en: Which one is cheaper?
+  - hanzi: 埃个 我 勿 欢喜 。
+    en: That one I don't like.
+  - hanzi: 侬 几时 转来 ？
+    en: When are you coming back?

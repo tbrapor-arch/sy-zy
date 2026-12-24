@@ -1,0 +1,186 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 7
+title:
+  en: Review
+  hanzi: 复习
+genre: review
+review: true
+setting: A Saturday in November. Old Wang is seventy-nine today, and the whole lane has carried its chairs into the courtyard.
+  Everything comes from 进修 1–6.
+dialogue:
+- n: 1
+  speaker: 陈师母
+  hanzi: 老王 ， 生日 快乐 ！ 侬 今朝 着 得 介 登样 ， 阿是 要 去 做 新郎 啊 ？
+  en: 'Happy birthday, Old Wang! You''re so smart today: are you off to be a bridegroom?'
+- n: 2
+  speaker: 老王
+  hanzi: 嚡 ？ 侬 讲 啥 ？
+  en: Eh? What did you say?
+- n: 3
+  speaker: 陈师母
+  hanzi: 我 讲 ， 侬 登样 ！
+  en: I said, you look smart!
+- n: 4
+  speaker: 老王
+  hanzi: 喔 ， 搿 句 闲话 我 听得见 个 。 来 来 来 ， 大家 坐 好唻 ！
+  en: Oh, that I can hear. Come, come, sit down, everybody!
+- n: 5
+  speaker: 阿姨
+  hanzi: 老王 ， 打搅 侬 了 噢 ， 一 条 弄堂 侪 来 吃 侬 个 饭 。
+  en: 'Sorry to put you to trouble, Old Wang: the whole lane has come to eat your food.'
+- n: 6
+  speaker: 老王
+  hanzi: 啥个 打搅 勿 打搅 ！ 小菜 侪 是 侬 烧 个 ， 我 只 出 了 两 只[ʦᴀʔ55] 台子 。
+  en: 'Trouble, nonsense! You cooked all of it: all I supplied was two tables.'
+- n: 7
+  speaker: 外孙
+  hanzi: 老伯伯 ， 我 有 物事 送 拨 侬 。 侬 猜猜看 ， 是 啥 ？
+  en: Mr Wang, I've got something for you. Guess what it is!
+- n: 8
+  speaker: 老王
+  hanzi: 葛末 我 来 猜猜看 ： 阿是 吃 个 ？
+  en: 'Let me guess, then: is it something to eat?'
+- n: 9
+  speaker: 外孙
+  hanzi: 勿 是 ， 是 用 个 。 侬 上趟 送 拨 我 一 副 象棋 ， 我 也 送 侬 一 副 ！
+  en: No, it's something to use. Last time you gave me a chess set, so I'm giving you one too!
+- n: 10
+  speaker: 老王
+  hanzi: 喔唷唷 ， 新 个 ！ 作孽 ， 小囡 个 压岁钿 侪 用脱 了 伐 ？
+  en: My, my, a new one! Poor child, have you spent all your New Year money?
+- n: 11
+  speaker: 外孙
+  hanzi: 呒没噢 ！ 爷叔 帮 我 出 了 一半 。
+  en: Not at all! Uncle Sam paid half.
+- n: 12
+  speaker: 阿姨
+  hanzi: Sam ， 侬 对 伊 忒 好 了 ， 伊 现在 看见 侬 是 一帖药 。
+  en: Sam, you're too good to him. He's putty in your hands now.
+- n: 13
+  speaker: Sam
+  hanzi: 勿搭界个 。 老伯伯 ， 我 搿搭 还有 一 瓶 红酒 ， 祝 侬 身体 健康 ！
+  en: It's nothing. Mr Wang, here's a bottle of red wine as well. To your good health!
+- n: 14
+  speaker: 老王
+  hanzi: 嗨 ， 搿个 我 顶 欢喜 唻 ！ 阿里个 大 ？ 拿 大 个 来 ！
+  en: Ha, that's what I like best! Which glass is the big one? Bring me the big one!
+- n: 15
+  speaker: 陈师母
+  hanzi: 人家讲 ， 吃 酒 对 耳朵 勿 好 。
+  en: They say wine is bad for the ears.
+- n: 16
+  speaker: 老王
+  hanzi: 搿个 是 啥人 讲 个 ？ 侬 阿有 听 医生 讲 过 ？
+  en: And who says so? Have you heard a doctor say it?
+- n: 17
+  speaker: 陈师母
+  hanzi: 伊拉讲 个 呀 ， 我 勿 晓得 是 啥人 。
+  en: They say so. I don't know who.
+- n: 18
+  speaker: Sam
+  hanzi: 又 来 了 ！ 上趟 只[ʦᴀʔ55] 碗 飞 出来 ， 也 是 人家讲 个 。
+  en: Here we go again! That bowl flying out of the window was "people say" too.
+- n: 19
+  speaker: 老娘舅
+  hanzi: 哈哈 ， 上趟 为了 一 只[ʦᴀʔ55] 花盆 ， 我 倒 多 了 一 个 儿子 ！
+  en: Ha ha! Last time, all because of a flowerpot, I ended up with an extra son!
+- n: 20
+  speaker: 爷叔
+  hanzi: 好了 好了 ， 覅 再 牵头皮 了 ， 难道 今朝 是 我 过 生日 伐 ？
+  en: All right, all right, stop bringing that up. It isn't my birthday today, is it?
+- n: 21
+  speaker: 阿姨
+  hanzi: 嘘 ！ 大家 轻 一眼 ， 老王 个 节目 要 开始 唻 ！
+  en: 'Shh! Quiet, everybody: Old Wang''s programme is about to start!'
+- n: 22
+  speaker: Sam
+  hanzi: 搿歇 啊 ？ 阿是 上趟 打 电话 个 搿个 ？
+  en: Now? The one with that phone call?
+- n: 23
+  speaker: 老王
+  hanzi: 咳 ， 今朝 再 放 一 遍 。 听 呀 ， 听 呀 ， 我 声音 响亮 伐 ？
+  en: 'Yes, they''re repeating it today. Listen, listen: isn''t my voice loud and clear?'
+- n: 24
+  speaker: 外孙
+  hanzi: 哈哈 ， 老伯伯 讲 ， 爷叔 唱 戏 难听 煞 了 ！
+  en: Ha ha! Mr Wang says Uncle Sam's singing is dreadful!
+- n: 25
+  speaker: Sam
+  hanzi: 老实 讲 ， 伊 讲 得 呒没 错 。
+  en: To be honest, he isn't wrong.
+- n: 26
+  speaker: 陈师母
+  hanzi: 葛末 今朝 侬 唱 一 只[ʦᴀʔ55] 生日歌 ， 让 大家 听 一 听 ， 到底 有 几化 难听 ！
+  en: Then sing "Happy Birthday" for us today, and let's hear just how dreadful it is!
+- n: 27
+  speaker: 阿姨
+  hanzi: 唱 好 了 吃 蛋糕 ， 吃 好 蛋糕 着棋 。 外头 风 大 ， 㑚 早点 转去 噢 。
+  en: 'Sing, then cake, and after the cake, chess. It''s windy out: don''t stay too late, all of you.'
+- n: 28
+  speaker: 老王
+  hanzi: 慢走 ， 留步 ， 晏歇会 ， 搿眼 闲话 今朝 侪 覅 讲 ！ 今朝 啥人 也 勿 好 走 ！
+  en: '"Take care", "don''t see me out", "see you later": I don''t want to hear any of that today! Nobody leaves today!'
+notes:
+- ref: 1
+  topic: vocab
+  text: 阿是 (lesson 75) teases here; 登样 "smart, well turned out" (lesson 58).
+- ref: 2
+  topic: vocab
+  text: '嚡 for what he did not hear, 喔 (line 4) for what he did: 进修 2.'
+- ref: 6
+  topic: grammar
+  text: 啥个 X 勿 X, the host's "nonsense!" (进修 1).
+- ref: 11
+  topic: grammar
+  text: 呒没噢 denies with energy (进修 6). 出 "to pay, to put in (money)".
+- ref: 14
+  topic: grammar
+  text: 阿里个 "which one" (进修 4); 唻 praises (进修 3).
+- ref: 15
+  topic: grammar
+  text: '人家讲 and 伊拉讲 (line 17) name no source: 进修 5. Old Wang''s 阿有…过 asks for one: "have you ever…?"'
+- ref: 20
+  topic: grammar
+  text: 难道…伐 expects "no" (进修 6). 牵头皮 "to bring up an old story" (进修 5).
+- ref: 23
+  topic: vocab
+  text: 咳 "yes, that's right" (进修 2).
+- ref: 28
+  topic: culture
+  text: The whole ritual of leaving, 慢走, 留步, 晏歇会 (进修 1), in one breath, and for once forbidden.
+new_words: []
+exercises:
+  translate:
+  - hanzi: 伊拉 两家头 约 好 了 ， 一道 去 听 沪剧 。
+    en: The two of them have arranged to go to the Shanghai opera together.
+  - hanzi: 人家讲 伊 老 有 铜钿 ， 我 勿大 相信 。
+    en: People say he's very rich; I don't really believe it.
+  - hanzi: 近抢把 忙煞 ， 改日 再 来 看 侬 。
+    en: 'I''ve been terribly busy lately: I''ll come and see you another day.'
+  - hanzi: 阿里个 是 侬 个 箱子 ？ 搿个 还是 埃个 ？
+    en: Which suitcase is yours? This one or that one?
+  - hanzi: 晓得 个啊 ， 侬 已经 讲 过 三 遍 了 ！
+    en: Yes, yes, I know, you've said it three times already!
+  fill:
+  - hanzi: 侬 再 吃 一眼 ＿ ， 小菜 还有 交关 。
+    en: 'Do have some more: there''s plenty of food left.'
+    answer: 好唻
+  - hanzi: ＿ ， 侬 个 雨伞 ， 昨日 忘记 辣 我 搿搭 了 。
+    en: 'Here, your umbrella: you left it at my place yesterday.'
+    answer: 喏
+  - hanzi: 小囡 侪 困着 了 ， 声音 轻 一眼 ＿ 。
+    en: 'The children are all asleep: keep your voice down, mind.'
+    answer: 噢
+  - hanzi: 伊拉 搬 到 啥地方 去 了 ， 侬 ＿ ？
+    en: Where did they move to, do you know?
+    answer: 阿晓得
+  - hanzi: 我 ＿ 小辰光 个 朋友 。
+    en: I miss my childhood friends.
+    answer: 牵记
+  say:
+  - hanzi: 啥体 今朝 介 闹猛 ？
+    en: Why is it so lively today?
+  - hanzi: 阿里个 是 我 个 ？
+    en: Which one is mine?
+  - hanzi: 勿碍啥 ， 侬 慢慢叫 来 好唻 。
+    en: It doesn't matter, take your time.

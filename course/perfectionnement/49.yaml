@@ -1,0 +1,190 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 49
+title:
+  en: Everyone at table
+  hanzi: 一 台子 个 人
+genre: review
+review: true
+setting: The first Sunday of September, the auntie's flat. A welcome for Xiao Zhang, a month late, because everybody was
+  too busy; and by now there is more than one thing to celebrate.
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: 来 来 来 ， 坐 坐 坐 ！ 着 新 衣裳 个 坐 当中 ， 迟到 个 坐 门口 ！
+  en: Come in, sit down! New clothes in the middle, latecomers by the door!
+- n: 2
+  speaker: 小李
+  hanzi: 阿姨 ， 我 今朝 只 晏 了 五 分钟 ！
+  en: I'm only five minutes late today, Auntie!
+- n: 3
+  speaker: 小林
+  hanzi: 搿 对 伊 来 讲 ， 已经 是 冠军 了 。
+  en: For him that's a championship.
+- n: 4
+  speaker: 阿姨
+  hanzi: 小张 ， 侬 瘦 了 介 许多 ！ 鸡 末 ， 吃 腿 ； 鱼 末 ， 吃 肚皮 ； 汤 末 ， 吃 两 碗 ！
+  en: 'You''ve got so thin, Xiao Zhang! Chicken: you have the leg. Fish: you have the belly. Soup: two bowls!'
+- n: 5
+  speaker: 小张
+  hanzi: 阿姨 ， 我 吃勿消 了 ！ 辣 英国 个 辰光 ， 日日 想 个 就 是 搿 口 汤 。
+  en: I can't manage it all, Auntie! In England this soup's what I thought of every day.
+- n: 6
+  speaker: 阿强
+  hanzi: 阿姨 ， 阿拉 …… 有 一 桩 事体 要 讲 。
+  en: Auntie, we… there's something we'd like to tell you.
+- n: 7
+  speaker: 外孙
+  hanzi: 我 晓得 个 ！ 㑚 要 结婚 了 ！
+  en: I know! You're getting married!
+- n: 8
+  speaker: 阿强
+  hanzi: 侬 …… 侬 哪能 会得 晓得 ？ ！
+  en: How do you know?!
+- n: 9
+  speaker: 外孙
+  hanzi: 房东 阿姨 讲 拨 三 楼 夜神仙 听 ， 夜神仙 讲 拨 搿 个 铁公鸡 听 ， 铁公鸡 讲 拨 我 外婆 听 。
+  en: Your landlady told the night owl on the third floor, he told the miser, and the miser told my grandma.
+- n: 10
+  speaker: 阿强
+  hanzi: 我 本来 还 想 卖关子 唻 ……
+  en: I thought I'd keep you all guessing…
+- n: 11
+  speaker: 老王
+  hanzi: 弄堂 里 有 人精 ， 侬 啥 也 勿 要 讲 ， 伊 侪 晓得 ！
+  en: There's somebody in this lane who sees through everyone. You needn't say a word, she knows!
+- n: 12
+  speaker: 阿姨
+  hanzi: 老王 ， 侬 讲 啥人 是 人精 ？
+  en: Who are you calling that, Old Wang?
+- n: 13
+  speaker: 老王
+  hanzi: 我 …… 我 是 讲 ， 弄堂 里 个 猫 。
+  en: I… I was talking about the cat.
+- n: 14
+  speaker: Sam
+  hanzi: 哈哈 ！ 老王 ， 侬 搿 趟 吃螺蛳 了 ！
+  en: Ha ha! You stumbled that time, Old Wang!
+- n: 15
+  speaker: 陈师母
+  hanzi: 两 对 ！ 喜事 要 来 末 ， 一道 来 ！ 小林 年底 办 ， 小张 呢 ？
+  en: Two couples! When weddings come, they come together! Xiao Lin's is at the end of the year. And Xiao Zhang?
+- n: 16
+  speaker: 小张
+  hanzi: 阿拉 勿 急 。 先 要 寻 工作 。 我 勿 想 一 转来 就 吃白食 。
+  en: We're in no hurry. I've got to find a job first. I don't want to come home and live off other people.
+- n: 17
+  speaker: 阿强
+  hanzi: 我 养 侬 ！ …… 玻璃 饭碗 末 ， 两 个 人 捧 ， 牢 一眼 。
+  en: I'll keep you! … A glass rice bowl's safer when two people hold it.
+- n: 18
+  speaker: 阿姨
+  hanzi: 搿 句 闲话 ， 有腔调 ！
+  en: Now that has style!
+- n: 19
+  speaker: 外孙
+  hanzi: 爷叔 ， 葛末 侬 呢 ？ 侬 几时 结婚 ？
+  en: What about you, Uncle? When are you getting married?
+- n: 20
+  speaker: Sam
+  hanzi: 我 …… 喔唷 ， 搿 块 豆腐干 真 好吃 ！
+  en: I… Mm, this dried bean curd is delicious!
+- n: 21
+  speaker: 小李
+  hanzi: 伊 分心 了 伊 分心 了 ！ Sam ， 覅 躲 ， 接球 ！
+  en: He's changing the subject! Don't dodge, Sam, return the ball!
+- n: 22
+  speaker: Sam
+  hanzi: 我 末 ， 是 坐 辣 门口 看 人 个 。 看 㑚 一 对 一 对 ， 蛮 开心 。
+  en: Me? I'm the one who sits at the door and looks at people. I like seeing you two by two.
+- n: 23
+  speaker: 老王
+  hanzi: 覅 急 。 我 从前 也 坐 辣 门口 ， 坐 了 蛮 长远 。
+  en: No hurry. I used to sit at the door too, for quite a time.
+- n: 24
+  speaker: 外孙
+  hanzi: 老王 爷爷 ， 葛末 侬 后首来 呢 ？
+  en: And what happened then, Grandpa Wang?
+- n: 25
+  speaker: 老王
+  hanzi: 后首来 …… 后首来 我 还 坐 辣海 。
+  en: Then… Then I went on sitting there.
+- n: 26
+  speaker: Text
+  hanzi: 大家 勿响 。 阿姨 立 起来 ， 去 厨房间 。
+  en: Nobody speaks. The auntie gets up and goes to the kitchen.
+- n: 27
+  speaker: 阿姨
+  hanzi: 汤 冷 了 ， 我 去 热 一 热 。 老王 ， 侬 来 帮 我 掇 。
+  en: The soup's cold, I'll warm it up. Old Wang, come and help me carry it.
+- n: 28
+  speaker: 外孙
+  hanzi: （ 轻轻 ） 爷叔 ， 掇 一 碗 汤 ， 哪能 要 两 个 人 ？
+  en: (under his breath) Uncle, why does it take two people to carry a bowl of soup?
+- n: 29
+  speaker: Sam
+  hanzi: 小鬼头 ， 吃 侬 个 饭 ！
+  en: Eat your dinner, you little devil!
+notes:
+- ref: 1
+  topic: grammar
+  text: '着新衣裳个 "the one in new clothes", 迟到个 "latecomers": 个 names people by what they do (进修 43).'
+- ref: 1
+  topic: culture
+  text: '接风 "to welcome the wind": a dinner for someone back from a journey. Its opposite, before one leaves, is 送行.'
+- ref: 4
+  topic: grammar
+  text: '鸡末…，鱼末…，汤末…: a chain of topics (进修 48).'
+- ref: 9
+  topic: vocab
+  text: '夜神仙, 铁公鸡 and, in line 11, 人精: the portraits of 进修 43.'
+- ref: 10
+  topic: vocab
+  text: 卖关子 (进修 44) "to keep people guessing".
+- ref: 14
+  topic: vocab
+  text: '吃螺蛳 (进修 46): Old Wang, who never does.'
+- ref: 17
+  topic: vocab
+  text: The bowl of glass is that of the interview (进修 44).
+- ref: 21
+  topic: vocab
+  text: '分心, 躲, 接球: table tennis (进修 47) comes in useful.'
+- ref: 28
+  topic: culture
+  text: The boy asks aloud what the whole lane has been asking itself. Nobody answers him.
+new_words: []
+exercises:
+  translate:
+  - hanzi: 坐 辣 当中 个 是 啥人 ？
+    en: Who's the one sitting in the middle?
+  - hanzi: 菜 末 蛮 好 ， 价钿 末 忒 贵 。
+    en: The food's good, all right, but it's too expensive.
+  - hanzi: 侬 晓得 就 讲 ， 覅 卖关子 ！
+    en: If you know, tell us, and don't keep us guessing!
+  - hanzi: 伊 勿 是 勿 肯 ， 是 勿 敢 。
+    en: 'It isn''t that he''s unwilling: he doesn''t dare.'
+  - hanzi: 朋友 从 外国 转来 ， 阿拉 请 伊 吃 饭 。
+    en: A friend's back from abroad, and we're having him to dinner.
+  fill:
+  - hanzi: 伊 主意 多 ， 总归 有 新 个 ＿ 。
+    en: He's full of ideas, there's always some new trick.
+    answer: 花样经
+  - hanzi: 数学 考 得 勿 好 ， 又 ＿ 了 。
+    en: 'The maths exam went badly: nought again.'
+    answer: 吃鸭蛋
+  - hanzi: 七十九 岁 还 打 乒乓 ， 真 ＿ ！
+    en: 'Still playing ping-pong at seventy-nine: impressive!'
+    answer: 吃价
+  - hanzi: 伊 老板 本事 大 ， 大家 侪 ＿ 。
+    en: His boss is very capable, and everyone respects him.
+    answer: 买账
+  - hanzi: 伊 顶 欢喜 ＿ ， 照片 要 拍 二十 张 。
+    en: 'He loves being in the limelight: he has to have twenty photographs taken.'
+    answer: 出风头
+  say:
+  - hanzi: 我 吃勿消 了 ！
+    en: I can't manage any more!
+  - hanzi: 阿拉 勿 急 。
+    en: We're in no hurry.
+  - hanzi: 侬 几时 结婚 ？
+    en: When are you getting married?

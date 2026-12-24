@@ -1,0 +1,245 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 47
+title:
+  en: Hard to beat
+  hanzi: 吃价
+genre: dialogue
+review: false
+setting: 'A Sunday in late August. There is a stone ping-pong table at the end of the lane, next to the new flowers. The
+  rule is old: the winner stays on.'
+dialogue:
+- n: 1
+  speaker: 外孙
+  hanzi: 三 比 零 ！ 拍子 放 下来 ， 下去 ， 下去 ！ 啥人 再 来 ？
+  en: Three–nil! Put the bat down, off you go! Who's next?
+- n: 2
+  speaker: Sam
+  hanzi: 小鬼头 ， 侬 已经 赢 了 六 个 人 ， 满头大汗 ， 还 吃得消 伐 ？
+  en: You've beaten six already, you little devil, and you're pouring with sweat. Can you keep it up?
+- n: 3
+  speaker: 外孙
+  hanzi: 吃得消 个 ！ 我 今朝 是 大王 ！
+  en: Course I can! I'm the king today!
+- n: 4
+  speaker: 小李
+  hanzi: 我 来 。 我 大学 里 打 过 冠军 个 。
+  en: My turn. I was champion at university, you know.
+- n: 5
+  speaker: 小林
+  hanzi: 吹牛三 ！ 侬 是 食堂 里 吃 饭 个 冠军 ！
+  en: Listen to him boast! You were the canteen eating champion!
+- n: 6
+  speaker: 小李
+  hanzi: 侬 看 好 ！ …… 啊呀 ！
+  en: Just you watch! … Ouch!
+- n: 7
+  speaker: 外孙
+  hanzi: 一 比 零 ！ …… 两 比 零 ！ …… 小李 爷叔 ， 侬 接球 ， 覅 躲 呀 ！
+  en: One–nil! … Two–nil! … You're supposed to return the ball, Uncle Xiao Li, not dodge it!
+- n: 8
+  speaker: 小李
+  hanzi: 搿 只[ʦᴀʔ55] 是 转球 ， 转 得来 吓煞 人 …… 我 今朝 手 痛 。
+  en: That was a spinner, a terrifying one… My hand hurts today.
+- n: 9
+  speaker: 小林
+  hanzi: 输脱 就 输脱 ， 手 痛 啥 痛 ！
+  en: You lost, that's all. Hurts, my foot!
+- n: 10
+  speaker: 老王
+  hanzi: 小囡 ， 我 搭 侬 来 一 盘 。 侬 开球 。
+  en: Let me have a game with you, boy. You serve.
+- n: 11
+  speaker: 外孙
+  hanzi: 老王 爷爷 ， 侬 八十 岁 了 ， 我 让 侬 两 只[ʦᴀʔ55] 球 。
+  en: You're eighty, Grandpa Wang. I'll give you two points.
+- n: 12
+  speaker: 老王
+  hanzi: 勿 要 侬 让 个 。 我 打 乒乓 个 辰光 ， 㑚 爷 还 呒没 生 出来 唻 。
+  en: I don't need any. I was playing ping-pong before your father was born.
+- n: 13
+  speaker: Sam
+  hanzi: 开始 了 …… 喔唷 ！ 老王 立 辣海 勿 动 ， 就是 手腕 动 ！
+  en: They're off… Wow! Old Wang doesn't move at all, only his wrist!
+- n: 14
+  speaker: 外孙
+  hanzi: …… 一 比 零 ， 侬 赢 。 搿 只[ʦᴀʔ55] 勿 算 ， 我 还 呒没 准备 好 ！
+  en: … One–nil to you. That one doesn't count, I wasn't ready!
+- n: 15
+  speaker: 老王
+  hanzi: 好 个 ， 勿 算 。 再 来 。
+  en: All right, it doesn't count. Again.
+- n: 16
+  speaker: 阿强
+  hanzi: 乖乖弄底冬 ！ 又 是 一 只[ʦᴀʔ55] ！ 老王 真 吃价 ！
+  en: Good heavens! Another one! Old Wang's really something!
+- n: 17
+  speaker: 小张
+  hanzi: 我 做 裁判 ， 搿 只[ʦᴀʔ55] 算 个 ！ 人家 修 手表 修 了 四十 年 ， 手 稳 得来 。
+  en: 'I''m the umpire: that one counts! Forty years of repairing watches: what a steady hand!'
+- n: 18
+  speaker: 外孙
+  hanzi: 两 比 两 ， 打平 。 着末脚 一 只[ʦᴀʔ55] 。 大家 覅 响 ！
+  en: Two all. Last ball. Quiet, everybody!
+- n: 19
+  speaker: 阿姨
+  hanzi: 吃 饭 了 ！ ！ 小鬼头 ， 叫 了 三 遍 了 ！
+  en: Dinner!! I've called you three times, you little devil!
+- n: 20
+  speaker: 外孙
+  hanzi: 外婆 ！ ！ …… 球 呢 ？ 球 飞 到 啥地方 去 了 ？
+  en: Grandma!! … Where's the ball? Where did it go?
+- n: 21
+  speaker: 老王
+  hanzi: 辣 花 里 。 搿 只[ʦᴀʔ55] 是 侬 赢 ， 外婆 叫 个 ， 勿 好 算 我 个 。
+  en: 'In the flowers. That''s your point. Your grandma shouted: I can''t take that one.'
+- n: 22
+  speaker: 外孙
+  hanzi: …… 勿 对 个 。 是 我 自家 分心 。 侬 赢 了 ， 老王 爷爷 ， 侬 是 大王 。
+  en: … That's not right. I took my eye off it. You've won, Grandpa Wang. You're the king.
+- n: 23
+  speaker: Sam
+  hanzi: 搿 个 小囡 ， 弹硬 ！
+  en: That boy's made of good stuff!
+- n: 24
+  speaker: 老王
+  hanzi: 小囡 ， 球 打 得 赢 ， 是 吃价 。 输脱 了 讲 得 出 “ 我 输 了 ” ， 更加 吃价 。
+  en: To win, my boy, is something. To lose and be able to say "I've lost" is something more.
+- n: 25
+  speaker: 外孙
+  hanzi: 我 服帖 了 ！ 不过 我 明朝 再 来 赢 侬 ！
+  en: I give in! But I'll come and beat you tomorrow!
+- n: 26
+  speaker: 老王
+  hanzi: 来 是 好 来 个 。 不过 我 一 桩 事体 要 讲 清爽 ： 我 勿 是 八十 岁 ， 我 七十九 ！
+  en: 'Come by all means. But let me make one thing clear: I''m not eighty. I''m seventy-nine!'
+- n: 27
+  speaker: 阿姨
+  hanzi: 七十九 岁 个 大王 ， 八十 岁 个 大王 ， 侪 去 汏 手 ， 吃 饭 ！
+  en: Kings of seventy-nine and kings of eighty, go and wash your hands. Dinner!
+notes:
+- ref: 1
+  topic: vocab
+  text: '三比零: 比 "to" in scores. 零 (进修 44) "nought".'
+- ref: 2
+  topic: vocab
+  text: 吃得消 {吃得消} "able to stand it", against 吃勿消 (lesson 66).
+- ref: 3
+  topic: grammar
+  text: '吃得消个！ "of course I can!": 个 {个} at the end of a sentence gives an assurance. In line 4 打过冠军个 it insists on a fact
+    of the past, and in line 12 勿要侬让个 it closes the matter. Nearly every line has one: ask yourself what it would lose without.'
+- ref: 4
+  topic: vocab
+  text: 冠军 {冠军} "champion".
+- ref: 5
+  topic: vocab
+  text: '吹牛三 {吹牛三} "to boast": lighter than 吹牛皮.'
+- ref: 7
+  topic: vocab
+  text: 接球 {接球} "to return the ball". 躲 {躲} "to dodge".
+- ref: 9
+  topic: grammar
+  text: '手痛啥痛！: verb or adjective + 啥 + the same, to brush it aside (lesson 63).'
+- ref: 14
+  topic: grammar
+  text: '勿算 "it doesn''t count": every game in the lane stops at least once for this.'
+- ref: 16
+  topic: vocab
+  text: 乖乖弄底冬 {乖乖弄底冬} "good heavens!", a cry of admiration, half in play. 吃价 {吃价} "impressive, not to be underrated", most
+    of all of someone from whom one did not expect it.
+- ref: 17
+  topic: vocab
+  text: 稳 {稳} "steady" here; as an adverb it was "for certain" (进修 32).
+- ref: 22
+  topic: vocab
+  text: 分心 {分心} "to be distracted".
+- ref: 23
+  topic: vocab
+  text: 弹硬 {弹硬} "tough, with backbone", of someone who does not complain.
+- ref: 24
+  topic: grammar
+  text: '讲得出 "able to bring oneself to say": 得出 after a verb, against 讲勿出.'
+- ref: 26
+  topic: culture
+  text: Old Wang was seventy-nine in November (进修 7). One is generous with one's age or careful with it, but never indifferent.
+new_words:
+- hanzi: 拍子
+  en: bat
+- hanzi: 满头大汗
+  en: pouring with sweat
+- hanzi: 转球
+  en: spin ball
+- hanzi: 转
+  en: to spin
+- hanzi: 开球
+  en: to serve
+- hanzi: 乒乓
+  en: ping-pong
+- hanzi: 手腕
+  en: wrist
+- hanzi: 裁判
+  en: umpire
+- hanzi: 打平
+  en: to draw, to be level
+- hanzi: 输
+  en: to lose
+- hanzi: 服帖
+  en: convinced, won over
+- hanzi: 吃价
+  en: impressive
+- hanzi: 吃得消
+  en: able to stand it
+- hanzi: 大王
+  en: king
+- hanzi: 冠军
+  en: champion
+- hanzi: 吹牛三
+  en: to boast
+- hanzi: 球
+  en: ball
+- hanzi: 接球
+  en: to return the ball
+- hanzi: 躲
+  en: to dodge
+- hanzi: 输脱
+  en: to lose
+- hanzi: 乖乖弄底冬
+  en: good heavens
+- hanzi: 分心
+  en: to be distracted
+- hanzi: 弹硬
+  en: tough, with backbone
+exercises:
+  translate:
+  - hanzi: 伊 吹牛三 ， 侬 覅 相信 ！
+    en: He's boasting, don't believe him!
+  - hanzi: 日日 加班 ， 啥人 吃得消 ！
+    en: 'Overtime every day: who can stand it!'
+  - hanzi: 我 来 过 搿搭 个 。
+    en: I have been here, you know.
+  - hanzi: 开 车子 个 辰光 ， 勿 好 分心 。
+    en: You mustn't let your mind wander when you're driving.
+  - hanzi: 小姑娘 跌跤 了 ， 勿 哭 ， 真 弹硬 ！
+    en: 'The little girl fell and didn''t cry: she''s tough!'
+  fill:
+  - hanzi: 伊 一家头 养 三 个 小囡 ， 真 ＿ ！
+    en: 'She''s bringing up three children on her own: impressive!'
+    answer: 吃价
+  - hanzi: 今年 比赛 ， 啥人 是 ＿ ？
+    en: Who's the champion this year?
+    answer: 冠军
+  - hanzi: 球 飞 过来 ， 侬 要 接 ， 覅 ＿ ！
+    en: When the ball comes at you, return it, don't dodge!
+    answer: 躲
+  - hanzi: 阿拉 ＿ 了 ， 一 比 三 。
+    en: We lost, one–three.
+    answer: 输脱
+  - hanzi: ＿ ， 介 大 个 鱼 ！
+    en: Good heavens, what a big fish!
+    answer: 乖乖弄底冬
+  say:
+  - hanzi: 啥人 再 来 ？
+    en: Who's next?
+  - hanzi: 勿 要 侬 让 ！
+    en: I do not need any help from you!
+  - hanzi: 吃得消 个 ！
+    en: Of course I can!

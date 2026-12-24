@@ -210,3 +210,13 @@ his first Shanghainese novel (100).
 - **P40** Sam's bad week: a client lost, the rent (settled by the auntie), a parcel for his mother that arrives after all.
 - **P41** Heatwave at the cold-drinks stall; A-Qiang still believes in September.
 - **P42** (review) 28 July, Pudong airport: Xiao Zhang is back. Remember: she brings the seeds and a round teapot.
+- **P43** Sam's essay on the lane's types (night owl, miser, tag-along…); the auntie: "you're the one who sits at the door and looks".
+- **P44** Radio: Old Zhou's iron rice bowl and A-Qiang's glass one. Remember: Old Zhou's shares have been stuck for eight years.
+- **P45** Mid-August: engagement dinner of Xiao Li and Xiao Lin; Sam's speech.
+  Remember: Xiao Li sat up with Sam when he had a fever in the first month; the wedding is at the end of the year.
+- **P46** Quiz on 吃 idioms: the auntie and Old Wang beat Sam and the boy.
+- **P47** The lane's ping-pong table: Old Wang (79) beats the boy, who owns up to losing.
+- **P48** 31 August, Xiao Zhang's birthday: A-Qiang's surprise catches the landlady first; he proposes and she says yes.
+  Remember: Xiao Zhang still has her old fifth-floor flat.
+- **P49** (review) First Sunday of September, dinner at the auntie's. Remember: Old Wang "went on sitting there"; nobody comments.
+- **P50** Sam's first page in Shanghainese, "The Auntie's Note" (the list of P8); how to spell; end of the first half.

@@ -1,0 +1,242 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 45
+title:
+  en: The best man's speech
+  hanzi: 有腔调
+genre: speech
+review: false
+setting: A Saturday in mid-August. Xiao Li and Xiao Lin are engaged, and both families are at table in a restaurant in Hongkou.
+  Xiao Li has asked Sam to say a few words. He is regretting it already.
+dialogue:
+- n: 1
+  speaker: Sam
+  hanzi: 各 位 长辈 ， 各 位 朋友 ， 大家 夜里 好 ！ 小李 叫 我 讲 两 句 ， 讲 得 勿 好 ， 覅 笑 。
+  en: Ladies and gentlemen, friends, good evening! Xiao Li has asked me to say a few words. If they're no good, please don't
+    laugh.
+- n: 2
+  speaker: Sam
+  hanzi: 昨日 小李 特为 关照 我 ： 侬 讲 得 大气 一眼 ， 覅 坍 我 个 台 。
+  en: 'Yesterday he made a point of telling me: let it have some class, and don''t show me up.'
+- n: 3
+  speaker: Sam
+  hanzi: 所以 我 今朝 着 了 西装 ， 头发 也 弄 过 了 ， 帮 伊 绷场面 。
+  en: And so I've put on a suit and had my hair done, to keep up appearances for him.
+- n: 4
+  speaker: Sam
+  hanzi: 我 认得 小李 三 年 了 。 头 一 日[ȵiɪʔ12] 上班 ， 我 问 人家 ： 小李 是 阿里 个 ？
+  en: 'I''ve known Xiao Li for three years. On my first day at work I asked someone: which one''s Xiao Li?'
+- n: 5
+  speaker: Sam
+  hanzi: 人家 讲 ： 侬 看 ， 迟到 个 搿 个 就是 。
+  en: 'Look, they said: he''s the one who''s late.'
+- n: 6
+  speaker: Sam
+  hanzi: 迟到 是 迟到 ， 倒 蛮 有腔调 ： 西装 笔挺 咾 ， 皮鞋 锃亮 咾 ， 手 里 捏 只[ʦᴀʔ55] 大饼 。
+  en: 'Late he was, but with what style: a well-pressed suit, shining shoes, and a flatbread in his hand.'
+- n: 7
+  speaker: Sam
+  hanzi: 小李 欢喜 出风头 ， 搿 是 大家 侪 晓得 个 。
+  en: Xiao Li likes to be in the limelight, as you all know.
+- n: 8
+  speaker: Sam
+  hanzi: 拍照片 ， 伊 要 拗造型 ； 唱 歌 ， 伊 要 拿 话筒 ； 付 钞票 末 …… 伊 要 去 卫生间 。
+  en: For a photograph he strikes a pose. For a song he takes the microphone. And when it comes to the bill… he goes to
+    the bathroom.
+- n: 9
+  speaker: 小李
+  hanzi: 喂 ！ Sam ！
+  en: Hey! Sam!
+- n: 10
+  speaker: Sam
+  hanzi: 覅 急 ， 我 还 呒没 讲 光 。
+  en: Don't worry, I haven't finished.
+- n: 11
+  speaker: Sam
+  hanzi: 伊 也 欢喜 豁胖 。 伊 讲 伊 半 个 钟头 游泳 三 公里 。 我 帮 伊 数 过 ， 三百 米 。
+  en: He likes to blow himself up a bit, too. He says he can swim three kilometres in half an hour. I counted for him. It
+    was three hundred metres.
+- n: 12
+  speaker: Sam
+  hanzi: 葛末 ， 小林 为啥 会得 看中 伊 呢 ？ 搿 个 问题 ， 我 想 了 蛮 长远 。
+  en: Then why should Xiao Lin have chosen him? I've thought about that question for quite a time.
+- n: 13
+  speaker: Sam
+  hanzi: 是 伊 会得 摆噱头 啊 ？ 勿 是 。 伊 看见 小林 ， 一 句 闲话 也 讲勿出 。
+  en: Is it because he's such an entertainer? No. In front of Xiao Lin he can't get a word out.
+- n: 14
+  speaker: Sam
+  hanzi: 是 伊 会得 装门面 啊 ？ 也 勿 是 。 头 三 趟 约会 ， 伊 三 趟 侪 带 了 我 。
+  en: Because he knows how to put up a front? No again. To the first three dates he brought me.
+- n: 15
+  speaker: Sam
+  hanzi: 后首来 我 想 明白 了 。 今年 正月 里 ， 我 生 毛病 ， 发寒热 ， 四十 度 。
+  en: Then I understood. In the first month of this year I was ill, with a fever of forty.
+- n: 16
+  speaker: Sam
+  hanzi: 小李 夜里 十一 点钟 来 ， 帮 我 煨 粥 咾 ， 买 药 咾 ， 坐 到 天亮 。
+  en: Xiao Li came at eleven at night, cooked porridge for me, fetched medicine, and sat there till dawn.
+- n: 17
+  speaker: Sam
+  hanzi: 第 二 日[ȵiɪʔ12] 伊 又 迟到 了 。 经理 骂 伊 ， 伊 一声勿响 。
+  en: Next day he was late again. The manager told him off, and he never said a word about it.
+- n: 18
+  speaker: Sam
+  hanzi: 我 搿 个 辰光 才 晓得 ， 啥 叫 真个 有腔调 。
+  en: It was only then that I knew what it really is to have style.
+- n: 19
+  speaker: Sam
+  hanzi: 腔调 勿 是 着 啥 衣裳 咾 ， 开 啥 车子 。 腔调 是 ， 做 了 好 事体 ， 勿 讲 。
+  en: Style isn't what clothes you wear or what car you drive. Style is doing something good and not mentioning it.
+- n: 20
+  speaker: Sam
+  hanzi: 不过 我 今朝 帮 伊 讲 出来 了 ， 因为 我 是 法国人 ， 勿 懂 规矩 咾 。
+  en: 'But today I''ve mentioned it for him. I''m French, you see: I don''t know the rules.'
+- n: 21
+  speaker: Sam
+  hanzi: 小林 ， 侬 眼光 好 。 小李 ， 侬 运道 好 。
+  en: Xiao Lin, you have taste. Xiao Li, you have luck.
+- n: 22
+  speaker: Sam
+  hanzi: 两 位 姆妈 ， 覅 哭 ， 菜 要 冷 了 。
+  en: Dear mothers, please don't cry, the food's getting cold.
+- n: 23
+  speaker: Sam
+  hanzi: 来 ， 大家 立 起来 ， 酒杯 拿 拿 高 ： 祝 伊拉 两家头 ， 日脚 过 得 热热闹闹 ， 从来 覅 迟到 ！
+  en: 'Now, everybody, on your feet, and raise your glasses: may the life of these two be full and merry, and may they never
+    be late for it!'
+- n: 24
+  speaker: 小李爷
+  hanzi: 好 ！ ！ 讲 得 好 ！ 搿 个 法国 小囡 ， 上得台面 ！
+  en: Bravo!! Well said! That French boy can hold his own anywhere!
+- n: 25
+  speaker: 阿娘
+  hanzi: 讲 啥 ？ 我 呒没 听清爽 。 叫 伊 再 讲 一 遍 ！
+  en: What did he say? I couldn't hear. Tell him to say it again!
+notes:
+- ref: 2
+  topic: vocab
+  text: '大气 {大气} "with class, open-handed": the opposite of petty. 坍台 "to lose face" (lesson 95) opens to let the person
+    in: 坍我个台.'
+- ref: 3
+  topic: vocab
+  text: 绷场面 {绷场面} "to keep up appearances", literally "to stretch the scene".
+- ref: 6
+  topic: vocab
+  text: '有腔调 {有腔调} "to have style": 腔调 was a tune in opera; now it is the whole manner of a person.'
+- ref: 6
+  topic: grammar
+  text: '咾 after each item: "what with… and…" (进修 22). In line 20 it stands at the end, after a reason: "because, you see".'
+- ref: 7
+  topic: vocab
+  text: 出风头 {出风头} "to be in the limelight", to like being looked at.
+- ref: 8
+  topic: vocab
+  text: '拗造型 {拗造型} "to strike a pose": 拗 is to bend something into shape.'
+- ref: 11
+  topic: vocab
+  text: 豁胖 {豁胖} "to swagger, to talk big".
+- ref: 13
+  topic: vocab
+  text: 摆噱头 {摆噱头} "to put on an act, to amuse people with tricks".
+- ref: 14
+  topic: vocab
+  text: 装门面 {装门面} "to put up a front", as a poor shop does with a fine window.
+- ref: 15
+  topic: vocab
+  text: 正月 {正月} "the first lunar month".
+- ref: 21
+  topic: vocab
+  text: 运道 {运道} "luck".
+- ref: 24
+  topic: vocab
+  text: '上得台面 "fit to sit at the high table": presentable, able to hold one''s own in company. A thing or a person that
+    is not is 上勿得台面.'
+- ref: 25
+  topic: culture
+  text: Xiao Li's grandmother is ninety-two. At a Chinese engagement dinner the two families settle the date and exchange
+    presents. The speech is Sam's idea of what is done in France.
+- ref: 25
+  topic: grammar
+  text: '听清爽 "to hear clearly": verb + 清爽 for a result.'
+new_words:
+- hanzi: 台
+  en: stage; face
+- hanzi: 有腔调
+  en: to have style
+- hanzi: 长辈
+  en: elder
+- hanzi: 大气
+  en: with class
+- hanzi: 坍
+  en: to collapse
+- hanzi: 绷场面
+  en: to keep up appearances
+- hanzi: 笔挺
+  en: well pressed
+- hanzi: 锃亮
+  en: shining
+- hanzi: 出风头
+  en: to be in the limelight
+- hanzi: 拍照片
+  en: to take photographs
+- hanzi: 拗造型
+  en: to strike a pose
+- hanzi: 豁胖
+  en: to talk big
+- hanzi: 看中
+  en: to take a fancy to
+- hanzi: 摆噱头
+  en: to put on an act
+- hanzi: 装门面
+  en: to put up a front
+- hanzi: 约会
+  en: date
+- hanzi: 明白
+  en: to understand
+- hanzi: 正月
+  en: first lunar month
+- hanzi: 运道
+  en: luck
+- hanzi: 酒杯
+  en: wine glass
+- hanzi: 热热闹闹
+  en: full of life
+- hanzi: 上得台面
+  en: presentable
+- hanzi: 听清爽
+  en: to hear clearly
+exercises:
+  translate:
+  - hanzi: 伊 勿 大 讲 闲话 ， 不过 蛮 有腔调 。
+    en: He doesn't say much, but he has style.
+  - hanzi: 侬 覅 豁胖 了 ， 呒没 人 相信 个 ！
+    en: Stop talking big, nobody believes you!
+  - hanzi: 皮鞋 揩 得 锃亮 ， 衬衫 笔挺 ， 侬 要 去 约会 啊 ？
+    en: 'Shining shoes, a well-pressed shirt: are you off on a date?'
+  - hanzi: 拍 张 照片 ， 覅 拗造型 了 ， 快点 ！
+    en: 'It''s only a photograph: never mind the pose, hurry up!'
+  - hanzi: 我 运道 好 ， 碰着 侬 搿能 个 朋友 。
+    en: I'm lucky to have met a friend like you.
+  fill:
+  - hanzi: 伊 顶 欢喜 ＿ ， 走 到 啥地方 侪 要 人家 看 伊 。
+    en: 'He loves the limelight: wherever he goes, people have to look at him.'
+    answer: 出风头
+  - hanzi: 屋里 呒没 钞票 ， 外头 还要 ＿ 。
+    en: There's no money at home, and outside they keep up a front.
+    answer: 装门面
+  - hanzi: 伊 个 衬衫 总归 ＿ 。
+    en: His shirts are always well pressed.
+    answer: 笔挺
+  - hanzi: 姆妈 ＿ 了 一 条 围巾 ， 就 是 忒 贵 。
+    en: Mum's taken a fancy to a scarf, only it's too expensive.
+    answer: 看中
+  - hanzi: 侬 讲 得 忒 快 ， 我 呒没 ＿ 。
+    en: 'You spoke too fast: I didn''t catch it.'
+    answer: 听清爽
+  say:
+  - hanzi: 讲 得 好 ！
+    en: Well said!
+  - hanzi: 我 呒没 听清爽 。
+    en: I couldn't hear clearly.
+  - hanzi: 覅 坍 我 个 台 ！
+    en: Don't show me up!

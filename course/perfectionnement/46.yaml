@@ -1,0 +1,272 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 46
+title:
+  en: Eating bean curd
+  hanzi: 吃豆腐
+genre: quiz
+review: false
+setting: The Shanghainese radio quiz again, the last Friday of August. This time every answer begins with "to eat". On one
+  side the auntie and Old Wang, on the other Sam and the boy.
+dialogue:
+- n: 1
+  speaker: 主持人
+  hanzi: 欢迎 大家 ！ 今朝 每 一 只[ʦᴀʔ55] 答案 ， 头 一 个 字 侪 是 “ 吃 ” 。 两 队 准备 好 了 伐 ？
+  en: Welcome! Tonight the first word of every answer is "eat". Are both teams ready?
+- n: 2
+  speaker: 外孙
+  hanzi: 外婆 ， 今朝 阿拉 勿 客气 个 噢 ！
+  en: We're not going to be polite tonight, Grandma!
+- n: 3
+  speaker: 阿姨
+  hanzi: 啥人 要 侬 客气 ！
+  en: Who asked you to be!
+- n: 4
+  speaker: 主持人
+  hanzi: 第 一 题 ： 小囡 数学 考 了 零 分 ， 叫 吃 啥 ？
+  en: 'Question one: a child gets nought in maths. What did he eat?'
+- n: 5
+  speaker: 外孙
+  hanzi: …… 吃鸭蛋 。 我 呒没 吃 过 个 噢 ！
+  en: … A duck's egg. I've never had one, mind!
+- n: 6
+  speaker: 主持人
+  hanzi: 加 十 分 ！ 第 二 题 ： 播音员 讲 到 一半 ， 闲话 停脱 了 ， 接勿牢 ？
+  en: 'Ten points! Question two: a presenter gets halfway through her sentence, stumbles, and can''t go on?'
+- n: 7
+  speaker: 老王
+  hanzi: 吃螺蛳 ！ 主持人 ， 侬 上个礼拜 也 吃 过 一 只[ʦᴀʔ55] ！
+  en: Eating snails! You had one yourself last week!
+- n: 8
+  speaker: 主持人
+  hanzi: …… 加 十 分 。 第 三 题 ： 有 人 到 饭店 里 吃 饱 了 ， 勿 付 钞票 就 走 ？
+  en: '… Ten points. Question three: a man goes into a restaurant, eats his fill, and leaves without paying?'
+- n: 9
+  speaker: 阿姨
+  hanzi: 吃白食 ！
+  en: Eating for nothing!
+- n: 10
+  speaker: 主持人
+  hanzi: 对 ！ 第 四 题 ： 老师 礼拜天 特别 教 一 个 学生 ， 人家 呒没 个 ？
+  en: 'Right! Question four: a teacher gives one pupil special lessons on Sundays that the others don''t get?'
+- n: 11
+  speaker: Sam
+  hanzi: 吃小灶 。 阿姨 就 是 搿能 教 我 个 ， 一 头 教 一 头 真个 有 物事 吃 。
+  en: Eating from the small stove. That's how the auntie teaches me. And with her there really is something to eat.
+- n: 12
+  speaker: 主持人
+  hanzi: 哈哈 ！ 第 五 题 ： 两 帮 人 有 矛盾 ， 到 茶馆 里 去 ， 请 人家 评 道理 ？
+  en: 'Ha ha! Question five: two gangs have a quarrel and go to a teahouse to have it judged?'
+- n: 13
+  speaker: 老王
+  hanzi: 吃讲茶 。 老底子 ， 讲 得 勿 好 ， 茶壶 就 飞 过来 了 ！
+  en: Eating talk-tea. In the old days, if the talk went badly, the teapots flew!
+- n: 14
+  speaker: 主持人
+  hanzi: 第 六 题 ： 人家 踢 侬 一 脚 ？
+  en: 'Question six: somebody gives you a kick?'
+- n: 15
+  speaker: 外孙
+  hanzi: 吃火腿 ！
+  en: Eating ham!
+- n: 16
+  speaker: 主持人
+  hanzi: 要是 踢 侬 个 是 外国人 呢 ？
+  en: And if the one who kicks you is a foreigner?
+- n: 17
+  speaker: 阿姨
+  hanzi: 吃外国火腿 ！ Sam ， 侬 踢 过 人家 伐 ？
+  en: Eating foreign ham! Sam, have you ever kicked anybody?
+- n: 18
+  speaker: Sam
+  hanzi: 呒没 ， 呒没 ！ 我 只 踢 足球 ！
+  en: Never! I only kick footballs!
+- n: 19
+  speaker: 主持人
+  hanzi: 下头 一 题 ： 老师 辣 侬 头 浪 敲 一 记 ？
+  en: 'Next question: the teacher raps you on the head?'
+- n: 20
+  speaker: 外孙
+  hanzi: 吃头塔 ！ 外婆 拨 我 吃 过 个 ！
+  en: Eating a head-pagoda! Grandma's given me some!
+- n: 21
+  speaker: 主持人
+  hanzi: 哈哈 ！ 一 个 人 讲 闲话 介 凶 ， 像 要 打相打 一样 ？
+  en: Ha ha! And someone who talks so roughly that you'd think he wanted a fight?
+- n: 22
+  speaker: 老王
+  hanzi: 吃生米饭 ！ 饭 呒没 烧 熟 ， 肚皮 痛 ， 脾气 当然 勿 好 ！
+  en: Eating raw rice! The rice wasn't cooked, his stomach aches, so naturally he's in a temper!
+- n: 23
+  speaker: 主持人
+  hanzi: 现在 四十 比 四十 …… 勿 对 ， 阿姨 搿 队 五十 。 下头 一 题 蛮 难 个 ： 心里 一直 勿 踏实 ， 听 了 人家 一 句 闲话 ， 就 放心 了 ？
+  en: 'Now, forty all… no, the auntie''s team has fifty. The next one''s hard: you''ve been uneasy for a long time, and
+    one word from somebody sets your mind at rest?'
+- n: 24
+  speaker: Sam
+  hanzi: 我 晓得 ！ 吃定心丸 ！
+  en: I know! Taking a calming pill!
+- n: 25
+  speaker: 主持人
+  hanzi: 对 个 ！ 五十 比 五十 ！ 着末脚 一 题 …… 嗯 ， 搿 题 有眼 勿好意思 。 男人 对 女人 动手动脚 ， 讲 勿二勿三 个 闲话 ？
+  en: Correct! Fifty all! The last question… Hm, this one's a little awkward. A man who can't keep his hands off women,
+    and says improper things to them?
+- n: 26
+  speaker: Sam
+  hanzi: 吃 …… 吃 啥 ？ 吃 外卖 ？
+  en: Eating… eating what? Takeaway?
+- n: 27
+  speaker: 阿姨
+  hanzi: 吃豆腐 ！
+  en: Eating bean curd!
+- n: 28
+  speaker: 主持人
+  hanzi: 阿姨 对 了 ！ 阿姨 搿 队 赢 了 ！
+  en: The auntie's right! The auntie's team has won!
+- n: 29
+  speaker: Sam
+  hanzi: 为啥 是 豆腐 ？
+  en: Why bean curd?
+- n: 30
+  speaker: 阿姨
+  hanzi: 豆腐 末 ， 又 白 又 嫩 ， 手 一 碰 就 坏脱 。 啥人 敢 吃 我 豆腐 ， 我 请 伊 吃 耳光 ！
+  en: Bean curd's white and tender, and spoils if you touch it. If anybody tries to eat mine, I'll give him a slap to eat!
+- n: 31
+  speaker: 老王
+  hanzi: …… 我 晓得 个 ， 我 晓得 个 。
+  en: … I know, I know.
+- n: 32
+  speaker: 主持人
+  hanzi: 奖品 是 一 盒 五香 豆腐干 ， 大家 真个 好 吃 个 ！
+  en: And the prize is a box of five-spice dried bean curd, which you really may eat!
+notes:
+- ref: 5
+  topic: vocab
+  text: '吃鸭蛋 {吃鸭蛋} "to eat a duck''s egg": to get nought. 考零分 {零} "to score zero".'
+- ref: 7
+  topic: vocab
+  text: '吃螺蛳 {吃螺蛳} "to eat snails": to stumble in the middle of a sentence, on the stage or on the air.'
+- ref: 9
+  topic: vocab
+  text: '吃白食 {吃白食} "to eat without paying": 白 "for nothing".'
+- ref: 11
+  topic: vocab
+  text: '吃小灶 {吃小灶} "to eat from the small stove": to be given special treatment. In the army and the work units, the big
+    stove cooked for everyone and the small one for a few.'
+- ref: 13
+  topic: culture
+  text: '吃讲茶 {吃讲茶}: in the Shanghai of the 1920s and 30s, quarrels between gangs, and between ordinary people too, were
+    settled over tea in front of the whole house. The loser paid for everybody.'
+- ref: 15
+  topic: vocab
+  text: '吃火腿 {吃火腿} "to get a kick": 火腿 "ham" has 腿 "leg" in it. 吃外国火腿 {吃外国火腿} belongs to the days of the concessions, and
+    was no joke then.'
+- ref: 19
+  topic: vocab
+  text: '吃头塔 {吃头塔} "to get a rap on the head". 吃生米饭 {吃生米饭} "to have eaten raw rice": to be rude and aggressive for no reason.'
+- ref: 23
+  topic: vocab
+  text: 踏实 {踏实} "easy in one's mind".
+- ref: 24
+  topic: vocab
+  text: 吃定心丸 {吃定心丸} "to take a pill that settles the heart".
+- ref: 25
+  topic: vocab
+  text: 动手动脚 {动手动脚} "to paw at, to be too free with one's hands".
+- ref: 27
+  topic: vocab
+  text: '吃豆腐 {吃豆腐} "to eat bean curd": to take liberties with a woman, by word or hand. Between old friends it can be harmless
+    teasing; anywhere else it is an accusation.'
+- ref: 27
+  topic: culture
+  text: '吃豆腐饭 is something else altogether: the meal of bean curd after a funeral.'
+- ref: 30
+  topic: grammar
+  text: '吃我豆腐 "take liberties with me", 请伊吃耳光 "treat him to a slap": the person goes in after the verb.'
+- ref: 31
+  topic: grammar
+  text: '个 at the end of 我晓得个 assures and calms: "yes, yes, I know". You will hear more of it in 进修 47.'
+- ref: 32
+  topic: vocab
+  text: 豆腐干 {豆腐干} "pressed dried bean curd".
+new_words:
+- hanzi: 主持人
+  en: presenter
+- hanzi: 接勿牢
+  en: cannot catch, cannot go on
+- hanzi: 吃头塔
+  en: to get a rap on the head
+- hanzi: 吃生米饭
+  en: to be rude and aggressive
+- hanzi: 吃豆腐
+  en: to take liberties with (a woman)
+- hanzi: 答案
+  en: answer
+- hanzi: 吃鸭蛋
+  en: to get nought
+- hanzi: 播音员
+  en: radio announcer
+- hanzi: 吃螺蛳
+  en: to stumble over one's words
+- hanzi: 吃白食
+  en: to eat without paying
+- hanzi: 吃小灶
+  en: to get special treatment
+- hanzi: 矛盾
+  en: conflict
+- hanzi: 茶馆
+  en: teahouse
+- hanzi: 评
+  en: to judge
+- hanzi: 吃讲茶
+  en: to settle a quarrel over tea
+- hanzi: 吃火腿
+  en: to get a kick
+- hanzi: 吃外国火腿
+  en: to be kicked by a foreigner
+- hanzi: 踏实
+  en: easy in one's mind
+- hanzi: 吃定心丸
+  en: to have one's mind set at rest
+- hanzi: 动手动脚
+  en: to paw at
+- hanzi: 五香
+  en: five-spice
+- hanzi: 豆腐干
+  en: dried bean curd
+- hanzi: 女人
+  en: woman
+exercises:
+  translate:
+  - hanzi: 侬 手 摆 好 ， 覅 动手动脚 ！
+    en: Keep your hands to yourself!
+  - hanzi: 伊 勿 做 事体 ， 日日 辣 朋友 屋里 吃白食 。
+    en: He doesn't work. He eats at his friends' every day for nothing.
+  - hanzi: 医生 讲 勿要紧 ， 我 像 吃定心丸 一样 。
+    en: 'The doctor said it was nothing: it was as if I''d taken a calming pill.'
+  - hanzi: 伊 一 紧张 ， 讲 闲话 就 要 吃螺蛳 。
+    en: As soon as he's nervous he stumbles over his words.
+  - hanzi: 两 家 人家 有 矛盾 ， 居委会 来 帮 伊拉 评 道理 。
+    en: When two families quarrel, the neighbourhood committee comes to judge between them.
+  fill:
+  - hanzi: 考试 勿 看 书 ， 当心 ＿ ！
+    en: Go into the exam without opening a book and you'll get nought!
+    answer: 吃鸭蛋
+  - hanzi: 伊 数学 介 好 ， 是 老师 拨 伊 ＿ 个 。
+    en: He's so good at maths because the teacher gives him extra lessons.
+    answer: 吃小灶
+  - hanzi: 事体 呒没 办 好 ， 我 心里 勿 ＿ 。
+    en: Until it's settled I shan't be easy in my mind.
+    answer: 踏实
+  - hanzi: 老底子 ， 两 帮 人 吵相骂 ， 就 到 茶馆 里 去 ＿ 。
+    en: In the old days, when two gangs quarrelled, they went to the teahouse to settle it over tea.
+    answer: 吃讲茶
+  - hanzi: 搿 个 男人 勿二勿三 ， 欢喜 吃 人家 ＿ 。
+    en: 'That man''s no good: he likes taking liberties with women.'
+    answer: 豆腐
+  say:
+  - hanzi: 着末脚 一 题 ！
+    en: Last question!
+  - hanzi: 我 呒没 吃 过 个 ！
+    en: I've never had any!
+  - hanzi: 覅 动手动脚 ！
+    en: Keep your hands off!

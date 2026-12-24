@@ -1,0 +1,250 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 48
+title:
+  en: Tricks up his sleeve
+  hanzi: 花样经
+genre: play
+review: false
+setting: The last day of August, Xiao Zhang's birthday. A-Qiang has planned a surprise at her old flat, five floors up with
+  no lift. Sam is behind the sofa, Xiao Li behind the curtain.
+dialogue:
+- n: 1
+  speaker: 阿强
+  hanzi: 大家 囥 囥 好 ！ 伊 一 开 门 ， 灯 一 亮 ， 㑚 就 跳 出来 ， 懂 伐 ？
+  en: Hide, everybody! She opens the door, the light goes on, and you jump out. Got it?
+- n: 2
+  speaker: 小李
+  hanzi: 阿强 ， 侬 花样经 真 多 ！ 搿 种 花头 ， 侬 从 啥地方 学 来 个 ？
+  en: You're full of tricks, A-Qiang! Where do you pick up this sort of thing?
+- n: 3
+  speaker: 阿强
+  hanzi: 网浪 看 来 个 。 花 末 ， 有 了 ； 彩带 末 ， 有 了 ； 气球 末 …… 气球 呢 ？
+  en: 'Online. Flowers: check. Streamers: check. Balloons… Where are the balloons?'
+- n: 4
+  speaker: Sam
+  hanzi: 气球 辣 我 屁股 下头 。 …… 碰 ！
+  en: I'm sitting on them… Bang!
+- n: 5
+  speaker: 阿强
+  hanzi: Sam ！ ！ 搿 是 着末脚 一 只[ʦᴀʔ55] ！
+  en: Sam!! That was the last one!
+- n: 6
+  speaker: 小李
+  hanzi: 嘘 ！ 楼梯 浪 有 声音 ！ 关 灯 ！ 我 囥 辣 窗帘 后头 。
+  en: Shh! Someone's on the stairs! Lights off! I'm behind the curtain.
+- n: 7
+  speaker: Text
+  hanzi: 大家 勿响 。 门 开 了 ， 灯 亮 了 。
+  en: Silence. The door opens. The light goes on.
+- n: 8
+  speaker: 阿强
+  hanzi: 祝 侬 生日 快乐 ！ ！ …… 房东 阿姨 ？
+  en: Happy birthday!! … Landlady?
+- n: 9
+  speaker: 房东
+  hanzi: 喔唷 妈呀 ！ 我 心脏病 也 要 吓 出来 了 ！ 㑚 辣 做 啥 ？ 花里八腊 ， 挂 得 像 菜场 一样 ！
+  en: 'Goodness gracious! You nearly gave me a heart attack! What are you up to? All these gaudy things: it looks like a
+    market!'
+- n: 10
+  speaker: 阿强
+  hanzi: 对勿起 对勿起 ！ 今朝 小张 生日 ， 搿 是 惊喜 ， 要 瞒牢 伊 个 ！
+  en: 'I''m so sorry! It''s Xiao Zhang''s birthday today, and this is a surprise: she mustn''t know!'
+- n: 11
+  speaker: 房东
+  hanzi: 小伙子 花功 蛮 好 末 。 我 老公 四十 年 ， 一 朵 花 也 呒没 送 过 。
+  en: You know how to please a girl, young man. My husband hasn't given me a single flower in forty years.
+- n: 12
+  speaker: 小李
+  hanzi: 又 有 人 来 了 ！ 房东 阿姨 ， 侬 也 囥 起来 ！
+  en: Someone else is coming! You hide too, Auntie!
+- n: 13
+  speaker: Text
+  hanzi: 灯 关 了 ， 又 亮 了 。
+  en: The light goes off, and on again.
+- n: 14
+  speaker: 大家
+  hanzi: 小张 ， 生日 快乐 ！ ！
+  en: Happy birthday!!
+- n: 15
+  speaker: 小张
+  hanzi: 啊 ！ ！ …… 㑚 …… 阿强 ， 是 侬 弄 个 ？
+  en: Ah!! … You… A-Qiang, did you do this?
+- n: 16
+  speaker: 阿强
+  hanzi: 是 …… 是 个 。 花 末 ， 有眼 软 了 ； 蛋糕 末 ， 有眼 歪 了 ； 气球 末 ， 拨 Sam 坐脱 了 。
+  en: Yes… yes. The flowers have drooped a bit, the cake's a bit lopsided, and as for the balloons, Sam sat on them.
+- n: 17
+  speaker: 小张
+  hanzi: 房东 阿姨 也 辣海 啊 ？ 搿 是 啥个 外插花 ？
+  en: And my landlady's here too? What's that doing in the programme?
+- n: 18
+  speaker: 房东
+  hanzi: 我 是 来 收 电费 个 ！
+  en: I only came to collect the electricity money!
+- n: 19
+  speaker: 小张
+  hanzi: 哈哈 ！ 阿强 ， 侬 从前 勿 是 讲 浪漫 呒没 用场 ， 顶 怕 搿 种 花头花脑 个 物事 ？
+  en: Ha ha! A-Qiang, didn't you use to say that romance was useless? You always hated this kind of fuss.
+- n: 20
+  speaker: 阿强
+  hanzi: 从前 是 从前 。 侬 去 了 一 年 ， 我 想 ， 花架子 也 要 学 一眼 ， 否则 侬 要 嫌 我 土 ， 嫌 我 木噱噱 。
+  en: That was then. You were away for a year, and I thought I'd better learn a few flourishes, or you'd find me dull and
+    wooden.
+- n: 21
+  speaker: 小张
+  hanzi: 侬 当仔 我 欢喜 花俏 个 ？
+  en: You thought I liked that sort of thing?
+- n: 22
+  speaker: 阿强
+  hanzi: 侬 今朝 着 得 介 花俏 ， 头发 也 剪短 了 …… 我 有眼 吓 。
+  en: You're dressed so smartly today, and you've had your hair cut short… I'm a little scared.
+- n: 23
+  speaker: 小张
+  hanzi: 头发 末 是 新 个 ， 人 末 ， 还是 老 个 。
+  en: The hair's new. The person's the same old one.
+- n: 24
+  speaker: 阿强
+  hanzi: 葛末 …… 我 还 有 一 桩 事体 …… 花露水 呒没 个 ， 就 爽快 讲 了 。
+  en: Well then… There's one more thing… I haven't any fine words left, so I'll just say it.
+- n: 25
+  speaker: 小李
+  hanzi: （ 轻轻 ） Sam ， 要 来 了 要 来 了 ！
+  en: (under his breath) Sam, here it comes!
+- n: 26
+  speaker: 阿强
+  hanzi: 小张 ， 侬 …… 侬 肯 勿 肯 ……
+  en: Xiao Zhang, will… will you…
+- n: 27
+  speaker: 房东
+  hanzi: 小姑娘 ， 答应 伊 呀 ！ 我 电费 勿 收 了 ！
+  en: Say yes, girl! I'll let you off the electricity!
+- n: 28
+  speaker: 小张
+  hanzi: （ 点头 ） 房东 阿姨 ， 电费 侬 收 伐 。 阿强 ， 我 答应 侬 。
+  en: '(nodding) Do take the money, Auntie. A-Qiang: yes.'
+notes:
+- ref: 2
+  topic: vocab
+  text: '花样经 {花样经} "trick, bright idea". 花 "flower" stands for all that is varied, showy and not quite serious, and has
+    a large family: this lesson presents it.'
+- ref: 3
+  topic: grammar
+  text: '花末，有了；彩带末，有了…: a chain of topics, each marked with 末, each with its comment. In line 16 the same chain comes back
+    with worse news.'
+- ref: 4
+  topic: vocab
+  text: 气球 {气球} "balloon". 屁股 {屁股} "behind, bottom".
+- ref: 9
+  topic: vocab
+  text: 花里八腊 {花里八腊} "gaudy, all colours at once". 妈呀 "mother!", a cry of fright.
+- ref: 11
+  topic: vocab
+  text: '花功 {花功} "skill in pleasing": usually of men with women, and usually with a raised eyebrow.'
+- ref: 17
+  topic: vocab
+  text: 外插花 {外插花} "something not in the programme", literally "a flower stuck in from outside".
+- ref: 19
+  topic: vocab
+  text: 花头花脑 {花头花脑} "fussy, fancy, full of little tricks".
+- ref: 20
+  topic: vocab
+  text: '花架子 {花架子} "flourishes, mere show": first said of boxing that looks well and wouldn''t hurt anyone. 土 {土} "countrified,
+    dull".'
+- ref: 21
+  topic: vocab
+  text: 花俏 {花俏} "smart and showy", of dress; "flirtatious", of talk.
+- ref: 23
+  topic: grammar
+  text: '头发末…，人末…: two topics set against each other (进修 25).'
+- ref: 24
+  topic: vocab
+  text: 花露水 (进修 41) is floral water; here, "charm, the gift of pleasing".
+- ref: 26
+  topic: grammar
+  text: '肯勿肯 "are you willing or not?": 肯 (lesson 90; 进修 27). He never reaches the verb.'
+- ref: 27
+  topic: culture
+  text: The landlady has known Xiao Zhang since lesson 64.
+- ref: 28
+  topic: grammar
+  text: '侬收伐 "do take it": 伐 after an order softens it into an invitation.'
+new_words:
+- hanzi: 花样经
+  en: trick, bright idea
+- hanzi: 气球
+  en: balloon
+- hanzi: 屁股
+  en: bottom
+- hanzi: 妈呀
+  en: goodness!
+- hanzi: 花里八腊
+  en: gaudy
+- hanzi: 花功
+  en: skill in pleasing
+- hanzi: 坐脱
+  en: to sit on and ruin
+- hanzi: 外插花
+  en: thing not in the programme
+- hanzi: 电费
+  en: electricity bill
+- hanzi: 花头花脑
+  en: fussy, full of little tricks
+- hanzi: 花架子
+  en: mere show, flourishes
+- hanzi: 土
+  en: dull, countrified
+- hanzi: 花俏
+  en: smart and showy
+- hanzi: 剪短
+  en: to cut short
+- hanzi: 窗帘
+  en: curtain
+- hanzi: 彩带
+  en: streamer
+- hanzi: 惊喜
+  en: pleasant surprise
+- hanzi: 瞒牢
+  en: to keep hidden from
+- hanzi: 心脏病
+  en: heart attack, heart disease
+- hanzi: 浪漫
+  en: romantic
+- hanzi: 木噱噱
+  en: wooden, slow
+- hanzi: 点头
+  en: to nod
+exercises:
+  translate:
+  - hanzi: 侬 又 辣 弄 啥个 花样经 ？
+    en: What trick are you up to now?
+  - hanzi: 搿 件 衣裳 花里八腊 ， 我 勿 欢喜 。
+    en: 'This dress is gaudy: I don''t like it.'
+  - hanzi: 钞票 末 呒没 ， 辰光 末 倒 有 。
+    en: Money I haven't got. Time I have.
+  - hanzi: 伊 肯 勿 肯 来 ， 我 勿 晓得 。
+    en: I don't know whether he's willing to come.
+  - hanzi: 今朝 已经 蛮 忙 了 ， 侬 覅 再 来 外插花 ！
+    en: 'We''re busy enough today: don''t bring in anything extra!'
+  fill:
+  - hanzi: 伊 讲 得 好听 ， 侪 是 ＿ ， 呒没 用场 个 。
+    en: It sounds fine, but it's all show and no use.
+    answer: 花架子
+  - hanzi: 伊 ＿ 好 ， 小姑娘 侪 欢喜 伊 。
+    en: 'He knows how to please: all the girls like him.'
+    answer: 花功
+  - hanzi: 天 热 ， 伊 拿 头发 ＿ 了 。
+    en: It was hot, so she had her hair cut short.
+    answer: 剪短
+  - hanzi: 上个月 ＿ 介 贵 ， 空调 开 得 忒 多 了 ！
+    en: 'Last month''s electricity bill was so high: we''ve had the air conditioning on too much!'
+    answer: 电费
+  - hanzi: 小囡 过 生日 ， 房间 里 挂 了 十 只[ʦᴀʔ55] ＿ 。
+    en: For the child's birthday ten balloons were hung in the room.
+    answer: 气球
+  say:
+  - hanzi: 吓煞 我 了 ！
+    en: You nearly gave me a heart attack!
+  - hanzi: 我 答应 侬 。
+    en: Yes, I will.
+  - hanzi: 是 侬 弄 个 ？
+    en: Did you do this?

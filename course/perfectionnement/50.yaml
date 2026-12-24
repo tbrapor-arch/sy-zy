@@ -1,0 +1,259 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 50
+title:
+  en: How do you write it?
+  hanzi: 正字
+genre: dialogue
+review: false
+setting: September. The lane newsletter wants a page from Sam, and for the first time it is to be in Shanghainese. He has
+  written a draft, and has made the mistake of showing it to three people at once.
+dialogue:
+- n: 1
+  speaker: Sam
+  hanzi: 草稿 我 写 好 了 ， 编辑 礼拜五 要 。 㑚 帮 我 看看 ， 有 错别字 伐 ？
+  en: The draft's finished, and the editor wants it by Friday. Would you look and see if there are any wrong characters?
+- n: 2
+  speaker: 阿姨
+  hanzi: 我 看看 …… “ 上海闲话 ” 个 “ 闲 ” ， 侬 写 得 对 个 。 空 个 辰光 讲 个 话 ， 就 是 闲话 。
+  en: 'Let me see… 闲话, you''ve got that right. What people say when they''re idle: idle talk.'
+- n: 3
+  speaker: 老王
+  hanzi: 错 了 ！ 书 浪 写 “ 言话 ” 。 言 末 ， 讲 ； 话 末 ， 话 。 哪能 会得 是 空 个 辰光 讲 个 ？
+  en: Wrong! In books it's 言话. 言 is to speak, 话 is speech. What has it to do with being idle?
+- n: 4
+  speaker: 外孙
+  hanzi: 老王 爷爷 ， 我 手机 浪 打 出来 ， 是 “ 闲话 ” 。
+  en: When I type it on my phone, Grandpa Wang, it comes out as 闲话.
+- n: 5
+  speaker: 老王
+  hanzi: 手机 晓得 啥 ！ 我 讲 个 是 本字 ， 侬 讲 个 是 俗写 。
+  en: What does a phone know! I'm telling you the original character. Yours is just how people write it.
+- n: 6
+  speaker: Sam
+  hanzi: 葛末 啥 叫 本字 ？
+  en: And what's an "original character"?
+- n: 7
+  speaker: 老王
+  hanzi: 本字 末 ， 就 是 老底子 真正 个 搿 个 字 。 有个 勿 晓得 了 ， 大家 就 寻 一 个 声音 一样 个 来 代 。
+  en: It's the character that really belonged to the word, long ago. Some have been forgotten, so people take another that
+    sounds the same.
+- n: 8
+  speaker: 阿姨
+  hanzi: 我 从小 到 大 ， 从来 呒没 写 过 上海闲话 。 讲 是 讲 ， 写 末 ， 侪 写 普通话 。
+  en: I've never in my life written Shanghainese. One spoke it. When it came to writing, one wrote Mandarin.
+- n: 9
+  speaker: Sam
+  hanzi: 真个 啊 ？ 侬 贴 辣 我 门口 搿 张 纸头 ， 勿 是 上海闲话 啊 ？
+  en: Really? And the note you stuck on my door, wasn't that Shanghainese?
+- n: 10
+  speaker: 阿姨
+  hanzi: 搿 个 …… 搿 个 是 拨 侬 看 个 ， 勿 算 ！
+  en: That… that was only for you, it doesn't count!
+- n: 11
+  speaker: 老王
+  hanzi: 所以 讲 ， 呒没 标准 个 。 侬 看 ， 搿搭 又 来 了 ： “ 辣海 ” 。 我 看 过 个 书 ， 有个 写 “ 垃拉 ” ， 有个 写 “ 拉海 ” 。
+  en: 'That''s just it, there''s no standard. Look, here''s another: 辣海. In the books I''ve read, some write 垃拉, some 拉海.'
+- n: 12
+  speaker: 外孙
+  hanzi: 介 许多 写法 ！ 老师 要是 来 改 ， 侪 要 吃鸭蛋 ！
+  en: So many ways of writing it! If my teacher marked them, everyone would get nought!
+- n: 13
+  speaker: Sam
+  hanzi: 我 顶 吃勿准 个 是 句子 着末脚 搿 个 字 。 “ 好伐 ” ， 我 写 “ 伐 ” 。
+  en: What I'm least sure of is the word at the end of a sentence. In 好伐 I write 伐.
+- n: 14
+  speaker: 老王
+  hanzi: “ 伐 ” 是 打仗 个 意思 ！ 人家 写 书 个 ， 写 “ 𠲎 ” ， 旁边 有 只[ʦᴀʔ55] 口 。
+  en: But 伐 means to make war! People who write books write 𠲎, with a mouth beside it.
+- n: 15
+  speaker: 外孙
+  hanzi: 搿 个 字 我 手机 里 呒没 ！
+  en: That one isn't on my phone!
+- n: 16
+  speaker: 阿姨
+  hanzi: “ 好伐 ” 末 打仗 ， 有 啥 关系 ？ 听得懂 就 好 了 ！
+  en: So 好伐 has turned into a war, what does it matter? As long as people understand!
+- n: 17
+  speaker: Sam
+  hanzi: 小说 里 还 有 “ 哉 ” ， “ 迭个 ” ， 我 讲 出去 ， 人家 要 笑 个 。
+  en: And then in novels there's 哉, and 迭个. If I say those, people laugh.
+- n: 18
+  speaker: 老王
+  hanzi: 搿 是 老派 。 我 爷爷 讲 “ 来 哉 ” ， 我 爷 讲 “ 来 了 ” ， 讲 得 慢 ； 小囡 现在 讲 “ 来 了 ” ， 一歇歇 就 滑过去 了 。
+  en: That's the old school. My grandfather said 来哉. My father said 来了, and took his time over it. Children say 来了 now,
+    and it's gone in a flash.
+- n: 19
+  speaker: 外孙
+  hanzi: 阿拉 是 新派 ！ 阿拉 班级 里 ， 讲 上海闲话 个 只 有 四 个 人 。
+  en: We're the new school! In my class only four of us speak Shanghainese.
+- n: 20
+  speaker: 阿姨
+  hanzi: …… 几 个 ？
+  en: … How many?
+- n: 21
+  speaker: 外孙
+  hanzi: 四 个 。 我 也 算 辣海 。
+  en: Four. Counting me.
+- n: 22
+  speaker: Sam
+  hanzi: 所以 我 想 写 下来 。 写 得 勿 对 ， 总 比 勿 写 好 。
+  en: That's why I want to write it down. Better written wrongly than not written at all.
+- n: 23
+  speaker: 老王
+  hanzi: …… 搿 句 闲话 ， 对 个 。
+  en: … Now that is true.
+- n: 24
+  speaker: 阿姨
+  hanzi: 葛末 侬 介 许多 写法 ， 到底 选 阿里 种 ？
+  en: So with all these ways of writing, which will you choose?
+- n: 25
+  speaker: Sam
+  hanzi: 我 选 大家 侪 看得懂 个 。 辣 旁边 再 写 一 句 ： “ 有个 字 ， 老王 勿 同意 。 ”
+  en: 'The one that everybody can read. And beside it I''ll put: "Some of these characters are contested by Old Wang."'
+- n: 26
+  speaker: 老王
+  hanzi: 哈哈 ！ 好 ！ 侬 就 搿能 写 ！
+  en: Ha ha! Good! You write that!
+- n: 27
+  speaker: 阿姨
+  hanzi: 题目 叫 啥 ？
+  en: What's it called?
+- n: 28
+  speaker: Sam
+  hanzi: “ 阿姨 个 纸头 ” 。 我 写 个 就 是 侬 贴 辣 门口 个 搿 张 。
+  en: '"The Auntie''s Note". It''s about the one you stuck on my door.'
+- n: 29
+  speaker: 阿姨
+  hanzi: …… 搿 有 啥 好 写 个 ！ 侬 只[ʦᴀʔ55] 戆大 。 …… 拨 我 ， 我 来 看看 有 错别字 伐 。
+  en: … What is there to write about that! You silly boy. … Give it here. I'll see if there are any wrong characters.
+notes:
+- ref: 1
+  topic: vocab
+  text: 错别字 {错别字} "a wrong or miswritten character".
+- ref: 2
+  topic: grammar
+  text: '闲话 "speech" has nothing to do with being idle: the character is borrowed for its sound. The auntie''s explanation
+    is charming, and wrong.'
+- ref: 3
+  topic: vocab
+  text: 言话 {言话} is how Qian Nairong and the dictionaries write the same word. This course writes 闲话, as most people do.
+- ref: 5
+  topic: vocab
+  text: 本字 {本字} "the original character" of a word, which scholars look for in old rhyme books; 俗写 {俗写} "the popular spelling".
+- ref: 7
+  topic: culture
+  text: Shanghainese has never been taught at school, so nobody was ever told how to write it. Novels of the 1890s, newspapers,
+    opera scripts, and now telephones have each found their own way.
+- ref: 11
+  topic: vocab
+  text: 垃拉 {垃拉} and 拉海 {拉海} are older spellings of what the course writes 辣辣 and 辣海.
+- ref: 14
+  topic: vocab
+  text: 𠲎 {𠲎} is the character that the dictionaries use for the question particle, our 伐. Many telephones cannot show it,
+    and that is why the course does without.
+- ref: 16
+  topic: grammar
+  text: '听得懂就好了 "as long as one is understood, fine": …就好了 closes a dispute.'
+- ref: 17
+  topic: vocab
+  text: 哉 {哉} is the older 了 of a new situation; you met it, with 迭个, in lesson 100.
+- ref: 18
+  topic: vocab
+  text: 老派 {老派} "the old school" and 新派 {新派} "the new school" are also the linguists' words for the speech of the older
+    and the younger generations.
+- ref: 21
+  topic: culture
+  text: The figure is the story's, not a statistic. But surveys agree that most children of the city now understand Shanghainese
+    better than they speak it, and many do neither.
+- ref: 22
+  topic: grammar
+  text: '总比勿写好 "is after all better than not writing": 总比…好.'
+- ref: 25
+  topic: vocab
+  text: 同意 (lesson 77) "to agree".
+- ref: 28
+  topic: culture
+  text: The note is that of 进修 8. Here the first half of 进修 ends. From here on, go back and read lesson 1 of this part again,
+    aloud, with the page covered.
+new_words:
+- hanzi: 言
+  en: speech, to speak (bookish)
+- hanzi: 草稿
+  en: draft
+- hanzi: 编辑
+  en: editor
+- hanzi: 标准
+  en: standard
+- hanzi: 正字
+  en: the correct character
+- hanzi: 错别字
+  en: miswritten character
+- hanzi: 言话
+  en: speech (the dictionaries' spelling of 闲话)
+- hanzi: 本字
+  en: original character
+- hanzi: 俗写
+  en: popular spelling
+- hanzi: 有个
+  en: some
+- hanzi: 贴
+  en: to stick
+- hanzi: 垃拉
+  en: older spelling of 辣辣
+- hanzi: 拉海
+  en: older spelling of 辣海
+- hanzi: 句子
+  en: sentence
+- hanzi: 打仗
+  en: to make war
+- hanzi: 𠲎
+  en: dictionary spelling of 伐
+- hanzi: 哉
+  en: older 了
+- hanzi: 滑过去
+  en: to slip by
+- hanzi: 老派
+  en: old school
+- hanzi: 新派
+  en: new school
+- hanzi: 班级
+  en: class
+- hanzi: 选
+  en: to choose
+- hanzi: 好伐
+  en: all right?
+exercises:
+  translate:
+  - hanzi: 搿 个 字 写 得 勿 对 ， 是 错别字 。
+    en: 'This character''s wrong: it''s a mistake.'
+  - hanzi: 迟到 总 比 勿 来 好 。
+    en: Better late than not at all.
+  - hanzi: 一 个 词 有 三 种 写法 ， 侪 可以 。
+    en: The word can be written in three ways, and all will do.
+  - hanzi: 老派 讲 “ 迭个 ” ， 新派 讲 “ 搿个 ” 。
+    en: The old school say 迭个, the new school 搿个.
+  - hanzi: 我 贴 了 一 张 纸头 辣 门 浪 。
+    en: I've stuck a note on the door.
+  fill:
+  - hanzi: 上海闲话 哪能 写 ， 我 总归 ＿ 。
+    en: I'm never sure how to write Shanghainese.
+    answer: 吃勿准
+  - hanzi: 两 件 侪 好看 ， 侬 ＿ 一 件 。
+    en: 'They''re both nice: choose one.'
+    answer: 选
+  - hanzi: 阿拉 ＿ 里 有 三十 个 同学 。
+    en: There are thirty of us in our class.
+    answer: 班级
+  - hanzi: 今朝 我 呒没 空 ， 叫 小李 ＿ 我 去 。
+    en: 'I''ve no time today: ask Xiao Li to go in my place.'
+    answer: 代
+  - hanzi: 搿 个 ＿ 忒 长 ， 我 看勿懂 。
+    en: 'This sentence is too long: I can''t follow it.'
+    answer: 句子
+  say:
+  - hanzi: 有 啥 关系 ？
+    en: What does it matter?
+  - hanzi: 哪能 写 个 ？
+    en: How do you write it?
+  - hanzi: 听得懂 就 好 了 。
+    en: As long as people understand.

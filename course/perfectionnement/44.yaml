@@ -1,0 +1,243 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 44
+title:
+  en: Rice bowls
+  hanzi: 饭碗头
+genre: interview
+review: false
+setting: 'The Shanghainese radio programme again: "Work, then and now". The guests are the auntie''s brother, Old Zhou,
+  thirty years in a Pudong factory, and A-Qiang, five months in a company of eight.'
+dialogue:
+- n: 1
+  speaker: 主持人
+  hanzi: 听众 朋友 ， 今朝 阿拉 讲 饭碗头 。 老周 ， 侬 辣 一 只[ʦᴀʔ55] 厂 里 做 了 三十 年 ？
+  en: Listeners, today we're talking about rice bowls. Old Zhou, you worked in one factory for thirty years?
+- n: 2
+  speaker: 老周
+  hanzi: 三十 年 零 四 个 号头 。 搿 个 辰光 叫 铁饭碗 ， 掼 辣 地浪 也 勿 会得 碎 。
+  en: Thirty years and four months. It was called an iron rice bowl. You could throw it on the floor and it wouldn't break.
+- n: 3
+  speaker: 主持人
+  hanzi: 阿强 ， 侬 个 饭碗 呢 ？
+  en: And your bowl, A-Qiang?
+- n: 4
+  speaker: 阿强
+  hanzi: 我 个 末 ， 玻璃 个 。 看看 蛮 漂亮 ， 手 里 要 捏 牢 。
+  en: Mine? It's glass. Nice to look at, but you have to hold on tight.
+- n: 5
+  speaker: 老周
+  hanzi: 旧年 侬 勿 是 敲脱 过 一 只[ʦᴀʔ55] ？
+  en: Didn't you break one last year?
+- n: 6
+  speaker: 阿强
+  hanzi: 是 个 。 公司 关门 ， 我 卷铺盖 ， 日日 坐 辣 公园 里 ， 勿 敢 讲 拨 女朋友 听 。
+  en: I did. The company closed, I had to pack my bags, and I sat in the park every day, afraid to tell my girlfriend.
+- n: 7
+  speaker: 主持人
+  hanzi: 老周 ， 从前 真个 勿 会得 卷铺盖 啊 ？
+  en: Old Zhou, is it true that nobody ever got the sack in those days?
+- n: 8
+  speaker: 老周
+  hanzi: 卷 末 勿 卷 个 。 不过 生活 做 得 好 做 得 坏 ， 侪 是 三十六 块 ， 啥人 高兴 卖力 ？
+  en: Sack? Nobody got the sack. But whether you worked well or badly it was thirty-six yuan, so who felt like working hard?
+- n: 9
+  speaker: 主持人
+  hanzi: 侬 卖力 伐 ？
+  en: Did you work hard?
+- n: 10
+  speaker: 老周
+  hanzi: 我 末 ， 当然 卖力 ！ …… 好 ， 我 讲 真 闲话 ： 夏天 厂 里 发 冷饮 个 日脚 ， 特别 卖力 。
+  en: 'Me? Of course I did! … All right, the truth: especially on the days they gave out cold drinks.'
+- n: 11
+  speaker: 阿强
+  hanzi: 阿拉 现在 是 ， 做 得 好 末 ， 有 奖金 ； 做 得 勿 好 末 ， 坐冷板凳 。
+  en: With us now, if you do well you get a bonus. If you do badly you're left on the cold bench.
+- n: 12
+  speaker: 主持人
+  hanzi: 听讲 侬 老板 只 有 三十 岁 ？
+  en: I hear your boss is only thirty.
+- n: 13
+  speaker: 阿强
+  hanzi: 是 末 ！ 伊 本事 大 ， 大家 侪 买账 。 对 客户 ， 伊 从来 勿 吹 。
+  en: He is indeed! He's very capable, and everyone respects him. And he never boasts to a client.
+- n: 14
+  speaker: 老周
+  hanzi: 搿 个 好 。 阿拉 从前 个 主任 ， 顶 欢喜 卖关子 。 侬 问 伊 一 桩 事体 ， 伊 笑 一 笑 ， 讲 ： 侬 猜猜看 。
+  en: 'That''s good. Our old section head loved to keep you guessing. You''d ask him something, and he''d smile and say:
+    have a guess.'
+- n: 15
+  speaker: 主持人
+  hanzi: 还 有 “ 卖人情 ” ， “ 买面子 ” ， 上海人 上班 ， 像 开 店 一样 ！
+  en: And then there's "selling a favour" and "buying face". When the Shanghainese go to work, it's like running a shop!
+- n: 16
+  speaker: 老周
+  hanzi: 店 是 要 开 个 。 不过 有 两 桩 事体 勿 好 做 ： 斩 人家 一 刀 ， 敲 人家 竹杠 。
+  en: 'One has to run a shop. But two things one doesn''t do: cut one''s customers with a knife, and knock on their bamboo
+    poles.'
+- n: 17
+  speaker: 阿强
+  hanzi: 葛末 “ 套牢 ” 呢 ？ 老周 爷叔 ， 侬 退休 工资 勿 是 侪 买 了 股票 ？
+  en: And what about getting stuck, Uncle Zhou? Didn't you put all your pension into shares?
+- n: 18
+  speaker: 老周
+  hanzi: 覅 讲 了 覅 讲 了 ！ 垃圾股 ！ 我 套牢 八 年 了 ， 比 结婚 还 牢 ！
+  en: Don't mention it! Rubbish shares! I've been stuck with them for eight years, tighter than a marriage!
+- n: 19
+  speaker: 主持人
+  hanzi: 哈哈 ！ 老周 ， 要是 再 年纪 轻 一 趟 ， 侬 情愿 要 啥个 饭碗 ？
+  en: Ha ha! If you were young again, Old Zhou, which bowl would you choose?
+- n: 20
+  speaker: 老周
+  hanzi: …… 铁 个 ， 我 捧 过 了 。 三十 年 ， 我 日日 晓得 明朝 是 啥 样子 。
+  en: … I've had the iron one. For thirty years I knew every day what tomorrow would look like.
+- n: 21
+  speaker: 老周
+  hanzi: 我 末 ， 倒 想 试试看 玻璃 个 。 敲脱 就 敲脱 。
+  en: I think I'd like to try the glass one. If it breaks, it breaks.
+- n: 22
+  speaker: 主持人
+  hanzi: 阿强 ， 侬 呢 ？
+  en: And you, A-Qiang?
+- n: 23
+  speaker: 阿强
+  hanzi: 我 有 辰光 ， 倒 想 要 铁 个 。 夜里 可以 困 得 着 。
+  en: Sometimes I'd like the iron one. One could sleep at night.
+- n: 24
+  speaker: 老周
+  hanzi: 小伙子 ， 饭碗 是 啥 做 个 ， 呒没 关系 。 要紧 个 是 ， 碗 里 个 饭 ， 自家 吃 了 香 勿 香 。
+  en: Young man, it doesn't matter what the bowl's made of. What matters is whether the rice in it tastes good to you.
+- n: 25
+  speaker: 主持人
+  hanzi: 讲 得 好 ！ 广告 以后 ， 阿拉 请 老周 讲 冷饮 。
+  en: Well said! After the advertisements, Old Zhou will tell us about the cold drinks.
+notes:
+- ref: 1
+  topic: vocab
+  text: '饭碗头 {饭碗头} "rice bowl": one''s job, one''s living.'
+- ref: 2
+  topic: vocab
+  text: '铁饭碗 {铁饭碗} "an iron rice bowl": a job for life in a state enterprise, as nearly everyone had it until the 1990s.'
+- ref: 4
+  topic: grammar
+  text: '末 in this lesson does several things. Here it sets out the topic: 我个末 "as for mine". In line 11 it makes a condition:
+    做得好末 "if you do well". In line 13, 是末！ agrees with force: "exactly!". In line 10 it means "naturally".'
+- ref: 5
+  topic: vocab
+  text: '敲脱饭碗 "to break one''s rice bowl": to lose one''s job.'
+- ref: 6
+  topic: vocab
+  text: '卷铺盖 {卷铺盖} "to roll up one''s bedding": to be dismissed. Apprentices slept in the shop, and took their quilt with
+    them when they went.'
+- ref: 8
+  topic: vocab
+  text: 卖力 {卖力} "to work hard", literally "to sell one's strength".
+- ref: 11
+  topic: vocab
+  text: '坐冷板凳 {坐冷板凳} "to sit on the cold bench": to be left out, given nothing to do. 奖金 {奖金} "bonus".'
+- ref: 13
+  topic: vocab
+  text: 买账 {买账} "to accept someone's authority, to respect". 勿买账 is commoner.
+- ref: 14
+  topic: vocab
+  text: 卖关子 {卖关子} "to keep people guessing", as storytellers do when they stop at the best moment.
+- ref: 15
+  topic: vocab
+  text: 卖人情 {卖人情} "to do a favour and let it be felt"; 买面子 {买面子} "to do something out of regard for someone".
+- ref: 16
+  topic: vocab
+  text: '斩一刀 "to fleece" a customer; 敲竹杠 {敲竹杠} "to extort", which opens for the victim: 敲人家竹杠.'
+- ref: 17
+  topic: vocab
+  text: 套牢 {套牢} "stuck", of someone whose shares have fallen too far to be sold. 垃圾股 {垃圾股} "rubbish shares".
+- ref: 20
+  topic: vocab
+  text: 捧 {捧} "to hold in both hands".
+- ref: 23
+  topic: grammar
+  text: 困得着 "able to get to sleep", the opposite of 困勿着.
+new_words:
+- hanzi: 饭碗头
+  en: job, living
+- hanzi: 饭碗
+  en: rice bowl
+- hanzi: 铁饭碗
+  en: job for life
+- hanzi: 零
+  en: and (odd); zero
+- hanzi: 敲脱
+  en: to break
+- hanzi: 卷铺盖
+  en: to be sacked
+- hanzi: 卷
+  en: to roll
+- hanzi: 卖力
+  en: to work hard
+- hanzi: 冷饮
+  en: cold drinks
+- hanzi: 奖金
+  en: bonus
+- hanzi: 坐冷板凳
+  en: to be left on the shelf
+- hanzi: 本事
+  en: ability
+- hanzi: 买账
+  en: to respect, to defer to
+- hanzi: 主任
+  en: section head
+- hanzi: 卖关子
+  en: to keep people guessing
+- hanzi: 卖人情
+  en: to make a favour felt
+- hanzi: 买面子
+  en: to do out of regard
+- hanzi: 竹杠
+  en: bamboo pole
+- hanzi: 工资
+  en: wages
+- hanzi: 股票
+  en: shares
+- hanzi: 套牢
+  en: stuck
+- hanzi: 垃圾股
+  en: rubbish shares
+- hanzi: 捧
+  en: to hold in both hands
+- hanzi: 关系
+  en: connection, matter
+- hanzi: 广告
+  en: advertisement
+exercises:
+  translate:
+  - hanzi: 侬 覅 卖关子 了 ， 快点 讲 ！
+    en: 'Stop keeping us guessing: out with it!'
+  - hanzi: 搿 爿 店 要 敲 人家 竹杠 个 ， 侬 覅 去 。
+    en: 'That shop fleeces people: don''t go there.'
+  - hanzi: 伊 做 生活 老 卖力 个 。
+    en: He works very hard.
+  - hanzi: 厂 里 关门 ， 三百 个 人 敲脱 饭碗 。
+    en: The factory closed and three hundred people lost their jobs.
+  - hanzi: 侬 欢喜 末 ， 就 拿 去 。
+    en: If you like it, take it.
+  fill:
+  - hanzi: 再 迟到 一 趟 ， 老板 要 叫 侬 ＿ 了 ！
+    en: Be late once more and the boss will send you packing!
+    answer: 卷铺盖
+  - hanzi: 爷 骂 伊 ， 伊 勿 ＿ ； 外婆 讲 一 句 ， 伊 就 听 了 。
+    en: When his father scolds him he takes no notice. One word from Grandma, and he does it.
+    answer: 买账
+  - hanzi: 股票 覅 瞎 买 ， 当心 ＿ ！
+    en: 'Don''t buy shares at random: mind you don''t get stuck!'
+    answer: 套牢
+  - hanzi: 上海人 讲 “ 我 个 ＿ ” ， 勿 是 讲 碗 ， 是 讲 工作 。
+    en: When a Shanghainese says "my rice bowl", he means not a bowl but his job.
+    answer: 饭碗头
+  - hanzi: 伊 到 新 公司 ， 呒没 人 叫 伊 做 事体 ， 日日 ＿ 。
+    en: 'At the new company nobody gives him anything to do: he sits on the cold bench all day.'
+    answer: 坐冷板凳
+  say:
+  - hanzi: 覅 卖关子 ！
+    en: Stop keeping us guessing!
+  - hanzi: 我 讲 真 闲话 。
+    en: I'll tell you the truth.
+  - hanzi: 是 末 ！
+    en: Exactly!

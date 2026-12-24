@@ -133,7 +133,7 @@ his first Shanghainese novel (100).
 
 ## 进修 (part 2), P1 on (two lines each; the third year begins)
 - **P1** October: Sam is back from two weeks in Paris; the auntie has missed him; dinner is fixed for Sunday.
-  Remember: he brought chocolates; the course writes 葛末 (not 介末), 不过 (not 必过) and 茄山河 from here on.
+  Remember: he brought chocolates; the course writes 葛末 (not 介末) from here on.
 - **P2** Old Wang arranges a chess evening by telephone, half deaf, with the auntie listening in.
   Remember: the auntie went with him to buy his phone; he likes red wine; 一 / 七 on a bad line.
 - **P3** The grandson is ten: a scarf from Mrs Chen, Old Wang's own chess set, football tickets inside a novel from Sam.

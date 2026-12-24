@@ -50,7 +50,7 @@ dialogue:
   en: You're a regular. Twenty-two, then.
 - n: 11
   speaker: 阿姨
-  hanzi: 必过 侬 要 帮 我 杀 好 ， 还 要 送 一眼 葱 。
+  hanzi: 不过 侬 要 帮 我 杀 好 ， 还 要 送 一眼 葱 。
   en: But you have to gut it for me, and throw in some spring onions.
 notes:
 - ref: 1
@@ -89,7 +89,7 @@ notes:
 - ref: 11
   topic: vocab
   text: >-
-    必过 {必过} is "but, however" (Mandarin 不过), the everyday Shanghainese form. 杀好 "killed and cleaned": stalls do it for you.
+    不过 {不过} is "but, however", as in Mandarin. You will also see it written 必过, by ear. 杀好 "killed and cleaned": stalls do it for you.
 new_words:
 - hanzi: 菜场
   en: wet market
@@ -123,7 +123,7 @@ new_words:
   en: alive
 - hanzi: 主顾
   en: customer
-- hanzi: 必过
+- hanzi: 不过
   en: but, however
 - hanzi: 杀
   en: to kill; to gut (a fish)

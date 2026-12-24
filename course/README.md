@@ -17,7 +17,7 @@ characters as Mandarin are learned as pronunciation; teaching time goes to false
   wave from 进修 50 (N−49). Same file format, plus `genre:` (dialogue, play, interview, story, letter, essay, diary,
   document, speech, quiz, news, review).
 - 24–34 lines, a median line of 14–21 syllables, 23–37 new words, 14 notes or more, exercises 5 translate + 5 fill + 3 say.
-- Spellings from here on: 葛末 (not 介末), 不过 (not 必过), 茄山河 (not 嘎讪胡).
+- Spelling from here on: 葛末 (lessons 1–100 keep 介末).
 - Notes refer to base lessons as "lesson N" and to this part as "进修 N".
 
 ## Rules for content

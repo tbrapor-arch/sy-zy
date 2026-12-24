@@ -1,6 +1,6 @@
 # Build report (2026-12-24)
 
-- lexicon: 96129 words · app dictionary: 7020 words · lessons: 107 · bridge: 220 characters
+- lexicon: 96128 words · app dictionary: 7018 words · lessons: 107 · bridge: 220 characters
 
 ## composed (83)
 
@@ -88,12 +88,31 @@
 - 两百六 → lian-paq-loq (lesson 104 line 21)
 - 勿搭界 → veq-taq-ka (lesson 105 line 18)
 
-## stale audio (4)
+## stale audio (23)
 
-- lesson 25 line 1 (run tools/tts.py)
-- lesson 34 line 3 (run tools/tts.py)
-- lesson 44 line 8 (run tools/tts.py)
-- lesson 44 line 11 (run tools/tts.py)
+- lesson 25 line 11 (run tools/tts.py)
+- lesson 36 line 11 (run tools/tts.py)
+- lesson 37 line 8 (run tools/tts.py)
+- lesson 43 line 6 (run tools/tts.py)
+- lesson 44 line 1 (run tools/tts.py)
+- lesson 46 line 16 (run tools/tts.py)
+- lesson 47 line 15 (run tools/tts.py)
+- lesson 51 line 11 (run tools/tts.py)
+- lesson 57 line 18 (run tools/tts.py)
+- lesson 61 line 12 (run tools/tts.py)
+- lesson 68 line 17 (run tools/tts.py)
+- lesson 70 line 8 (run tools/tts.py)
+- lesson 71 line 6 (run tools/tts.py)
+- lesson 79 line 6 (run tools/tts.py)
+- lesson 82 line 13 (run tools/tts.py)
+- lesson 82 line 14 (run tools/tts.py)
+- lesson 82 line 19 (run tools/tts.py)
+- lesson 83 line 13 (run tools/tts.py)
+- lesson 90 line 8 (run tools/tts.py)
+- lesson 90 line 19 (run tools/tts.py)
+- lesson 96 line 16 (run tools/tts.py)
+- lesson 96 line 22 (run tools/tts.py)
+- lesson 99 line 21 (run tools/tts.py)
 
 ## no gloss (3)
 

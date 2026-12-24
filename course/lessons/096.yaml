@@ -71,7 +71,7 @@ dialogue:
   en: Do you still take the ferry?
 - n: 16
   speaker: 老周
-  hanzi: 有辰光 乘 。 摆渡 比 隧道 慢 ， 必过 有 味道 。
+  hanzi: 有辰光 乘 。 摆渡 比 隧道 慢 ， 不过 有 味道 。
   en: Sometimes. The ferry is slower than the tunnel, but it has charm.
 - n: 17
   speaker: Text
@@ -95,7 +95,7 @@ dialogue:
   en: 'So many buildings in thirty years: I''d never have thought it.'
 - n: 22
   speaker: 老周
-  hanzi: 是个 ， 必过 江 还是 老 江 ， 摆渡 还是 老 摆渡 。
+  hanzi: 是个 ， 不过 江 还是 老 江 ， 摆渡 还是 老 摆渡 。
   en: Yes, but the river is the same old river, and the ferry the same old ferry.
 - n: 23
   speaker: Text

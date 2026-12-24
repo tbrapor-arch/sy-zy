@@ -122,7 +122,7 @@ notes:
 - ref: 7
   topic: grammar
   text: >-
-    虽然…，… "although …": 身体虽然还可以，香烟一定要戒脱 "although his health was fair, he had to stop smoking". A 但是 or 必过 can follow in
+    虽然…，… "although …": 身体虽然还可以，香烟一定要戒脱 "although his health was fair, he had to stop smoking". A 但是 or 不过 can follow in
     the second half. 戒脱 "to give up (a habit)".
 - ref: 9
   topic: grammar
@@ -159,7 +159,7 @@ notes:
 - ref: 20
   topic: grammar
   text: >-
-    不过 "but, though", a little more careful than 必过. 有辰光 "sometimes".
+    有辰光 "sometimes".
 - ref: 21
   topic: vocab
   text: >-
@@ -193,8 +193,6 @@ new_words:
   en: habit
 - hanzi: 舍得
   en: to be willing to part with
-- hanzi: 不过
-  en: but, though
 - hanzi: 有辰光
   en: sometimes
 - hanzi: 生活

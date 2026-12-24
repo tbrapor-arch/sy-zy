@@ -39,7 +39,7 @@ dialogue:
   en: And your cough? How many days did you take the Chinese medicine?
 - n: 8
   speaker: Sam
-  hanzi: 吃 了 七 日[ȵiɪʔ12] ， 苦 是 苦 ， 必过 老 灵 个 。
+  hanzi: 吃 了 七 日[ȵiɪʔ12] ， 苦 是 苦 ， 不过 老 灵 个 。
   en: Seven days. Bitter it was, but it really worked.
 - n: 9
   speaker: 小张
@@ -95,7 +95,7 @@ notes:
 - ref: 8
   topic: grammar
   text: >-
-    苦是苦，必过… "bitter, yes, but …": an adjective, 是, the same adjective again, then 必过, grants a point before the "but".
+    苦是苦，不过… "bitter, yes, but …": an adjective, 是, the same adjective again, then 不过, grants a point before the "but".
 - ref: 18
   topic: grammar
   text: >-

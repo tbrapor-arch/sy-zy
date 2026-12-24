@@ -10,8 +10,8 @@ setting: >-
 dialogue:
 - n: 1
   speaker: Sam
-  hanzi: 阿姨 ， 嘎讪胡 是 上海闲话 里 啥个 讲法 ？
-  en: Auntie, what does 嘎讪胡 mean in Shanghainese?
+  hanzi: 阿姨 ， 茄山河 是 上海闲话 里 啥个 讲法 ？
+  en: Auntie, what does 茄山河 mean in Shanghainese?
 - n: 2
   speaker: 阿姨
   hanzi: 就是 几 个 人 坐 辣 一道 讲 闲话 。
@@ -72,7 +72,7 @@ notes:
 - ref: 1
   topic: vocab
   text: >-
-    嘎讪胡 "to chat, to shoot the breeze" (Mandarin 聊天), very Shanghainese. 讲法 is "a way of saying, an expression".
+    茄山河 "to chat, to shoot the breeze" (Mandarin 聊天), very Shanghainese; also written 嘎讪胡, by ear. 讲法 is "a way of saying, an expression".
 - ref: 3
   topic: vocab
   text: >-
@@ -128,7 +128,7 @@ notes:
 new_words:
 - hanzi: 讲法
   en: way of saying, expression
-- hanzi: 嘎讪胡
+- hanzi: 茄山河
   en: to chat
 - hanzi: 昨日
   en: yesterday
@@ -173,7 +173,7 @@ exercises:
   fill:
   - hanzi: 阿拉 坐 辣 弄堂口 ＿ 。
     en: We're sitting at the mouth of the lane, chatting.
-    answer: 嘎讪胡
+    answer: 茄山河
   - hanzi: 侬 覅 吹 ＿ ， 侬 自家 会 啥 ？
     en: Stop boasting, what can you actually do?
     answer: 牛皮

@@ -38,7 +38,7 @@ dialogue:
   en: Can it be fixed?
 - n: 8
   speaker: 师傅
-  hanzi: 修 是 修 得 好 ， 必过 价钿 勿 便宜 。
+  hanzi: 修 是 修 得 好 ， 不过 价钿 勿 便宜 。
   en: It can be fixed all right, but it won't be cheap.
 - n: 9
   speaker: Sam
@@ -95,7 +95,7 @@ notes:
 - ref: 8
   topic: grammar
   text: >-
-    X是X得好，必过… "it can be X'd all right, but…": repeating the verb concedes the point before the 必过 (lesson 25). Compare
+    X是X得好，不过… "it can be X'd all right, but…": repeating the verb concedes the point before the 不过 (lesson 25). Compare
     贵是真贵 (lesson 18). 价钿 is "price", with the 钿 of 铜钿.
 - ref: 9
   topic: vocab
@@ -158,7 +158,7 @@ exercises:
   translate:
   - hanzi: 搿 只[ʦᴀʔ55] 插头 勿 灵光 了 。
     en: This plug doesn't work any more.
-  - hanzi: 电话 修 是 修 得 好 ， 必过 要 一 个 礼拜 。
+  - hanzi: 电话 修 是 修 得 好 ， 不过 要 一 个 礼拜 。
     en: The phone can be repaired all right, but it'll take a week.
   - hanzi: 搿 件 衬衫 打八折 ， 交关 合算 。
     en: This shirt is 20% off, very good value.

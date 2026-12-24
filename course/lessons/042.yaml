@@ -64,8 +64,8 @@ notes:
 - ref: 3
   topic: grammar
   text: >-
-    Can and can't between a verb and its result: 听得懂 / 听勿懂, 修得好 / 修勿好, 弄得来 / 弄勿来, 上勿来, 吃勿落. X是X得…，必过… concedes before a
-    "but": 修是修得好，必过价钿勿便宜.
+    Can and can't between a verb and its result: 听得懂 / 听勿懂, 修得好 / 修勿好, 弄得来 / 弄勿来, 上勿来, 吃勿落. X是X得…，不过… concedes before a
+    "but": 修是修得好，不过价钿勿便宜.
 - ref: 6
   topic: vocab
   text: >-
@@ -106,7 +106,7 @@ exercises:
     answer: 动气
   - hanzi: 搿 部 洗衣机 修 是 修 得 好 ， ＿ 要 等 一 个 礼拜 。
     en: This washing machine can be fixed, but you have to wait a week.
-    answer: 必过
+    answer: 不过
   say:
   - hanzi: 我 一 个 礼拜 去 两 埭 苏州 。
     en: I go to Suzhou twice a week.

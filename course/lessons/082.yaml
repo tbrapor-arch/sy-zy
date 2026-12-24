@@ -59,12 +59,12 @@ dialogue:
   en: 'When you''re retired you have time: you drink tea and chat.'
 - n: 13
   speaker: Sam
-  hanzi: 茄山河 ？ 是 啥 意思 ？
-  en: 茄山河? What does that mean?
+  hanzi: 茄山河 ， 阿姨 教 过 我 个 ！
+  en: '茄山河, chatting: Auntie taught me that one!'
 - n: 14
   speaker: 阿姨
-  hanzi: 就是 随便 谈谈 ， 讲讲 东 讲讲 西 ， 呒没 题目 。
-  en: Just chatting about this and that, with no subject.
+  hanzi: 对 呀 ， 就是 随便 谈谈 ， 讲讲 东 讲讲 西 ， 呒没 题目 。
+  en: That's right, just talking about this and that, with no subject.
 - n: 15
   speaker: 陈师母
   hanzi: 上海 人 个 闲话 末 ， 讲 勿 光 个 。
@@ -83,7 +83,7 @@ dialogue:
   en: 'Sam, you tell us: do the French drink tea?'
 - n: 19
   speaker: Sam
-  hanzi: 吃 是 吃 个 ， 必过 欢喜 吃 红茶 ， 一 杯 一 杯 吃 。
+  hanzi: 吃 是 吃 个 ， 不过 欢喜 吃 红茶 ， 一 杯 一 杯 吃 。
   en: They do, but they like black tea, a cup at a time.
 - n: 20
   speaker: 陈师母
@@ -132,7 +132,7 @@ notes:
 - ref: 12
   topic: vocab
   text: >-
-    闲 "idle, with time on one's hands". 茄山河 {茄山河} "to chat, to shoot the breeze".
+    闲 "idle, with time on one's hands". 茄山河 {茄山河} "to chat" (lesson 44).
 - ref: 14
   topic: vocab
   text: >-
@@ -181,8 +181,6 @@ new_words:
   en: comfortable, at ease
 - hanzi: 闲
   en: idle
-- hanzi: 茄山河
-  en: to chat
 - hanzi: 谈谈
   en: to chat
 - hanzi: 讲讲

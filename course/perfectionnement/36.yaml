@@ -1,0 +1,251 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 36
+title:
+  en: Too lovely for words
+  hanzi: 瞎嗲
+genre: dialogue
+review: false
+setting: A Saturday in June, in a small shop that makes qipao. A friend of Xiao Lin's is getting married, and Xiao Lin has
+  to choose a dress. She has brought two advisers. Neither was asked to agree with the other.
+dialogue:
+- n: 1
+  speaker: 店员
+  hanzi: 小姐 ， 搿 件 旗袍 侬 试试看 。 颜色 淡 ， 真丝 料作 ， 年纪 轻 个 人 着 ， 蛮 登样 个 。
+  en: Do try this qipao, miss. It's a pale colour, and pure silk. It looks well on young people.
+- n: 2
+  speaker: 小林
+  hanzi: 阿姨 ， 侬 看 哪能 ？
+  en: What do you think, Auntie?
+- n: 3
+  speaker: 阿姨
+  hanzi: 转过来 我 看看 …… 蛮 好 ， 蛮 好 。 就是 腰身 稍微 宽 了 一眼 。
+  en: Turn round, let me see… Quite nice, quite nice. Only it's a shade loose at the waist.
+- n: 4
+  speaker: 小李
+  hanzi: 啥 叫 蛮 好 ！ 瞎 好看 ！ 瞎 嗲 ！
+  en: What do you mean, quite nice? It's gorgeous! It's fabulous!
+- n: 5
+  speaker: 阿姨
+  hanzi: “ 瞎 ” 是 眼睛 看勿见 ， 侬 看勿见 ， 哪能 晓得 好看 ？
+  en: '"Blind" is when you can''t see. If you can''t see, how do you know it''s gorgeous?'
+- n: 6
+  speaker: 小林
+  hanzi: 阿姨 ， 搿 是 年纪 轻 个 人 讲 个 。 “ 瞎 好 ” 就是 “ 老 好 老 好 ” 。
+  en: That's how young people talk, Auntie. "Blind good" just means very, very good.
+- n: 7
+  speaker: 阿姨
+  hanzi: 阿拉 从前 讲 “ 邪气 好 ” 。 再 好 一眼 ， 就 讲 “ 好 得来 ” 。
+  en: In my day we said 邪气好. And for something better still, 好得来.
+- n: 8
+  speaker: 小李
+  hanzi: 葛末 还 要 好 呢 ？
+  en: And for better than that?
+- n: 9
+  speaker: 阿姨
+  hanzi: 还 要 好 ， 就 勿响 了 ， 光 看 。
+  en: For better than that, one said nothing, and just looked.
+- n: 10
+  speaker: 店员
+  hanzi: 小姐 ， 搿 件 大红 个 要 试试看 伐 ？ 老 摩登 个 ， 着 出去 稳 扎台型 ！
+  en: Would you like to try the bright red one, miss? It's very smart. You'll steal the show in it, no doubt about it!
+- n: 11
+  speaker: 小林
+  hanzi: 红 个 勿来三 。 人家 结婚 ， 我 着 得 比 新娘 还 红 ， 要 拨 人家 骂煞 个 ！
+  en: Not red. If I go to somebody's wedding redder than the bride, I'll never hear the end of it!
+- n: 12
+  speaker: 小李
+  hanzi: 搿 件 蓝 个 呢 ？ 喔唷 ， 要死 ， 介 贵 ！
+  en: And this blue one? Good grief, look at the price!
+- n: 13
+  speaker: 阿姨
+  hanzi: 侬 看 价钿 做啥 ？ 又 勿 是 侬 着 。
+  en: What are you looking at the price for? You're not the one wearing it.
+- n: 14
+  speaker: 小李
+  hanzi: 我 …… 我 是 讲 ， 侬 眼光 好 ！
+  en: I… I only meant that you've got a good eye!
+- n: 15
+  speaker: 店员
+  hanzi: 小姐 衣架子 好 ， 着 啥 侪 好看 。 侬 嗲 是 嗲得来 ！
+  en: You've the figure for it, miss, anything looks good on you. You're just adorable!
+- n: 16
+  speaker: 小林
+  hanzi: （ 轻轻 ） 阿姨 ， 我 顶 怕 人家 讲 我 嗲 。 听起来 像 我 日日 辣 发嗲 。
+  en: (under her breath) Auntie, I hate it when people call me 嗲. It sounds as if I went round all day being cute.
+- n: 17
+  speaker: 阿姨
+  hanzi: 嗲 有 两 种 。 嗲声嗲气 ， 讲 句 闲话 像 猫 叫 ， 我 听 了 吃勿消 。
+  en: There are two kinds of 嗲. There's the simpering kind, all mews like a cat, and I can't bear that.
+- n: 18
+  speaker: 阿姨
+  hanzi: 还 有 一 种 ， 勿 讲 闲话 也 嗲 。 物事 也 好 讲 嗲 ， 一 杯 茶 ， 一 只[ʦᴀʔ55] 歌 ， 侪 可以 嗲 。
+  en: 'And there''s the kind that needs no words. Things can be 嗲 as well: a cup of tea, a song.'
+- n: 19
+  speaker: 小林
+  hanzi: 葛末 我 是 阿里 种 ？
+  en: Then which kind am I?
+- n: 20
+  speaker: 阿姨
+  hanzi: 侬 啊 ， 侬 是 裹 馄饨 裹 得 嗲 。
+  en: You? You're the kind whose wontons are 嗲.
+- n: 21
+  speaker: 小李
+  hanzi: 哈哈 ！ 小林 ， 侬 搿件 蓝 个 去 试试看 ， 我 等 侬 。
+  en: Ha ha! Go and try the blue one, Xiao Lin, I'll wait.
+- n: 22
+  speaker: 店员
+  hanzi: 先生 ， 侬 等 了 畅 了 ， 脚 酸 伐 ？ 坐 一歇 ， 吃 杯 水 。
+  en: You've been waiting for ages, sir. Don't your legs ache? Do sit down and have some water.
+- n: 23
+  speaker: 小李
+  hanzi: 勿 吃力 ， 勿 吃力 。 昨日 我 辣 办公室 做 煞快 ， 今朝 立 一歇 ， 适意 煞 ！
+  en: I'm not tired at all. I was worked to death at the office yesterday. Standing about today is pure pleasure!
+- n: 24
+  speaker: 小林
+  hanzi: 我 出来 了 …… 哪能 ？
+  en: Here I am… Well?
+- n: 25
+  speaker: 小李
+  hanzi: ……
+  en: …
+- n: 26
+  speaker: 阿姨
+  hanzi: 小李 ？ 侬 哪能 勿响 了 ？
+  en: Xiao Li? What's the matter, lost your tongue?
+- n: 27
+  speaker: 店员
+  hanzi: 阿姨 ， 侬 刚刚 讲 个 呀 ， 顶 好 个 ， 就 是 勿响 ， 光 看 。
+  en: 'It''s what you said yourself, Auntie: for the very best, one says nothing, and just looks.'
+- n: 28
+  speaker: 阿姨
+  hanzi: …… 就 搿 件 。 袖子 也 正好 。 侬 覅 看 价钿 了 ， 老板 ， 便宜 一眼 ！
+  en: … This is the one. Even the sleeves are right. Never mind the price now. Now then, how much will you take off?
+notes:
+- ref: 1
+  topic: vocab
+  text: 登样 (lesson 74) "becoming, well turned out".
+- ref: 3
+  topic: grammar
+  text: '稍微…一眼 "a shade too…" is the first step of a long ladder. In this lesson: 稍微 / 有眼 "a bit", 蛮 "quite", 老 "very",
+    邪气 and 瞎 "extremely", and 得来 after the adjective.'
+- ref: 4
+  topic: grammar
+  text: '瞎 {瞎} "blind", before an adjective, is the young people''s "terribly": 瞎好, 瞎嗲. Whether it is really the word for
+    "blind" nobody knows; some write 赫.'
+- ref: 7
+  topic: grammar
+  text: '好得来 "so good!": adjective + 得来 leaves the sentence open, as if there were no words for the rest.'
+- ref: 9
+  topic: vocab
+  text: '光 {光} before a verb: "only, just".'
+- ref: 10
+  topic: vocab
+  text: '摩登 {摩登} "smart, fashionable", from English "modern", in Shanghai since the 1930s. 扎台型 {扎台型} "to steal the show,
+    to cut a dash": 台型 {台型} is one''s style as others see it.'
+- ref: 11
+  topic: culture
+  text: 'Red belongs to the bride. White is not worn to a wedding either: it is the colour of mourning.'
+- ref: 12
+  topic: vocab
+  text: 要死 {要死} "good grief!", a cry of surprise, mostly women's; Xiao Li has caught it from his mother.
+- ref: 15
+  topic: grammar
+  text: '嗲是嗲得来 "adorable, and how!": A 是 A 得来, the copy that exclaims.'
+- ref: 16
+  topic: vocab
+  text: '嗲 {嗲}: sweet, winning, irresistible, and also spoilt and affected. 发嗲 {发嗲} "to put on cute airs" is the bad side
+    of it. No other word is so much Shanghai''s own.'
+- ref: 17
+  topic: vocab
+  text: '嗲声嗲气 {嗲声嗲气} "in a simpering voice": A 声 A 气.'
+- ref: 22
+  topic: grammar
+  text: '等了畅了 "have waited and waited": 畅 {畅} after a verb, "to one''s fill, for ages".'
+- ref: 23
+  topic: grammar
+  text: '做煞快 "worked nearly to death": verb + 煞快 {煞快}; 适意煞 "delightful": adjective + 煞.'
+- ref: 25
+  topic: culture
+  text: Xiao Li speaks no line here. The auntie, in line 9, had said why.
+new_words:
+- hanzi: 宽
+  en: wide, loose
+- hanzi: 真丝
+  en: pure silk
+- hanzi: 瞎嗲
+  en: too lovely for words
+- hanzi: 旗袍
+  en: qipao
+- hanzi: 腰身
+  en: waist
+- hanzi: 大红
+  en: bright red
+- hanzi: 眼光
+  en: taste, a good eye
+- hanzi: 袖子
+  en: sleeve
+- hanzi: 小姐
+  en: miss
+- hanzi: 转过来
+  en: to turn round
+- hanzi: 摩登
+  en: smart, fashionable
+- hanzi: 扎台型
+  en: to steal the show
+- hanzi: 勿来三
+  en: it won't do
+- hanzi: 骂煞
+  en: to scold to death
+- hanzi: 要死
+  en: good grief
+- hanzi: 衣架子
+  en: clothes hanger; figure
+- hanzi: 嗲得来
+  en: so adorable
+- hanzi: 听起来
+  en: it sounds
+- hanzi: 嗲声嗲气
+  en: in a simpering voice
+- hanzi: 阿里
+  en: which
+- hanzi: 搿件
+  en: this one (garment)
+- hanzi: 畅
+  en: to one's fill, for ages
+- hanzi: 煞快
+  en: nearly to death
+exercises:
+  translate:
+  - hanzi: 搿 只[ʦᴀʔ55] 歌 瞎 好听 ， 侬 听 过 伐 ？
+    en: This song is terribly good. Have you heard it?
+  - hanzi: 昨日 走 煞快 ， 今朝 脚 还 痛 。
+    en: I walked myself nearly to death yesterday, and my feet still hurt today.
+  - hanzi: 房间 稍微 小 了 一眼 ， 不过 蛮 清爽 。
+    en: The room's a shade small, but quite clean.
+  - hanzi: 我 顶 怕 听 人家 嗲声嗲气 讲 闲话 。
+    en: I can't bear to hear people talk in that simpering way.
+  - hanzi: 勿 要 讲 闲话 ， 光 听 。
+    en: Don't talk, just listen.
+  fill:
+  - hanzi: 伊 着 仔 搿 件 大衣 ， 走 到 啥地方 侪 ＿ 。
+    en: In that coat he steals the show wherever he goes.
+    answer: 扎台型
+  - hanzi: 搿 桩 事体 ， 伊拉 两家头 讲 ＿ 讲 ＿ ， 还是 呒没 讲定 。
+    en: The two of them talked and talked about it, and still didn't settle it.
+    answer: 畅
+  - hanzi: 天 冷 ， 着 介 少 ＿ 个 ！
+    en: 'It''s cold: wearing so little won''t do!'
+    answer: 勿来三
+  - hanzi: 我 姆妈 年纪 轻 个 辰光 ， 着 得 老 ＿ 个 。
+    en: When my mother was young she dressed very fashionably.
+    answer: 摩登
+  - hanzi: ＿ ， 钥匙 又 忘记 带 了 ！
+    en: Good grief, I've forgotten my keys again!
+    answer: 要死
+  say:
+  - hanzi: 侬 看 哪能 ？
+    en: What do you think?
+  - hanzi: 转过来 我 看看 。
+    en: Turn round and let me see.
+  - hanzi: 瞎 好看 ！
+    en: It's gorgeous!

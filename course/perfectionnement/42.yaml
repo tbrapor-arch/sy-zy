@@ -1,0 +1,195 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 42
+title:
+  en: Home
+  hanzi: 转来 了
+genre: review
+review: true
+setting: The twenty-eighth of July, Pudong airport, arrivals. Sam has told A-Qiang that a client is coming and that he needs
+  help with the luggage.
+dialogue:
+- n: 1
+  speaker: 阿强
+  hanzi: Sam ， 侬 搿 个 客户 几 点钟 到 ？ 我 立 得 脚 也 僵脱 了 。
+  en: When does this client of yours get in, Sam? I've been standing so long that my legs are stiff.
+- n: 2
+  speaker: Sam
+  hanzi: 快 了 快 了 。 侬 覅 有要呒紧 靠 辣海 ， 立立好 ！
+  en: Any minute now. Don't lounge about like that, stand up straight!
+- n: 3
+  speaker: 阿强
+  hanzi: 接 个 客户 ， 侬 哪能 介 紧张 ？ 头 浪 汗 溚溚渧 。
+  en: It's only a client. Why are you so nervous? You're dripping with sweat.
+- n: 4
+  speaker: Sam
+  hanzi: 天 热 呀 ！ …… 侬 也 是 ， 接 人 着 搿 件 软皮搭拉 个 衬衫 ！
+  en: It's the heat! … And you, coming to the airport in that limp old shirt!
+- n: 5
+  speaker: 阿强
+  hanzi: 侬 又 呒没 讲 要 着 西装 ！ 搿 个 客户 是 啥 样子 个 ？
+  en: You never said to wear a suit! What does this client look like?
+- n: 6
+  speaker: Sam
+  hanzi: 嗯 …… 瘦刮刮 ， 眼睛 蛮 大 ， 讲 闲话 蛮 好听 。
+  en: Well… Thin, with big eyes, and a nice way of speaking.
+- n: 7
+  speaker: 阿强
+  hanzi: 是 小姑娘 啊 ？ 小张 晓得 了 要 火冒 个 ！
+  en: A girl? If Xiao Zhang gets to hear of it she'll be furious!
+- n: 8
+  speaker: Sam
+  hanzi: 伊 勿 会得 火冒 个 ， 我 吃准 。
+  en: She won't be furious. I'm certain.
+- n: 9
+  speaker: 阿强
+  hanzi: 我 昨日 夜里 打 电话 拨 伊 ， 伊 勿 接 。 我 心里 殟塞 ， 一夜天 呒没 困 。
+  en: I rang her last night and she didn't answer. I felt wretched. I didn't sleep all night.
+- n: 10
+  speaker: Sam
+  hanzi: …… 作兴 伊 正好 辣 飞机 …… 辣 机场 旁边 走 路 ， 听勿见 。
+  en: … Perhaps she was on a pla… walking near an airport, and couldn't hear.
+- n: 11
+  speaker: 阿强
+  hanzi: 侬 讲 啥 ？ 侬 今朝 真个 有眼 热昏 。
+  en: What are you talking about? The heat really has gone to your head today.
+- n: 12
+  speaker: Sam
+  hanzi: 出来 了 出来 了 ！ 侬 看 ， 搿 个 戴 草帽 个 ！
+  en: They're coming out! Look, the one in the straw hat!
+- n: 13
+  speaker: 阿强
+  hanzi: 阿里 个 ？ 人 介 多 …… 搿 个 走 路 慢笃笃 个 ？
+  en: Which one? There are so many people… The one walking so slowly?
+- n: 14
+  speaker: Sam
+  hanzi: 勿 是 ， 后头 搿 个 ， 箱子 碧绿生青 个 ！
+  en: No, the one behind, with the bright green suitcase!
+- n: 15
+  speaker: 阿强
+  hanzi: ……
+  en: …
+- n: 16
+  speaker: 小张
+  hanzi: 阿强 ！ 侬 哪能 定烊烊 ？ 勿 认得 我 啦 ？
+  en: A-Qiang! What are you staring at? Don't you know me any more?
+- n: 17
+  speaker: 阿强
+  hanzi: 侬 …… 侬 勿 是 九月 里 …… 我 …… 冰箱 ……
+  en: You… But you said September… I… The fridge…
+- n: 18
+  speaker: 小张
+  hanzi: 冰箱 ？ 冰箱 哪能 啦 ？
+  en: The fridge? What about the fridge?
+- n: 19
+  speaker: Sam
+  hanzi: 呒没 啥 ， 呒没 啥 ！ 侬 路 浪 吃力 伐 ？
+  en: Nothing, nothing at all! Did you have a tiring journey?
+- n: 20
+  speaker: 小张
+  hanzi: 吃力 煞 了 ， 十二 个 钟头 ， 后头 有 个 小囡 从早到夜 哭 。 不过 飞机 朝 下头 一 看 ， 墨墨黑 当中 ， 上海 锃锃亮 ， 我 眼泪 也 出来 了 。
+  en: Exhausting. Twelve hours, with a child behind me crying the whole time. But then I looked down, and there in the pitch
+    dark was Shanghai, shining, and it brought tears to my eyes.
+- n: 21
+  speaker: 阿强
+  hanzi: 侬 瘦 了 。
+  en: You've got thinner.
+- n: 22
+  speaker: 小张
+  hanzi: 面包 吃 出来 个 ！ 侬 也 瘦 了 。
+  en: It was the bread! So have you.
+- n: 23
+  speaker: 阿强
+  hanzi: 我 是 想 侬 想 出来 个 。
+  en: It was missing you.
+- n: 24
+  speaker: Sam
+  hanzi: 喔唷 ， 我 搿 只[ʦᴀʔ55] 电灯泡 ， 去 开 车子 了 ！ 㑚 慢慢叫 来 。
+  en: Well, well. This light bulb is going to fetch the car! You two take your time.
+- n: 25
+  speaker: 小张
+  hanzi: Sam ， 侬 会得 开 车子 啦 ？ ！
+  en: Sam, you can drive?!
+- n: 26
+  speaker: Sam
+  hanzi: 样样 侪 会得 ， 就是 看见 鸽子 要 停 ！
+  en: I can do anything! Only I stop for pigeons.
+- n: 27
+  speaker: 阿强
+  hanzi: 小张 ， 侬 想 先 去 啥地方 ？
+  en: Where do you want to go first, Xiao Zhang?
+- n: 28
+  speaker: 小张
+  hanzi: 弄堂 口 ， 搿 只[ʦᴀʔ55] 馄饨 摊头 。 伊 灯 还 是 黄亨亨 个 伐 ？
+  en: The wonton stall at the lane mouth. Is its lamp still that yellowish colour?
+- n: 29
+  speaker: 阿强
+  hanzi: 原旧 一样生 。 我 去 拎 箱子 …… 喔唷 ， 啥 物事 介 重 ？
+  en: Just as it was. Let me take the suitcase… Ouch, what have you got in here?
+- n: 30
+  speaker: 小张
+  hanzi: 种子 、 书 、 还 有 一 只[ʦᴀʔ55] 的粒滚圆 个 茶壶 。 看看叫 ， 覅 打碎 ！
+  en: Seeds, books, and a teapot as round as a ball. Mind how you go, and don't break it!
+notes:
+- ref: 2
+  topic: vocab
+  text: '有要呒紧 and, in line 4, 软皮搭拉: both from 进修 37. 立立好 is from 进修 19.'
+- ref: 6
+  topic: culture
+  text: Every word of Sam's description is true, and A-Qiang hears none of it.
+- ref: 7
+  topic: vocab
+  text: '火冒 and, in line 9, 殟塞: moods of 进修 40.'
+- ref: 11
+  topic: vocab
+  text: 热昏 (进修 41).
+- ref: 14
+  topic: vocab
+  text: 碧绿生青, for once of a suitcase; 的粒滚圆 in the last line and 瘦刮刮 in line 6 are also from 进修 38.
+- ref: 15
+  topic: grammar
+  text: Nobody speaks. The auntie explained why (进修 36).
+- ref: 22
+  topic: grammar
+  text: '面包吃出来个 "it came of eating bread", and in the next line 想侬想出来个 "it came of missing you": verb + 出来个 gives the cause.'
+- ref: 24
+  topic: vocab
+  text: '电灯泡 (进修 12): Sam has learnt when to go.'
+- ref: 26
+  topic: culture
+  text: The pigeon is that of 进修 32.
+new_words: []
+exercises:
+  translate:
+  - hanzi: 侬 辣 想 啥 ？ 眼睛 定烊烊 个 。
+    en: What are you thinking about? You're staring into space.
+  - hanzi: 伊 吓 我 一 跳 ， 我 杯子 也 打碎 了 。
+    en: She gave me such a start that I broke my cup.
+  - hanzi: 天 介 热 ， 我 一眼 胃口 也 呒没 。
+    en: It's so hot that I've no appetite at all.
+  - hanzi: 长远 勿 见 ， 侬 哪能 介 瘦 了 ？
+    en: 'I haven''t seen you for ages: how have you got so thin?'
+  - hanzi: 搿 件 旗袍 瞎 嗲 ， 侬 眼光 真 好 ！
+    en: 'This qipao is gorgeous: you''ve such good taste!'
+  fill:
+  - hanzi: 灯 坏脱 了 ， 楼梯 浪 ＿ 。
+    en: 'The light''s broken: it''s pitch dark on the stairs.'
+    answer: 墨墨黑
+  - hanzi: 坐 地铁 个 辰光 ， 皮夹子 落脱 了 ， 真 ＿ ！
+    en: 'My wallet, lost on the metro: it''s maddening!'
+    answer: 气数
+  - hanzi: 豆腐 忘记 辣 冰箱 里 ， 已经 ＿ 了 。
+    en: The bean curd was forgotten in the fridge, and it's gone sour.
+    answer: 馊
+  - hanzi: 啥人 辣 楼梯 浪 ＿ 走 来 走 去 ？
+    en: Who's slip-slapping up and down the stairs?
+    answer: 踢力沓蜡
+  - hanzi: 人家 急 煞 ， 伊 倒 ＿ 。
+    en: Everyone's frantic, and he's in no hurry at all.
+    answer: 有要呒紧
+  say:
+  - hanzi: 欢迎 转来 ！
+    en: Welcome home!
+  - hanzi: 路 浪 吃力 伐 ？
+    en: Did you have a tiring journey?
+  - hanzi: 我 来 拎 箱子 。
+    en: Let me carry the suitcase.

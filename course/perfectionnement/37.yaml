@@ -1,0 +1,256 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 37
+title:
+  en: Limp as a rag
+  hanzi: 死样怪气
+genre: play
+review: false
+setting: The first Monday of the summer holidays, thirty-six degrees. The auntie's grandson is lying on the sofa, and has
+  been for some time. Sam, who has taken the day off, drops in.
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: 几 点钟 了 ？ 十一 点 了 ！ 侬 还 直腰懒掼 躺 辣海 ！
+  en: Do you know what time it is? Eleven o'clock! And there you are, still sprawled out!
+- n: 2
+  speaker: 外孙
+  hanzi: 外婆 …… 热 ……
+  en: Grandma… it's hot…
+- n: 3
+  speaker: 阿姨
+  hanzi: 热 ？ 空调 开 辣海 ， 热 啥 热 ！ 人 坐坐好 ， 坐 要 有 坐相 ， 立 要 有 立相 ！
+  en: Hot? With the air conditioning on? Sit up straight! There's a proper way to sit and a proper way to stand!
+- n: 4
+  speaker: 外孙
+  hanzi: 我 困 要 有 困相 ……
+  en: And a proper way to lie down…
+- n: 5
+  speaker: 阿姨
+  hanzi: 侬 倒 会得 讲 ！ 侬 看看 侬 ， 死样怪气 ， 像 一 条 隔夜 油条 ！
+  en: You've an answer for everything! Look at you, limp as a rag, like yesterday's dough stick!
+- n: 6
+  speaker: Sam
+  hanzi: 阿姨 ， 哪能 啦 ？ 门口 就 听见 了 。
+  en: What's going on, Auntie? I could hear you from outside.
+- n: 7
+  speaker: 阿姨
+  hanzi: Sam ， 侬 来 得 正好 ， 侬 看 伊 搿 副 样子 ！ 放 暑假 头 一 日[ȵiɪʔ12] ， 眼睛 就 定烊烊 ， 骨头 也 呒没 了 ！
+  en: You've come at the right moment, Sam. Look at the state of him! The first day of the holidays, and he's glassy-eyed
+    already, and hasn't a bone left in his body!
+- n: 8
+  speaker: Sam
+  hanzi: 小 朋友 ， 侬 辣 做 啥 ？
+  en: What are you up to, young man?
+- n: 9
+  speaker: 外孙
+  hanzi: 我 辣 想 事体 。
+  en: I'm thinking.
+- n: 10
+  speaker: 阿姨
+  hanzi: 想 事体 ？ 想 仔 一 个 上半日 ， 一 只[ʦᴀʔ55] 早饭 碗 还 摆 辣海 ！ 叫 伊 汏 ， 伊 有要呒紧 ， 讲 “ 等 一歇 ” 。
+  en: Thinking? All morning, and his breakfast bowl's still sitting there! I tell him to wash it, and he says "in a minute",
+    without a care in the world.
+- n: 11
+  speaker: 阿姨
+  hanzi: 我 等 仔 三 个 “ 等 一歇 ” 了 ！
+  en: That makes three "in a minutes" I've waited for!
+- n: 12
+  speaker: 外孙
+  hanzi: 外婆 ， 侬 头势 勿 对 ， 我 汏 ， 我 汏 ……
+  en: I don't like the look of this, Grandma. I'm washing it, I'm washing it…
+- n: 13
+  speaker: Sam
+  hanzi: 伊 走 路 哪能 慢笃笃 个 ， 像 老王 一样 。
+  en: How slowly he walks! Just like Old Wang.
+- n: 14
+  speaker: 老王
+  hanzi: 啥人 讲 我 慢吞吞 ？ 我 今朝 五 点钟 就 去 公园 兜 过 一 圈 了 ！
+  en: Who says I'm slow? I was up and round the park at five this morning!
+- n: 15
+  speaker: 阿姨
+  hanzi: 老王 ， 侬 来 讲讲 伊 。 我 讲 勿 动 了 。
+  en: You talk to him, Old Wang. I give up.
+- n: 16
+  speaker: 老王
+  hanzi: 小囡 ， 我 问 侬 ， 侬 棋 着 勿 着 ？
+  en: 'Tell me, boy: a game of chess?'
+- n: 17
+  speaker: 外孙
+  hanzi: …… 勿起劲 。
+  en: … Don't feel like it.
+- n: 18
+  speaker: 老王
+  hanzi: 踢 足球 呢 ？
+  en: Football, then?
+- n: 19
+  speaker: 外孙
+  hanzi: 忒 热 。
+  en: Too hot.
+- n: 20
+  speaker: 老王
+  hanzi: 喔 。 葛末 可惜 了 。 弄堂 底 搿 眼 花 ， 我 早浪 看 过 ， 侪 软皮搭拉 ， 要 死脱 快 了 。
+  en: I see. What a pity. Those flowers at the end of the lane, I had a look at them this morning. All drooping. They won't
+    last the day.
+- n: 21
+  speaker: 外孙
+  hanzi: 啥 ？ 我 个 花 ？ ！ 昨日 还 蛮 好 个 ！
+  en: What? My flowers?! They were fine yesterday!
+- n: 22
+  speaker: 老王
+  hanzi: 昨日 是 昨日 。 今朝 介 热 ， 又 呒没 人 浇 水 ……
+  en: That was yesterday. In this heat, with nobody to water them…
+- n: 23
+  speaker: 外孙
+  hanzi: 铅桶 呢 ？ 铅桶 辣 啥地方 ？ 外婆 ， 我 去 去 就 来 ！
+  en: The bucket? Where's the bucket? Back in a minute, Grandma!
+- n: 24
+  speaker: 阿姨
+  hanzi: 草帽 戴 好 ！ 慢慢叫 走 ， 危险 ！ …… 咦 ， 骨头 一记头 又 有 了 。
+  en: Put your straw hat on! And don't run, it's dangerous! … Well! He's found his bones again.
+- n: 25
+  speaker: Sam
+  hanzi: 老王 ， 花 真个 要 死脱 了 ？
+  en: Are the flowers really dying, Old Wang?
+- n: 26
+  speaker: 老王
+  hanzi: 死 啥 死 ， 开 得 好 来 死 。 我 早浪 浇 过 水 了 。
+  en: Dying? They're doing beautifully. I watered them this morning.
+- n: 27
+  speaker: 阿姨
+  hanzi: 侬 只[ʦᴀʔ55] 老 滑头 ！ …… 吃 块 冰西瓜 伐 ？
+  en: You old fox! … Have a slice of iced watermelon.
+- n: 28
+  speaker: 老王
+  hanzi: 有眼 吊儿郎当 个 小囡 ， 我 见 得 多 了 。 伊 懒洋洋 个 ， 勿 是 懒 ， 是 呒没 事体 做 。
+  en: I've seen plenty of boys lounging about. He's listless, not lazy. He has nothing to do.
+- n: 29
+  speaker: Sam
+  hanzi: 阿姨 ， 葛末 我 也 呒没 事体 做 ， 沙发 让 拨 我 躺 一歇 ， 好 伐 ？
+  en: I've nothing to do either, Auntie. May I lie on the sofa for a while?
+notes:
+- ref: 1
+  topic: vocab
+  text: 直腰懒掼 {直腰懒掼} "sprawling, with no backbone".
+- ref: 3
+  topic: grammar
+  text: '坐相, 立相 {坐相} {立相}: verb + 相 "the way one looks when V-ing", nearly always to complain of it. Compare 吃相 (lesson
+    45). The boy makes up 困相 on the spot, and it exists.'
+- ref: 5
+  topic: vocab
+  text: 死样怪气 {死样怪气} "limp, listless, half dead", and also "with a sulky indifference". 隔夜 {隔夜} "left over from the day before".
+- ref: 7
+  topic: vocab
+  text: 定烊烊 {定烊烊} "glassy-eyed, staring at nothing".
+- ref: 10
+  topic: vocab
+  text: 有要呒紧 {有要呒紧} "in no hurry whatever, when others are".
+- ref: 10
+  topic: grammar
+  text: '仔 in 想仔, 等仔: when the auntie is cross, the older forms come out.'
+- ref: 12
+  topic: vocab
+  text: '头势 {头势} "how things look, the way the wind blows": 头势勿对 "this looks bad". After a verb or an adjective it gives
+    the degree: 吃头势, 忙头势.'
+- ref: 13
+  topic: vocab
+  text: 慢笃笃 {慢笃笃} "slow and unhurried" is kinder than 慢吞吞 {慢吞吞} "slow, sluggish".
+- ref: 17
+  topic: vocab
+  text: '勿起劲 {勿起劲} "not in the mood": 起劲 "with zest" is its opposite.'
+- ref: 20
+  topic: vocab
+  text: '软皮搭拉 {软皮搭拉} "limp, drooping". 死脱快了 "will soon be dead": 快了 (进修 20).'
+- ref: 23
+  topic: grammar
+  text: '去去就来 "I''ll just go and come straight back": the doubled verb makes light of the trip.'
+- ref: 24
+  topic: grammar
+  text: The flowers are those of the lane meeting (进修 27).
+- ref: 27
+  topic: vocab
+  text: 老滑头 {老滑头} "an old fox, a slippery customer", with affection.
+- ref: 28
+  topic: vocab
+  text: 吊儿郎当 {吊儿郎当} "idle and careless, slouching about".
+new_words:
+- hanzi: 死样怪气
+  en: limp, listless
+- hanzi: 直腰懒掼
+  en: sprawling
+- hanzi: 坐坐好
+  en: to sit properly
+- hanzi: 坐相
+  en: way of sitting
+- hanzi: 立相
+  en: way of standing
+- hanzi: 困相
+  en: way of lying
+- hanzi: 隔夜
+  en: from the day before
+- hanzi: 定烊烊
+  en: glassy-eyed
+- hanzi: 有要呒紧
+  en: in no hurry at all
+- hanzi: 头势
+  en: how things look
+- hanzi: 慢笃笃
+  en: unhurried
+- hanzi: 慢吞吞
+  en: sluggish
+- hanzi: 兜
+  en: to go round
+- hanzi: 勿起劲
+  en: not in the mood
+- hanzi: 软皮搭拉
+  en: drooping
+- hanzi: 死脱
+  en: to die
+- hanzi: 铅桶
+  en: bucket
+- hanzi: 滑头
+  en: slippery customer
+- hanzi: 吊儿郎当
+  en: idle, slouching
+- hanzi: 懒
+  en: lazy
+- hanzi: 懒洋洋
+  en: listless
+- hanzi: 草帽
+  en: straw hat
+- hanzi: 冰西瓜
+  en: iced watermelon
+exercises:
+  translate:
+  - hanzi: 坐 辣 台子 旁边 ， 要 有 坐相 。
+    en: Sit properly when you're at table.
+  - hanzi: 大家 急 煞 了 ， 伊 还 有要呒紧 。
+    en: Everybody was frantic, and he was in no hurry at all.
+  - hanzi: 隔夜 个 小菜 ， 热天 覅 吃 。
+    en: Don't eat yesterday's food in hot weather.
+  - hanzi: 伊 眼睛 定烊烊 看牢 窗 外头 。
+    en: He was staring out of the window, glassy-eyed.
+  - hanzi: 我 去 去 就 来 ， 侬 等 我 一歇 。
+    en: I'll be straight back, wait a moment for me.
+  fill:
+  - hanzi: 问 伊 啥 ， 伊 侪 ＿ ， 真 惹气 。
+    en: Whatever you ask him, he's so listless about it, it's maddening.
+    answer: 死样怪气
+  - hanzi: 我 一 看 ＿ 勿 对 ， 就 先 走 了 。
+    en: I saw which way the wind was blowing and left first.
+    answer: 头势
+  - hanzi: 公交车 开 得 ＿ ， 走 路 也 比 伊 快 。
+    en: 'The bus crawled along: it would have been quicker to walk.'
+    answer: 慢吞吞
+  - hanzi: 天 忒 热 ， 做 啥 侪 ＿ 。
+    en: 'It''s too hot: I''m not in the mood for anything.'
+    answer: 勿起劲
+  - hanzi: 花 呒没 浇 水 ， ＿ 个 。
+    en: The flowers haven't been watered, they're drooping.
+    answer: 软皮搭拉
+  say:
+  - hanzi: 坐坐好 ！
+    en: Sit up straight!
+  - hanzi: 热 啥 热 ！
+    en: Hot? Nonsense!
+  - hanzi: 我 去 去 就 来 。
+    en: I'll be straight back.

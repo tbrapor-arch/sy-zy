@@ -200,3 +200,13 @@ his first Shanghainese novel (100).
 - **P34** Radio quiz on body idioms: Sam and the boy win two boat tickets for Zhujiajiao.
 - **P35** (review) May Day at Zhujiajiao, Sam driving Xiao Li's father's car, with the auntie, Old Wang and the boy.
   Remember: Old Wang's telephone is full of pictures of the auntie (nobody has said anything).
+- **P36** June: Xiao Lin chooses a qipao with the auntie and Xiao Li; the whole ladder of degree words.
+  Remember: the auntie's rule, "for the very best one says nothing and just looks" (used again in P42).
+- **P37** First day of the summer holidays: the listless grandson, cured by Old Wang and the flowers at the end of the lane.
+- **P38** Xiao Zhang's letter from England in colours and shapes; she lands on 28 July and asks Sam to keep it from A-Qiang.
+  Remember: an old lady gave her flower seeds; her drawing of the lane hangs on that lady's wall.
+- **P39** A noise in the night: Baobei the cat at the fish soup; the auntie on the sounds of the old lane.
+  Remember: A-Qiang was sleeping at Sam's; the auntie's blue-and-white bowl is broken.
+- **P40** Sam's bad week: a client lost, the rent (settled by the auntie), a parcel for his mother that arrives after all.
+- **P41** Heatwave at the cold-drinks stall; A-Qiang still believes in September.
+- **P42** (review) 28 July, Pudong airport: Xiao Zhang is back. Remember: she brings the seeds and a round teapot.

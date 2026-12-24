@@ -1,0 +1,260 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 39
+title:
+  en: Things that go bump
+  hanzi: 屑力索落
+genre: story
+review: false
+setting: Told by Sam. A hot night in July, no wind, all the windows open. The lane is asleep, or ought to be.
+dialogue:
+- n: 1
+  speaker: 我
+  hanzi: 搿 日[ȵiɪʔ12] 夜里 ， 空调 坏脱 了 ， 我 窗门 侪 开 辣海 ， 困 也 困勿着 。
+  en: That night the air conditioner had broken down. I had all the windows open, and I couldn't get to sleep.
+- n: 2
+  speaker: 我
+  hanzi: 一 点钟 ， 楼梯 浪 踢力沓蜡 ， 有 人 着 仔 拖鞋 走 下去 。
+  en: 'At one o''clock, slip-slap on the stairs: somebody in slippers going down.'
+- n: 3
+  speaker: 我
+  hanzi: 过 了 一歇 ， 又 踢力沓蜡 走 上来 。 我 想 ， 大概 是 去 厾 垃圾 个 。
+  en: After a while, slip-slap, they came up again. Taking the rubbish down, I thought.
+- n: 4
+  speaker: 我
+  hanzi: 一 点 半 ， 灶披间 里 屑力索落 ， 屑力索落 。
+  en: At half past one, a rustling in the kitchen. Rustle, rustle.
+- n: 5
+  speaker: 我
+  hanzi: 老虫 ？ 我 坐 起来 听 。 声音 停 了 ， 只 听见 我 自家 个 心跳 。
+  en: A mouse? I sat up and listened. It stopped. All I could hear was my own heart.
+- n: 6
+  speaker: 我
+  hanzi: 我 躺 下去 ， 伊 又 来 了 。
+  en: I lay down, and it started again.
+- n: 7
+  speaker: 我
+  hanzi: 两 点钟 ， 突然 乒令乓冷 ， 一 只[ʦᴀʔ55] 物事 打碎 了 ！
+  en: 'At two, suddenly, crash, bang: something broke!'
+- n: 8
+  speaker: 我
+  hanzi: 乃 隔壁 个 灯 亮 了 ， 楼上 个 灯 也 亮 了 。
+  en: The light went on next door, and then upstairs.
+- n: 9
+  speaker: 阿姨
+  hanzi: Sam ！ 侬 辣 做 啥 ？ 半夜里 杂格龙冬 ， 人家 困 勿 困 啦 ？
+  en: Sam! What are you doing? All that racket in the middle of the night, don't you want anyone to sleep?
+- n: 10
+  speaker: Sam
+  hanzi: 勿 是 我 呀 ！ 我 当仔 是 侬 ！
+  en: It isn't me! I thought it was you!
+- n: 11
+  speaker: 阿强
+  hanzi: 是 小偷 伐 ？ 我 拿 根 木头 棒头 来 ！
+  en: Is it a burglar? I'm bringing a big wooden stick!
+- n: 12
+  speaker: 我
+  hanzi: 阿强 搿 日[ȵiɪʔ12] 正好 住 辣 我 屋里 ， 沙发 浪 跳 起来 ， 头 “ 咚 ” 一声 ， 撞 辣 灯 浪 。
+  en: A-Qiang happened to be staying with me. He leapt off the sofa and, thump, hit his head on the lamp.
+- n: 13
+  speaker: 我
+  hanzi: 阿拉 三 个 人 ， 一 个 拿 棒头 ， 一 个 拿 扫帚 ， 一 个 拿 手机 照 路 ， 轻手轻脚 走 到 灶披间 门口 。
+  en: The three of us, one with a stick, one with a broom, and one lighting the way with a phone, crept up to the kitchen
+    door.
+- n: 14
+  speaker: 我
+  hanzi: 里向 “ 嗍噜 ， 嗍噜 ” ， 像 有 人 蹲 辣 里向 吃 面 。
+  en: From inside came a slurping, as if somebody were squatting in there eating noodles.
+- n: 15
+  speaker: 阿姨
+  hanzi: 小偷 吃 啥 面 ！ 我 倒 要 看看 是 啥人 ！
+  en: A burglar eating noodles? I'd like to see who that is!
+- n: 16
+  speaker: 我
+  hanzi: 灯 一 开 ： 台子 浪 ， 坐 了 一 只[ʦᴀʔ55] 雪白 个 猫 ， 辣 吃 阿姨 夜到 剩 下来 个 鱼汤 。
+  en: On went the light. There on the table sat a snow-white cat, drinking what was left of the auntie's fish soup.
+- n: 17
+  speaker: 阿姨
+  hanzi: 宝贝 ！ ！ 又 是 侬 ！ 我 只[ʦᴀʔ55] 青花 碗 ， 用 了 三十 年 ！
+  en: Baobei!! You again! My blue-and-white bowl! I've had it for thirty years!
+- n: 18
+  speaker: 我
+  hanzi: 宝贝 看 了 看 阿拉 三 个 人 ， 揩 了 揩 嘴巴 ， 呒介事 一样 跳 下来 ， 走 了 。
+  en: Baobei looked at the three of us, wiped his mouth, jumped down as if nothing had happened, and left.
+- n: 19
+  speaker: 我
+  hanzi: 大家 侪 困勿着 了 ， 就 坐 辣 门口 乘风凉 。
+  en: None of us could sleep now, so we sat outside the door in the cool.
+- n: 20
+  speaker: 阿姨
+  hanzi: 其实 老底子 弄堂 里 ， 从早到夜 侪 是 声音 。 侬 眼睛 闭 辣海 ， 也 晓得 是 几 点钟 。
+  en: In the old days, you know, the lane was full of sounds from morning to night. You could tell the time with your eyes
+    shut.
+- n: 21
+  speaker: 阿姨
+  hanzi: 天 勿 亮 ， 是 倒马桶 个 车子 ， 轰隆隆 。 八 点钟 ， 是 修 洋伞 个 ： “ 阿有 啥 ， 坏 个 洋伞 修 伐 ？ ”
+  en: 'Before dawn it was the night-soil cart, rumbling along. At eight, the umbrella man: "Any broken umbrellas to mend?"'
+- n: 22
+  speaker: 阿姨
+  hanzi: 下半日 是 箍桶 个 ， 笃笃笃 ， 笃笃笃 。 热天 夜快头 ， 是 卖 白兰花 个 苏州 阿姐 ， 声音 糯 得来 。
+  en: In the afternoon it was the cooper, tap-tap-tap. And on summer evenings the girl from Suzhou selling magnolia blossoms,
+    with such a soft voice.
+- n: 23
+  speaker: Sam
+  hanzi: 葛末 夜里 呢 ？
+  en: And at night?
+- n: 24
+  speaker: 阿姨
+  hanzi: 夜里 ， 是 卖 馄饨 个 。 竹头 敲 起来 ， 的笃 ， 的笃 。 我 姆妈 听见 了 ， 就 拿 只[ʦᴀʔ55] 篮头 从 窗门 口 吊 下去 。
+  en: 'At night it was the wonton man, beating his bamboo: tick-tock, tick-tock. When my mother heard it she''d let down
+    a basket from the window.'
+- n: 25
+  speaker: 阿强
+  hanzi: 现在 侪 听勿见 了 。
+  en: You can't hear any of that now.
+- n: 26
+  speaker: 阿姨
+  hanzi: 所以 讲 ， 有眼 声音 ， 倒 安心 。 静 煞 ， 反而 困勿着 个 。
+  en: That's why I say a bit of noise is reassuring. When it's dead quiet you can't sleep at all.
+- n: 27
+  speaker: 我
+  hanzi: 远远叫 ， 又 听见 “ 的粒笃落 ” 一声 。
+  en: Far away, something went plip-plop.
+- n: 28
+  speaker: Sam
+  hanzi: 搿 又 是 啥 ？
+  en: What's that now?
+- n: 29
+  speaker: 阿姨
+  hanzi: …… 落雨 了 。 阿拉 衣裳 还 辣 外头 ！ ！
+  en: … It's raining. And our washing's still out!!
+notes:
+- ref: 2
+  topic: vocab
+  text: 踢力沓蜡 {踢力沓蜡} is the sound of slippers on stairs. Sounds like these have four syllables, most of them clipped, and
+    go before the verb, with no 得 or 地.
+- ref: 4
+  topic: vocab
+  text: 屑力索落 {屑力索落} "a faint rustling", of paper, leaves, mice, and children looking for sweets.
+- ref: 7
+  topic: vocab
+  text: 乒令乓冷 {乒令乓冷} "crash, bang", of glass and metal.
+- ref: 9
+  topic: vocab
+  text: 杂格龙冬 {杂格龙冬} "every sort of noise or thing jumbled together".
+- ref: 12
+  topic: grammar
+  text: '“咚”一声 "with a thump": the sound first, then 一声. A blow one feels can also take 一记.'
+- ref: 14
+  topic: vocab
+  text: 嗍噜 {嗍噜} "slurp".
+- ref: 18
+  topic: grammar
+  text: '揩了揩 "gave it a wipe": verb + 了 + verb for a small action that is over.'
+- ref: 19
+  topic: vocab
+  text: 乘风凉 (lesson 95) "to sit out in the cool of the evening".
+- ref: 20
+  topic: vocab
+  text: 从早到夜 {从早到夜} "from morning to night".
+- ref: 21
+  topic: culture
+  text: Lane houses had no drains until late. The cart came before dawn, and a woman called for the chamber pots to be brought
+    out. Everyone over sixty remembers the sound.
+- ref: 21
+  topic: grammar
+  text: '阿有啥…伐？ "is there any… to…?": the call of mending men, sung on two or three notes.'
+- ref: 22
+  topic: vocab
+  text: '箍桶 {箍桶} "to hoop tubs": the cooper repaired them at the door. 白兰花 {白兰花} are the fragrant buds of the white magnolia,
+    worn on a wire at the button. They are still sold, by old women, in May and June.'
+- ref: 24
+  topic: vocab
+  text: 篮头 {篮头} "basket". 的笃 is the bamboo clapper of the wonton seller.
+- ref: 26
+  topic: grammar
+  text: '静煞 "dead quiet": adjective + 煞.'
+- ref: 27
+  topic: vocab
+  text: 的粒笃落 {的粒笃落} "plip-plop", of drops, beans and beads.
+new_words:
+- hanzi: 心跳
+  en: heartbeat
+- hanzi: 木头
+  en: wood
+- hanzi: 屑力索落
+  en: a rustling
+- hanzi: 踢力沓蜡
+  en: slip-slap (of slippers)
+- hanzi: 乒令乓冷
+  en: crash, bang
+- hanzi: 杂格龙冬
+  en: every sort of racket
+- hanzi: 棒头
+  en: stick
+- hanzi: 咚
+  en: thump
+- hanzi: 嗍噜
+  en: slurp
+- hanzi: 青花
+  en: blue-and-white (china)
+- hanzi: 鱼汤
+  en: fish soup
+- hanzi: 从早到夜
+  en: from morning to night
+- hanzi: 倒马桶
+  en: to empty chamber pots
+- hanzi: 箍桶
+  en: to hoop tubs
+- hanzi: 笃笃笃
+  en: tap-tap-tap
+- hanzi: 白兰花
+  en: magnolia blossom
+- hanzi: 的笃
+  en: tick-tock
+- hanzi: 篮头
+  en: basket
+- hanzi: 吊
+  en: to hang, to let down
+- hanzi: 远远叫
+  en: far away
+- hanzi: 的粒笃落
+  en: plip-plop
+- hanzi: 安心
+  en: easy in one's mind
+- hanzi: 闭
+  en: to shut (eyes)
+exercises:
+  translate:
+  - hanzi: 啥 物事 乒令乓冷 ， 阿是 碗 打碎 了 ？
+    en: What was that crash? Did a bowl break?
+  - hanzi: 伊 从早到夜 坐 辣 电脑 前头 。
+    en: He sits at the computer from morning to night.
+  - hanzi: 静 煞 ， 一眼 声音 也 呒没 。
+    en: Dead quiet, not a sound.
+  - hanzi: 走 路 覅 踢力沓蜡 ， 楼下 个 人 已经 困着 了 。
+    en: 'Do not go slip-slap: the people downstairs are asleep already.'
+  - hanzi: 热天 夜里 ， 大家 坐 辣 弄堂 里 乘风凉 。
+    en: On summer nights we all sat in the lane in the cool.
+  fill:
+  - hanzi: 小囡 辣 橱 里 ＿ ， 辣 寻 糖 吃 。
+    en: The child's rustling about in the cupboard, looking for sweets.
+    answer: 屑力索落
+  - hanzi: 雨 落 辣 窗门 浪 ， ＿ 。
+    en: The rain goes plip-plop on the window.
+    answer: 的粒笃落
+  - hanzi: 小菜 摆 辣 ＿ 里 ， 拎 转来 。
+    en: Put the vegetables in the basket and carry them home.
+    answer: 篮头
+  - hanzi: 抽斗 里 ＿ ， 啥 物事 侪 有 。
+    en: 'The drawer''s a jumble: there''s everything in it.'
+    answer: 杂格龙冬
+  - hanzi: 伊 头 “ ＿ ” 一声 ， 撞 辣 门 浪 。
+    en: He banged his head on the door, thump.
+    answer: 咚
+  say:
+  - hanzi: 又 是 侬 ！
+    en: You again!
+  - hanzi: 我 困勿着 。
+    en: I can't sleep.
+  - hanzi: 人家 困 勿 困 啦 ？
+    en: Don't you want anyone to sleep?

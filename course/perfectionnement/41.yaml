@@ -1,0 +1,267 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 41
+title:
+  en: Too hot to eat
+  hanzi: 腻心
+genre: dialogue
+review: false
+setting: The third week of July, thirty-nine degrees. Sam, Xiao Li, Xiao Lin and A-Qiang meet at the cold-drinks stall by
+  the lane, and nobody can talk of anything but the heat.
+dialogue:
+- n: 1
+  speaker: 小李
+  hanzi: 热煞 热煞 ！ 我 从 地铁站 走 到 搿搭 ， 衣裳 已经 溚溚渧 了 。
+  en: I'm boiling! I've only walked from the metro, and my shirt's dripping wet.
+- n: 2
+  speaker: 小林
+  hanzi: 侬 离 我 远 一眼 ， 气味 ！
+  en: Keep your distance, you smell!
+- n: 3
+  speaker: 小李
+  hanzi: 啥 气味 ！ 搿 叫 男人 味道 。
+  en: Smell? That's the scent of a man.
+- n: 4
+  speaker: 小林
+  hanzi: 搿 叫 馊 了 三 日天 个 泡饭 。
+  en: It's the scent of rice porridge three days gone sour.
+- n: 5
+  speaker: 阿强
+  hanzi: 老板 ， 拨 我 一 根 赤豆 棒冰 ！
+  en: A red-bean ice lolly, please!
+- n: 6
+  speaker: Sam
+  hanzi: 我 要 一 瓶 盐汽水 ， 顶 冰 个 。
+  en: Salted soda water for me, the coldest you've got.
+- n: 7
+  speaker: 老板
+  hanzi: 盐汽水 有 ， 棒冰 只 剩 绿豆 个 了 。 今朝 棒冰 好 卖 得来 ， 我 自家 也 呒没 吃 着 ！
+  en: Salted soda I have. But there's only mung-bean lollies left. They've sold so fast today I haven't had one myself!
+- n: 8
+  speaker: 小林
+  hanzi: 阿强 ， 侬 棒冰 烊 了 ， 快点 吃 ！ 滴 辣 裤子 浪 了 ！
+  en: Your lolly's melting, A-Qiang, hurry up! It's dripping on your trousers!
+- n: 9
+  speaker: 阿强
+  hanzi: 喔唷 ， 粘 得来 ！ 有 纸头 伐 ？
+  en: Ugh, how sticky! Has anyone got a tissue?
+- n: 10
+  speaker: Sam
+  hanzi: 㑚 吃 啥个 中饭 ？ 我 一眼 胃口 也 呒没 。
+  en: What did you have for lunch? I've no appetite at all.
+- n: 11
+  speaker: 小李
+  hanzi: 覅 讲 了 ！ 食堂 里 个 红烧肉 ， 油滋隔腻 ， 高头 还 停 了 一 只[ʦᴀʔ55] 苍蝇 ！
+  en: Don't ask! Braised pork in the canteen, swimming in grease, and with a fly sitting on top!
+- n: 12
+  speaker: 小林
+  hanzi: 腻心 伐 ！ 我 吃 棒冰 个 辰光 ， 侬 讲 苍蝇 ！
+  en: How disgusting! I'm eating a lolly, and you talk about flies!
+- n: 13
+  speaker: 小李
+  hanzi: 还 有 冬瓜汤 ， 煨 得 糊达达 ， 是 汤 还是 粥 也 看勿出 。
+  en: And the winter-melon soup, cooked to a pulp. You couldn't tell if it was soup or porridge.
+- n: 14
+  speaker: 小林
+  hanzi: 侬 再 讲 ， 我 真个 要 呕 了 ！
+  en: One more word and I'll really be sick!
+- n: 15
+  speaker: 阿强
+  hanzi: 我 昨日 开 冰箱 ， 一 盒 豆腐 ， 忘记 了 两 个 礼拜 ， 绿 个 ！
+  en: I opened my fridge yesterday, and there was a box of bean curd I'd forgotten for two weeks. Green!
+- n: 16
+  speaker: 小林
+  hanzi: 阿强 ！ ！ 小张 晓得 侬 冰箱 里 是 搿 副 样子 伐 ？
+  en: A-Qiang!! Does Xiao Zhang know what your fridge looks like?
+- n: 17
+  speaker: 阿强
+  hanzi: 伊 又 看勿见 。 伊 要 九月 里 再 转来 。
+  en: She can't see it. She won't be back till September.
+- n: 18
+  speaker: Sam
+  hanzi: …… 嗯 。 九月 。
+  en: … Mm. September.
+- n: 19
+  speaker: 小林
+  hanzi: Sam ， 侬 手臂把 浪 红通通 一 块 是 啥 ？
+  en: What's that red patch on your arm, Sam?
+- n: 20
+  speaker: Sam
+  hanzi: 痱子 。 痒几几 个 ， 夜里 困 也 困勿着 。
+  en: Heat rash. It itches so much that I can't sleep.
+- n: 21
+  speaker: 老板
+  hanzi: 汏浴 个 辰光 ， 水 里 摆 眼 花露水 ， 两 日天 就 好 。
+  en: Put a little floral water in your bath, and it'll be gone in two days.
+- n: 22
+  speaker: Sam
+  hanzi: 花露水 ？ 就是 绿 颜色 个 搿 种 ？ 阿姨 也 搿能 讲 ， 我 当仔 伊 热昏 了 。
+  en: Floral water? That green stuff? The auntie said the same. I thought the heat had gone to her head.
+- n: 23
+  speaker: 老板
+  hanzi: 侬 勿 相信 啊 ？ 上海人 夏天 ， 靠 三 样 物事 ： 西瓜 、 盐汽水 、 花露水 ！
+  en: 'You don''t believe it? Three things get Shanghai through the summer: watermelon, salted soda and floral water!'
+- n: 24
+  speaker: 小李
+  hanzi: 老板 ， 搿 杯 凉茶 哪能 苦搭搭 个 ？
+  en: Why does this herbal tea taste so bitter?
+- n: 25
+  speaker: 老板
+  hanzi: 苦 个 有 吃头 ！ 降[kɑ̃34] 火气 个 。 甜 个 呒啥 吃头 ， 越 吃 越 渴 。
+  en: 'The bitter one''s worth drinking! It cools you down. The sweet ones aren''t: the more you drink, the thirstier you
+    get.'
+- n: 26
+  speaker: 阿强
+  hanzi: 看 ， 天 暗 下来 了 ， 要 落 阵头雨 了 ！
+  en: Look how dark it's getting. There's a downpour coming!
+- n: 27
+  speaker: 小李
+  hanzi: 落 呀 落 呀 ！ 我 今朝 本来 就 水淋溚渧 ， 勿 怕 ！
+  en: Let it come! I'm soaked to the skin anyway!
+- n: 28
+  speaker: 小林
+  hanzi: 大家 立 进来 ！ …… 小李 ， 侬 哪能 还 立 辣 雨 里 ？ 热昏 啦 ？
+  en: Everyone under the awning! … Xiao Li, why are you still standing in the rain? Have you gone off your head?
+- n: 29
+  speaker: 小李
+  hanzi: 适意 …… 煞 根 ！ 小林 ， 侬 看 ， 气味 汏脱 了 ！
+  en: Bliss… Now that's what I call a shower! Look, Xiao Lin, the smell's washed off!
+notes:
+- ref: 1
+  topic: vocab
+  text: '溚溚渧 {溚溚渧} "dripping": 渧 is "to drip". 水淋溚渧 {水淋溚渧} in line 27 is wetter still.'
+- ref: 2
+  topic: vocab
+  text: '气味 {气味} by itself is a bad smell: "it stinks". A good one is 味道 or 香.'
+- ref: 4
+  topic: vocab
+  text: 馊 {馊} "gone sour", of cooked rice and soup in summer.
+- ref: 6
+  topic: culture
+  text: 盐汽水 {盐汽水} "salted soda water" was handed out free to steelworkers and dockers in the hot months. The city has never
+    lost the taste for it.
+- ref: 8
+  topic: vocab
+  text: 烊 {烊} "to melt".
+- ref: 11
+  topic: vocab
+  text: 油滋隔腻 {油滋隔腻} "greasy all through".
+- ref: 12
+  topic: vocab
+  text: 腻心 {腻心} "disgusting, revolting", of what one sees or hears of, as well as what one eats.
+- ref: 13
+  topic: vocab
+  text: 糊达达 {糊达达} "cooked to a pulp".
+- ref: 14
+  topic: vocab
+  text: 呕 {呕} "to vomit".
+- ref: 18
+  topic: culture
+  text: 'Sam knows better: Xiao Zhang has asked him to keep her secret (进修 38).'
+- ref: 20
+  topic: vocab
+  text: 痱子 {痱子} "heat rash, prickly heat". 痒几几 {痒几几} "itchy, tickling".
+- ref: 21
+  topic: culture
+  text: '花露水 {花露水} "floral water": alcohol, herbs and scent in a green bottle, made in Shanghai since 1908. It is good for
+    bites, rashes, headaches and mosquito nets.'
+- ref: 22
+  topic: vocab
+  text: 热昏 {热昏} "off one's head", as if from the heat.
+- ref: 25
+  topic: grammar
+  text: '有吃头 "worth eating or drinking", 呒啥吃头 "not worth it": 有 / 呒啥 + verb + 头 {吃头}. In the same way 有看头, 呒啥讲头 (进修 25).'
+- ref: 26
+  topic: vocab
+  text: 阵头雨 (lesson 83) "a sudden shower with thunder".
+new_words:
+- hanzi: 腻心
+  en: disgusting
+- hanzi: 溚溚渧
+  en: dripping
+- hanzi: 气味
+  en: smell; stinking
+- hanzi: 馊
+  en: gone sour
+- hanzi: 赤豆
+  en: red bean
+- hanzi: 棒冰
+  en: ice lolly
+- hanzi: 盐汽水
+  en: salted soda water
+- hanzi: 绿豆
+  en: mung bean
+- hanzi: 烊
+  en: to melt
+- hanzi: 食堂
+  en: canteen
+- hanzi: 油滋隔腻
+  en: greasy
+- hanzi: 苍蝇
+  en: fly
+- hanzi: 冬瓜汤
+  en: winter-melon soup
+- hanzi: 糊达达
+  en: cooked to a pulp
+- hanzi: 粥
+  en: porridge
+- hanzi: 呕
+  en: to vomit
+- hanzi: 九月
+  en: September
+- hanzi: 手臂把
+  en: arm
+- hanzi: 痱子
+  en: heat rash
+- hanzi: 痒几几
+  en: itchy
+- hanzi: 花露水
+  en: floral water
+- hanzi: 热昏
+  en: off one's head
+- hanzi: 凉茶
+  en: herbal tea
+- hanzi: 苦搭搭
+  en: bitterish
+- hanzi: 吃头
+  en: worth eating or drinking
+- hanzi: 降[kɑ̃34]
+  en: to bring down
+- hanzi: 渴
+  en: thirsty
+- hanzi: 水淋溚渧
+  en: soaked to the skin
+exercises:
+  translate:
+  - hanzi: 搿 碗 粥 馊 了 ， 覅 吃 ！
+    en: 'This porridge has gone sour: do not eat it!'
+  - hanzi: 衣裳 溚溚渧 ， 快点 换 一 件 ！
+    en: 'Your clothes are dripping: quick, put on something else!'
+  - hanzi: 冷 面包 呒啥 吃头 。
+    en: Cold bread is not worth eating.
+  - hanzi: 侬 热昏 啦 ？ 介 热 个 天 还 去 跑步 ！
+    en: Have you gone mad? Running, in this heat!
+  - hanzi: 拨 蚊子 咬 了 ， 脚 浪 痒几几 个 。
+    en: A mosquito has bitten me, and my foot itches.
+  fill:
+  - hanzi: 天 热 ， 小菜 摆 一夜天 就 要 ＿ 个 。
+    en: In this heat food goes sour if you leave it overnight.
+    answer: 馊
+  - hanzi: 棒冰 快点 吃 ， 要 ＿ 了 ！
+    en: Eat your lolly up, it's melting!
+    answer: 烊
+  - hanzi: 垃圾桶 边浪 侪 是 ＿ ， 腻心 伐 ！
+    en: 'Flies all round the rubbish bin: how disgusting!'
+    answer: 苍蝇
+  - hanzi: 茶叶 摆 得 忒 多 ， ＿ 个 。
+    en: 'Too many leaves in the tea: it''s bitter.'
+    answer: 苦搭搭
+  - hanzi: 搿 块 毛巾 几 日天 呒没 汏 了 ？ ＿ ！
+    en: How many days since this towel was washed? It stinks!
+    answer: 气味
+  say:
+  - hanzi: 腻心 伐 ！
+    en: How disgusting!
+  - hanzi: 热昏 啦 ？
+    en: Have you gone off your head?
+  - hanzi: 顶 冰 个 ！
+    en: The coldest you've got!

@@ -1,0 +1,193 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 28
+title:
+  en: An outing at Qingming
+  hanzi: 去 松江 望 阿娘
+genre: review
+review: true
+setting: Early April, the Saturday before Qingming. Xiao Li, Xiao Lin, Sam and Xiao Li's father are going to Songjiang to
+  see the grandmother, who is ninety-two and has never met Xiao Lin.
+dialogue:
+- n: 1
+  speaker: 小李爷
+  hanzi: 快点 坐 上来 ， 覅 磨洋工 ！ 今朝 路 浪 侪 是 上坟 个 人 ， 晏 了 就 塞车 了 。
+  en: 'Get in, stop dawdling! The roads are full of people going to the graves today: if we''re late we''ll be stuck in
+    traffic.'
+- n: 2
+  speaker: Sam
+  hanzi: 小李 ， 侬 哪能 走 路 像 软脚蟹 一样 ？
+  en: Xiao Li, why are you walking like a soft-legged crab?
+- n: 3
+  speaker: 小李
+  hanzi: 昨日 小林 硬劲 拉 我 去 跑步 ， 十 公里 ！ 我 脚 也 僵脱 了 。
+  en: Yesterday Xiao Lin made me go running again, ten kilometres! My legs have gone completely stiff.
+- n: 4
+  speaker: 小林
+  hanzi: 啥人 叫 侬 吃 仔 三 只[ʦᴀʔ55] 青团 再 跑 个 ？
+  en: Who told you to eat three green dumplings first?
+- n: 5
+  speaker: 小李爷
+  hanzi: 我 先 关照 一 句 ： 阿娘 耳朵 勿 好 ， 脑子 倒 清清爽爽 ， 㑚 覅 搭 伊 淘浆糊 ！
+  en: 'One word of warning: Granny''s hearing is poor, but her mind''s perfectly clear. Don''t try to fob her off!'
+- n: 6
+  speaker: 阿娘
+  hanzi: 啥人 来 啦 ？ 喔唷 ， 小马 ！ 侬 又 长 了 ！
+  en: Who's there? Oh, it's little Ma! You've grown again!
+- n: 7
+  speaker: Sam
+  hanzi: 阿娘 ， 我 三十 几 岁 了 ， 勿 会得 再 长 了 。
+  en: Granny, I'm over thirty, I've stopped growing.
+- n: 8
+  speaker: 阿娘
+  hanzi: 搿 个 小姑娘 是 …… ？
+  en: And this young lady is…?
+- n: 9
+  speaker: 小李
+  hanzi: 阿娘 ， 搿 是 小林 。 伊 …… 我 …… 阿拉 ……
+  en: Granny, this is Xiao Lin. She… I… we…
+- n: 10
+  speaker: 阿娘
+  hanzi: 侬 覅 讲 了 ， 侬 讲勿清爽 个 。 小姑娘 ， 坐 过来 ， 侬 自家 讲 。
+  en: Leave it, you'll never get it out. Come and sit here, my girl, and tell me yourself.
+- n: 11
+  speaker: 小林
+  hanzi: 阿娘 ， 我 叫 小林 ， 是 小李 个 女朋友 。 一来 看看 侬 ， 二来 ， 帮 侬 裹 点 馄饨 吃 。
+  en: Granny, my name is Lin, and I'm Xiao Li's girlfriend. I've come to see you, for one thing, and for another to make
+    you some wontons.
+- n: 12
+  speaker: 阿娘
+  hanzi: 馄饨 啊 ？ 荠菜 有 伐 ？ 房子 后头 有 个 是 ， 侬 带 伊拉 去 寻 ！
+  en: Wontons? Have you got any shepherd's purse? There's plenty behind the house. Son, take them to find some!
+- n: 13
+  speaker: Sam
+  hanzi: 爷叔 ， 搿 个 是 荠菜 伐 ？
+  en: Uncle, is this shepherd's purse?
+- n: 14
+  speaker: 小李爷
+  hanzi: 搿 是 草地 ！ 侬 看看叫 ， 覅 踏 辣 葱 浪 ！
+  en: That's grass! Mind your feet, don't tread on the spring onions!
+- n: 15
+  speaker: Sam
+  hanzi: 葛末 搿 个 呢 ？
+  en: And this?
+- n: 16
+  speaker: 小李爷
+  hanzi: 乃末 对 了 。 根 也 要 ， 根 顶 香 。
+  en: 'Now you''ve got it. Take the root too: that''s the best part.'
+- n: 17
+  speaker: 阿娘
+  hanzi: 汏 三 遍 ， 煠 一 煠 ， 挤 干 。 肉 要 自家 斩 ， 覅 拆烂污 ！
+  en: Wash it three times, scald it, squeeze it dry. And mince the meat yourselves, no slipshod work!
+- n: 18
+  speaker: 小林
+  hanzi: 阿娘 ， 侬 看 ， 我 裹 得 登样 伐 ？
+  en: Look, Granny, is this one nicely wrapped?
+- n: 19
+  speaker: 阿娘
+  hanzi: 蛮 登样 ！ 比 我 新妇 裹 得 还要 好 。 覅 讲 拨 伊 听 ！
+  en: Very nice! Better than my daughter-in-law's. Don't tell her!
+- n: 20
+  speaker: 小李爷
+  hanzi: 姆妈 ， 我 听见 个 ！
+  en: I heard that, Mother!
+- n: 21
+  speaker: 阿娘
+  hanzi: 听见 末 听见 ， 侬 转去 覅 七搭八搭 ， 侬 讲 出去 ， 我 就 吃牢 侬 ！
+  en: 'So you heard it. Just don''t go telling everyone at home: if it gets out, I''ll know who it was!'
+- n: 22
+  speaker: Sam
+  hanzi: 阿娘 ， 侬 九十二 岁 了 ， 哪能 介 健康 ？ 有 啥个 办法 ？
+  en: Granny, you're ninety-two, and in such good health! What's your secret?
+- n: 23
+  speaker: 阿娘
+  hanzi: 想 吃 就 吃 ， 想 困 就 困 ， 勿 高兴 个 事体 ， 勿 做 ！
+  en: I eat when I'm hungry, I sleep when I'm tired, and what I don't feel like doing, I don't do!
+- n: 24
+  speaker: 小李爷
+  hanzi: 下半日 ， 阿拉 要 去 望望 阿拉 爷 了 。 花 带 好 伐 ？
+  en: This afternoon we're going to visit my father's grave. Have we got the flowers?
+- n: 25
+  speaker: 阿娘
+  hanzi: 搿 碗 馄饨 ， 侬 拨 伊 带 去 。 讲 拨 伊 听 ， 是 孙子 个 女朋友 裹 个 。
+  en: Take him this bowl of wontons. Tell him that his grandson's girlfriend made them.
+- n: 26
+  speaker: 小林
+  hanzi: 阿娘 ， 勿 晓得 爷爷 欢喜 伐 ……
+  en: Granny, I don't know if he'd like them…
+- n: 27
+  speaker: 阿娘
+  hanzi: 伊 做人家 做 了 一辈子 ， 送 到 门口 个 物事 ， 总归 讲 好 ！
+  en: 'He was thrifty all his life: anything brought to his door, he always said it was delicious!'
+- n: 28
+  speaker: 小李
+  hanzi: 阿娘 ， 侬 覅 起来 ， 外头 风 大 。 阿拉 五 点钟 就 转来 。
+  en: Don't get up, Granny, it's windy out. We'll be back at five.
+- n: 29
+  speaker: 阿娘
+  hanzi: 去 伐 ， 去 伐 。 小林 ， 下趟 来 ， 覅 叫 我 阿娘 了 …… 喔 ， 勿 对 ， 还是 叫 阿娘 ， 搿个 是 对 个 ！
+  en: 'Off you go. Xiao Lin, next time you come, don''t call me Granny any more… Oh no, that''s wrong: it''s still "Granny",
+    isn''t it. That''s just what it should be!'
+notes:
+- ref: 1
+  topic: vocab
+  text: '磨洋工 (进修 25), 上坟 (27): the first line alone recalls two lessons.'
+- ref: 2
+  topic: vocab
+  text: 软脚蟹 (进修 11), and in line 3 硬劲 (24) and 僵脱 (19).
+- ref: 6
+  topic: culture
+  text: The grandmother calls Sam 小马, from his surname Martin, as she did in lesson 76.
+- ref: 11
+  topic: grammar
+  text: '一来…二来… (进修 25): Xiao Lin says in one sentence what Xiao Li could not say in three.'
+- ref: 12
+  topic: grammar
+  text: '有个是 "there''s plenty": answering "is there any?" with 有个是 means that it is hardly a question.'
+- ref: 21
+  topic: vocab
+  text: 七搭八搭 (进修 26), here "to go telling all and sundry", and 吃牢 (22).
+- ref: 23
+  topic: grammar
+  text: '想吃就吃，想困就困: 想 V 就 V "whenever one feels like it". 勿高兴 (进修 27).'
+- ref: 27
+  topic: culture
+  text: Food is set before the grave, with wine and incense, and the family eats it afterwards. The dead are told the news.
+- ref: 29
+  topic: culture
+  text: 'A husband''s grandmother is 阿娘 for the wife as well: she is already counting Xiao Lin in.'
+new_words: []
+exercises:
+  translate:
+  - hanzi: 今朝 天气 好 ， 阿拉 去 望望 阿娘 。
+    en: 'The weather''s nice today: let''s go and see Granny.'
+  - hanzi: 伊 想 讲 就 讲 ， 勿管 人家 高兴 勿 高兴 。
+    en: He says what he likes, whether people are pleased or not.
+  - hanzi: 我 勿 去 了 ， 一来 忒 远 ， 二来 脚 痛 。
+    en: 'I won''t go: it''s too far, for one thing, and my foot hurts.'
+  - hanzi: 哪怕 落雨 ， 清明 也 要 去 上坟 。
+    en: Even if it rains, one visits the graves at Qingming.
+  - hanzi: 荠菜 先 煠 一 煠 ， 再 挤 干 。
+    en: First scald the shepherd's purse, then squeeze it dry.
+  fill:
+  - hanzi: 做 事体 覅 ＿ ， 要 顶真 。
+    en: 'Don''t do slipshod work: be conscientious.'
+    answer: 拆烂污
+  - hanzi: 人家 勿 想 去 ， 侬 覅 ＿ 拉 伊 去 。
+    en: If he doesn't want to go, don't force him to.
+    answer: 硬劲
+  - hanzi: 搿 桩 事体 ， 我 ＿ 伊 会得 答应 。
+    en: I'm certain he'll agree to it.
+    answer: 吃准
+  - hanzi: 阿娘 搭 啥人 侪 要 讲 闲话 ， 欢喜 ＿ 。
+    en: Granny talks to everyone, she'll strike up with anybody.
+    answer: 七搭八搭
+  - hanzi: 侬 问 过 人家 伐 ？ 覅 ＿ ！
+    en: Did you ask them? Don't just do as you please!
+    answer: 自说自话
+  say:
+  - hanzi: 覅 磨洋工 ！
+    en: Stop dawdling!
+  - hanzi: 侬 自家 讲 。
+    en: Tell me yourself.
+  - hanzi: 下趟 再 来 ！
+    en: Come again!

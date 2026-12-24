@@ -1,0 +1,259 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 26
+title:
+  en: Old partners
+  hanzi: 七搭八搭
+genre: story
+review: false
+setting: 'Told by Old Wang on a bench in the courtyard, on the first warm day of the year. Sam has asked about the other
+  name on an old shop sign: Wang and Sun.'
+dialogue:
+- n: 1
+  speaker: 老王
+  hanzi: 搿 块 牌子 啊 ？ 王 末 是 我 ， 孙 末 ， 是 我 个 老搭档 ， 孙胖子 。
+  en: That sign? Wang is me, and Sun is my old partner, Fatty Sun.
+- n: 2
+  speaker: 老王
+  hanzi: 八十 年代 ， 国营 店 里 工钿 少 ， 阿拉 两家头 出来 自家 做 。
+  en: In the eighties the state shops paid badly, and the two of us set up on our own.
+- n: 3
+  speaker: 老王
+  hanzi: 我 会得 修 ， 勿 会得 讲 ； 伊 会得 讲 ， 勿 会得 修 。 正好 搭 档 。
+  en: I could repair and couldn't talk. He could talk and couldn't repair. A perfect pair.
+- n: 4
+  speaker: 老王
+  hanzi: 孙胖子 搿 个 人 ， 欢喜 七搭八搭 。 客人 一 进门 ， 伊 就 去 搭讪 。
+  en: That Fatty Sun, he'd strike up with anybody. No sooner was a customer through the door than he'd start chatting.
+- n: 5
+  speaker: 老王
+  hanzi: “ 阿姐 ， 侬 搿 件 衣裳 灵 个 ！ 啥地方 买 个 ？ ” 伊 一 开口 ， 手表 就 留 下来 了 。
+  en: '"What a lovely dress, sister! Where did you get it?" He opened his mouth, and the watch stayed with us.'
+- n: 6
+  speaker: 老王
+  hanzi: 伊 看 人 也 准 。 客人 手 伸 出来 ， 伊 眼睛 一 搭脉 ， 就 晓得 人家 袋袋 里 有 几化 铜钿 。
+  en: He was a good judge of people too. A customer would hold out his wrist, and with one look he'd know how much was in
+    his pocket.
+- n: 7
+  speaker: 老王
+  hanzi: 我 末 ， 坐 辣 后头 修 。 伊 要 来 搭手 ， 我 勿 许 ， 伊 一 搭手 ， 好 个 也 要 修坏 。
+  en: 'As for me, I sat at the back and repaired. If he tried to lend a hand I wouldn''t let him: he''d have ruined a good
+    watch.'
+- n: 8
+  speaker: 老王
+  hanzi: 夜里 关 了 门 ， 伊 去 买 半 只[ʦᴀʔ55] 鸭子 ， 我 拿 瓶 老酒 ， 一 头 吃 ， 一 头 算 账 。
+  en: At night, when we'd closed, he'd go and buy half a duck, I'd fetch a bottle, and we'd do the accounts as we ate.
+- n: 9
+  speaker: 老王
+  hanzi: 搿能 做 了 六 年 ， 呒没 吵 过 一 趟 。
+  en: Six years like that, and never one quarrel.
+- n: 10
+  speaker: 老王
+  hanzi: 第 七 年 ， 出 事体 了 。
+  en: In the seventh year something happened.
+- n: 11
+  speaker: 老王
+  hanzi: 有 个 姓 金 个 老板 ， 也 要 来 搭一脚 ， 讲 手表 卖 新 个 好 ， 香港 有 便宜 货色 。
+  en: A boss by the name of Jin wanted to come in with us. New watches were the thing to sell, he said, and there were cheap
+    ones to be had in Hong Kong.
+- n: 12
+  speaker: 老王
+  hanzi: 我 讲 ： 搿 个 人 搭勿够 个 ， 侬 覅 去 碰 。 孙胖子 勿 听 。
+  en: 'I said: we don''t know the man well enough, keep away from him. Fatty Sun wouldn''t listen.'
+- n: 13
+  speaker: 老王
+  hanzi: 伊 拿 店 里 个 钞票 侪 拿 出来 ， 还 问 亲眷 借 了 一万 。 乃 好 唻 ！
+  en: He took all the money out of the shop, and borrowed ten thousand from relatives. And then!
+- n: 14
+  speaker: 老王
+  hanzi: 货色 到 了 ， 五百 只[ʦᴀʔ55] 手表 ， 侪 是 搭底货 ， 走 两 日天 就 停脱 。
+  en: 'The goods came: five hundred watches, all bottom of the barrel. They''d go for two days and stop.'
+- n: 15
+  speaker: 老王
+  hanzi: 姓 金 个 末 ， 人 也 寻勿着 了 。
+  en: As for Jin, there was no sign of him.
+- n: 16
+  speaker: 老王
+  hanzi: 孙胖子 坐 辣 地浪 ， 像 搭错 了 经 一样 ， 一歇 哭 ， 一歇 笑 。
+  en: Fatty Sun sat on the floor as if he'd got his wires crossed, now crying, now laughing.
+- n: 17
+  speaker: 老王
+  hanzi: 我 想 骂 伊 ， 又 骂勿出 。 我 讲 ： 侬 先 起来 ， 阿拉 一 只[ʦᴀʔ55] 一 只[ʦᴀʔ55] 修 。
+  en: 'I wanted to shout at him, and couldn''t. I said: get up first. We''ll repair them, one by one.'
+- n: 18
+  speaker: 老王
+  hanzi: 五百 只[ʦᴀʔ55] 手表 ， 我 修 了 一 年 半 。 搿 趟 ， 我 教 伊 搭手 了 。
+  en: 'Five hundred watches: it took me a year and a half. And that time I did teach him to lend a hand.'
+- n: 19
+  speaker: 老王
+  hanzi: 修 好 一 只[ʦᴀʔ55] ， 伊 去 卖 一 只[ʦᴀʔ55] ， 便宜 眼 ， 不过 讲 清爽 ： 搿 是 修 过 个 。
+  en: 'As each was done he''d go and sell it, cheap, but always telling people plainly: this one''s been repaired.'
+- n: 20
+  speaker: 老王
+  hanzi: 着末脚 ， 借 来 个 铜钿 侪 还 好 了 ， 乃终 两家头 好 困 一 个 太平觉 。
+  en: In the end every borrowed cent was paid back, and at last the two of us could sleep in peace.
+- n: 21
+  speaker: 老王
+  hanzi: 搿 日[ȵiɪʔ12] 夜里 ， 伊 又 去 买 鸭子 ， 买 了 一 只[ʦᴀʔ55] 整 个 。
+  en: That night he went out for duck again, and this time he bought a whole one.
+- n: 22
+  speaker: Sam
+  hanzi: 后首来 呢 ？ 伊 现在 辣 阿里搭 ？
+  en: And then? Where is he now?
+- n: 23
+  speaker: 老王
+  hanzi: 旧年 春天 走 了 。 着末脚 辣 医院 里 ， 闲话 也 讲勿动 了 ， 手 搭牢 我 个 手表 勿 放 。
+  en: He passed away last spring. At the end, in hospital, when he could no longer speak, he had hold of my watch and wouldn't
+    let go.
+- n: 24
+  speaker: 老王
+  hanzi: 我 当仔 伊 要 看 辰光 。 后首来 想想 ， 勿 是 个 ， 伊 是 辣 听 。
+  en: 'I thought he wanted to know the time. Later it came to me that he didn''t: he was listening.'
+- n: 25
+  speaker: Sam
+  hanzi: …… 老王 ， 搿 块 牌子 ， 要 我 帮 侬 掮 上去 伐 ？
+  en: … Old Wang, shall I help you put that sign up?
+- n: 26
+  speaker: 老王
+  hanzi: 勿 要 挂 了 。 侬 帮 我 揩揩清爽 ， 摆 辣 屋里 。 牌子 浪 末 ， 还是 两 个 人 。
+  en: No need to hang it. Just help me wipe it clean, and I'll keep it at home. On the sign, at least, there are still two
+    of us.
+notes:
+- ref: 1
+  topic: vocab
+  text: 搭档 {搭档} "partner", and in line 3 as a verb, "to team up". The word comes from storytelling on the stage, where two
+    performers share a programme. This lesson goes through the family of 搭 "to join, to touch".
+- ref: 4
+  topic: vocab
+  text: 七搭八搭 {七搭八搭} "to strike up with all and sundry", in talk or in business. 搭讪 {搭讪} "to start a conversation with a
+    stranger".
+- ref: 6
+  topic: vocab
+  text: 搭脉 {搭脉} "to feel the pulse", as a doctor of Chinese medicine does; then, to size someone up.
+- ref: 7
+  topic: vocab
+  text: 搭手 {搭手} "to lend a hand".
+- ref: 11
+  topic: vocab
+  text: '搭一脚 {搭一脚} "to put one''s foot in too, to join in", wanted or not: compare 轧一脚 (进修 15).'
+- ref: 12
+  topic: grammar
+  text: '搭勿够 {搭勿够} "not on close enough terms": the friendship does not reach. 搭得够 {搭得够} is the opposite.'
+- ref: 13
+  topic: grammar
+  text: '乃好唻！ "and then there we were!": 乃 {乃} marks the moment when things turn. 乃终 {乃终} (line 20) "and so at last" closes
+    the matter.'
+- ref: 14
+  topic: vocab
+  text: 搭底货 {搭底货} "the worst of the lot, bottom of the barrel".
+- ref: 16
+  topic: vocab
+  text: '搭错经 {搭错经} "to have one''s wires crossed", here split by 了: to behave as if one were out of one''s mind.'
+- ref: 20
+  topic: vocab
+  text: 太平觉 "a peaceful sleep".
+- ref: 21
+  topic: grammar
+  text: 'Half a duck in line 8, a whole one here: the storyteller does not explain it.'
+- ref: 23
+  topic: culture
+  text: '走了 "has gone": the plain word for a death. Nobody says 死 of a friend.'
+- ref: 23
+  topic: vocab
+  text: 搭牢 {搭牢} "to hold on to, to stick to". Of a thief it means "to catch".
+- ref: 25
+  topic: vocab
+  text: 掮 {掮} "to carry on the shoulder".
+new_words:
+- hanzi: 七搭八搭
+  en: to strike up with all and sundry
+- hanzi: 开口
+  en: to open one's mouth
+- hanzi: 孙
+  en: Sun (surname)
+- hanzi: 老搭档
+  en: old partner
+- hanzi: 孙胖子
+  en: Fatty Sun
+- hanzi: 国营
+  en: state-run
+- hanzi: 档
+  en: pair, team
+- hanzi: 进门
+  en: to come in at the door
+- hanzi: 搭讪
+  en: to start a conversation
+- hanzi: 准
+  en: accurate
+- hanzi: 搭脉
+  en: to feel the pulse; to size up
+- hanzi: 搭手
+  en: to lend a hand
+- hanzi: 鸭子
+  en: duck
+- hanzi: 账
+  en: accounts
+- hanzi: 金
+  en: Jin (surname); gold
+- hanzi: 搭一脚
+  en: to join in
+- hanzi: 香港
+  en: Hong Kong
+- hanzi: 搭勿够
+  en: not on close enough terms
+- hanzi: 搭底货
+  en: bottom of the barrel
+- hanzi: 搭错
+  en: to connect wrongly
+- hanzi: 经
+  en: nerve
+- hanzi: 骂勿出
+  en: cannot bring oneself to scold
+- hanzi: 乃终
+  en: and so at last
+- hanzi: 太平觉
+  en: a peaceful sleep
+- hanzi: 整
+  en: whole
+- hanzi: 讲勿动
+  en: too weak to speak
+- hanzi: 搭牢
+  en: to hold on to
+- hanzi: 挂
+  en: to hang
+- hanzi: 掮
+  en: to carry on the shoulder
+exercises:
+  translate:
+  - hanzi: 伊 欢喜 七搭八搭 ， 走 到 啥地方 侪 有 朋友 。
+    en: 'He''ll strike up with anyone: he has friends wherever he goes.'
+  - hanzi: 侬 来 搭手 ， 阿拉 拿 台子 搬 出去 。
+    en: Give me a hand, let's carry the table out.
+  - hanzi: 我 搭 伊 搭勿够 ， 勿 好 问 伊 借 钞票 。
+    en: I don't know him well enough to ask him for a loan.
+  - hanzi: 三 点钟 等 到 六 点钟 ， 乃终 伊 来 了 。
+    en: I waited from three till six, and at last she came.
+  - hanzi: 侬 搭错 经 啦 ？ 半夜里 唱 歌 ！
+    en: Have you gone mad? Singing in the middle of the night!
+  fill:
+  - hanzi: 阿拉 是 ＿ 了 ， 我 一 开口 ， 伊 就 晓得 我 要 讲 啥 。
+    en: 'We''re old partners: I open my mouth and he knows what I''m going to say.'
+    answer: 老搭档
+  - hanzi: 地铁 里 有 个 人 来 搭 我 ＿ ， 问 我 是 啥地方 人 。
+    en: A man on the metro struck up a conversation and asked me where I was from.
+    answer: 搭讪
+  - hanzi: 便宜 是 便宜 ， 侪 是 ＿ 。
+    en: Cheap they are, but they're all bottom of the barrel.
+    answer: 搭底货
+  - hanzi: 人家 两家头 个 事体 ， 侬 覅 去 ＿ 。
+    en: 'It''s between the two of them: don''t you get involved.'
+    answer: 搭一脚
+  - hanzi: 中医 先 ＿ ， 再 看 舌头 。
+    en: A doctor of Chinese medicine first feels your pulse, then looks at your tongue.
+    answer: 搭脉
+  say:
+  - hanzi: 我 来 搭手 。
+    en: Let me give you a hand.
+  - hanzi: 侬 先 起来 。
+    en: Get up first.
+  - hanzi: 侬 搭错 经 啦 ？
+    en: Have you gone mad?

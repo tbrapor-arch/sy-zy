@@ -1,0 +1,251 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 25
+title:
+  en: Stirring the paste
+  hanzi: 淘浆糊
+genre: dialogue
+review: false
+setting: The office, end of March. The big client comes tomorrow, and the file is not ready. Sam expects the worst of Xiao
+  Jin.
+dialogue:
+- n: 1
+  speaker: 经理
+  hanzi: 明朝 客户 要 来 ， 表格 呢 ？ 啥人 做 个 ？ 数字 一 页 对 ， 一 页 错 ！
+  en: The client's coming tomorrow, and where's the table? Who did it? One page is right, the next is wrong!
+- n: 2
+  speaker: 小李
+  hanzi: 搿 个 …… 搿 个 是 大家 一道 做 个 。
+  en: Well… we all did it together.
+- n: 3
+  speaker: 经理
+  hanzi: 大家 一道 做 ， 就是 呒没 人 做 ！ 侬 覅 搭 我 淘浆糊 ！
+  en: '"All together" means nobody did it! Don''t you fob me off!'
+- n: 4
+  speaker: Sam
+  hanzi: 经理 ， 一来 辰光 忒 紧 ， 二来 客户 个 数字 改 了 三 趟 ……
+  en: Sir, for one thing the time was too short, and for another the client changed the figures three times…
+- n: 5
+  speaker: 经理
+  hanzi: 改 三 趟 ， 就 要 核 三 趟 ！ 下半日 五 点钟 ， 我 要 看见 新 个 。
+  en: Three changes, three checks! At five this afternoon I want to see a new one.
+- n: 6
+  speaker: Sam
+  hanzi: （ 轻轻 ） 小李 ， 我 吃准 是 小金 。 伊 做 事体 ， 从来 就是 拆烂污 。
+  en: (under his breath) Xiao Li, I'm certain it's Xiao Jin. He's always done slipshod work.
+- n: 7
+  speaker: 小李
+  hanzi: 侬 看 ， 伊 一 头 吃 咖啡 ， 一 头 看 手机 ， 还 辣 混腔势 ！
+  en: 'Look at him, drinking coffee and looking at his phone: still coasting along!'
+- n: 8
+  speaker: Sam
+  hanzi: 小金 ， 搿 只[ʦᴀʔ55] 表格 侬 看 过 伐 ？ 第 三 页 搭浆 得来 ， 一塌糊涂 。
+  en: Xiao Jin, have you looked at this table? Page three is so shoddy, it's a disgrace.
+- n: 9
+  speaker: 小金
+  hanzi: 看 过 了 。 第 三 页 ， 第 五 页 ， 还 有 第 八 页 ， 侪 有 错 。 我 已经 改 好 了 。
+  en: I have. Pages three, five and eight all have mistakes. I've already corrected them.
+- n: 10
+  speaker: Sam
+  hanzi: 改 好 了 ？ 几时 改 个 ？
+  en: Corrected them? When?
+- n: 11
+  speaker: 小金
+  hanzi: 昨日 夜里 。 我 看 侬 忙 煞 ， 就 呒没 讲 。 发 辣 侬 邮箱 里 了 。
+  en: Last night. You looked so busy that I didn't like to say. It's in your mail.
+- n: 12
+  speaker: Sam
+  hanzi: …… 我 呒没 看见 。 葛末 第 三 页 是 啥人 做 个 ？
+  en: … I didn't see it. Then who did page three?
+- n: 13
+  speaker: 小金
+  hanzi: 搿 个 …… 上头 写 个 是 侬 个 名字 。
+  en: Well… it has your name on it.
+- n: 14
+  speaker: 小李
+  hanzi: 哈哈 ！ Sam ， 原来 浆糊 辣 侬 自家 脑子 里 ！
+  en: Ha ha! So the paste was in your own head, Sam!
+- n: 15
+  speaker: Sam
+  hanzi: 啊呀 ！ 搿 日[ȵiɪʔ12] 我 做 到 夜里 十一 点钟 ， 脑子 混淘淘 ， 数字 也 看错 了 。
+  en: Oh no! I worked till eleven that night. My head was in a fog, and I misread the figures.
+- n: 16
+  speaker: Sam
+  hanzi: 小金 ， 我 要 搭 侬 讲 一声 对勿起 。 何况 ， 我 刚刚 还 辣 背后头 讲 侬 ……
+  en: Xiao Jin, I owe you an apology. All the more so because just now, behind your back, I said…
+- n: 17
+  speaker: 小金
+  hanzi: 我 听见 了 。 勿碍啥 ， 侬 讲 得 也 勿错 ， 我 刚 来 个 辰光 ， 是 蛮 拆烂污 个 。
+  en: 'I heard. It doesn''t matter. You weren''t wrong, either: when I first came, my work really was slipshod.'
+- n: 18
+  speaker: 小金
+  hanzi: 搿 个 辰光 ， 我 姆妈 生 毛病 ， 我 日日 住 辣 医院 里 ， 早浪 总归 迟到 。
+  en: My mother was ill at the time. I was sleeping at the hospital, and I was late every morning.
+- n: 19
+  speaker: Sam
+  hanzi: 侬 哪能 勿 讲 呢 ？ 勿单是 我 ， 大家 侪 当仔 侬 ……
+  en: Why didn't you say so? It wasn't only me, we all thought you…
+- n: 20
+  speaker: 小金
+  hanzi: 讲 有 啥 讲头 ， 生活 做 得 勿 好 就是 勿 好 。 一样末 ， 自家 当心 点 。
+  en: 'What''s the use of talking? Bad work is bad work. It comes to the same thing: I just have to be more careful.'
+- n: 21
+  speaker: 小李
+  hanzi: 葛末 侬 姆妈 现在 哪能 ？
+  en: And how is your mother now?
+- n: 22
+  speaker: 小金
+  hanzi: 好 多 了 ， 已经 出院 了 。 日日 骂 我 脱头落襻 ， 毛巾 也 挂勿好 ！
+  en: 'Much better, she''s out of hospital. She scolds me every day for being so sloppy: I can''t even hang up a towel!'
+- n: 23
+  speaker: 小李
+  hanzi: 会得 骂 人 ， 就是 好 了 ！
+  en: If she can scold, she's well again!
+- n: 24
+  speaker: 经理
+  hanzi: 㑚 三 个 人 辣 开 啥 无轨电车 ？ 表格 呢 ？ 覅 磨洋工 ！
+  en: What are you three rambling on about? Where's the table? Stop dawdling!
+- n: 25
+  speaker: Sam
+  hanzi: 经理 ， 侪 好 了 。 错 是 我 错 个 ， 改 是 小金 改 个 。
+  en: It's all done, sir. The mistakes were mine. The corrections are Xiao Jin's.
+- n: 26
+  speaker: 经理
+  hanzi: （ 看 ） 嗯 …… 清清爽爽 。 小金 ， 明朝 客户 来 ， 侬 来 讲 。
+  en: (reading) Hm… Neat and clear. Xiao Jin, when the client comes tomorrow, you'll do the talking.
+- n: 27
+  speaker: 小金
+  hanzi: 我 ？ 我 十 点 半 …… 勿 是 ， 我 八 点 半 就 到 ！
+  en: 'Me? At half past ten I''ll… no: I''ll be here at half past eight!'
+- n: 28
+  speaker: Sam
+  hanzi: 小金 ， 夜里 有空 伐 ？ 我 请 侬 吃 馄饨 。 搿 趟 ， 咖啡 我 来 买 。
+  en: Xiao Jin, are you free tonight? Let me treat you to wontons. And this time I'm buying the coffee.
+notes:
+- ref: 3
+  topic: vocab
+  text: '淘浆糊 {淘浆糊} "to stir the paste": to fudge, to get by with vague words and half work, offending nobody. It is the
+    best known of modern Shanghai words, and has travelled all over China. The paste itself is 浆糊 {浆糊} (line 14).'
+- ref: 4
+  topic: grammar
+  text: '一来…，二来… {一来} "for one thing…, for another…": reasons set out in order.'
+- ref: 5
+  topic: vocab
+  text: 核 {核} "to check" (figures).
+- ref: 6
+  topic: vocab
+  text: 拆烂污 {拆烂污} "to do slipshod work and leave the mess to others". The picture behind it is coarse, but nobody thinks
+    of it any more.
+- ref: 7
+  topic: grammar
+  text: 一头 V，一头 V "while V-ing, V-ing" (进修 24).
+- ref: 7
+  topic: vocab
+  text: '混腔势 {混腔势} "to coast along, to be there for appearance''s sake": 腔势 is said to come from English "chance".'
+- ref: 8
+  topic: vocab
+  text: 搭浆 {搭浆} "shoddy, second-rate", of goods and of work.
+- ref: 15
+  topic: vocab
+  text: 混淘淘 {混淘淘} "in a fog, muddled", first of water that is not clear.
+- ref: 16
+  topic: grammar
+  text: '何况 {何况} "let alone, all the more so as": adds the stronger reason last.'
+- ref: 19
+  topic: grammar
+  text: 勿单是 A，B 也/侪… {勿单是} "not only A, but B too".
+- ref: 20
+  topic: grammar
+  text: '一样末… {一样末} "since it comes to the same thing, then…". 有啥讲头 "what''s the use of talking about it": verb + 头 "worth
+    V-ing", as in 吃头, 看头.'
+- ref: 22
+  topic: vocab
+  text: 脱头落襻 {脱头落襻} "forgetful and sloppy", literally "the head off and the loops dropped", of a jacket with cloth buttons.
+- ref: 24
+  topic: vocab
+  text: '开无轨电车 "to drive a trolleybus" {开无轨电车}: a trolleybus has no rails, and neither has this talk: to wander from one
+    subject to another. 磨洋工 {磨洋工} "to dawdle at work", from the days when one worked for foreigners by the hour.'
+- ref: 25
+  topic: grammar
+  text: '错是我错个，改是小金改个: two copies, set against each other: "as for the mistakes…, as for the corrections…" (进修 9).'
+new_words:
+- hanzi: 淘浆糊
+  en: to fudge, to muddle through
+- hanzi: 客户
+  en: client
+- hanzi: 一来
+  en: for one thing
+- hanzi: 二来
+  en: for another
+- hanzi: 核
+  en: to check
+- hanzi: 拆烂污
+  en: to do slipshod work
+- hanzi: 混腔势
+  en: to coast along
+- hanzi: 搭浆
+  en: shoddy
+- hanzi: 邮箱
+  en: mailbox
+- hanzi: 浆糊
+  en: paste
+- hanzi: 混淘淘
+  en: in a fog
+- hanzi: 看错
+  en: to misread
+- hanzi: 何况
+  en: all the more so
+- hanzi: 勿单是
+  en: not only
+- hanzi: 讲头
+  en: point in talking
+- hanzi: 一样末
+  en: since it comes to the same
+- hanzi: 脱头落襻
+  en: sloppy
+- hanzi: 挂勿好
+  en: cannot hang properly
+- hanzi: 出院
+  en: to leave hospital
+- hanzi: 有空
+  en: free, not busy
+- hanzi: 无轨电车
+  en: trolleybus
+- hanzi: 磨洋工
+  en: to dawdle at work
+- hanzi: 清清爽爽
+  en: neat and clear
+exercises:
+  translate:
+  - hanzi: 我 勿 去 ， 一来 呒没 空 ， 二来 忒 贵 。
+    en: 'I''m not going: for one thing I''ve no time, for another it''s too dear.'
+  - hanzi: 侬 覅 淘浆糊 ， 去 还是 勿 去 ， 讲 一 句 ！
+    en: Stop fudging. Are you going or not? Yes or no!
+  - hanzi: 勿单是 小囡 ， 大人 也 欢喜 白相 。
+    en: Not only children like to play, grown-ups do too.
+  - hanzi: 小囡 也 懂 ， 何况 大人 ！
+    en: Even a child understands, let alone a grown-up!
+  - hanzi: 昨日 夜里 呒没 困 好 ， 今朝 脑子 混淘淘 。
+    en: I slept badly last night, and today my head's in a fog.
+  fill:
+  - hanzi: 搿 只[ʦᴀʔ55] 箱子 ＿ 得来 ， 用 了 两 日天 就 坏脱 了 。
+    en: 'This suitcase is so shoddy: used for two days and it fell apart.'
+    answer: 搭浆
+  - hanzi: 伊 做 事体 ＿ ， 今朝 忘记 钥匙 ， 明朝 忘记 手机 。
+    en: 'He''s so sloppy: today he forgets his keys, tomorrow his phone.'
+    answer: 脱头落襻
+  - hanzi: 快点 做 ， 覅 ＿ ！
+    en: Get on with it, no dawdling!
+    answer: 磨洋工
+  - hanzi: 房间 收作 得 ＿ 。
+    en: The room has been tidied up, neat and clean.
+    answer: 清清爽爽
+  - hanzi: 自家 ＿ ， 叫 人家 来 收作 ， 勿作兴 个 ！
+    en: 'To do a slipshod job and leave others to clear up: it isn''t done!'
+    answer: 拆烂污
+  say:
+  - hanzi: 覅 淘浆糊 ！
+    en: Don't fob me off!
+  - hanzi: 是 我 错 ， 对勿起 ！
+    en: I was wrong, I'm sorry!
+  - hanzi: 搿 趟 我 来 买 。
+    en: This time I'm paying.

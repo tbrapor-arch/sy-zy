@@ -1,0 +1,253 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 22
+title:
+  en: Beaten at his own game
+  hanzi: 吃瘪
+genre: news
+review: false
+setting: 'The Shanghainese evening news, late February. The auntie and Sam are watching: the second story comes from a street
+  they both know.'
+dialogue:
+- n: 1
+  speaker: 电视
+  hanzi: 观众 朋友 ， 夜里 好 。 虹口 有 个 骗子 吃瘪 了 。 请 看 记者 报道 。
+  en: Good evening. A swindler in Hongkou has met his match. Here is our report.
+- n: 2
+  speaker: 记者
+  hanzi: 旧年 年底 ， 有 个 男人 来 ， 讲 伊 是 电梯 公司 个 王 经理 。
+  en: At the end of last year a man came here and said that he was Manager Wang of a lift company.
+- n: 3
+  speaker: 记者
+  hanzi: 伊 讲 ， 政府 出 一半 ， 居民 出 一半 ， 三 个 号头 装 好 电梯 。
+  en: The government would pay half, he said, and the residents half, and in three months they would have a lift.
+- n: 4
+  speaker: 记者
+  hanzi: 搿 幢 房子 六 层 楼 ， 老人 多 ， 葛咾 大家 侪 蛮 高兴 。
+  en: The building has six floors and many elderly people, so everyone was delighted.
+- n: 5
+  speaker: 阿婆
+  hanzi: 我 住 辣 六 楼 ， 膝馒头 勿 好 ， 买 菜 咾 看 毛病 咾 ， 老 吃力 个 。
+  en: I live on the sixth floor and my knees are bad. To do my shopping, to see the doctor, it's all so hard for me.
+- n: 6
+  speaker: 阿婆
+  hanzi: 伊 闲话 讲 得 好听 ， 阿婆 长 ， 阿婆 短 ， 我 就 相信 伊 了 。
+  en: He had such a way with him, Granny this and Granny that, and I believed him.
+- n: 7
+  speaker: 记者
+  hanzi: 十二 家 人家 ， 一 家 付 了 五千 块 订金 。 结果 呢 ， 大家 吃 了 一 只[ʦᴀʔ55] 空心汤团 。
+  en: Twelve households paid a deposit of five thousand yuan each. And what they got for it was a dumpling with nothing
+    inside.
+- n: 8
+  speaker: 记者
+  hanzi: 过 仔 年 ， 电梯 呒没 来 ， 王 经理 也 寻勿着 了 。 电话 呒没 人 接 。
+  en: 'New Year came and went: no lift, and no Manager Wang either. Nobody picked up the telephone.'
+- n: 9
+  speaker: 小伙子
+  hanzi: 我 打 了 廿 几 只[ʦᴀʔ55] 电话 。 乃 完结 了 ， 五千 块 只 好 吃进 。
+  en: I rang more than twenty times. That's that, I thought, I'll have to swallow the loss of my five thousand.
+- n: 10
+  speaker: 阿婆
+  hanzi: 我 勿 肯 吃进 ！ 我 吃牢 伊 ！
+  en: I wasn't going to swallow it! I stuck to him!
+- n: 11
+  speaker: 记者
+  hanzi: 阿婆 今年 八十一 岁 ， 记性 老 好 。 伊 记得 搿 个 人 有眼 宁波 口音 。
+  en: Granny is eighty-one, and her memory is excellent. She remembered that the man spoke with a slight Ningbo accent.
+- n: 12
+  speaker: 阿婆
+  hanzi: 还 有 ， 伊 每 趟 来 ， 侪 要 去 对过 点心店 吃 蟹壳黄 。
+  en: And every time he came he'd go to the snack shop opposite for sesame cakes.
+- n: 13
+  speaker: 记者
+  hanzi: 故所以 ， 阿婆 日日 坐 辣 点心店 门口 ， 等 了 十九 日天 。
+  en: And so Granny sat outside that shop, day after day, and waited for nineteen days.
+- n: 14
+  speaker: 记者
+  hanzi: 第 二十 日[ȵiɪʔ12] ， 伊 真个 来 了 ， 一 只[ʦᴀʔ55] 手 还 捏 了 蟹壳黄 。
+  en: On the twentieth day he really came. He was still holding a sesame cake when…
+- n: 15
+  speaker: 阿婆
+  hanzi: 我 一 把 拉牢 伊 ： 王 经理 ， 电梯 呢 ？ 伊 面孔 也 白 了 ！
+  en: 'I grabbed him: Manager Wang, where''s the lift? He went white!'
+- n: 16
+  speaker: 记者
+  hanzi: 点心店 老板 关 门 ， 小伙子 打 电话 ， 十 分钟 以后 ， 警察 就 来 了 。
+  en: The owner shut the door of the shop, the young man telephoned, and ten minutes later the police were there.
+- n: 17
+  speaker: 记者
+  hanzi: 搿 个 人 勿 姓 王 ， 也 勿 是 经理 ， 旧年 骗 了 四 幢 楼 。 搿记 要 吃官司 了 。
+  en: His name isn't Wang, and he is no manager. Last year alone he cheated four buildings. This time he will go to prison.
+- n: 18
+  speaker: 记者
+  hanzi: 阿婆 ， 侬 哪能 吃准 伊 会得 再 来 个 ？
+  en: Granny, how could you be so sure he'd be back?
+- n: 19
+  speaker: 阿婆
+  hanzi: 欢喜 吃 个 人 ， 嘴巴 管勿牢 个 ！
+  en: A man who loves his food can't control his mouth!
+- n: 20
+  speaker: 电视
+  hanzi: 警察 提醒 大家 ： 装 电梯 ， 要 先 问 居委会 。
+  en: 'The police remind you: before having a lift put in, ask your neighbourhood committee.'
+- n: 21
+  speaker: 阿姨
+  hanzi: 搿 个 赤佬 ！ 骗 老人 个 钞票 ， 应该 拨 伊 吃 两 记 耳光 ！
+  en: 'The rogue! Cheating old people of their money: he deserves a couple of slaps round the face!'
+- n: 22
+  speaker: Sam
+  hanzi: 阿姨 ， “ 吃 耳光 ” ， “ 吃官司 ” ， “ 吃瘪 ” ， 侪 是 吃 ， 哪能 一 样 也 勿 好吃 ？
+  en: 'Auntie, "eat a slap", "eat a lawsuit", "eat a defeat": it''s all eating, so how come none of it tastes good?'
+- n: 23
+  speaker: 阿姨
+  hanzi: 哈哈 ！ 还 有 唻 ： 吃生活 是 拨 人 打 ， 吃辣货酱 是 拨 侬 点 苦头 ， 吃萝卜干饭 是 做 徒弟 。
+  en: Ha ha! There's more. To "eat work" is to get a beating, to "eat chilli paste" is to be taught a lesson, to "eat rice
+    with dried turnip" is to be an apprentice.
+- n: 24
+  speaker: Sam
+  hanzi: 葛末 上海人 啥 物事 侪 吃 个 ！
+  en: So there's nothing a Shanghainese won't eat!
+- n: 25
+  speaker: 阿姨
+  hanzi: 吃 是 侪 吃 ， 就是 勿 吃 亏 ！
+  en: We'll eat anything, all right. Anything but a loss!
+notes:
+- ref: 1
+  topic: vocab
+  text: '吃瘪 {吃瘪} "to be beaten, to have to give in": 瘪 "flat, dented". 吃 with something unpleasant after it means "to suffer,
+    to be given": the lesson has eleven of them.'
+- ref: 1
+  topic: vocab
+  text: 记者 {记者} "journalist", 报道 {报道} "report".
+- ref: 4
+  topic: grammar
+  text: '葛咾 {葛咾} "and so" is what Shanghainese says in talk where the news writes 所以. 故所以 {故所以} (line 13) is stronger: "and
+    that is just why".'
+- ref: 5
+  topic: grammar
+  text: '买菜咾看毛病咾: 咾 after each item lists things, "what with shopping and seeing the doctor". 膝馒头 {膝馒头} "knee", literally
+    "knee bun".'
+- ref: 7
+  topic: vocab
+  text: '吃空心汤团 {吃} "to eat a hollow dumpling": to be fed with promises. 订金 {订金} "deposit".'
+- ref: 8
+  topic: grammar
+  text: '过仔年 "when New Year was past": 仔 again in a set phrase.'
+- ref: 9
+  topic: vocab
+  text: 吃进 {吃进} "to swallow", to put up with a loss or an insult. In business it is also "to buy in".
+- ref: 10
+  topic: vocab
+  text: 吃牢 {吃牢} "to stick to someone, not to let go".
+- ref: 15
+  topic: grammar
+  text: '一把拉牢 "to grab hold of in one go": 一 + a measure of the hand + verb.'
+- ref: 17
+  topic: vocab
+  text: '吃官司 {吃官司} "to go to prison": 官司 is a lawsuit.'
+- ref: 18
+  topic: vocab
+  text: 吃准 {吃准} "to be certain", from 吃勿准 in 进修 10.
+- ref: 21
+  topic: vocab
+  text: '吃耳光: 耳光 {耳光} "a slap in the face", counted by 记.'
+- ref: 23
+  topic: vocab
+  text: 吃生活 {吃生活} "to get a beating"; 吃辣货酱 {吃辣货酱} "to be made to suffer for it"; 吃萝卜干饭 {吃萝卜干饭} "to serve one's apprenticeship",
+    three years of it in Old Wang's day.
+- ref: 25
+  topic: vocab
+  text: '吃亏 {吃亏} "to lose out, to be the loser": the auntie splits it with 勿, and has the last word.'
+new_words:
+- hanzi: 吃瘪
+  en: to be beaten
+- hanzi: 观众
+  en: viewers
+- hanzi: 骗子
+  en: swindler
+- hanzi: 记者
+  en: journalist
+- hanzi: 报道
+  en: report
+- hanzi: 政府
+  en: government
+- hanzi: 居民
+  en: resident
+- hanzi: 葛咾
+  en: and so
+- hanzi: 高兴
+  en: glad
+- hanzi: 膝馒头
+  en: knee
+- hanzi: 订金
+  en: deposit
+- hanzi: 空心汤团
+  en: empty promise
+- hanzi: 完结
+  en: finished
+- hanzi: 吃进
+  en: to swallow (a loss)
+- hanzi: 吃牢
+  en: to stick to (someone)
+- hanzi: 记性
+  en: memory
+- hanzi: 点心店
+  en: snack shop
+- hanzi: 故所以
+  en: that is why
+- hanzi: 拉牢
+  en: to hold fast
+- hanzi: 吃官司
+  en: to go to prison
+- hanzi: 吃准
+  en: to be certain
+- hanzi: 管勿牢
+  en: cannot control
+- hanzi: 提醒
+  en: to remind
+- hanzi: 记
+  en: (counts blows)
+- hanzi: 耳光
+  en: slap in the face
+- hanzi: 吃生活
+  en: to get a beating
+- hanzi: 吃辣货酱
+  en: to be made to suffer
+- hanzi: 吃萝卜干饭
+  en: to serve an apprenticeship
+- hanzi: 亏
+  en: loss
+exercises:
+  translate:
+  - hanzi: 伊 勿 肯 吃进 ， 一定 要 去 投诉 。
+    en: 'He wouldn''t swallow it: he insisted on complaining.'
+  - hanzi: 我 吃准 伊 今朝 勿 会得 来 。
+    en: I'm certain he won't come today.
+  - hanzi: 搿 桩 事体 是 侬 做 个 ， 大家 当然 吃牢 侬 。
+    en: You did it, so of course everyone's on to you.
+  - hanzi: 屋里 苹果 咾 香蕉 咾 ， 侪 有 辣海 。
+    en: 'There''s everything at home: apples, bananas and so on.'
+  - hanzi: 偷 物事 要 吃官司 个 ！
+    en: Stealing gets you sent to prison!
+  fill:
+  - hanzi: 经理 讲 要 加 工钿 ， 讲 了 三 年 ， 侪 是 ＿ 。
+    en: 'The manager''s been talking of a raise for three years: nothing but empty promises.'
+    answer: 空心汤团
+  - hanzi: 伊 想 欺负 人家 ， 结果 自家 ＿ 了 。
+    en: He meant to bully the others, and got the worst of it himself.
+    answer: 吃瘪
+  - hanzi: 地铁 坏脱 了 ， ＿ 我 迟到 了 。
+    en: The metro broke down, so I was late.
+    answer: 葛咾
+  - hanzi: 小囡 再 勿 听 闲话 ， 当心 ＿ ！
+    en: If that child still won't listen, he'd better watch out for a spanking!
+    answer: 吃生活
+  - hanzi: 阿婆 ＿ 老 好 ， 六十 年 前头 个 事体 也 记得 。
+    en: 'Granny has an excellent memory: she remembers things of sixty years ago.'
+    answer: 记性
+  say:
+  - hanzi: 我 吃准 个 ！
+    en: I'm certain!
+  - hanzi: 搿记 伊 吃瘪 了 ！
+    en: He's met his match this time!
+  - hanzi: 侬 哪能 晓得 个 ？
+    en: How do you know?

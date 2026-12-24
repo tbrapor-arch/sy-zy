@@ -170,7 +170,21 @@ his first Shanghainese novel (100).
   Remember: he repaired Sam's grandfather's watch; "first wipe the table clean".
 - **P19** The big clean before New Year at the auntie's: the lost glasses, the dead clock, the pencil lines on the wall.
   Remember: the clock was her late husband's; the boy (ten) is taller than her son was at ten.
-- **P20** Sam's diary of New Year's Eve at the auntie's; her daughter's family drives over from Hangzhou.
+- **P20** Sam's diary of New Year's Eve at the auntie's; her daughter's family drives back from a trip to Hangzhou.
   Remember: the son in America calls by video; Sam is over thirty and gets a red envelope.
 - **P21** (review) New Year's Day: a box of cake goes round four homes and comes back; the clock runs again.
   Remember: Mrs Chen and Xiao Li's parents now visit each other.
+- **P22** The evening news: a man who sold lifts that never came is caught by a grandmother of 81 in a snack shop.
+  Remember: a list of 吃 idioms; the auntie: "we'll eat anything but a loss".
+- **P23** A-Qiang writes to Xiao Zhang: a big firm through his father's friend, or a small one on his own merit; he takes the small one.
+  Remember: his father gives way; Sam's question, "which story would you rather tell?".
+- **P24** Xiao Jin interviews Xiao Li, who has run a half marathon (2 h 58) with Xiao Lin; his mother ran along with soup.
+  Remember: Xiao Li now runs with Xiao Lin; Xiao Jin writes for the company newsletter.
+- **P25** The faulty table is Sam's own mistake, not Xiao Jin's; Xiao Jin's mother had been in hospital in December.
+  Remember: Sam and Xiao Jin make peace; Xiao Jin presents to the client.
+- **P26** Old Wang tells of his partner Fatty Sun: the shop of the eighties, five hundred bad watches; Sun died last spring.
+  Remember: the shop sign "Wang, Sun" now stands in Old Wang's flat.
+- **P27** The 老娘舅's speech in the lane on bicycles, rubbish and the patch of grass; the boy will plant flowers there.
+  Remember: the bicycle across the gateway was the speaker's own.
+- **P28** (review) Before Qingming: Xiao Lin meets Xiao Li's grandmother (92) in Songjiang and makes wontons.
+  Remember: the grandfather is dead; the grandmother has accepted Xiao Lin.

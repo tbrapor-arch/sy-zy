@@ -1,8 +1,8 @@
 # Build report (2026-12-24)
 
-- lexicon: 96237 words · app dictionary: 7265 words · lessons: 121 · bridge: 220 characters
+- lexicon: 96298 words · app dictionary: 7379 words · lessons: 128 · bridge: 220 characters
 
-## composed (85)
+## composed (89)
 
 - 有名 → yeu-min (lesson 8 line 3)
 - 米饭 → mi-ve (lesson 8 line 7)
@@ -89,10 +89,19 @@
 - 勿搭界 → veq-taq-ka (lesson 105 line 18)
 - 报纸 → pau-tsy (lesson 108 line 5)
 - 浴缸 → yoq-kaon (lesson 109 line 3)
+- 八十一 → paq-zeq-iq (lesson 122 line 11)
+- 三千 → se-chi (lesson 123 line 15)
+- 五十八 → ng-zeq-paq (lesson 124 line 24)
+- 九十二 → cieu-zeq-gni (lesson 128 line 22)
 
-## no gloss (3)
+## no gloss (8)
 
 - 六七十 (lesson 104 line 9)
 - 两百五 (lesson 104 line 20)
 - 两百六 (lesson 104 line 21)
+- 八十一 (lesson 122 line 11)
+- 三千 (lesson 123 line 15)
+- 五十八 (lesson 124 line 24)
+- 五百 (lesson 126 line 14)
+- 九十二 (lesson 128 line 22)
 

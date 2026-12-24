@@ -26,7 +26,7 @@ dialogue:
   en: 'I didn''t even think: I said yes.'
 - n: 5
   speaker: Sam
-  hanzi: 我 曾经 看 过 一 本 老 上海 个 小说 。
+  hanzi: 我 老早 看 过歇 一 本 老 上海 个 小说 。
   en: I had once read a novel about old Shanghai.
 - n: 6
   speaker: Sam
@@ -42,11 +42,11 @@ dialogue:
   en: It was the auntie downstairs. Only then did I realise I couldn't understand a word she said.
 - n: 9
   speaker: Sam
-  hanzi: 于是 ， 我 一门心思 要 学 上海 闲话 。
+  hanzi: 乃末 ， 我 一门心思 要 学 上海 闲话 。
   en: So I set my heart on learning Shanghainese.
 - n: 10
   speaker: Sam
-  hanzi: 一 开始 老 难 ， 阿姨 经常 要 笑 半 日[ȵiɪʔ12] 。
+  hanzi: 一 开始 老 难 ， 阿姨 常庄 要 笑 半 日[ȵiɪʔ12] 。
   en: 'At first it was very hard: the auntie often laughed at me for ages.'
 - n: 11
   speaker: Sam
@@ -74,7 +74,7 @@ dialogue:
   en: I had only meant to stay two years, but the longer I stayed, the more I liked it.
 - n: 17
   speaker: Sam
-  hanzi: 上个月 ， 经理 问 我 ： 侬 阿要 转去 ？
+  hanzi: 上 个 号头 ， 经理 问 我 ： 侬 阿要 转去 ？
   en: 'Last month my manager asked me: do you want to go back?'
 - n: 18
   speaker: Sam
@@ -86,7 +86,7 @@ dialogue:
   en: 'My manager laughed: you''re a Shanghai person now.'
 - n: 20
   speaker: Sam
-  hanzi: 我 害怕 个 是 ， 法国 闲话 要 忘记脱 了 。
+  hanzi: 我 就 怕 法国 闲话 要 忘记脱 了 。
   en: What I'm afraid of is forgetting my French.
 - n: 21
   speaker: Sam
@@ -108,7 +108,7 @@ notes:
 - ref: 2
   topic: grammar
   text: >-
-    Story links: 当时 "at the time", 突然 (line 3) "suddenly", 于是 (line 9) "so, thereupon", 后首来 (line 11) "later, afterwards",
+    Story links: 当时 "at the time", 突然 (line 3) "suddenly", 乃末 (line 9) "so, thereupon" (lesson 83), 后首来 (line 11) "later, afterwards",
     结果 (line 16) "in the end, as it turned out", 介末 (line 24) "so, well then".
 - ref: 3
   topic: vocab
@@ -121,7 +121,7 @@ notes:
 - ref: 5
   topic: vocab
   text: >-
-    曾经 "once, at one time (in the past)". 本 counts books.
+    老早 + verb + 过歇 "once, at one time" (过歇, lesson 73). 本 counts books.
 - ref: 6
   topic: vocab
   text: >-
@@ -133,7 +133,7 @@ notes:
 - ref: 9
   topic: vocab
   text: >-
-    于是 "so, and so". 一门心思 {一门心思} "single-mindedly, with all one's heart".
+    一门心思 {一门心思} "single-mindedly, with all one's heart".
 - ref: 11
   topic: vocab
   text: >-
@@ -150,10 +150,6 @@ notes:
   topic: vocab
   text: >-
     重新 "again, anew". 签 "to sign".
-- ref: 20
-  topic: vocab
-  text: >-
-    害怕 "to be afraid".
 - ref: 21
   topic: vocab
   text: >-
@@ -175,14 +171,10 @@ new_words:
   en: suddenly
 - hanzi: 答应
   en: to agree
-- hanzi: 曾经
-  en: once (in the past)
 - hanzi: 齐巧
   en: as luck would have it
 - hanzi: 辣陌生头
   en: all of a sudden
-- hanzi: 于是
-  en: so, thereupon
 - hanzi: 一门心思
   en: single-mindedly
 - hanzi: 总
@@ -193,23 +185,19 @@ new_words:
   en: again, anew
 - hanzi: 签
   en: to sign
-- hanzi: 害怕
-  en: to be afraid
 - hanzi: 永远
   en: for ever
 - hanzi: 刚
   en: just
 - hanzi: 才
   en: only then
-- hanzi: 经常
-  en: often
 exercises:
   translate:
   - hanzi: 当时 我 一 句 也 听勿懂 。
     en: At the time I couldn't understand a word.
   - hanzi: 伊 突然 勿响 了 。
     en: He suddenly fell silent.
-  - hanzi: 我 曾经 去 过 苏州 。
+  - hanzi: 我 老早 去 过歇 苏州 。
     en: I've been to Suzhou once.
   fill:
   - hanzi: 伊 问 我 ， 我 就 ＿ 了 。
@@ -222,7 +210,7 @@ exercises:
     en: She has set her heart on learning Shanghainese.
     answer: 一门心思
   say:
-  - hanzi: 我 害怕 。
+  - hanzi: 我 有 一眼 怕 。
     en: I'm afraid.
   - hanzi: 后首来 呢 ？
     en: And then?

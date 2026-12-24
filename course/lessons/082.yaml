@@ -91,7 +91,7 @@ dialogue:
   en: Black tea? Bring some next time and let us try it.
 - n: 21
   speaker: 阿姨
-  hanzi: 茶 加 了 三 遍 水 了 ， 去 城隍庙 兜兜 。
+  hanzi: 茶 加 了 三 遍 水 了 ， 到 城隍庙 去 兜兜 。
   en: 'That''s the third pot of water: let''s go for a stroll round the temple.'
 notes:
 - ref: 1
@@ -204,7 +204,7 @@ exercises:
   - hanzi: 搿 只[ʦᴀʔ55] 电影 我 看 了 两 遍 。
     en: I've seen this film twice.
   fill:
-  - hanzi: 今朝 天 好 ， 阿拉 去 外滩 ＿ 。
+  - hanzi: 今朝 天 好 ， 阿拉 到 外滩 去 ＿ 。
     en: It's a nice day, let's go for a stroll on the Bund.
     answer: 兜兜
   - hanzi: 坐 辣 屋里 吃 茶 ， 真 ＿ 。

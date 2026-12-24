@@ -15,7 +15,7 @@ dialogue:
   en: The National Day holiday is seven days. Shall we go on a trip?
 - n: 2
   speaker: 阿强
-  hanzi: 好 呀 ！ 我 想 去 北京 ， 我 从来 呒没 去 过 。
+  hanzi: 好 呀 ！ 我 想 到 北京 去 ， 我 从来 呒没 去 过 。
   en: Yes! I'd like to go to Beijing, I've never been.
 - n: 3
   speaker: Sam
@@ -23,7 +23,7 @@ dialogue:
   en: Beijing is packed at National Day. Count me out.
 - n: 4
   speaker: 小张
-  hanzi: 要末 去 杭州 ， 要末 去 黄山 ， 侬 讲 呢 ？
+  hanzi: 要末 到 杭州 去 ， 要末 到 黄山 去 ， 侬 讲 呢 ？
   en: Either Hangzhou or the Yellow Mountains. What do you say?
 - n: 5
   speaker: Sam
@@ -35,7 +35,7 @@ dialogue:
   en: The Yellow Mountains are far, but they're beautiful. I've always wanted to climb them.
 - n: 7
   speaker: 小张
-  hanzi: 去 黄山 是 乘 飞机 还是 乘 火车 ？
+  hanzi: 到 黄山 去 是 乘 飞机 还是 乘 火车 ？
   en: Do you fly to the Yellow Mountains, or take the train?
 - n: 8
   speaker: 阿强
@@ -47,7 +47,7 @@ dialogue:
   en: I can't drive, and it's too tiring for you to drive alone.
 - n: 10
   speaker: 小张
-  hanzi: 介末 订 高铁 票子 ， 先 到 杭州 ， 再 去 黄山 。
+  hanzi: 介末 订 高铁 票子 ， 先 到 杭州 ， 再 到 黄山 去 。
   en: 'Then let''s book high-speed train tickets: Hangzhou first, then the mountains.'
 - n: 11
   speaker: 阿强

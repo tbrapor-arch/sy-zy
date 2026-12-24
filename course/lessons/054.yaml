@@ -71,7 +71,7 @@ dialogue:
   en: Twenty-five degrees. Don't go out in a typhoon, it's dangerous out there.
 - n: 16
   speaker: Sam
-  hanzi: 晓得 了 ， 我 会 小心 个 。 侬 也 要 注意 。
+  hanzi: 晓得 了 ， 我 会 当心 个 。 侬 也 要 注意 。
   en: I know, I'll be careful. You take care too.
 - n: 17
   speaker: 阿姨
@@ -137,7 +137,7 @@ notes:
 - ref: 16
   topic: vocab
   text: >-
-    小心 and 当心 (lesson 26) both mean "careful"; 当心 is the more local word. 注意 "to pay attention, to take care".
+    当心 (lesson 26) "to be careful": Mandarin 小心 is understood, but 当心 is what people say. 注意 "to pay attention, to take care".
 new_words:
 - hanzi: 天气
   en: weather
@@ -179,8 +179,6 @@ new_words:
   en: degree
 - hanzi: 危险
   en: dangerous
-- hanzi: 小心
-  en: careful
 - hanzi: 注意
   en: to pay attention, take care
 exercises:
@@ -189,7 +187,7 @@ exercises:
     en: The sky has gone dark, it's about to rain.
   - hanzi: 外头 落雨 ， 地浪 侪 是 湿 个 。
     en: It's raining outside and the ground is wet everywhere.
-  - hanzi: 现在 去 机场 来勿及 了 。
+  - hanzi: 现在 到 机场 去 来勿及 了 。
     en: It's too late to go to the airport now.
   fill:
   - hanzi: ＿ 吃 ， 汤 要 冷脱 了 。
@@ -200,7 +198,7 @@ exercises:
     answer: 关脱
   - hanzi: 马路 浪 车子 多 ， 侬 要 ＿ 。
     en: There are a lot of cars in the street, be careful.
-    answer: 小心
+    answer: 当心
   say:
   - hanzi: 明朝 天气 哪能 ？
     en: What's the weather like tomorrow?

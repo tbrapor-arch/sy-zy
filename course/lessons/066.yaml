@@ -22,11 +22,11 @@ dialogue:
   en: Right now; we'll have lunch at the Bund. Stay right behind me.
 - n: 4
   speaker: Sam
-  hanzi: 我 好几 年 勿 骑 了 ， 侬 覅 踏 得 忒 快 。
+  hanzi: 我 好几 年 勿 踏 了 ， 侬 覅 踏 得 忒 快 。
   en: I haven't ridden for years, don't pedal too fast.
 - n: 5
   speaker: 小张
-  hanzi: 沿 苏州河 一直 骑 ， 一 路 侪 是 桥 。
+  hanzi: 沿 苏州河 一直 踏 ， 一 路 侪 是 桥 。
   en: We ride straight along Suzhou Creek; there are bridges all the way.
 - n: 6
   speaker: Sam
@@ -75,15 +75,15 @@ dialogue:
   en: And while you're at it, get the bike in the picture too.
 - n: 17
   speaker: Sam
-  hanzi: 笔直 骑 转去 ， 要 多少 辰光 ？
+  hanzi: 笔直 踏 转去 ， 要 多少 辰光 ？
   en: How long does it take to ride straight back?
 - n: 18
   speaker: 小张
-  hanzi: 半 个 钟头 。 先 吃 了 饭 再 骑 ， 好 伐 ？
+  hanzi: 半 个 钟头 。 先 吃 了 饭 再 踏 ， 好 伐 ？
   en: Half an hour. We'll eat first and then ride, all right?
 - n: 19
   speaker: Sam
-  hanzi: 为仔 搿 顿 饭 ， 再 骑 一 个 钟头 也 来三 。
+  hanzi: 为仔 搿 顿 饭 ， 再 踏 一 个 钟头 也 来三 。
   en: For that meal I'd happily ride another hour.
 notes:
 - ref: 1
@@ -104,7 +104,7 @@ notes:
 - ref: 4
   topic: vocab
   text: >-
-    骑 "to ride", of a horse and, among the young, of a bike; the usual word for a bike is 踏. 踏得忒快 "pedal too fast": a verb + 得 + how it is done.
+    One 踏 "treads" a bike; 骑 "to ride" is for a horse. 踏得忒快 "pedal too fast": a verb + 得 + how it is done.
 - ref: 5
   topic: vocab
   text: >-
@@ -152,7 +152,7 @@ notes:
 - ref: 17
   topic: vocab
   text: >-
-    笔直 "dead straight": 笔直骑 "ride straight on".
+    笔直 "dead straight": 笔直踏 "ride straight on".
 - ref: 19
   topic: vocab
   text: >-
@@ -166,8 +166,6 @@ new_words:
   en: the Huangpu River
 - hanzi: 跟牢
   en: to keep close behind
-- hanzi: 骑
-  en: to ride
 - hanzi: 沿
   en: along
 - hanzi: 苏州河

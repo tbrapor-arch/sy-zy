@@ -75,7 +75,7 @@ notes:
 - ref: 5
   topic: vocab
   text: >-
-    揿 {揿} is "to press (a button)" (Mandarin 按、摁): 揿门铃 "ring the doorbell". 按 (lesson 24) is more formal. Buttons are
+    揿 is "to press (a button)" (lesson 24): 揿门铃 "ring the doorbell". Buttons are
     counted with 只.
 - ref: 6
   topic: vocab
@@ -115,8 +115,6 @@ new_words:
   en: washing machine
 - hanzi: 卫生间
   en: bathroom
-- hanzi: 揿
-  en: to press (a button)
 - hanzi: 揩
   en: to wipe
 - hanzi: 台子

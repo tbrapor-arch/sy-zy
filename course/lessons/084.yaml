@@ -63,7 +63,7 @@ dialogue:
   en: I put in as little sugar as I could. Xiao Li's mother puts in even more.
 - n: 14
   speaker: 小李
-  hanzi: 是个 ， 阿拉 姆妈 烧 菜 ， 糖 末 从来 勿 省 个 。
+  hanzi: 是个 ， 阿拉 姆妈 烧 小菜 ， 糖 末 从来 勿 省 个 。
   en: 'That''s true: when my mother cooks, she never saves on sugar.'
 - n: 15
   speaker: 阿强
@@ -71,7 +71,7 @@ dialogue:
   en: Sam, are you managing to save money now?
 - n: 16
   speaker: Sam
-  hanzi: 稍许 好 一眼 了 。 咖啡 自家 烧 ， 网上 勿大 买 了 。
+  hanzi: 稍许 好 一眼 了 。 咖啡 自家 烧 ， 网浪 勿大 买 了 。
   en: A little better. I make my own coffee and hardly buy anything online.
 - n: 17
   speaker: 小李
@@ -96,7 +96,7 @@ notes:
     Review of lessons 78–83. Vivid adjectives (冰冰冷, 蜡蜡黄, 血血红) and AA叫 (慢慢叫, 轻轻叫); 拿 + object + verb for each step (78).
     Degree turned up and down: 顶顶, 最最, 老老 against 勿大, 稍许 (79). Getting things done: 叫 / 让 / 拨 + person + verb, 帮 and 代 (80).
     Cause and effect: 因为…所以, 咾, 怪勿得, 反正, 其实; V下去 (81). 末 for topic, condition and list (82). Passing on what was said: 伊讲,
-    听说, 据说; 乃末, 就是讲 (83).
+    听讲, 据说; 乃末, 就是讲 (83).
 - ref: 10
   topic: grammar
   text: >-
@@ -129,5 +129,5 @@ exercises:
     en: Let me do it.
   - hanzi: 茶 末 吃 茶 。
     en: Tea is for drinking.
-  - hanzi: 听说 侬 搬场 了 ？
+  - hanzi: 听讲 侬 搬场 了 ？
     en: I hear you've moved?

@@ -29,7 +29,7 @@ dialogue:
   lit: you too polite (now)! quick come-in sit
 - n: 5
   speaker: 外孙
-  hanzi: 谢谢 叔叔 ！ 是 巧克力 个 伐 ？
+  hanzi: 谢谢 爷叔 ！ 是 巧克力 个 伐 ？
   en: Thank you! Is it chocolate?
 - n: 6
   speaker: Sam
@@ -73,7 +73,7 @@ notes:
 - ref: 5
   topic: vocab
   text: >-
-    Children call a young man 叔叔 and a young woman 阿姨; an older man is 爷叔 (lesson 2). 巧克力 is chocolate, as in
+    Children call a grown man 爷叔 (lesson 2) and a grown woman 阿姨. 巧克力 is chocolate, as in
     Mandarin.
 - ref: 6
   topic: vocab
@@ -100,8 +100,6 @@ new_words:
   en: polite
 - hanzi: 进来
   en: to come in
-- hanzi: 叔叔
-  en: uncle (a child to a young man)
 - hanzi: 巧克力
   en: chocolate
 - hanzi: 吹

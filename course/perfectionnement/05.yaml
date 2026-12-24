@@ -10,7 +10,7 @@ setting: Early morning at the breakfast stall. The man who sells the flatbread h
 dialogue:
 - n: 1
   speaker: 爷叔
-  hanzi: 㑚 听说 伐 ？ 昨日 夜里 ， 三 楼 搭 四 楼 吵 得 一天世界 。
+  hanzi: 㑚 听讲 伐 ？ 昨日 夜里 ， 三 楼 搭 四 楼 吵 得 一天世界 。
   en: Have you heard? Last night the third floor and the fourth floor had a terrible row.
 - n: 2
   speaker: 陈师母
@@ -110,7 +110,7 @@ dialogue:
   en: Nothing, nothing. We were talking about… the weather.
 - n: 26
   speaker: 阿姨
-  hanzi: 老娘舅 ， 恭喜 侬 ！ 听说 侬 儿子 要 讨 新妇 了 ？
+  hanzi: 老娘舅 ， 恭喜 侬 ！ 听讲 侬 儿子 要 讨 新妇 了 ？
   en: Uncle, congratulations! I hear your son's getting married?
 - n: 27
   speaker: 老娘舅

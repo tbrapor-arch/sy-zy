@@ -3,7 +3,7 @@
 id: 26
 title:
   en: On the bus
-  hanzi: 坐 公交车
+  hanzi: 乘 公交车
 review: false
 setting: >-
   Sunday afternoon. Sam takes the bus to Jing'an Temple. An old lady with heavy shopping bags gets on.
@@ -36,7 +36,7 @@ dialogue:
   en: Could you hold my bag for me?
 - n: 7
   speaker: Sam
-  hanzi: 好个 ， 侬 买 了 介 多 菜 啊 。
+  hanzi: 好个 ， 侬 买 了 介 多 小菜 啊 。
   en: Sure. You've bought so much food!
 - n: 8
   speaker: 阿婆
@@ -52,7 +52,7 @@ dialogue:
   en: I'm getting off here too, hold on to it.
 - n: 11
   speaker: Sam
-  hanzi: 侬 慢慢 跑 ， 我 来 扶 侬 。
+  hanzi: 侬 慢慢 跑 ， 我 来 搀 侬 。
   en: Take your time, I'll help you down.
   lit: you slowly walk, I come support you
 - n: 12
@@ -98,7 +98,7 @@ notes:
 - ref: 11
   topic: false-friend
   text: >-
-    跑 is "to walk" again (lesson 4): 慢慢跑 "walk slowly". 扶 is "to support (someone) by the arm".
+    跑 is "to walk" again (lesson 4): 慢慢跑 "walk slowly". 搀 {搀} is "to take (someone) by the arm".
 - ref: 12
   topic: vocab
   text: >-
@@ -134,7 +134,7 @@ new_words:
   en: to come back
 - hanzi: 当心
   en: be careful
-- hanzi: 扶
+- hanzi: 搀
   en: to support (by the arm)
 - hanzi: 像
   en: like, to resemble

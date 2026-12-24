@@ -110,7 +110,7 @@ dialogue:
     own.
 - n: 25
   speaker: 阿姨
-  hanzi: 好了 好了 ， 礼拜一 冬至 ， 侪 到 我 屋里 来 吃 汤圆 ！
+  hanzi: 好了 好了 ， 礼拜一 冬至 ， 侪 到 我 屋里 来 吃 汤团 ！
   en: 'All right, all right. Monday''s the solstice: you''re all coming to my place for rice balls!'
 - n: 26
   speaker: 我
@@ -215,8 +215,6 @@ new_words:
   en: grandpa
 - hanzi: 冬至
   en: winter solstice
-- hanzi: 汤圆
-  en: rice balls
 - hanzi: 弄松
   en: to play tricks on
 - hanzi: 打朋

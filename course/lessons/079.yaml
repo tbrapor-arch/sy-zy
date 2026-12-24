@@ -15,19 +15,19 @@ dialogue:
   en: Xiao Li, it's the end of the month and my money is gone again.
 - n: 2
   speaker: 小李
-  hanzi: 又 用脱 了 ？ 侬 上个月 也 是 搿能 讲 个 。
+  hanzi: 又 用脱 了 ？ 侬 上 个 号头 也 是 搿能 讲 个 。
   en: Gone again? You said the same last month.
 - n: 3
   speaker: Sam
-  hanzi: 房钿 、 吃 饭 、 买 物事 ， 每 个 月 侪 要 用 。
+  hanzi: 房钿 、 吃 饭 、 买 物事 ， 每 个 号头 侪 要 用 。
   en: 'Rent, food, shopping: every month it all costs money.'
 - n: 4
   speaker: 小李
-  hanzi: 网上 买 个 物事 也 勿少 ， 侬 门口 每日天 有 快递 。
+  hanzi: 网浪 买 个 物事 也 勿少 ， 侬 门口 每日天 有 快递 。
   en: 'And you buy plenty online: there''s a parcel at your door every day.'
 - n: 5
   speaker: Sam
-  hanzi: 网上 买 物事 老 方便 ， 一 揿 就 好 了 。
+  hanzi: 网浪 买 物事 老 方便 ， 一 揿 就 好 了 。
   en: 'Buying online is so convenient: one tap and it''s done.'
 - n: 6
   speaker: 小李
@@ -39,7 +39,7 @@ dialogue:
   en: You earn about the same as me. How do you manage to save?
 - n: 8
   speaker: 小李
-  hanzi: 我 每 个 月 至少 存 两千 块 ， 先 存 再 用 。
+  hanzi: 我 每 个 号头 至少 存 两千 块 ， 先 存 再 用 。
   en: I put away at least two thousand a month. Save first, spend after.
 - n: 9
   speaker: Sam
@@ -59,7 +59,7 @@ dialogue:
   en: Show me your statement.
 - n: 13
   speaker: 小李
-  hanzi: 咖啡 ！ 一 个 月 咖啡 就 用脱 一千 多 块 ！
+  hanzi: 咖啡 ！ 一 个 号头 咖啡 就 用脱 一千 多 块 ！
   en: Coffee! More than a thousand a month on coffee!
 - n: 14
   speaker: Sam
@@ -71,7 +71,7 @@ dialogue:
   en: 'Buy coffee at the supermarket and make it yourself: you''d save a bit.'
 - n: 16
   speaker: Sam
-  hanzi: 还有 搿 只[ʦᴀʔ55] 电脑 ， 是 上个月 网上 买 个 。
+  hanzi: 还有 搿 只[ʦᴀʔ55] 电脑 ， 是 上 个 号头 网浪 买 个 。
   en: And this computer, I bought online last month.
 - n: 17
   speaker: 小李
@@ -83,7 +83,7 @@ dialogue:
   en: The very worst waste is things you buy and never use.
 - n: 19
   speaker: Sam
-  hanzi: 侬 讲 得 对 。 下个月 开始 ， 我 要 节约 。
+  hanzi: 侬 讲 得 对 。 下 个 号头 开始 ， 我 要 节约 。
   en: You're right. From next month I'm going to economise.
 - n: 20
   speaker: 小李
@@ -91,7 +91,7 @@ dialogue:
   en: Keep all the receipts and add it all up at the end of the month.
 - n: 21
   speaker: Sam
-  hanzi: 好 ， 先 存 再 用 ， 存款 一 个 月 比 一 个 月 多 。
+  hanzi: 好 ， 先 存 再 用 ， 存款 一 个 号头 比 一 个 号头 多 。
   en: 'Right: save first, spend after, and the savings grow month by month.'
 notes:
 - ref: 1
@@ -101,15 +101,15 @@ notes:
 - ref: 2
   topic: vocab
   text: >-
-    上个月 "last month", 下个月 (line 19) "next month"; in the same way 上个礼拜 "last week", 下个礼拜 "next week".
+    上个号头 "last month", 下个号头 (line 19) "next month" (号头, lesson 29); in the same way 上个礼拜 "last week", 下个礼拜 "next week".
 - ref: 3
   topic: grammar
   text: >-
-    每 + measure word + noun "every": 每个月 "every month", 每趟 "every time", 每个人 "everyone"; 侪 usually follows.
+    每 + measure word + noun "every": 每个号头 "every month", 每趟 "every time", 每个人 "everyone"; 侪 usually follows.
 - ref: 4
   topic: vocab
   text: >-
-    网上 "online": 网上买物事 "to shop online". 勿少 "quite a lot, not a few".
+    网浪 "online" (lesson 46): 网浪买物事 "to shop online". 勿少 "quite a lot, not a few".
 - ref: 5
   topic: vocab
   text: >-
@@ -161,12 +161,10 @@ new_words:
   en: end of the month
 - hanzi: 用脱
   en: to spend, to use up
-- hanzi: 上个月
-  en: last month
+- hanzi: 上
+  en: last (上个号头, 上个礼拜)
 - hanzi: 每
   en: every
-- hanzi: 网上
-  en: online
 - hanzi: 勿少
   en: quite a lot
 - hanzi: 方便
@@ -191,8 +189,6 @@ new_words:
   en: to waste
 - hanzi: 最最
   en: the very most
-- hanzi: 下个月
-  en: next month
 - hanzi: 节约
   en: to economise
 - hanzi: 发票
@@ -201,26 +197,26 @@ new_words:
   en: savings
 exercises:
   translate:
-  - hanzi: 我 每 个 礼拜 侪 去 超市 买 菜 。
+  - hanzi: 我 每 个 礼拜 侪 到 超市 去 买 小菜 。
     en: I go to the supermarket every week.
   - hanzi: 伊 勿大 讲 闲话 。
     en: He hardly talks.
-  - hanzi: 搿 只[ʦᴀʔ55] 电脑 是 我 上个月 买 个 。
+  - hanzi: 搿 只[ʦᴀʔ55] 电脑 是 我 上 个 号头 买 个 。
     en: I bought this computer last month.
   fill:
   - hanzi: 侬 买 了 介 多 勿 用 ， 真 ＿ 。
     en: 'You bought so much and don''t use it: such a waste.'
     answer: 浪费
-  - hanzi: 一 个 月 ＿ 要 存 一千 块 。
+  - hanzi: 一 个 号头 ＿ 要 存 一千 块 。
     en: You need to save at least a thousand a month.
     answer: 至少
   - hanzi: ＿ 买 物事 老 方便 。
     en: Shopping online is very convenient.
-    answer: 网上
+    answer: 网浪
   say:
   - hanzi: 我 银行 里 呒没 钞票 了 。
     en: There's no money left in my account.
-  - hanzi: 下个月 我 要 节约 。
+  - hanzi: 下 个 号头 我 要 节约 。
     en: Next month I'm going to economise.
   - hanzi: 侬 拿 发票 拨 我 。
     en: Give me the receipt.

@@ -54,7 +54,7 @@ dialogue:
   en: No salt, the salt pork is salty enough.
 - n: 12
   speaker: Sam
-  hanzi: 我 辣 外头 已经 闻 到 香 了 ！
+  hanzi: 我 辣 外头 已经 闻 着[zᴀʔ12] 香 了 ！
   en: I can smell it from outside already!
 - n: 13
   speaker: 阿姨
@@ -102,7 +102,7 @@ notes:
 - ref: 12
   topic: grammar
   text: >-
-    闻到 "smell (and get it)": 到 after a verb is the result "reached", like 着 (寻着). 闻 is "to smell".
+    闻着 "smell (and get it)": 着 after a verb is the result "got it", as in 寻着 (lesson 23). 闻 is "to smell".
 - ref: 13
   topic: vocab
   text: >-
@@ -174,7 +174,7 @@ exercises:
     en: There's too much salt in the soup, it's too salty.
     answer: 盐
   say:
-  - hanzi: 我 闻 到 红烧肉 个 味道 了 。
+  - hanzi: 我 闻 着[zᴀʔ12] 红烧肉 个 味道 了 。
     en: I can smell red-braised pork.
   - hanzi: 汤 要 用 小 火 笃 。
     en: Soup has to simmer on a low heat.

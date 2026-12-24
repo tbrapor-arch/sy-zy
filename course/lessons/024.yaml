@@ -35,7 +35,7 @@ dialogue:
   en: Ten thousand to start with.
 - n: 7
   speaker: 营业员
-  hanzi: 好个 ， 请 侬 辣 搿搭 按 密码 。
+  hanzi: 好个 ， 请 侬 辣 搿搭 揿 密码 。
   en: Fine. Please enter your PIN here.
 - n: 8
   speaker: Sam
@@ -75,7 +75,7 @@ notes:
 - ref: 7
   topic: vocab
   text: >-
-    请侬 + verb is the polite "please": 请侬按密码 "please enter your PIN", 请侬坐 "please sit down". 按 is "to press"; 密码
+    请侬 + verb is the polite "please": 请侬揿密码 "please enter your PIN", 请侬坐 "please sit down". 揿 {揿} is "to press" (Mandarin 按); 密码
     is a password or PIN.
 - ref: 8
   topic: vocab
@@ -109,7 +109,7 @@ new_words:
   en: to deposit, save
 - hanzi: 请
   en: please; to invite
-- hanzi: 按
+- hanzi: 揿
   en: to press
 - hanzi: 密码
   en: password, PIN
@@ -138,7 +138,7 @@ exercises:
   - hanzi: 门口 个 机器 坏脱 了 ， 只好 进来 取 。
     en: The machine at the door is broken, so you'll have to come in to take money out.
   fill:
-  - hanzi: 搿搭 坐 地铁 交关 ＿ 。
+  - hanzi: 搿搭 乘 地铁 交关 ＿ 。
     en: Taking the metro from here is very convenient.
     answer: 便当
   - hanzi: 侬 要 ＿ 钞票 还是 取 钞票 ？
@@ -152,5 +152,5 @@ exercises:
     en: What time does the bank open?
   - hanzi: 请 侬 等 一眼 。
     en: Please wait a moment.
-  - hanzi: 我 要 去 银行 办 事体 。
+  - hanzi: 我 要 到 银行 去 办 事体 。
     en: I have to go to the bank to sort something out.

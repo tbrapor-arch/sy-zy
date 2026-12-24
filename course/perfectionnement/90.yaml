@@ -10,7 +10,7 @@ setting: 'The first days of October. For a week there has been a rumour; now the
 dialogue:
 - n: 1
   speaker: 楼浪娘
-  hanzi: 听说 伐 ？ 阿拉 弄堂 要 拆 了 ！ 我 听 四 楼 讲 个 ！
+  hanzi: 听讲 伐 ？ 阿拉 弄堂 要 拆 了 ！ 我 听 四 楼 讲 个 ！
   en: Have you heard? Our lane's going to be pulled down! I had it from the fourth floor!
 - n: 2
   speaker: 邻舍
@@ -54,7 +54,7 @@ dialogue:
   en: Nobody speaks. One understands each word of such language, and put together it leaves you hanging in the air.
 - n: 12
   speaker: 老娘舅
-  hanzi: 好 ， 我 来 翻译 。 明年 四月 ， 大家 出去 ； 后年 四月 …… 大后年 四月 ， 要 转来 个 转来 ， 勿 要 转来 个 ， 拿 新 房子 。
+  hanzi: 好 ， 我 来 翻译 。 开年 四月 ， 大家 出去 ； 后年 四月 …… 大后年 四月 ， 要 转来 个 转来 ， 勿 要 转来 个 ， 拿 新 房子 。
   en: Right, I'll translate. Next April everybody goes. Two years later those who want to come back come back, and those
     who don't get a new flat.
 - n: 13
@@ -239,6 +239,8 @@ new_words:
   en: may (bookish)
 - hanzi: 月饼
   en: mooncake
+- hanzi: 明年
+  en: next year (written)
 exercises:
   translate:
   - hanzi: 弄堂 口 贴 了 一 张 通知 ， 大家 侪 去 看 。

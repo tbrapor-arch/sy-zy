@@ -39,3 +39,27 @@
 - Lexicon compounds keep old readings the standard has changed: check any word with 个 (gəʔ), 日 (ȵiɪʔ), 五 (ɦŋ̩),
   黄 (ɦuɑ̃, not the lexicon's huɑ̃ in 黄酒, 蜡蜡黄) or 花 (ho) before declaring it (review of 78–84).
 - Write 每日天 for "every day" (not 天天), 日[ȵiɪʔ12] for a day counted (一日, 两日), 着 for wearing clothes.
+
+## Mandarin turns to avoid (whole-course re-read, 24 Dec 2026)
+Counted against Qian's dictionaries and manuals and recorded speech; the left form is what a Mandarin draft slips in.
+
+| not | but |
+|---|---|
+| 去 + place | 到 + place + 去 (到公园去散步) |
+| 坐地铁, 坐火车 | 乘 (坐 is to sit) |
+| 骑脚踏车 | 踏 |
+| 躺, 起床 | 困 (辣海), 起来 / 爬起来 |
+| 月 after a number, 上个月 | 号头 (三个号头, 上个号头); 月 stays in dates |
+| 几天, 两天 | 几日, 两日 |
+| 看到, 听到, 闻到, 寻到, 买勿到 | 看见, 听见, 闻着, 寻着, 买勿着 |
+| 看了看, 揩了揩 | 看看, 揩揩; or 看了一看 |
+| 听说 | 听讲 |
+| 按, 扶 | 揿, 搀 |
+| 借侬, 还我 | 借拨侬, 还拨我 |
+| 买菜, 烧菜, 汤圆, 米饭 | 买小菜, 烧小菜, 汤团, 饭 |
+| 最, 特别爱干净 | 顶, 要清爽 |
+| 小心, 害怕, 想念, 经常, 曾经 | 当心, 怕 / 吓, 牵记, 常庄, 老早…过歇 |
+| 年轻人, 眼泪, 白天, 明年, 天天, 叔叔 | 年纪轻个人, 眼泪水, 日里, 开年, 日日, 爷叔 |
+| 辆 | 部 |
+| 站, 往, 二十 | 立, 朝, 廿 |
+Written notices and quoted Mandarin inside a story may keep the left column.

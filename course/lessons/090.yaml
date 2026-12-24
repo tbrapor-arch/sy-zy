@@ -47,7 +47,7 @@ dialogue:
   en: As for the money, I'll help you find a way.
 - n: 10
   speaker: 小张
-  hanzi: 侬 刚刚 寻 到 新 工作 ， 我 勿 要 侬 个 钞票 。
+  hanzi: 侬 刚刚 寻 着[zᴀʔ12] 新 工作 ， 我 勿 要 侬 个 钞票 。
   en: 'You''ve only just found a new job: I don''t want your money.'
 - n: 11
   speaker: Sam
@@ -75,7 +75,7 @@ dialogue:
   en: 'A year goes very fast: you''ll be back in no time.'
 - n: 17
   speaker: 小张
-  hanzi: 签证 要 两 个 月 ， 必须 提前 准备 。
+  hanzi: 签证 要 两 个 号头 ， 一定 要 提前 准备 。
   en: 'The visa takes two months: I have to prepare in advance.'
 - n: 18
   speaker: 小李
@@ -181,8 +181,6 @@ new_words:
   en: no matter
 - hanzi: 签证
   en: visa
-- hanzi: 必须
-  en: must
 - hanzi: 否则
   en: otherwise
 - hanzi: 听勿懂

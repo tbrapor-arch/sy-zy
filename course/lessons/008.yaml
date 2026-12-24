@@ -39,7 +39,7 @@ dialogue:
   en: Will two dishes be enough?
 - n: 7
   speaker: 小李
-  hanzi: 够 了 。 再 要 两 碗 米饭 。
+  hanzi: 够 了 。 再 要 两 碗 饭 。
   en: That's enough. And two bowls of rice.
 - n: 8
   speaker: 服务员
@@ -64,7 +64,7 @@ notes:
   topic: grammar
   text: >-
     Dishes are counted with 只, said like the 只 of 四只生煎 in lesson 2: 一只菜, 两只菜. When you order, 来 "come" is
-    "bring me": 来一只红烧肉, 来两碗米饭.
+    "bring me": 来一只红烧肉, 来两碗饭.
 - ref: 4
   topic: culture
   text: >-
@@ -107,12 +107,14 @@ new_words:
   en: tomato and scrambled egg
 - hanzi: 够
   en: enough
-- hanzi: 米饭
+- hanzi: 饭
   en: (cooked) rice
 - hanzi: 大家
   en: everyone, all of you
 - hanzi: 水
   en: water
+- hanzi: 坐
+  en: to sit
 exercises:
   translate:
   - hanzi: 搿搭 个 生煎 老 有名 个 。
@@ -125,7 +127,7 @@ exercises:
   - hanzi: 侬 要 ＿ 啥 菜 ？
     en: Which dishes do you want to order?
     answer: 点
-  - hanzi: 米饭 ＿ 伐 ？ 再 要 一 碗 伐 ？
+  - hanzi: 饭 ＿ 伐 ？ 再 要 一 碗 伐 ？
     en: Is the rice enough? Do you want another bowl?
     answer: 够
   - hanzi: 阿拉 去 ＿ 坐 。
@@ -134,7 +136,7 @@ exercises:
   say:
   - hanzi: 阿拉 点 两 只[ʦᴀʔ55] 菜 。
     en: We'll order two dishes.
-  - hanzi: 再 来 一 碗 米饭 。
+  - hanzi: 再 来 一 碗 饭 。
     en: One more bowl of rice, please.
   - hanzi: 红烧肉 甜 伐 ？
     en: Is the red-braised pork sweet?

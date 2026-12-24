@@ -35,11 +35,11 @@ dialogue:
   en: Has the doctor examined you? Is it serious?
 - n: 7
   speaker: 小李爷
-  hanzi: 勿 算 严重 ， 就是 要 躺 一 个 月 。
+  hanzi: 勿 算 严重 ， 就是 要 困 一 个 号头 。
   en: It's not that serious, I just have to lie down for a month.
 - n: 8
   speaker: 小李
-  hanzi: 血 也 检查 过 了 ， 呒没 啥 病 。
+  hanzi: 血 也 检查 过 了 ， 呒没 啥 毛病 。
   en: They've tested his blood too. Nothing wrong there.
 - n: 9
   speaker: 护士
@@ -59,11 +59,11 @@ dialogue:
   en: Uncle, are you feeling any better? Does the leg still hurt?
 - n: 13
   speaker: 小李爷
-  hanzi: 躺 辣海 勿 痛 ， 立 起来 就 痛 。
+  hanzi: 困 辣海 勿 痛 ， 立 起来 就 痛 。
   en: Lying down it doesn't hurt; as soon as I stand up it does.
 - n: 14
   speaker: 小李
-  hanzi: 侬 看 ， 伊 一日到夜 躺 辣海 看 手机 。
+  hanzi: 侬 看 ， 伊 一日到夜 困 辣海 看 手机 。
   en: 'Look at him: he lies there on his phone from morning to night.'
 - n: 15
   speaker: 小李爷
@@ -85,7 +85,7 @@ notes:
 - ref: 2
   topic: grammar
   text: >-
-    辣海 {辣海} after a verb says that a state lasts: 立辣海 "(be) standing there", 躺辣海 "lying there" (line 13), 坐辣海 "sitting",
+    辣海 {辣海} after a verb says that a state lasts: 立辣海 "(be) standing there", 困辣海 "lying there" (line 13), 坐辣海 "sitting",
     门开辣海 "the door is (standing) open". Compare 辣辣 before a verb, for an action going on right now: 辣辣烧汤 "is making soup"
     (line 17). 立辣海 is where you are; 辣辣立起来 is what you are doing.
 - ref: 3
@@ -107,12 +107,12 @@ notes:
 - ref: 7
   topic: vocab
   text: >-
-    躺 "to lie down". 勿算 + adjective "not really, not that …" (算, lesson 16).
+    困 is "to sleep" and also "to lie down" (Mandarin 躺). 勿算 + adjective "not really, not that …" (算, lesson 16).
 - ref: 8
   topic: grammar
   text: >-
-    呒没啥 + noun "no … to speak of": 呒没啥病 "no illness to speak of", 呒没啥事体 "nothing much". 血 is "blood"; 病 "illness" is the
-    short word, 毛病 (lesson 13) the everyday one.
+    呒没啥 + noun "no … to speak of": 呒没啥毛病 "no illness to speak of", 呒没啥事体 "nothing much". 血 is "blood"; 毛病
+    "illness" (lesson 13).
 - ref: 9
   topic: vocab
   text: >-
@@ -161,12 +161,8 @@ new_words:
   en: to examine, check
 - hanzi: 严重
   en: serious
-- hanzi: 躺
-  en: to lie down
 - hanzi: 血
   en: blood
-- hanzi: 病
-  en: illness
 - hanzi: 药水
   en: liquid medicine
 - hanzi: 药片
@@ -187,7 +183,7 @@ exercises:
   translate:
   - hanzi: 外婆 生毛病 了 ， 我 要 去 望望 伊 。
     en: Grandma is ill, I must go and see her.
-  - hanzi: 医生 讲 我 个 病 勿 严重 。
+  - hanzi: 医生 讲 我 个 毛病 勿 严重 。
     en: The doctor says my illness isn't serious.
   - hanzi: 门 开 辣海 ， 侬 自家 进来 。
     en: The door is open, come in by yourself.
@@ -198,7 +194,7 @@ exercises:
   - hanzi: 小囡 困 ＿ ， 侬 声音 轻 一眼 。
     en: The child is asleep, keep your voice down.
     answer: 辣海
-  - hanzi: 伊 腿 ＿ 了 ， 一 个 月 勿 好 上班 。
+  - hanzi: 伊 腿 ＿ 了 ， 一 个 号头 勿 好 上班 。
     en: He has broken his leg and can't go to work for a month.
     answer: 骨折
   say:

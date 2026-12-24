@@ -75,7 +75,7 @@ dialogue:
   en: Next time leave a quarter of an hour earlier and it won't be so packed.
 - n: 17
   speaker: 小李
-  hanzi: 提早 ？ 我 夜里 十二 点 屋里 去 ， 早浪 起床 老 难 个 。
+  hanzi: 提早 ？ 我 夜里 十二 点 屋里 去 ， 早浪 爬 起来 老 难 个 。
   en: Earlier? I get home at midnight, I can't get up in the morning.
 - n: 18
   speaker: Sam
@@ -120,7 +120,7 @@ notes:
 - ref: 9
   topic: vocab
   text: >-
-    乘 "to take (a bus, the metro)": 乘地铁, 乘公交; 坐 is also used. 公交 "bus, public transport", 出口 "exit".
+    乘 "to take (a bus, the metro)": 乘地铁, 乘公交 (lesson 4). 公交 "bus, public transport", 出口 "exit".
 - ref: 10
   topic: vocab
   text: >-
@@ -173,8 +173,6 @@ new_words:
   en: traffic jam
 - hanzi: 开车
   en: to drive
-- hanzi: 乘
-  en: to take (transport)
 - hanzi: 公交
   en: bus
 - hanzi: 出口

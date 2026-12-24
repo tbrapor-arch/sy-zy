@@ -67,7 +67,7 @@ dialogue:
   en: His old friends from next door all come round and they play chess.
 - n: 15
   speaker: Text
-  hanzi: 老王 着 象棋 ， 欢喜 用 手节头 敲 台子 。
+  hanzi: 老王 着 象棋 ， 欢喜 拿 手节头 敲 台子 。
   en: When Old Wang plays chess, he likes to tap the table with his fingers.
 - n: 16
   speaker: Text
@@ -221,7 +221,7 @@ exercises:
   - hanzi: 伊 看 手机 要 ＿ 眼镜 。
     en: He needs glasses to read his phone.
     answer: 戴
-  - hanzi: 吃 好 夜饭 ， 阿拉 去 公园 ＿ 。
+  - hanzi: 吃 好 夜饭 ， 阿拉 到 公园 去 ＿ 。
     en: After dinner let's go for a walk in the park.
     answer: 散步
   - hanzi: ＿ ， 伊 到 摊头 浪 买 早点 。

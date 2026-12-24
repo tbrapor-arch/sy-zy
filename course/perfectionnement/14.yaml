@@ -26,7 +26,7 @@ dialogue:
   en: That's right. Tonight is the longest night; from tomorrow the days get longer again.
 - n: 5
   speaker: 外孙
-  hanzi: 外婆 ， 汤圆 呢 ？ 侬 又 囥 起来 了 ？
+  hanzi: 外婆 ， 汤团 呢 ？ 侬 又 囥 起来 了 ？
   en: Grandma, where are the rice balls? Have you hidden them again?
 - n: 6
   speaker: 阿姨
@@ -111,7 +111,7 @@ dialogue:
   en: 'He''s done for: he''s lost his tongue again.'
 - n: 26
   speaker: 阿姨
-  hanzi: 立 辣 门口 做啥 ， 快点 进来 ！ 与其 立 辣 风 里 难为情 ， 勿如 坐 下来 吃 汤圆 。
+  hanzi: 立 辣 门口 做啥 ， 快点 进来 ！ 与其 立 辣 风 里 难为情 ， 勿如 坐 下来 吃 汤团 。
   en: What are you standing in the doorway for, come in! Rather than blush out there in the wind, better sit down and have
     some rice balls.
 - n: 27
@@ -127,7 +127,7 @@ notes:
 - ref: 3
   topic: culture
   text: '冬至 夜里 {冬至}: the winter solstice falls on 21 or 22 December. In Shanghai and Suzhou its eve was as important as
-    New Year''s Eve: a full table, 汤圆, and a thought for the dead. Many families visit the graves in the days around it.'
+    New Year''s Eve: a full table, 汤团, and a thought for the dead. Many families visit the graves in the days around it.'
 - ref: 4
   topic: grammar
   text: 'Comparison, and what goes with it: 比过年还要大 "counts for even more than New Year"; 一日比一日长 "longer every day".'

@@ -23,7 +23,7 @@ dialogue:
   en: Another rainy day, and the drivers all going too fast.
 - n: 4
   speaker: Sam
-  hanzi: 听说 呒没 人 受伤 ， 还 好 。
+  hanzi: 听讲 呒没 人 受伤 ， 还 好 。
   en: Apparently nobody was hurt, thank goodness.
 - n: 5
   speaker: 电视
@@ -106,7 +106,7 @@ notes:
 - ref: 4
   topic: grammar
   text: >-
-    Passing on what was said: 听说 "I hear that, apparently", 伊讲… "she says …", 电视讲… "the TV says …"; 据说 (line 15) "it is
+    Passing on what was said: 听讲 "I hear that, apparently" (lesson 33), 伊讲… "she says …", 电视讲… "the TV says …"; 据说 (line 15) "it is
     said that" is more formal. 受伤 "to be hurt". 还好 "luckily, thank goodness".
 - ref: 5
   topic: vocab
@@ -164,8 +164,6 @@ new_words:
   en: to happen
 - hanzi: 撞
   en: to crash into
-- hanzi: 听说
-  en: to hear (that)
 - hanzi: 受伤
   en: to be hurt
 - hanzi: 旧年

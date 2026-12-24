@@ -26,7 +26,7 @@ dialogue:
   en: But one long-standing customer says they said the same last year, and it turned out to be a promise that bounced.
 - n: 5
   speaker: 主持人
-  hanzi: 再 讲 工钿 。 听说 今年 白领 个 工钿 ， 平均 加 了 百分之三 。
+  hanzi: 再 讲 工钿 。 听讲 今年 白领 个 工钿 ， 平均 加 了 百分之三 。
   en: Now for wages. This year, we hear, the pay of office workers has gone up by three per cent on average.
 - n: 6
   speaker: 主持人
@@ -139,7 +139,7 @@ notes:
   text: 生意经 "the art of business"; 勿是生意经 "that's no way to go on".
 - ref: 2
   topic: grammar
-  text: 'The voice of the news: 昨日讲, 听说, 结果是… report without taking sides. In the lane one says 人家讲 and 伊讲 (进修 5).'
+  text: 'The voice of the news: 昨日讲, 听讲, 结果是… report without taking sides. In the lane one says 人家讲 and 伊讲 (进修 5).'
 - ref: 3
   topic: vocab
   text: 敲定 {敲定} "to settle, to clinch"; also "steady boyfriend or girlfriend".
@@ -239,7 +239,7 @@ exercises:
   translate:
   - hanzi: 讲 好 个 事体 ， 侬 哪能 好 弹脱 ？
     en: It was agreed. How can you go back on it?
-  - hanzi: 听说 伊拉 公司 要 开 三 爿 新 店 。
+  - hanzi: 听讲 伊拉 公司 要 开 三 爿 新 店 。
     en: I hear their company's going to open three new shops.
   - hanzi: 伊 讲 个 侪 是 空头支票 ， 侬 覅 相信 。
     en: It's all empty promises, don't believe him.

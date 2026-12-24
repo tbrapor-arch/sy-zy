@@ -26,7 +26,7 @@ dialogue:
   en: Three kilos. That's four hundred to France.
 - n: 5
   speaker: Sam
-  hanzi: 介 贵 啊 ！ 几 天 好 到 ？
+  hanzi: 介 贵 啊 ！ 几 日[ȵiɪʔ12] 好 到 ？
   en: That much! How many days to get there?
 - n: 6
   speaker: 营业员
@@ -38,11 +38,11 @@ dialogue:
   en: And the slow one, is it cheaper?
 - n: 8
   speaker: 营业员
-  hanzi: 一百 五十 块 ， 要 一 个 月 。
+  hanzi: 一百 五十 块 ， 要 一 个 号头 。
   en: A hundred and fifty, and it takes a month.
 - n: 9
   speaker: Sam
-  hanzi: 来得及 个 ， 阿姐 下 个 月 过 生日 。
+  hanzi: 来得及 个 ， 阿姐 下 个 号头 过 生日 。
   en: That's in time, my sister's birthday is next month.
 - n: 10
   speaker: 营业员
@@ -87,7 +87,7 @@ notes:
 - ref: 9
   topic: vocab
   text: >-
-    来得及 is "there's still time, (it'll be) in time"; 来勿及 is "too late, no time". 下个月 "next month": 下 + measure
+    来得及 is "there's still time, (it'll be) in time"; 来勿及 is "too late, no time". 下个号头 "next month": 下 + measure
     (lesson 26).
 - ref: 11
   topic: vocab
@@ -150,7 +150,7 @@ exercises:
   - hanzi: 我 买 了 三 ＿ 书 。
     en: I bought three books.
     answer: 本
-  - hanzi: 我 去 外滩 ， 侬 ＿ ？
+  - hanzi: 我 到 外滩 去 ， 侬 ＿ ？
     en: I'm going to the Bund, and you?
     answer: 末
   - hanzi: 侬 屋里 个 ＿ 是 啥 ？

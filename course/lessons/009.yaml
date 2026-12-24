@@ -15,7 +15,7 @@ dialogue:
   lit: arrive what-place?
 - n: 2
   speaker: Sam
-  hanzi: 去 外滩 。 我 有 一眼 急 。
+  hanzi: 到 外滩 。 我 有 一眼 急 。
   en: The Bund. I'm in a bit of a hurry.
   lit: go Bund. I have a-bit hurried
 - n: 3
@@ -89,8 +89,6 @@ new_words:
   en: to beat; (打差头) to take a taxi
 - hanzi: 差头
   en: taxi
-- hanzi: 到
-  en: to arrive, get to; (after a verb) to
 - hanzi: 急
   en: in a hurry; worried
 - hanzi: 车子
@@ -123,7 +121,7 @@ exercises:
   translate:
   - hanzi: 外滩 到 了 伐 ？
     en: Are we at the Bund yet?
-  - hanzi: 坐 地铁 要 多少 辰光 ？
+  - hanzi: 乘 地铁 要 多少 辰光 ？
     en: How long does it take by metro?
   - hanzi: 我 等 了 侬 半 个 钟头 。
     en: I waited half an hour for you.

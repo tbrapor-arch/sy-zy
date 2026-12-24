@@ -23,7 +23,7 @@ dialogue:
   en: Hello, Grandma! Xiao Li says you're ninety, and so well.
 - n: 4
   speaker: 阿娘
-  hanzi: 九十一 了 ！ 退休 三十 年 ， 每日天 还 自家 买 菜 。
+  hanzi: 九十一 了 ！ 退休 三十 年 ， 每日天 还 自家 买 小菜 。
   en: Ninety-one! Retired thirty years, and I still do my own shopping every day.
 - n: 5
   speaker: Sam
@@ -87,7 +87,7 @@ dialogue:
   en: Xiao Ma! Grandma counts you as family now.
 - n: 20
   speaker: 阿娘
-  hanzi: 下趟 再 来 ， 我 烧 一 台子 菜 拨 㑚 吃 。
+  hanzi: 下趟 再 来 ， 我 烧 一 台子 小菜 拨 㑚 吃 。
   en: Come again, and I'll cook you a whole table of dishes.
 notes:
 - ref: 1

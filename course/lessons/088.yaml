@@ -26,7 +26,7 @@ dialogue:
   en: In those times, pop songs from outside were just coming in.
 - n: 5
   speaker: Text
-  hanzi: 阿姨 讲 ， 伊 第 一 趟 听 到 ， 眼泪 侪 落 下来 了 。
+  hanzi: 阿姨 讲 ， 伊 第 一 趟 听见 ， 眼泪水 侪 落 下来 了 。
   en: The auntie says that the first time she heard them, she wept.
 - n: 6
   speaker: Text
@@ -58,7 +58,7 @@ dialogue:
   en: I have. That way of singing is so charming.
 - n: 13
   speaker: 阿姨
-  hanzi: 现在 个 年轻人 ， 唱法 、 听法 侪 勿 一样 了 。
+  hanzi: 现在 年纪 轻 个 人 ， 唱法 、 听法 侪 勿 一样 了 。
   en: Young people today sing differently and listen differently.
 - n: 14
   speaker: Sam
@@ -113,7 +113,7 @@ notes:
 - ref: 5
   topic: vocab
   text: >-
-    眼泪 "tears": 眼泪落下来 "the tears came".
+    眼泪水 {眼泪水} "tears": 眼泪水落下来 "the tears came".
 - ref: 6
   topic: grammar
   text: >-
@@ -139,7 +139,7 @@ notes:
 - ref: 13
   topic: vocab
   text: >-
-    年轻人 "young people".
+    年纪轻个人 "young people" (Mandarin 年轻人).
 - ref: 15
   topic: vocab
   text: >-
@@ -171,7 +171,7 @@ new_words:
   en: popular
 - hanzi: 歌曲
   en: song
-- hanzi: 眼泪
+- hanzi: 眼泪水
   en: tears
 - hanzi: 唱法
   en: way of singing
@@ -183,8 +183,6 @@ new_words:
   en: guitar
 - hanzi: 夜上海
   en: Night Shanghai (a song)
-- hanzi: 年轻人
-  en: young people
 - hanzi: 听法
   en: way of listening
 - hanzi: 感觉

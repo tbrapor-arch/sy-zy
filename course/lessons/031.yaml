@@ -15,7 +15,7 @@ dialogue:
   lit: Sam, don't be-polite, treat (as) own home same
 - n: 2
   speaker: Sam
-  hanzi: 阿姨 ， 侬 烧 了 介 多 菜 啊 ！
+  hanzi: 阿姨 ， 侬 烧 了 介 多 小菜 啊 ！
   en: Auntie, you've cooked so many dishes!
 - n: 3
   speaker: 小李
@@ -135,8 +135,6 @@ new_words:
   en: taste, flavour
 - hanzi: 饭店
   en: restaurant
-- hanzi: 饭
-  en: (cooked) rice; meal
 - hanzi: 吃饱
   en: to eat one's fill
 - hanzi: 连得

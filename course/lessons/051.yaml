@@ -14,7 +14,7 @@ dialogue:
   en: Sam, how is life now that you've changed jobs?
 - n: 2
   speaker: Sam
-  hanzi: 蛮 好 ， 就是 每日天 清早 六 点钟 起床 。
+  hanzi: 蛮 好 ， 就是 每日天 清早 六 点钟 起来 。
   en: Fine, except that I get up at six every single morning.
 - n: 3
   speaker: 阿姨
@@ -22,7 +22,7 @@ dialogue:
   en: So early! Didn't you use to get up at eight?
 - n: 4
   speaker: Sam
-  hanzi: 新 公司 远 ， 坐 地铁 要 一 个 钟头 。
+  hanzi: 新 公司 远 ， 乘 地铁 要 一 个 钟头 。
   en: The new office is far, it's an hour on the metro.
 - n: 5
   speaker: 阿姨
@@ -85,7 +85,7 @@ notes:
 - ref: 2
   topic: vocab
   text: >-
-    每日天 "every day" (Mandarin 每天). 清早 "early in the morning, at first light". 起床 "to get out of bed"; 起来 (line 3) is "to
+    每日天 "every day" (Mandarin 每天). 清早 "early in the morning, at first light". 起来 "to get up" (also 爬起来); 起来 is also "to
     get up" in general.
 - ref: 5
   topic: grammar
@@ -141,8 +141,6 @@ new_words:
   en: every day
 - hanzi: 清早
   en: early in the morning
-- hanzi: 起床
-  en: to get out of bed
 - hanzi: 早浪向
   en: in the morning
 - hanzi: 揩面
@@ -185,10 +183,10 @@ exercises:
     en: I go to bed at ten every night.
   - hanzi: 伊 老是 迟到 ， 老板 动气 了 。
     en: He's always late, and the boss has got angry.
-  - hanzi: 有常时 我 清早 去 菜场 买 鱼 。
+  - hanzi: 有常时 我 清早 到 菜场 去 买 鱼 。
     en: Sometimes I go to the market early in the morning to buy fish.
   fill:
-  - hanzi: 侬 ＿ 几 点钟 起床 ？
+  - hanzi: 侬 ＿ 几 点钟 起来 ？
     en: What time do you usually get up?
     answer: 平常
   - hanzi: 昨日子 我 困 得 忒 ＿ 了 。
@@ -202,5 +200,5 @@ exercises:
     en: I often have 泡饭.
   - hanzi: 快 去 刷 牙齿 ！
     en: Go and brush your teeth, quick!
-  - hanzi: 搿 两 天 日脚 过 得 蛮 开心 。
+  - hanzi: 搿 两 日[ȵiɪʔ12] 日脚 过 得 蛮 开心 。
     en: Life has been pretty good these last few days.

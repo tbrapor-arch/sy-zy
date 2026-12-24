@@ -14,7 +14,7 @@ dialogue:
   en: Goodness, Sam, long time no see! Where have you been these days?
 - n: 2
   speaker: Sam
-  hanzi: 陈师母 ， 长远勿见 。 我 转去 法国 两 个 礼拜 ， 昨日 夜里 刚刚 到 。
+  hanzi: 陈师母 ， 长远勿见 。 我 到 法国 去 了 两 个 礼拜 ， 昨日 夜里 刚刚 到 。
   en: Mrs Chen, long time no see. I went back to France for two weeks and only got in last night.
 - n: 3
   speaker: 陈师母
@@ -198,8 +198,6 @@ new_words:
   en: long time no see
 - hanzi: 搿抢
   en: these days
-- hanzi: 牵记
-  en: to miss (someone)
 - hanzi: 日天
   en: days (length of time)
 - hanzi: 好唻
@@ -265,7 +263,7 @@ exercises:
   - hanzi: 外头 冷 ， 侬 ＿ ， 我 自家 下去 。
     en: It's cold out; don't see me out, I'll go down on my own.
     answer: 留步
-  - hanzi: ＿ 我 忙煞 ， 下个月 再 碰头 。
+  - hanzi: ＿ 我 忙煞 ， 下 个 号头 再 碰头 。
     en: 'I''m terribly busy these days: let''s meet next month.'
     answer: 搿抢
   - hanzi: ＿ ， 帮 我 去 寄 搿 只 包裹 。

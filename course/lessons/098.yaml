@@ -10,7 +10,7 @@ setting: >-
 dialogue:
 - n: 1
   speaker: Text
-  hanzi: 小张 走 了 一 个 月 ， Sam 写 邮件 拨 伊 。
+  hanzi: 小张 走 了 一 个 号头 ， Sam 写 邮件 拨 伊 。
   en: Xiao Zhang has been gone a month, and Sam writes her an email.
 - n: 2
   speaker: Sam
@@ -42,7 +42,7 @@ dialogue:
   en: 'The auntie says I have a nickname in the lane: Little France.'
 - n: 9
   speaker: Sam
-  hanzi: 上个月 物业 个 师傅 又 弄坏 了 灯 。
+  hanzi: 上 个 号头 物业 个 师傅 又 弄坏 了 灯 。
   en: Last month the repairman broke the light again.
 - n: 10
   speaker: Sam
@@ -74,7 +74,7 @@ dialogue:
   en: Before you left you told me to remember one thing.
 - n: 17
   speaker: Sam
-  hanzi: 侬 讲 ： 勿管 多 忙 ， 礼拜天 要 去 公园 散步 。
+  hanzi: 侬 讲 ： 勿管 多 忙 ， 礼拜天 要 到 公园 去 散步 。
   en: 'You said: however busy I am, I must walk in the park on Sundays.'
 - n: 18
   speaker: Sam
@@ -94,7 +94,7 @@ dialogue:
   en: 'I''ve bought you a postcard too: you''ll have it next time.'
 - n: 22
   speaker: Text
-  hanzi: Sam 想 了 一歇 ， 又 加 了 一 句 ： 阿拉 侪 想念 侬 。
+  hanzi: Sam 想 了 一歇 ， 又 加 了 一 句 ： 阿拉 侪 牵记 侬 。
   en: 'Sam thought for a moment, and added one line: We all miss you.'
 notes:
 - ref: 1
@@ -129,7 +129,7 @@ exercises:
   say:
   - hanzi: 欢迎 光临 ！
     en: Welcome!
-  - hanzi: 阿拉 侪 想念 侬 。
+  - hanzi: 阿拉 侪 牵记 侬 。
     en: We all miss you.
   - hanzi: 侬 走好 ！
     en: Take care!

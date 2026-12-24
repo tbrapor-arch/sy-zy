@@ -28,7 +28,7 @@ dialogue:
   en: I don't have an umbrella.
 - n: 5
   speaker: 阿姨
-  hanzi: 借 侬 一 把 ， 明朝 还[ɦuᴇ13] 我 。
+  hanzi: 借 拨 侬 一 把 ， 明朝 还[ɦuᴇ13] 拨 我 。
   en: I'll lend you one. Give it back tomorrow.
   lit: lend you one (measure), tomorrow return me
 - n: 6
@@ -74,7 +74,7 @@ notes:
 - ref: 5
   topic: grammar
   text: >-
-    借 is both "to lend" and "to borrow"; the order tells you which. 借侬一把 "lend you one", 问侬借 "borrow from you".
+    借 is both "to lend" and "to borrow"; the order tells you which. 借拨侬一把 "lend one to you", 问侬借 "borrow from you".
 - ref: 7
   topic: vocab
   text: >-
@@ -119,9 +119,9 @@ exercises:
   translate:
   - hanzi: 明朝 天 好 伐 ？
     en: Will the weather be fine tomorrow?
-  - hanzi: 落雨 了 ， 阿拉 坐 差头 去 。
+  - hanzi: 落雨 了 ， 阿拉 乘 差头 去 。
     en: It's raining, let's take a taxi.
-  - hanzi: 伞 我 明朝 还[ɦuᴇ13] 侬 。
+  - hanzi: 伞 我 明朝 还[ɦuᴇ13] 拨 侬 。
     en: I'll give you back the umbrella tomorrow.
   fill:
   - hanzi: 外滩 冷 ， 侬 ＿ 件 外套 。

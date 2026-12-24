@@ -110,7 +110,7 @@ dialogue:
   en: Does anyone still come to you with a watch?
 - n: 25
   speaker: 老王
-  hanzi: 有 个 。 隔壁 有 个 法国 小伙子 ， 拿 伊 爷爷 个 手表 来 ， 停 了 廿 年 了 。 我 修 过 ， 又 走 了 。
+  hanzi: 有 个 。 隔壁 有 个 法国 小伙子 ， 拿 伊 阿爷 个 手表 来 ， 停 了 廿 年 了 。 我 修 过 ， 又 走 了 。
   en: They do. A young Frenchman next door brought me his grandfather's watch. It had been standing for twenty years. I
     went over it, and it's going again.
 - n: 26
@@ -206,6 +206,8 @@ new_words:
   en: careful
 - hanzi: 顶真
   en: conscientious
+- hanzi: 阿爷
+  en: grandfather (father's father)
 - hanzi: 扫地
   en: to sweep the floor
 - hanzi: 停脱

@@ -66,7 +66,7 @@ dialogue:
   en: Right! I was having such fun I forgot.
 - n: 15
   speaker: Text
-  hanzi: 吃 好 夜宵 ， 已经 两 点 了 ， 马路 浪 一 辆 车子 也 呒没 。
+  hanzi: 吃 好 夜宵 ， 已经 两 点 了 ， 马路 浪 一 部 车子 也 呒没 。
   en: When they'd eaten it was two o'clock, and there wasn't a car on the road.
 - n: 16
   speaker: 阿强
@@ -138,10 +138,6 @@ notes:
   topic: vocab
   text: >-
     管 "to mind, to bother about": 呒没人管侬 "nobody will bother you".
-- ref: 15
-  topic: vocab
-  text: >-
-    辆 counts vehicles; in Shanghainese 部 (lesson 9) is more usual.
 - ref: 17
   topic: vocab
   text: >-
@@ -181,8 +177,6 @@ new_words:
   en: in one go
 - hanzi: 夜宵
   en: late-night snack
-- hanzi: 辆
-  en: (measure word for vehicles)
 - hanzi: 困着
   en: to fall asleep
 - hanzi: 上床

@@ -58,7 +58,7 @@ dialogue:
   en: I'd like to go to West Lake again. Are you free in spring?
 - n: 13
   speaker: 小张
-  hanzi: 春天 我 要 去 北京 ， 或者 去 黄山 。
+  hanzi: 春天 我 要 到 北京 去 ， 或者 到 黄山 去 。
   en: In spring I'm going to Beijing, or the Yellow Mountains.
 - n: 14
   speaker: Sam
@@ -105,7 +105,7 @@ exercises:
   - hanzi: 伊 阿是 侬 个 阿哥 ？
     en: Is he your elder brother?
   fill:
-  - hanzi: 侬 去 北京 ＿ 去 杭州 ？
+  - hanzi: 侬 到 北京 去 ＿ 到 杭州 去 ？
     en: Are you going to Beijing or Hangzhou?
     answer: 还是
   - hanzi: 搿 块 布 又 软 又 ＿ 。

@@ -67,7 +67,7 @@ dialogue:
   en: A-Qiang took a postcard of the Bund out of his pocket.
 - n: 15
   speaker: 阿强
-  hanzi: 拨 侬 做 纪念 。 想念 上海 个 辰光 ， 拿 出来 看看 。
+  hanzi: 拨 侬 做 纪念 。 牵记 上海 个 辰光 ， 拿 出来 看看 。
   en: A keepsake for you. When you miss Shanghai, take it out and look at it.
 - n: 16
   speaker: 小张
@@ -151,7 +151,7 @@ notes:
 - ref: 15
   topic: vocab
   text: >-
-    明信片 (line 14) "postcard". 纪念 "souvenir, keepsake": 做纪念 "as a keepsake". 想念 "to miss (someone, a place)".
+    明信片 (line 14) "postcard". 纪念 "souvenir, keepsake": 做纪念 "as a keepsake". 牵记 {牵记} "to miss (someone, a place)".
 - ref: 16
   topic: vocab
   text: >-
@@ -187,7 +187,7 @@ new_words:
   en: postcard
 - hanzi: 纪念
   en: keepsake
-- hanzi: 想念
+- hanzi: 牵记
   en: to miss
 - hanzi: 忘记脱
   en: to forget completely
@@ -222,7 +222,7 @@ exercises:
     answer: 起飞
   - hanzi: 我 老 ＿ 屋里 人 。
     en: I miss my family a lot.
-    answer: 想念
+    answer: 牵记
   say:
   - hanzi: 下趟见 ！
     en: See you next time!

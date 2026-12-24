@@ -15,7 +15,7 @@ dialogue:
   lit: Sam, you today do what (now)?
 - n: 2
   speaker: Sam
-  hanzi: 我 搭 小李[ɕiɔ34_li13] 一道 去 豫园[ɦy13_ɦyø13] 白相 了 。
+  hanzi: 我 搭 小李[ɕiɔ34_li13] 一道 到 豫园[ɦy13_ɦyø13] 去 白相 了 。
   en: I went to Yuyuan with Xiao Li.
   lit: I and Little-Li together go Yuyuan play (done)
 - n: 3
@@ -24,7 +24,7 @@ dialogue:
   en: Was it far?
 - n: 4
   speaker: Sam
-  hanzi: 勿 远 ， 阿拉 坐 地铁 去 个 。
+  hanzi: 勿 远 ， 阿拉 乘 地铁 去 个 。
   en: Not far, we took the metro.
   lit: not far, we sit metro go (it was)
 - n: 5
@@ -91,14 +91,14 @@ exercises:
   - hanzi: 伊 是 ＿ ？ 是 侬 个 老师 伐 ？
     en: Who is she? Is she your teacher?
     answer: 啥人
-  - hanzi: 阿拉 坐 地铁 去 ＿ 。
+  - hanzi: 阿拉 乘 地铁 去 ＿ 。
     en: We went by metro.
     answer: 个
   - hanzi: 我 只 会 讲 ＿ 上海闲话 。
     en: I can only speak a tiny bit of Shanghainese.
     answer: 一眼眼
   say:
-  - hanzi: 今朝 我 搭 阿姐 一道 去 外滩 了 。
+  - hanzi: 今朝 我 搭 阿姐 一道 到 外滩 去 了 。
     en: Today I went to the Bund with my big sister.
   - hanzi: 中饭 吃 过 了 伐 ？
     en: Have you had lunch?

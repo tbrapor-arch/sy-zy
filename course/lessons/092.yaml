@@ -75,7 +75,7 @@ dialogue:
   en: Others say Shanghai people are shrewd; Sam, for his part, finds them very straightforward.
 - n: 17
   speaker: Text
-  hanzi: 一般 上海 人 特别 爱 干净 。
+  hanzi: 一般 上海 人 特别 要 清爽 。
   en: As a rule Shanghai people are particularly fond of cleanliness.
 - n: 18
   speaker: 小李
@@ -83,7 +83,7 @@ dialogue:
   en: Tell me, compared with France, how is Shanghai most alike?
 - n: 19
   speaker: Sam
-  hanzi: 讲到 吃 末 ， 两 面 个 人 侪 讲 自家 个 菜 最 好吃 。
+  hanzi: 讲到 吃 末 ， 两 面 个 人 侪 讲 自家 个 小菜 顶 好吃 。
   en: When it comes to food, people on both sides say their own cooking is the best.
 - n: 20
   speaker: 小李
@@ -91,7 +91,7 @@ dialogue:
   en: 'True: when Shanghai people eat, they talk about food too.'
 - n: 21
   speaker: Sam
-  hanzi: 上海 人 搭 巴黎 人 一样 ， 觉着 自家 个 城市 最 好 。
+  hanzi: 上海 人 搭 巴黎 人 一样 ， 觉着 自家 个 城市 顶 好 。
   en: 'And Shanghai people are like Parisians: they think their own city is the best.'
 - n: 22
   speaker: 小李
@@ -99,7 +99,7 @@ dialogue:
   en: You're a Shanghai person now too. What do you think?
 - n: 23
   speaker: Sam
-  hanzi: 我 觉着 ， 上海 是 最 好 个 ， 除脱 黄梅天 。
+  hanzi: 我 觉着 ， 上海 是 顶 好 个 ， 除脱 黄梅天 。
   en: I think Shanghai is the best, except for the plum rain.
 notes:
 - ref: 1
@@ -118,7 +118,7 @@ notes:
 - ref: 4
   topic: grammar
   text: >-
-    比较 "rather, comparatively": 比较咸 "on the salty side". 最 (line 19) "most": 最好吃 "the most delicious", much like 顶.
+    比较 "rather, comparatively": 比较咸 "on the salty side". 顶 (line 19) "most": 顶好吃 "the most delicious" (Mandarin 最).
 - ref: 6
   topic: vocab
   text: >-
@@ -160,7 +160,7 @@ notes:
 - ref: 17
   topic: vocab
   text: >-
-    一般 "as a rule, usually; ordinary". 特别 "especially, particularly". 爱干净 "to like things clean": 干净 "clean".
+    一般 "as a rule, usually; ordinary". 特别 "especially, particularly". 要清爽 "to like things clean".
 new_words:
 - hanzi: 外地
   en: elsewhere, out of town
@@ -192,8 +192,6 @@ new_words:
   en: other people
 - hanzi: 一般
   en: as a rule
-- hanzi: 最
-  en: most
 - hanzi: 郊区
   en: the outskirts
 - hanzi: 江南
@@ -202,10 +200,6 @@ new_words:
   en: accent
 - hanzi: 特别
   en: especially
-- hanzi: 爱
-  en: to love, to like
-- hanzi: 干净
-  en: clean
 exercises:
   translate:
   - hanzi: 讲到 天气 末 ， 我 欢喜 秋天 。

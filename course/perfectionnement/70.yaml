@@ -22,7 +22,7 @@ dialogue:
   en: How well she speaks! There's something French in it, but it's the real thing.
 - n: 4
   speaker: Sam
-  hanzi: 朝 前头 看 ， 搿 幢 是 花园洋房 。 听说 从前 是 一 个 董事长 个 ， 后首来 住 了 十二 家 人家 。
+  hanzi: 朝 前头 看 ， 搿 幢 是 花园洋房 。 听讲 从前 是 一 个 董事长 个 ， 后首来 住 了 十二 家 人家 。
   en: 'Look ahead: that''s a villa with a garden. I''ve heard it belonged to a company chairman, and that later twelve families
     lived in it.'
 - n: 5
@@ -134,7 +134,7 @@ notes:
   text: '来路, 正宗 (进修 55): of accents, as of goods.'
 - ref: 4
   topic: grammar
-  text: '听说从前是…，后首来…: reported history (进修 67). 董事长 (进修 67).'
+  text: '听讲从前是…，后首来…: reported history (进修 67). 董事长 (进修 67).'
 - ref: 5
   topic: culture
   text: 'Twelve lamps for one staircase: each family paid for its own electricity, so each had its own switch. 朴落 (进修 64).'
@@ -171,7 +171,7 @@ notes:
 new_words: []
 exercises:
   translate:
-  - hanzi: 听说 搿 幢 花园洋房 ， 从前 是 俱乐部 。
+  - hanzi: 听讲 搿 幢 花园洋房 ， 从前 是 俱乐部 。
     en: I've heard that this villa used to be a club.
   - hanzi: 老早 末 呒没 人 来 ， 现在 末 轧 得来 。
     en: Nobody used to come here; now it's so crowded.

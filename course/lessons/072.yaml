@@ -73,11 +73,11 @@ dialogue:
   en: The scenery is wonderful. No wonder so many people come.
 - n: 16
   speaker: 小张
-  hanzi: 夜里 湖 浪 看 月亮 ， 比 白天 还 要 好看 。
+  hanzi: 夜里 湖 浪 看 月亮 ， 比 日里 还 要 好看 。
   en: At night, watching the moon over the lake is even prettier than by day.
 - n: 17
   speaker: Sam
-  hanzi: 今朝 云 多 ， 月亮 星星 侪 看 勿 到 。
+  hanzi: 今朝 云 多 ， 月亮 星星 侪 看 勿 见 。
   en: 'There''s a lot of cloud today: no moon, no stars.'
 - n: 18
   speaker: 阿强
@@ -142,11 +142,11 @@ notes:
 - ref: 16
   topic: vocab
   text: >-
-    月亮 "the moon", 白天 "daytime".
+    月亮 "the moon", 日里 "daytime".
 - ref: 17
   topic: vocab
   text: >-
-    云 "cloud", 星星 "star". 看勿到 "can't be seen".
+    云 "cloud", 星星 "star". 看勿见 "can't be seen".
 - ref: 19
   topic: vocab
   text: >-
@@ -184,7 +184,7 @@ new_words:
   en: no wonder
 - hanzi: 月亮
   en: the moon
-- hanzi: 白天
+- hanzi: 日里
   en: daytime
 - hanzi: 云
   en: cloud

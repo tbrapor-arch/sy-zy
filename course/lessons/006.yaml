@@ -20,7 +20,7 @@ dialogue:
   lit: free (I am). do-what?
 - n: 3
   speaker: Sam
-  hanzi: 阿拉 一道 去 豫园[ɦy13_ɦyø13] 白相 好 伐 ？
+  hanzi: 阿拉 一道 到 豫园[ɦy13_ɦyø13] 去 白相 好 伐 ？
   en: Shall we go to Yuyuan together?
   lit: we together go Yuyuan play good (question)?
 - n: 4
@@ -59,7 +59,8 @@ notes:
     做啥 "do what?" is the usual way to ask "why? what for?". It is softer than 为啥 "why".
 - ref: 3
   text: >-
-    阿拉 here includes the person you are talking to: "let's". 一道 is "together" (Mandarin 一起). 豫园 is the old garden
+    阿拉 here includes the person you are talking to: "let's". 一道 is "together" (Mandarin 一起). To go somewhere is 到 + place + 去: 到豫园去
+    "go to the Yu Garden". 去豫园, the Mandarin order, is heard too, mostly from the young. 豫园 is the old garden
     and bazaar in the south of the city.
 - ref: 5
   text: >-
@@ -117,6 +118,8 @@ new_words:
   en: to know
 - hanzi: 见
   en: to see
+- hanzi: 到
+  en: to (a place); to arrive
 exercises:
   translate:
   - hanzi: 小李 礼拜天 勿 空 。
@@ -136,7 +139,7 @@ exercises:
     en: Got it, see you at ten.
     answer: 晓得
   say:
-  - hanzi: 侬 做啥 去 豫园 ？
+  - hanzi: 侬 做啥 到 豫园 去 ？
     en: Why are you going to Yuyuan?
   - hanzi: 覅 忘记 带 照片 。
     en: Don't forget to bring the photos.

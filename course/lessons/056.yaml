@@ -27,7 +27,7 @@ dialogue:
   en: I went to the hospital to see Xiao Li's father.
 - n: 5
   speaker: 阿姨
-  hanzi: 伊 个 腿 哪能 了 ？ 还 躺 辣海 啊 ？
+  hanzi: 伊 个 腿 哪能 了 ？ 还 困 辣海 啊 ？
   en: How is his leg? Is he still lying in bed?
 - n: 6
   speaker: Sam
@@ -86,7 +86,7 @@ notes:
 - ref: 3
   topic: grammar
   text: >-
-    辣海 after a verb for a lasting state: 灯暗辣海 "the light is off", 躺辣海, 坐辣海, 门开辣海. 辣辣 before a verb for what is going on:
+    辣海 after a verb for a lasting state: 灯暗辣海 "the light is off", 困辣海, 坐辣海, 门开辣海. 辣辣 before a verb for what is going on:
     辣辣烧汤; before a place for "to be at": 辣辣抽斗里向头 (line 12).
 - ref: 6
   topic: grammar
@@ -117,7 +117,7 @@ exercises:
   - hanzi: 门 开 ＿ ， 屋里向 呒没 人 。
     en: The door is open and there's nobody inside.
     answer: 辣海
-  - hanzi: 现在 去 火车 站 还 ＿ 伐 ？
+  - hanzi: 现在 到 火车 站 去 还 ＿ 伐 ？
     en: Is there still time to get to the station now?
     answer: 来得及
   - hanzi: 我 ＿ 侬 讲 一声 ， 明朝 我 勿 来 了 。
@@ -126,7 +126,7 @@ exercises:
   say:
   - hanzi: 我 个 眼镜 摆 辣 阿里搭 了 ？
     en: Where have I put my glasses?
-  - hanzi: 伊 每日天 清早 六 点钟 起床 。
+  - hanzi: 伊 每日天 清早 六 点钟 起来 。
     en: He gets up at six every morning.
   - hanzi: 我 可以 进来 伐 ？
     en: May I come in?

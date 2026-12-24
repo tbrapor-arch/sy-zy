@@ -15,7 +15,7 @@ dialogue:
   lit: uncle, may-I-ask one-word, Bund how go?
 - n: 2
   speaker: 爷叔
-  hanzi: 外滩 啊 ？ 蛮 远 个 。 侬 坐 地铁 好 了 。
+  hanzi: 外滩 啊 ？ 蛮 远 个 。 侬 乘 地铁 好 了 。
   en: The Bund? It's quite far. Just take the metro.
   lit: Bund (eh)? quite far (it is). you sit metro (and that's it)
 - n: 3
@@ -30,7 +30,7 @@ dialogue:
   lit: right at front, straight walk, five minutes
 - n: 5
   speaker: Sam
-  hanzi: 要 坐 几 站 ？
+  hanzi: 要 乘 几 站 ？
   en: How many stops?
   lit: need sit how-many stop?
 - n: 6
@@ -53,8 +53,8 @@ notes:
     "how (do I) go".
 - ref: 2
   text: >-
-    好了 at the end of a suggestion means "just do that": 侬坐地铁好了 "just take the metro". 坐 is "to sit", and also "to
-    take" a bus or the metro.
+    好了 at the end of a suggestion means "just do that": 侬乘地铁好了 "just take the metro". 乘 is "to take" a bus
+    or the metro; you will also hear 坐 "to sit" used for it, as in Mandarin.
 - ref: 3
   text: >-
     辣 {辣} + a place is "at, in" (Mandarin 在): 辣啥地方 "at what place = where". 啥地方 is the everyday "where"; 哪里 also
@@ -82,8 +82,8 @@ new_words:
   en: (请问一声) a word, briefly
 - hanzi: 远
   en: far
-- hanzi: 坐
-  en: to sit; to take (a bus, the metro)
+- hanzi: 乘
+  en: to take (a bus, the metro)
 - hanzi: 地铁
   en: metro
 - hanzi: 地铁站
@@ -122,7 +122,7 @@ exercises:
     en: Is East Nanjing Road far?
   - hanzi: 地铁站 就 辣 前头 ， 勿 远 。
     en: The metro station is just ahead, it's not far.
-  - hanzi: 外滩 蛮 远 ， 我 坐 地铁 。
+  - hanzi: 外滩 蛮 远 ， 我 乘 地铁 。
     en: The Bund is quite far, I'll take the metro.
   fill:
   - hanzi: 请问 一声 ， 南京东路 ＿ 走 ？
@@ -139,5 +139,5 @@ exercises:
     en: Excuse me, how do I get to the metro station?
   - hanzi: 我 辣 南京东路 落车 。
     en: I get off at East Nanjing Road.
-  - hanzi: 我 要 坐 地铁 。
+  - hanzi: 我 要 乘 地铁 。
     en: I need to take the metro.

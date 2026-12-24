@@ -55,7 +55,7 @@ dialogue:
   en: 'Madam, let me have a look at your toilet: five minutes.'
 - n: 12
   speaker: 师傅
-  hanzi: 寻 到 了 ， 马桶 后头 个 管子 破 了 。
+  hanzi: 寻 着[zᴀʔ12] 了 ， 马桶 后头 个 管子 破 了 。
   en: 'Found it: the pipe behind the toilet has split.'
 - n: 13
   speaker: 邻舍
@@ -97,7 +97,7 @@ notes:
 - ref: 1
   topic: vocab
   text: >-
-    上个礼拜 "last week" (上个月, lesson 79). 漏水 "to leak": 漏 (line 3) "to leak, to drip through". 天花板 {天花板} "ceiling": 花 has its
+    上个礼拜 "last week" (上个号头, lesson 79). 漏水 "to leak": 漏 (line 3) "to leak, to drip through". 天花板 {天花板} "ceiling": 花 has its
     everyday reading ho.
 - ref: 2
   topic: vocab

@@ -31,7 +31,7 @@ dialogue:
   en: Eight hundred? That's far too much! It's worth about three hundred.
 - n: 6
   speaker: 摊主
-  hanzi: 现在 侪 涨价 了 ， 三百 我 也 买 勿 到 。
+  hanzi: 现在 侪 涨价 了 ， 三百 我 也 买 勿 着[zᴀʔ12] 。
   en: Everything has gone up. I couldn't get it for three hundred myself.
 - n: 7
   speaker: 阿姨
@@ -185,7 +185,7 @@ exercises:
   translate:
   - hanzi: 搿 件 衬衫 打 对折 ， 一百 块 左右 。
     en: This shirt is half price, about a hundred yuan.
-  - hanzi: 现在 菜场 个 菜 侪 涨价 了 。
+  - hanzi: 现在 菜场 个 小菜 侪 涨价 了 。
     en: Everything at the market has gone up in price.
   - hanzi: 伊 包 里 一塌刮子 只 有 两 张 票子 。
     en: He has only two banknotes in his bag all told.

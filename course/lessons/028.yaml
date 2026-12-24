@@ -71,7 +71,7 @@ notes:
 - ref: 9
   topic: vocab
   text: >-
-    Words for people so far: 阿姨, 爷叔, 阿婆, 叔叔, 先生, 师傅, 老板, 房东, 主顾, 隔壁邻舍, 朋友.
+    Words for people so far: 阿姨, 爷叔, 阿婆, 先生, 师傅, 老板, 房东, 主顾, 隔壁邻舍, 朋友.
 new_words: []
 exercises:
   translate:
@@ -88,7 +88,7 @@ exercises:
   - hanzi: 钥匙 侬 ＿ 了 伐 ？
     en: Have you found the keys?
     answer: 寻着
-  - hanzi: 坐 地铁 交关 ＿ ， 用勿着 打 差头 。
+  - hanzi: 乘 地铁 交关 ＿ ， 用勿着 打 差头 。
     en: The metro is very convenient, no need to take a taxi.
     answer: 便当
   say:

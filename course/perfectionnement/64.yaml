@@ -18,7 +18,7 @@ dialogue:
   en: 'The first was under my feet as soon as I stepped out: 水门汀.'
 - n: 3
   speaker: Sam
-  hanzi: 英文 叫 cement ， 上海人 听 了 听 ， 写 了 三 个 字 ： 水 ， 门 ， 汀 。
+  hanzi: 英文 叫 cement ， 上海人 听 听 ， 写 了 三 个 字 ： 水 ， 门 ， 汀 。
   en: 'The English is "cement". Shanghai people listened and wrote it with three characters: water, door, sandbank.'
 - n: 4
   speaker: Sam
@@ -60,7 +60,7 @@ dialogue:
   en: 朴落's 朴落! What you plug a lamp in with! It's Shanghainese, of course!
 - n: 13
   speaker: Sam
-  hanzi: 我 讲 ， 搿 是 英文 ， plug 。 伊 勿 相信 ： 我 爷爷 就 搿能 讲 个 ， 伊 一 句 英文 也 勿 会 ！
+  hanzi: 我 讲 ， 搿 是 英文 ， plug 。 伊 勿 相信 ： 我 阿爷 就 搿能 讲 个 ， 伊 一 句 英文 也 勿 会 ！
   en: 'I said it was English, "plug". He wouldn''t believe me: "My grandfather used to say it, and he didn''t know a word
     of English!"'
 - n: 14
@@ -259,7 +259,7 @@ exercises:
   say:
   - hanzi: 是 啥地方 闲话 ？
     en: What language is that?
-  - hanzi: 我 爷爷 就 搿能 讲 个 。
+  - hanzi: 我 阿爷 就 搿能 讲 个 。
     en: My grandfather used to say it.
   - hanzi: 伊 一 句 英文 也 勿 会 。
     en: He doesn't know a word of English.

@@ -20,11 +20,11 @@ dialogue:
   lit: head hurts, also have-fever
 - n: 3
   speaker: 医生
-  hanzi: 几 天 了 ？ 咳嗽 伐 ？
+  hanzi: 几 日[ȵiɪʔ12] 了 ？ 咳嗽 伐 ？
   en: For how many days? Are you coughing?
 - n: 4
   speaker: Sam
-  hanzi: 两 天 了 ， 喉咙 也 痛 。
+  hanzi: 两 日[ȵiɪʔ12] 了 ， 喉咙 也 痛 。
   en: Two days. My throat hurts too.
 - n: 5
   speaker: 医生
@@ -45,7 +45,7 @@ dialogue:
   lit: one day three times, much drink boiled-water
 - n: 9
   speaker: 医生
-  hanzi: 夜头 覅 吃 香烟 ， 两 天 就 好 了 。
+  hanzi: 夜头 覅 吃 香烟 ， 两 日[ȵiɪʔ12] 就 好 了 。
   en: No smoking in the evening, and you'll be better in two days.
 notes:
 - ref: 1
@@ -61,7 +61,7 @@ notes:
 - ref: 3
   topic: vocab
   text: >-
-    天 counts days: 几天 "how many days", 两天. 日 is also used, in set phrases: 一日三趟. The title, 看毛病, is "to see
+    日 counts days: 几日 "how many days", 两日, 一日三趟. 天 is also heard, as in Mandarin. The title, 看毛病, is "to see
     a doctor", literally "look at the illness"; 毛病 is "illness" and also "fault, bad habit".
 - ref: 6
   topic: grammar

@@ -10,7 +10,7 @@ setting: >-
 dialogue:
 - n: 1
   speaker: 小李
-  hanzi: 礼拜天 阿拉 去 武康路 荡马路 。
+  hanzi: 礼拜天 阿拉 到 武康路 去 荡马路 。
   en: Let's go for a stroll on Wukang Road on Sunday.
 - n: 2
   speaker: Sam
@@ -38,7 +38,7 @@ dialogue:
   en: They are all Western-style houses built a hundred years ago.
 - n: 8
   speaker: Sam
-  hanzi: 以前 是 啥人 蹲 个 ？
+  hanzi: 老早 是 啥人 蹲 个 ？
   en: Who used to live in them?
 - n: 9
   speaker: 小李

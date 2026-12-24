@@ -3,7 +3,7 @@
 id: 36
 title:
   en: Train to Suzhou
-  hanzi: 坐 火车 到 苏州
+  hanzi: 乘 火车 到 苏州
 review: false
 setting: >-
   Saturday morning at Shanghai station. Xiao Li is taking Sam to Suzhou for the day, to see his grandmother.
@@ -30,7 +30,7 @@ dialogue:
   en: Half an hour. Impressive, eh?
 - n: 6
   speaker: Sam
-  hanzi: 介 快 ！ 我 以前 坐 汽车 要 两 个 钟头 。
+  hanzi: 介 快 ！ 我 以前 乘 汽车 要 两 个 钟头 。
   en: So fast! Before, by coach, it took me two hours.
 - n: 7
   speaker: 小李
@@ -162,7 +162,7 @@ new_words:
   en: noodles
 exercises:
   translate:
-  - hanzi: 我 以前 一 个 礼拜 要 去 两 埭 菜场 。
+  - hanzi: 我 以前 一 个 礼拜 要 到 菜场 去 两 埭 。
     en: I used to go to the market twice a week.
   - hanzi: 伊 蹲 辣 我 对过 ， 阿拉 是 隔壁邻舍 。
     en: She lives opposite me, we're neighbours.

@@ -40,16 +40,16 @@ dialogue:
   en: 'The table was covered: sponge cake, rice cake, rice dumplings, and an enormous fish.'
 - n: 8
   speaker: 我
-  hanzi: 阿姨 讲 ， 鱼 今朝 勿 好 吃 光 ， 要 剩 一眼 到 明年 ， 搿 叫 “ 年年 有 余 ” 。
+  hanzi: 阿姨 讲 ， 鱼 今朝 勿 好 吃 光 ， 要 剩 一眼 到 开年 ， 搿 叫 “ 年年 有 余 ” 。
   en: 'We mustn''t finish the fish today, the auntie said. Some has to be left for next year: that''s "plenty year after
     year".'
 - n: 9
   speaker: 我
-  hanzi: 我 讲 ： 明年 勿 就是 明朝 啊 ？ 伊 讲 ： 对 呀 ， 所以 只 要 剩 一眼眼 ！
+  hanzi: 我 讲 ： 开年 勿 就是 明朝 啊 ？ 伊 讲 ： 对 呀 ， 所以 只 要 剩 一眼眼 ！
   en: 'But isn''t next year tomorrow, I asked. Exactly, she said: so a tiny bit will do!'
 - n: 10
   speaker: 我
-  hanzi: 天 暗 下来 了 ， 阿姨 立 辣 窗门 前头 看 。 伊 囡儿 一家门 去 杭州 了 ， 今朝 开 车子 转来 。
+  hanzi: 天 暗 下来 了 ， 阿姨 立 辣 窗门 前头 看 。 伊 囡儿 一家门 到 杭州 去 了 ， 今朝 开 车子 转来 。
   en: It grew dark. The auntie stood at the window, looking out. Her daughter's family had been in Hangzhou for a few days
     and were driving back.
 - n: 11
@@ -79,7 +79,7 @@ dialogue:
     smell it.'
 - n: 17
   speaker: 我
-  hanzi: 阿姨 讲 屋里 油烟 忒 大 ， 揩 了 揩 眼睛 。
+  hanzi: 阿姨 讲 屋里 油烟 忒 大 ， 拿 眼睛 揩 揩 。
   en: The auntie said the kitchen was too smoky, and wiped her eyes.
 - n: 18
   speaker: 我
@@ -201,8 +201,6 @@ new_words:
   en: soft rice-flour cake
 - hanzi: 圆子
   en: sticky-rice dumplings
-- hanzi: 明年
-  en: next year
 - hanzi: 余
   en: surplus
 - hanzi: 到快了

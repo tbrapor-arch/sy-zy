@@ -14,7 +14,7 @@ dialogue:
   en: Sam, where did you go on Saturday?
 - n: 2
   speaker: Sam
-  hanzi: 我 搭 小李 坐 火车 到 苏州 去 了 。
+  hanzi: 我 搭 小李 乘 火车 到 苏州 去 了 。
   en: I went to Suzhou by train with Xiao Li.
 - n: 3
   speaker: 阿姨
@@ -42,7 +42,7 @@ dialogue:
   en: I didn't fix it, I bought a new one, better value.
 - n: 9
   speaker: 阿姨
-  hanzi: 听讲 侬 交 了 个 新 朋友 ？
+  hanzi: 听讲 侬 认得 了 一 个 新 朋友 ？
   en: I hear you've made a new friend?
 - n: 10
   speaker: Sam

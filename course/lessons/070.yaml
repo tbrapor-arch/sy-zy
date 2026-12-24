@@ -59,11 +59,11 @@ dialogue:
   en: Bite a hole first and drink the soup up, then it isn't hot.
 - n: 13
   speaker: 小张
-  hanzi: 侬 比 我 还 懂经 ！ 明朝 骑 到 阿里搭 去 ？
+  hanzi: 侬 比 我 还 懂经 ！ 明朝 踏 到 阿里搭 去 ？
   en: You know more about it than I do! Where shall we ride tomorrow?
 - n: 14
   speaker: Sam
-  hanzi: 沿 苏州河 骑 到 黄浦江 ， 侬 跟牢 我 。
+  hanzi: 沿 苏州河 踏 到 黄浦江 ， 侬 跟牢 我 。
   en: Along Suzhou Creek to the Huangpu. You stay behind me.
 - n: 15
   speaker: 小张
@@ -112,7 +112,7 @@ exercises:
   fill:
   - hanzi: 伊 每日天 ＿ 脚踏车 上班 。
     en: She cycles to work every day.
-    answer: 骑
+    answer: 踏
   - hanzi: ＿ 侬 勿 适意 ， 就 覅 来 了 。
     en: Since you're not well, don't come.
     answer: 既然

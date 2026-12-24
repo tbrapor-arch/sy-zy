@@ -71,7 +71,7 @@ dialogue:
   en: '"Honestly," said the rice-ball man, "I''ve been selling these for thirty years and I can''t even ride a bicycle."'
 - n: 16
   speaker: 陈师母
-  hanzi: 伊 拿 券 压 辣 酱瓜 罐头 下头 ， 天天 看 ， 越 看 越 晦气 。
+  hanzi: 伊 拿 券 压 辣 酱瓜 罐头 下头 ， 日日 看 ， 越 看 越 晦气 。
   en: He put the voucher under his jar of pickles, looked at it every day, and the more he looked the more it seemed bad
     luck to him.
 - n: 17
@@ -212,8 +212,6 @@ new_words:
   en: cannot be given away
 - hanzi: 打开来
   en: to open
-- hanzi: 天天
-  en: every day
 - hanzi: 中
   en: to win (a draw)
 - hanzi: 奖

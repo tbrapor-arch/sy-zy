@@ -1,0 +1,267 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 9
+title:
+  en: A temple rite in a snail shell
+  hanzi: 螺蛳壳里做道场
+genre: dialogue
+review: false
+setting: A bitterly cold Saturday. Xiao Li's father takes Sam to one of the last old public bathhouses. Sam has never been
+  to one.
+dialogue:
+- n: 1
+  speaker: 小李爷
+  hanzi: Sam ， 天 介 冷 ， 我 带 侬 去 一 个 好 地方 。 混堂 侬 去 过 伐 ？
+  en: 'Sam, it''s so cold: I''ll take you to a good place. Have you ever been to a bathhouse?'
+- n: 2
+  speaker: Sam
+  hanzi: 混堂 啊 ？ 听 是 听 人家讲 过 个 ， 去 倒 呒没 去 过 。
+  en: A bathhouse? I've heard people talk about them, but I've never actually been.
+- n: 3
+  speaker: 小李爷
+  hanzi: 就是 老 浴室 。 老底子 屋里 呒没 浴缸 ， 一 到 冬天 ， 大家 侪 到 混堂 里 来 汏浴 。
+  en: It's an old public bath. In the old days we had no bathtub at home; as soon as winter came, everybody went to the
+    bathhouse to wash.
+- n: 4
+  speaker: Sam
+  hanzi: 葛末 夏天 呢 ？
+  en: And in summer?
+- n: 5
+  speaker: 小李爷
+  hanzi: 夏天 末 ， 脚盆 里 汏汏 就 好 了 。 喏 ， 到 了 ， 进去 ， 里向 暖热 来死 。
+  en: 'In summer a washtub would do. Here we are. In you go: it''s lovely and warm inside.'
+- n: 6
+  speaker: Sam
+  hanzi: 地方 小 是 小 ， 倒是 样样 侪 有 。 毛巾 、 肥皂 、 拖鞋 ， 要 自家 带 伐 ？
+  en: Small it is, but it's got everything. Do you have to bring your own towel, soap and slippers?
+- n: 7
+  speaker: 小李爷
+  hanzi: 用勿着 带 个 。 衣裳 摆 辣 搿搭 ， 拖鞋 着 好 ， 地浪 老 滑 个 ， 当心 跌跤 。
+  en: 'No need. Clothes here, slippers on. The floor''s very slippery: mind you don''t fall.'
+- n: 8
+  speaker: Sam
+  hanzi: 爷叔 ， 平脚裤 …… 也 要 脱脱 个啊 ？
+  en: Uncle… do the underpants have to come off too?
+- n: 9
+  speaker: 小李爷
+  hanzi: 啥人 着仔 平脚裤 汏浴 ！ 覅 难为情 ， 大家 侪 一样 个 ， 啥人 也 勿 看 侬 。
+  en: 'Who washes with his pants on! Don''t be shy, we''re all made the same: nobody''s looking at you.'
+- n: 10
+  speaker: Sam
+  hanzi: 啊呀 ， 搿 只[ʦᴀʔ55] 池子 里 个 水 介 烫 ， 我 立 也 立勿牢 ！
+  en: Ow! The water in this pool is so hot I can't even stand in it!
+- n: 11
+  speaker: 小李爷
+  hanzi: 慢慢叫 来 。 先 一 只[ʦᴀʔ55] 脚 ， 再 一 只[ʦᴀʔ55] 脚 。 烫 是 烫 个 ， 下去 了 就 好过 了 。
+  en: Take it slowly. One foot, then the other. Hot it is, but once you're in it feels good.
+- n: 12
+  speaker: Sam
+  hanzi: 喔 …… 真个 好过 ！ 刚刚 辣 外头 ， 冷 得 闲话 也 讲勿出 ， 现在 动 也 勿 想 动 。
+  en: Ohh… it does feel good! Just now outside I was too cold to speak; now I don't even want to move.
+- n: 13
+  speaker: 小李爷
+  hanzi: 煞根 伐 ？ 再 焐 十 分钟 ， 骨头 里 侪 暖热 了 。
+  en: Good, isn't it? Stay in ten minutes more and you'll be warm to the bone.
+- n: 14
+  speaker: Sam
+  hanzi: 旁边 搿 个 赤膊 个 师傅 ， 伊 辣 做 啥 ？
+  en: 'That man over there, bare to the waist: what''s he doing?'
+- n: 15
+  speaker: 小李爷
+  hanzi: 擦背 呀 ！ 侬 也 去 擦 一 擦 。 师傅 ， 搿 是 我 儿子 个 朋友 ， 头 一 趟 来 ！
+  en: Scrubbing backs! You go and have yours done. Master, this is my son's friend, it's his first time!
+- n: 16
+  speaker: 师傅
+  hanzi: 头 一 趟 啊 ？ 来 来 来 ， 躺 好 。 要 重 一眼 ， 还是 轻 一眼 ？
+  en: First time, is it? Come on, lie down. Do you want it hard or soft?
+- n: 17
+  speaker: Sam
+  hanzi: 轻 一眼 ， 轻 一眼 ！ 啊 …… 痛 是 痛 个 ， 不过 倒 蛮 煞痒 。
+  en: Soft, soft! Ahh… It does hurt, but it hits the spot.
+- n: 18
+  speaker: 师傅
+  hanzi: 煞痒 就 对 了 ！ 侬 看 ， 擦 下来 介 许多 ， 侬 平常 勿 汏浴 个啊 ？
+  en: Then it's just right! Look how much has come off. Don't you ever wash?
+- n: 19
+  speaker: Sam
+  hanzi: 我 汏 是 日日 汏 个呀 ！
+  en: I do wash, every single day!
+- n: 20
+  speaker: 师傅
+  hanzi: 自家 汏 末 ， 背心 浪 总归 汏勿着 个 。 好了 ， 搿记 清爽 了 ！
+  en: Washing on your own, you never reach your back. There, now you're clean!
+- n: 21
+  speaker: 小李爷
+  hanzi: 浴巾 披 好 ， 出来 坐 一歇 ， 吃 杯 热 茶 。
+  en: Put the bath towel round you, come out and sit for a while, and have a cup of hot tea.
+- n: 22
+  speaker: Sam
+  hanzi: 爷叔 ， 搿搭 个 床 介 短 ， 我 脚 摆 也 呒没 地方 摆 。
+  en: Uncle, the couches here are so short that there's nowhere to put my feet.
+- n: 23
+  speaker: 小李爷
+  hanzi: 老 房子 末 ， 螺蛳壳里做道场 ， 地方 小 ， 花头 倒 勿少 。
+  en: 'It''s an old building: like holding a temple rite in a snail shell. Not much room, but plenty going on.'
+- n: 24
+  speaker: Sam
+  hanzi: 螺蛳 ？ 阿是 吃 个 螺蛳 ？
+  en: Snails? The snails one eats?
+- n: 25
+  speaker: 小李爷
+  hanzi: 对 个 。 一 只[ʦᴀʔ55] 螺蛳壳 有 几化 大 ？ 人家 倒 要 辣 里向 做 大 事体 ， 侬 讲 轧 伐 ？
+  en: 'Right. How big is a snail shell? And people want to hold a great ceremony inside: imagine the crush!'
+- n: 26
+  speaker: Sam
+  hanzi: 葛末 我 个 房间 也 是 一 只[ʦᴀʔ55] 螺蛳壳 。
+  en: Then my room is a snail shell too.
+- n: 27
+  speaker: 小李爷
+  hanzi: 上海人 老早 个 房子 ， 侪 是 螺蛳壳 ！ 走 ， 阿拉 去 吃 碗 热 馄饨 。
+  en: In Shanghai every home used to be a snail shell! Come on, let's go and have a bowl of hot wontons.
+- n: 28
+  speaker: Sam
+  hanzi: 吃 也 想 吃 ， 困 也 想 困 …… 爷叔 ， 让 我 先 困 五 分钟 。
+  en: I want to eat, and I want to sleep… Uncle, let me sleep for five minutes first.
+notes:
+- ref: 1
+  topic: vocab
+  text: 混堂 {混堂} is the old word for a public bathhouse, still used by older people; 浴室 {浴室} (line 3) is the modern one.
+- ref: 2
+  topic: grammar
+  text: '听是听过，去倒呒没去过 "heard of it, yes; been there, no": the verb is set at the head of its own clause, and 是 or 倒 follows.
+    This lesson has several of these "copies".'
+- ref: 3
+  topic: culture
+  text: Few lane houses had a bathroom. In summer people washed at home in a tub, in winter they paid for a hot bath, and
+    often the whole afternoon went on it, with tea and talk. 浴缸 {浴缸} "bathtub".
+- ref: 5
+  topic: vocab
+  text: 脚盆 {脚盆} "a big wooden or enamel tub", for washing clothes, children and, in summer, oneself.
+- ref: 6
+  topic: vocab
+  text: 毛巾 {毛巾} "towel", 肥皂 {肥皂} "soap" (the first sound is b, as in many old words that Mandarin says with f), 拖鞋 {拖鞋}
+    "slippers".
+- ref: 7
+  topic: vocab
+  text: 跌跤 {跌跤} "to fall over".
+- ref: 8
+  topic: vocab
+  text: '平脚裤 {平脚裤} "men''s underpants, boxer shorts". 脱脱: the first 脱 is "to take off", the second the 脱 of 忘记脱.'
+- ref: 9
+  topic: grammar
+  text: '着仔平脚裤 "with his pants on": 仔 (lesson 66) in the mouth of a man of sixty. Younger people say 着了.'
+- ref: 10
+  topic: grammar
+  text: '立也立勿牢 "can''t even stand": verb + 也 + verb + 勿 + result (lesson 65). In line 12: 动也勿想动 "don''t even want to move".
+    In line 22: 摆也呒没地方摆 "nowhere at all to put them".'
+- ref: 11
+  topic: vocab
+  text: 好过 {好过} "comfortable, feeling good", the opposite of 难过 (lesson 41). It has nothing to do with "better than".
+- ref: 13
+  topic: vocab
+  text: 煞根 (lesson 86) "to the full, thoroughly satisfying". 煞痒 {煞痒} (line 17), literally "stops the itch", is for anything
+    that hits the spot.
+- ref: 14
+  topic: vocab
+  text: 赤膊 {赤膊} "bare-chested". It goes with many jobs and many summers.
+- ref: 15
+  topic: vocab
+  text: '擦背 {擦背} "to have one''s back scrubbed", with a rough cloth: the high point of the bath.'
+- ref: 19
+  topic: grammar
+  text: '我汏是日日汏个呀 "I do wash, every day!": a copy with 是 defends oneself.'
+- ref: 20
+  topic: vocab
+  text: '汏勿着 "cannot reach (with washing)": 勿着 "fail to get at", as in 寻勿着. 搿记 {搿记} "this time, now".'
+- ref: 23
+  topic: culture
+  text: '螺蛳壳里做道场 {螺蛳壳里做道场} "to hold a temple rite in a snail shell": to do something elaborate in a tiny space. 道场 is a
+    Buddhist or Taoist service with many priests and much noise. Shanghai, short of room, is proud of this one.'
+- ref: 25
+  topic: vocab
+  text: 轧 "crowded" (lesson 65).
+new_words:
+- hanzi: 混堂
+  en: public bathhouse
+- hanzi: 浴室
+  en: bathhouse, bathroom
+- hanzi: 浴缸
+  en: bathtub
+- hanzi: 脚盆
+  en: washtub
+- hanzi: 毛巾
+  en: towel
+- hanzi: 肥皂
+  en: soap
+- hanzi: 拖鞋
+  en: slippers
+- hanzi: 跌跤
+  en: to fall over
+- hanzi: 平脚裤
+  en: men's underpants
+- hanzi: 脱脱
+  en: to take off
+- hanzi: 着仔
+  en: wearing (older 仔)
+- hanzi: 池子
+  en: pool
+- hanzi: 立勿牢
+  en: cannot stay standing
+- hanzi: 好过
+  en: comfortable
+- hanzi: 赤膊
+  en: bare-chested
+- hanzi: 擦背
+  en: to have one's back scrubbed
+- hanzi: 擦
+  en: to rub
+- hanzi: 煞痒
+  en: it hits the spot
+- hanzi: 汏勿着
+  en: cannot reach (when washing)
+- hanzi: 搿记
+  en: this time
+- hanzi: 浴巾
+  en: bath towel
+- hanzi: 披
+  en: to put round one's shoulders
+- hanzi: 螺蛳壳里做道场
+  en: to do great things in a tiny space
+- hanzi: 螺蛳
+  en: freshwater snail
+- hanzi: 螺蛳壳
+  en: snail shell
+exercises:
+  translate:
+  - hanzi: 搿 件 大衣 好看 是 好看 ， 就是 忒 贵 了 。
+    en: This coat is beautiful, only it's too expensive.
+  - hanzi: 昨日 夜里 我 困 也 困勿着 ， 索性 起来 看 书 。
+    en: Last night I couldn't sleep at all, so I simply got up and read.
+  - hanzi: 落雨 天 走 路 当心 ， 覅 跌跤 。
+    en: 'Mind how you walk in the rain: don''t fall.'
+  - hanzi: 混堂 里 出来 ， 吃 杯 热 茶 ， 真 好过 ！
+    en: 'Out of the bathhouse, a cup of hot tea: what bliss!'
+  - hanzi: 灶披间 介 小 ， 伊 要 请 十 个 人 吃 饭 ， 真 是 螺蛳壳里做道场 。
+    en: 'With such a tiny kitchen she''s having ten people to dinner: talk about a temple rite in a snail shell.'
+  fill:
+  - hanzi: 夏天 夜里 ， 男人 侪 ＿ 坐 辣 弄堂 里 。
+    en: On summer nights the men all sat in the lane bare-chested.
+    answer: 赤膊
+  - hanzi: 到 人家 屋里 去 ， 要 换 ＿ 个 。
+    en: When you go to someone's home you change into slippers.
+    answer: 拖鞋
+  - hanzi: 搿 趟 天 冷 得 我 立 也 ＿ 。
+    en: This time it's so cold I can't even stay on my feet.
+    answer: 立勿牢
+  - hanzi: 老底子 汏浴 ， 要 到 ＿ 里 去 汏 。
+    en: In the old days, to have a bath you had to go to the bathhouse.
+    answer: 混堂
+  - hanzi: 侬 背心 浪 自家 ＿ ， 我 来 帮 侬 。
+    en: 'You can''t reach your own back when you wash: let me help.'
+    answer: 汏勿着
+  say:
+  - hanzi: 我 去 是 去 过 个 。
+    en: I have been there, yes.
+  - hanzi: 地浪 老 滑 个 ， 当心 ！
+    en: The floor's slippery, be careful!
+  - hanzi: 我 动 也 勿 想 动 。
+    en: I don't even want to move.

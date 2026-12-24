@@ -1,0 +1,269 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 8
+title:
+  en: Quick hands
+  hanzi: 快手快脚
+genre: document
+review: false
+setting: 'The first Saturday of December. The auntie has stuck a list on Sam''s door: what has to be done before the cold
+  comes. Then she comes up herself to see how he is getting on, and the grandson follows.'
+dialogue:
+- n: 1
+  speaker: Text
+  hanzi: 冬天 要 到 了 ， 侬 屋里 搿眼 事体 ， 礼拜六 一脚落手 做脱 伊 。 阿姨 写 。
+  en: Winter is coming. Get these jobs in your flat done on Saturday, all in one go. From the auntie.
+- n: 2
+  speaker: Text
+  hanzi: 第 一 ， 窗门 侪 要 揩 。 先 用 湿 布 揩 一 遍 ， 再 用 干 布 揩 一 遍 。
+  en: First, all the windows need cleaning. Wipe them once with a wet cloth, then once with a dry one.
+- n: 3
+  speaker: Text
+  hanzi: 第 二 ， 夏天 个 衣裳 汏 清爽 ， 㫰 干 ， 囥 到 箱子 里 去 。
+  en: Second, wash the summer clothes, hang them out to dry, and put them away in the trunk.
+- n: 4
+  speaker: Text
+  hanzi: 第 三 ， 棉花胎 掇 到 阳台 浪 去 ， 晒 一 个 上半日 。
+  en: Third, carry the quilt out to the balcony and air it for a whole morning.
+- n: 5
+  speaker: Text
+  hanzi: 第 四 ， 窗门 边浪 有 缝 ， 要 漏 风 个 ， 用 旧 报纸 塞牢 伊 。
+  en: 'Fourth, there are gaps round the windows that let the wind in: stuff them with old newspaper.'
+- n: 6
+  speaker: Text
+  hanzi: 第 五 ， 面孔 浪 、 手 浪 要 搨 油 ， 否则 天 一 冷 就 要 痛 。
+  en: Fifth, put cream on your face and hands, or they'll hurt as soon as it gets cold.
+- n: 7
+  speaker: Sam
+  hanzi: 阿姨 ， 侬 写 得 老 清爽 ， 就是 第 四 条 ， 报纸 哪能 塞 进去 ？
+  en: 'Auntie, it''s all very clear, except number four: how do I get the newspaper in?'
+- n: 8
+  speaker: 阿姨
+  hanzi: 来 ， 我 做 拨 侬 看 。 报纸 折 一 折 ， 用 筷子 戳 进去 。 喏 ， 风 就 进勿来 了 。
+  en: 'Here, I''ll show you. Fold the paper and poke it in with a chopstick. There: now the wind can''t get in.'
+- n: 9
+  speaker: Sam
+  hanzi: 让 我 来 试试看 。 啊呀 ， 筷子 拨 我 弄断 了 ！
+  en: Let me try. Oh no, I've snapped the chopstick!
+- n: 10
+  speaker: 阿姨
+  hanzi: 侬 重手重脚 个 ， 戳 得 忒 结棍 ！ 要 轻手轻脚 ， 慢慢叫 来 。
+  en: 'You''re so heavy-handed: you''re poking much too hard! Gently, gently, take your time.'
+- n: 11
+  speaker: Sam
+  hanzi: 葛末 窗门 我 先 去 揩 。 水 哪能 拿 ？
+  en: Then I'll do the windows first. How do I carry the water?
+- n: 12
+  speaker: 阿姨
+  hanzi: 水 末 ， 掇 一 盆 出去 ， 两 只[ʦᴀʔ55] 手 掇 牢 ， 覅 倒 辣 地板 浪 。
+  en: The water? Carry a basinful out, hold it firmly with both hands, and don't spill it on the floor.
+- n: 13
+  speaker: Sam
+  hanzi: 玻璃 我 揩 好 了 。 阿姨 ， 侬 看 亮 伐 ？
+  en: I've done the glass. Is it shiny, Auntie?
+- n: 14
+  speaker: 阿姨
+  hanzi: 亮 是 蛮 亮 ， 角角 里 侬 忘记脱 了 。 角角 要 用 手节头 揩 个 。
+  en: Shiny it is, but you've forgotten the corners. Corners have to be done with a finger.
+- n: 15
+  speaker: 外孙
+  hanzi: 爷叔 ， 我 也 来 帮忙 ！ 搿眼 衣裳 厾 到 阿里搭 去 ？
+  en: Uncle, I'll help too! Where do I chuck these clothes?
+- n: 16
+  speaker: 阿姨
+  hanzi: 覅 厾 ！ 折 好 再 囥 进去 。 侬 立 辣 当中 碍手碍脚 ， 去 做 功课 ！
+  en: 'No chucking! Fold them first, then put them away. You''re in everybody''s way standing there: go and do your homework!'
+- n: 17
+  speaker: 外孙
+  hanzi: 功课 我 老早 做 好 了 。 我 快手快脚 ， 勿像 爷叔 ， 慢手慢脚 个 。
+  en: I did my homework ages ago. I'm quick, not like Uncle here, who takes for ever.
+- n: 18
+  speaker: Sam
+  hanzi: 嚎 ？ 葛末 侬 去 掇 一 只[ʦᴀʔ55] 凳子 来 ， 我 要 立 上去 揩 灯 。
+  en: 'Oh yes? Then go and fetch a stool: I want to stand on it and clean the lamp.'
+- n: 19
+  speaker: 阿姨
+  hanzi: 对 个 ， 灯 也 要 揩 ， 我 倒 忘记 写 了 。 家生 侪 摆 辣 一道 ， 覅 用 一 样 寻 一 样 。
+  en: That's right, the lamp needs doing too, I forgot to write that. Keep your tools together, so you needn't look for
+    each thing as you need it.
+- n: 20
+  speaker: Sam
+  hanzi: 阿姨 ， 搿 瓶 油 是 搨 面孔 个 ， 还是 搨 手 个 ？
+  en: Auntie, is this cream for the face or for the hands?
+- n: 21
+  speaker: 阿姨
+  hanzi: 侪 好 搨 。 不过 覅 大手大脚 ， 一眼眼 就 够 了 ， 蛮 贵 个 。
+  en: 'For both. But don''t be lavish with it, a tiny bit is enough: it''s rather expensive.'
+- n: 22
+  speaker: Sam
+  hanzi: 总算 侪 做 好 了 ！ 现在 几 点钟 了 ？
+  en: Done at last! What time is it?
+- n: 23
+  speaker: 阿姨
+  hanzi: 十一 点 半 。 侬 看 ， 一脚落手 做 好 ， 下半日 就 空 了 。
+  en: 'Half past eleven. You see: do it all in one go, and you''ve got the afternoon free.'
+- n: 24
+  speaker: 外孙
+  hanzi: 外婆 ， 我 个 游戏机 呢 ？ 侬 囥 到 啥地方 去 了 ？
+  en: Grandma, where's my games console? Where have you hidden it?
+- n: 25
+  speaker: 阿姨
+  hanzi: 我 要是 讲 拨 侬 听 ， 还 囥 伊 做啥 ！
+  en: If I told you, what would be the point of hiding it!
+- n: 26
+  speaker: Sam
+  hanzi: 我 晓得 ， 我 晓得 ！ 我 刚刚 揩 窗门 个 辰光 看见 个 ……
+  en: I know, I know! I saw it just now when I was cleaning the windows…
+- n: 27
+  speaker: 外孙
+  hanzi: 爷叔 ， 侬 顶 好 唻 ， 快 讲 呀 ！
+  en: Uncle, you're the best! Tell me, quick!
+- n: 28
+  speaker: 阿姨
+  hanzi: Sam ！ 搿 句 闲话 ， 侬 也 帮 我 囥 囥 好 ！
+  en: Sam! You'd better put that away too, those words of yours!
+notes:
+- ref: 1
+  topic: vocab
+  text: 一脚落手 {一脚落手} "in one go, without a break", literally "one foot, hands down". It comes back in line 23. 做脱伊 "get it
+    done (and be rid of it)".
+- ref: 2
+  topic: grammar
+  text: 'In instructions the thing comes first, then what is to be done to it: 窗门侪要揩 "the windows — all to be wiped". English
+    begins with the verb, Shanghainese with what is in front of you. Lines 3 to 5 are all built like this.'
+- ref: 3
+  topic: vocab
+  text: '㫰 {㫰} "to hang out to dry" (clothes, in the air); 晒 (line 4) needs the sun. 囥 {囥} "to put away, to hide": the two
+    meanings meet at the end of the lesson.'
+- ref: 4
+  topic: vocab
+  text: '掇 {掇} "to carry with both hands, level, in front of you": a basin, a bowl of soup, a stool. 拎 is to carry hanging
+    from one hand. 棉花胎 {棉花胎} "the cotton filling of a quilt".'
+- ref: 5
+  topic: vocab
+  text: '缝 {缝} "a gap, a crack". 塞牢伊: 伊 at the end picks up what has already been named, very common in instructions (做脱伊,
+    塞牢伊).'
+- ref: 6
+  topic: vocab
+  text: '搨 {搨} "to spread, to smear on": cream on the skin, butter on bread.'
+- ref: 8
+  topic: vocab
+  text: 戳 {戳} "to poke, to prick" with something long and thin. 折 {折} "to fold". 进勿来 "cannot get in".
+- ref: 9
+  topic: grammar
+  text: '拨我弄断了 "I broke it": 拨 marks who did it (lesson 46). 弄断 {弄断} "to snap".'
+- ref: 10
+  topic: vocab
+  text: 'Four words built on 手 "hand" and 脚 "foot": 重手重脚 {重手重脚} "heavy-handed", 轻手轻脚 {轻手轻脚} "gently, on tiptoe", 快手快脚 {快手快脚}
+    "quick at one''s work" and 慢手慢脚 {慢手慢脚} "slow" (line 17).'
+- ref: 14
+  topic: grammar
+  text: '亮是蛮亮，… "shiny it is, but…": the adjective is repeated around 是 to grant a point (lessons 37 and 70).'
+- ref: 15
+  topic: vocab
+  text: '厾 {厾} "to throw, to chuck", carelessly. The auntie answers with the right verb: 囥.'
+- ref: 16
+  topic: vocab
+  text: '碍手碍脚 {碍手碍脚} "in the way": 碍 as in 勿碍啥 (进修 1).'
+- ref: 19
+  topic: vocab
+  text: 家生 {家生} "tools, utensils", and also "furniture". 用一样寻一样 "looking for each thing as one needs it".
+- ref: 21
+  topic: vocab
+  text: 大手大脚 {大手大脚} "lavish, free with money or materials". It says nothing about speed.
+- ref: 25
+  topic: grammar
+  text: '还囥伊做啥 "why hide it at all?": verb + 做啥 "what for?"'
+- ref: 28
+  topic: vocab
+  text: '囥囥好: doubled verb + 好, "put it safely away" (more in 进修 19). The auntie plays on the word: hide the toy, hide the
+    secret.'
+new_words:
+- hanzi: 一脚落手
+  en: in one go
+- hanzi: 做脱
+  en: to get done
+- hanzi: 㫰
+  en: to hang out to dry
+- hanzi: 囥
+  en: to put away, to hide
+- hanzi: 棉花胎
+  en: quilt filling
+- hanzi: 掇
+  en: to carry with both hands
+- hanzi: 缝
+  en: gap, crack
+- hanzi: 报纸
+  en: newspaper
+- hanzi: 塞
+  en: to stuff
+- hanzi: 牢
+  en: firmly (after a verb)
+- hanzi: 搨
+  en: to spread, to smear on
+- hanzi: 折
+  en: to fold
+- hanzi: 戳
+  en: to poke
+- hanzi: 进勿来
+  en: cannot get in
+- hanzi: 弄断
+  en: to snap
+- hanzi: 重手重脚
+  en: heavy-handed
+- hanzi: 轻手轻脚
+  en: gently
+- hanzi: 盆
+  en: basin
+- hanzi: 玻璃
+  en: glass
+- hanzi: 厾
+  en: to chuck
+- hanzi: 碍手碍脚
+  en: in the way
+- hanzi: 快手快脚
+  en: quick at one's work
+- hanzi: 慢手慢脚
+  en: slow
+- hanzi: 勿像
+  en: unlike
+- hanzi: 家生
+  en: tools; furniture
+- hanzi: 样
+  en: (counts kinds of things)
+- hanzi: 大手大脚
+  en: lavish
+exercises:
+  translate:
+  - hanzi: 伊 快手快脚 ， 一 个 钟头 就 拿 饭 菜 侪 烧 好 了 。
+    en: 'She''s quick: in an hour she''d cooked the whole meal.'
+  - hanzi: 伊 拿 钞票 囥 辣 一 本 旧 书 里 。
+    en: He hid the money in an old book.
+  - hanzi: 衣裳 侪 㫰 辣 外头 ， 要 落雨 了 ， 快点 收 进来 ！
+    en: 'The washing''s all hanging outside and it''s going to rain: quick, bring it in!'
+  - hanzi: 小囡 困着 了 ， 侬 走 路 轻手轻脚 一眼 。
+    en: 'The child''s asleep: walk softly.'
+  - hanzi: 覅 立 辣 门口 碍手碍脚 。
+    en: Don't stand in the doorway getting in everyone's way.
+  fill:
+  - hanzi: 汤 老 烫 个 ， 侬 两 只[ʦᴀʔ55] 手 ＿ 牢 。
+    en: 'The soup''s very hot: hold it with both hands.'
+    answer: 掇
+  - hanzi: 伊 用 铜钿 ＿ ， 还 呒没 到 月底 就 用脱 了 。
+    en: He's so free with his money that it's gone before the end of the month.
+    answer: 大手大脚
+  - hanzi: 拨 蚊子 咬 了 ， ＿ 一眼 药 就 勿 痒 了 。
+    en: If a mosquito's bitten you, put some of this on and it'll stop itching.
+    answer: 搨
+  - hanzi: 有 三 桩 事体 ， 我 ＿ 侪 做 光 了 。
+    en: There were three things to do, and I did them all in one go.
+    answer: 一脚落手
+  - hanzi: 修 脚踏车 个 ＿ 摆 辣 抽斗 里 。
+    en: The tools for mending the bicycle are in the drawer.
+    answer: 家生
+  say:
+  - hanzi: 侬 囥 到 啥地方 去 了 ？
+    en: Where have you hidden it?
+  - hanzi: 覅 厾 辣 地浪 ！
+    en: Don't chuck it on the floor!
+  - hanzi: 我 做 拨 侬 看 。
+    en: I'll show you how.

@@ -1,0 +1,271 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 11
+title:
+  en: Dead as a crab
+  hanzi: 死蟹一只
+genre: dialogue
+review: false
+setting: Mid-December, a Sunday evening at Xiao Li's parents'. The last hairy crabs of the year are steaming, and for Xiao
+  Li's father nothing is what it used to be.
+dialogue:
+- n: 1
+  speaker: 小李姆妈
+  hanzi: Sam 来 啦 ！ 快点 坐 ， 蟹 马上 好 了 。 今年 着末脚 一 趟 吃 蟹 了 。
+  en: Sam, you're here! Sit down, the crabs are nearly ready. It's the last time we'll have crab this year.
+- n: 2
+  speaker: Sam
+  hanzi: 谢谢 阿姨 。 喔唷 ， 介 大 个 蟹 ！
+  en: Thank you, Auntie. Wow, what big crabs!
+- n: 3
+  speaker: 小李爷
+  hanzi: 搿 也 叫 大 ？ 傍 老底子 个 蟹 ， 差 远 了 。
+  en: You call that big? Next to the crabs of the old days they're nothing.
+- n: 4
+  speaker: 小李
+  hanzi: 又 来 了 ！ 阿拉 爷 讲起来 ， 今年 个 蟹 总归 比勿过 旧年 个 。
+  en: Here we go again! To hear Dad, this year's crabs never match last year's.
+- n: 5
+  speaker: 小李爷
+  hanzi: 旧年 个 也 勿如 前年 个 。 我 小 个 辰光 ， 真正 阳澄湖 个 蟹 ， 一 只[ʦᴀʔ55] 有 半 斤 重 ！
+  en: And last year's weren't as good as the year before's. When I was a boy, a real Yangcheng Lake crab weighed half a
+    jin!
+- n: 6
+  speaker: Sam
+  hanzi: 阳澄湖 辣 啥地方 ？
+  en: Where's Yangcheng Lake?
+- n: 7
+  speaker: 小李爷
+  hanzi: 辣 苏州 旁边 ， 勿 是 远七长八 个 地方 ， 船 开 半日天 就 到 。
+  en: 'Next to Suzhou. It''s not the back of beyond: half a day by boat.'
+- n: 8
+  speaker: 小李
+  hanzi: 现在 外头 卖 个 ， 十 只[ʦᴀʔ55] 里 有 九 只[ʦᴀʔ55] ， 讲 是 阳澄湖 个 ， 去 也 呒没 去 过 ！
+  en: Of the ones on sale now, nine in ten that call themselves Yangcheng Lake have never even been there!
+- n: 9
+  speaker: 小李姆妈
+  hanzi: 搿 几 只[ʦᴀʔ55] 是 我 托 人 带 来 个 ， 比 小菜场 个 奘 多 了 。 来 ， 趁热 吃 ！
+  en: I had these brought by someone I know. They're much fatter than the market ones. Come on, eat them hot!
+- n: 10
+  speaker: Sam
+  hanzi: 爷叔 ， 侬 吃 得 介 快 ！ 我 一 只[ʦᴀʔ55] 脚 还 呒没 吃 好 ， 侬 一 只[ʦᴀʔ55] 吃 光 了 。
+  en: Uncle, you're so fast! I haven't finished one leg and you've eaten a whole crab.
+- n: 11
+  speaker: 小李爷
+  hanzi: 吃 蟹 是 要 学 个 。 讲到 吃 蟹 ， 搿搭 啥人 也 比勿过 我 。
+  en: Eating crab has to be learnt. When it comes to crab, nobody here is a match for me.
+- n: 12
+  speaker: 小李姆妈
+  hanzi: 对 个 ， 就是 吃 蟹 比得过 人家 ， 汏 碗 末 ， 啥人 也 及勿上 。
+  en: 'That''s right: at crab-eating he beats them all; at washing up he''s no match for anybody.'
+- n: 13
+  speaker: 小李
+  hanzi: 哈哈 ！ 爷 ， 拨 姆妈 讲 了 伐 ？
+  en: Ha ha! Mum got you there, Dad!
+- n: 14
+  speaker: 小李爷
+  hanzi: 汏 碗 是 小儿科 ， 有 啥 好 比 个 。 Sam ， 吃 老酒 ！
+  en: Washing up is child's play, there's nothing to compare. Sam, have some wine!
+- n: 15
+  speaker: Sam
+  hanzi: 爷叔 ， 我 勿 好 再 吃 了 。 上趟 吃 了 三 杯 ， 转去 路 浪 脚 也 软 个 。
+  en: Uncle, I mustn't drink any more. Last time I had three glasses, and going home my legs were like jelly.
+- n: 16
+  speaker: 小李爷
+  hanzi: 哪能 ， 三 杯 就 是 软脚蟹 了 ？ 我 像 侬 介 大 个 辰光 ， 一 斤 黄酒 吃 下去 ， 呒介事 ！
+  en: What, three glasses and you're a soft-legged crab? At your age I could drink a whole jin of rice wine and think nothing
+    of it!
+- n: 17
+  speaker: 小李姆妈
+  hanzi: 侬 听 伊 吹 ！ 结婚 搿 日[ȵiɪʔ12] ， 一 瓶 还 呒没 吃 光 ， 伊 就 困 辣 台子 下头 了 。
+  en: Listen to him boast! On our wedding day he hadn't finished one bottle before he was asleep under the table.
+- n: 18
+  speaker: 小李爷
+  hanzi: 搿 日[ȵiɪʔ12] 是 忒 吃力 了 ！ 勿 是 老酒 个 事体 。
+  en: I was too tired that day! It had nothing to do with the wine.
+- n: 19
+  speaker: Sam
+  hanzi: 小李 ， 软脚蟹 我 懂 了 。 葛末 “ 死蟹一只 ” 是 啥 意思 ？ 办公室 里 侬 日日 讲 。
+  en: Xiao Li, I get "soft-legged crab". Then what's "a dead crab"? You say it at the office every day.
+- n: 20
+  speaker: 小李
+  hanzi: 就是 呒没 办法 了 。 打比方 ， 电脑 坏脱 ， 表格 呒没 了 ： 乃 死蟹一只 ！
+  en: 'It means there''s nothing to be done. Say the computer breaks down and the table''s gone: that''s a dead crab!'
+- n: 21
+  speaker: 小李姆妈
+  hanzi: 人 吃力 得 动 也 动勿动 ， 也 好 讲 个 。 我 大扫除 做 好 ， 就是 死蟹一只 。
+  en: You can also say it when you're so tired you can't move. When I've done the big clean, I'm a dead crab.
+- n: 22
+  speaker: 小李爷
+  hanzi: 所以 讲 ， 蟹 要 买 活 个 。 死 个 覅 吃 ， 吃 了 肚皮 痛 ， 真个 死蟹一只 ！
+  en: 'And that''s why you buy crabs alive. Never eat a dead one: you''ll get a bellyache, and then you really are a dead
+    crab!'
+- n: 23
+  speaker: Sam
+  hanzi: 阿姨 ， 搿 是 啥 ？ 也 是 蟹 做 个 ？
+  en: Auntie, what's this? Is it made of crab too?
+- n: 24
+  speaker: 小李姆妈
+  hanzi: 搿 是 蟹壳黄 ， 名字 有 蟹 ， 里向 呒没 蟹 个 。 侬 看 颜色 ， 像 勿 像 蟹壳 ？
+  en: 'That''s "crab-shell yellow". There''s crab in the name, but none inside. Look at the colour: isn''t it like a crab
+    shell?'
+- n: 25
+  speaker: Sam
+  hanzi: 又 香 又 脆 ！ 法国 个 面包 也 勿如 伊 。
+  en: Fragrant and crisp! Even French bread isn't as good.
+- n: 26
+  speaker: 小李
+  hanzi: 爷 ， 侬 尝尝 ， 搭 老底子 个 比 ， 大推大扳 伐 ？
+  en: Dad, try one. Is it a long way off the ones in the old days?
+- n: 27
+  speaker: 小李爷
+  hanzi: …… 迭个 倒 差勿多 。
+  en: … These ones, I must say, are about the same.
+- n: 28
+  speaker: 小李姆妈
+  hanzi: 太阳 西面 出来 了 ！ 今年 总算 有 一 样 物事 ， 比得过 老底子 ！
+  en: The sun's risen in the west! At last there's one thing this year that's as good as the old days!
+notes:
+- ref: 3
+  topic: grammar
+  text: 傍 {傍} "next to, compared with", as in the father's sentence, is how his generation compares two things. Younger
+    people say 搭…比 or simply 比. You need to understand it, not to use it.
+- ref: 4
+  topic: grammar
+  text: 比勿过 {比勿过} "can't match, comes off worse than", and 比得过 {比得过} "is a match for" (line 12).
+- ref: 5
+  topic: grammar
+  text: '勿如 {勿如} "is not as good as": A 勿如 B. No adjective is needed. 前年 {前年} "the year before last". 半斤: a 斤 is 500 grams.'
+- ref: 5
+  topic: culture
+  text: Hairy crabs are eaten steamed, from October to December, with vinegar and ginger, and warm rice wine. Those of Yangcheng
+    Lake, near Suzhou, are the most famous, and the most imitated.
+- ref: 7
+  topic: vocab
+  text: '远七长八 {远七长八} "terribly far off": 七 and 八 fill out many such words, as in 七嘴八舌 (进修 5).'
+- ref: 9
+  topic: vocab
+  text: 奘 {奘} "fat, plump", of people and animals. 趁热 {趁热} "while it is hot".
+- ref: 11
+  topic: grammar
+  text: 讲到… "when it comes to…" brings in a subject.
+- ref: 12
+  topic: grammar
+  text: 及勿上 {及勿上} "doesn't come up to, is no match for". 啥人也及勿上 "no match for anybody".
+- ref: 14
+  topic: vocab
+  text: '小儿科 {小儿科}, literally "the children''s ward": something too easy to be worth mentioning. Said of a person or a present,
+    it means "petty, mean".'
+- ref: 16
+  topic: vocab
+  text: '软脚蟹 {软脚蟹} "a soft-legged crab": someone who gives way, without courage or strength.'
+- ref: 17
+  topic: vocab
+  text: 吹 "to blow", here "to boast".
+- ref: 20
+  topic: vocab
+  text: '死蟹一只 {死蟹一只} "one dead crab": it is all over and nothing can be done. Line 21 gives the second meaning: dead tired.
+    乃 {乃} "and now, that''s done it" comes back in 进修 26.'
+- ref: 21
+  topic: vocab
+  text: 大扫除 {大扫除} "the big clean" of the whole home. You will take part in one in 进修 19.
+- ref: 24
+  topic: culture
+  text: 蟹壳黄 {蟹壳黄} is a small round flaky cake covered with sesame, sweet or salty, baked till it has the colour of a cooked
+    crab.
+- ref: 26
+  topic: vocab
+  text: '大推大扳 {大推大扳} "a world of difference": from 推扳 "bad, inferior" (lesson 87), with 大 twice.'
+- ref: 27
+  topic: vocab
+  text: 迭个 is an older 搿个 (lesson 100). The father drops into it when he is moved.
+- ref: 28
+  topic: culture
+  text: '太阳西面出来了 "the sun has risen in the west": said when a miracle has happened.'
+new_words:
+- hanzi: 死蟹一只
+  en: it is all over; dead tired
+- hanzi: 傍
+  en: next to, compared with (older)
+- hanzi: 比勿过
+  en: cannot match
+- hanzi: 勿如
+  en: not as good as
+- hanzi: 前年
+  en: the year before last
+- hanzi: 阳澄湖
+  en: Yangcheng Lake
+- hanzi: 远七长八
+  en: terribly far off
+- hanzi: 奘
+  en: fat, plump
+- hanzi: 趁热
+  en: while it is hot
+- hanzi: 讲起来
+  en: when one speaks of it
+- hanzi: 真正
+  en: real
+- hanzi: 半日天
+  en: half a day
+- hanzi: 死
+  en: to die; dead
+- hanzi: 面包
+  en: bread
+- hanzi: 西面
+  en: west
+- hanzi: 比得过
+  en: is a match for
+- hanzi: 及勿上
+  en: does not come up to
+- hanzi: 小儿科
+  en: child's play
+- hanzi: 软脚蟹
+  en: a weak-kneed person
+- hanzi: 打比方
+  en: for example
+- hanzi: 乃
+  en: now, that's done it
+- hanzi: 动勿动
+  en: cannot move
+- hanzi: 大扫除
+  en: the big clean
+- hanzi: 蟹壳黄
+  en: flaky sesame cake
+- hanzi: 蟹壳
+  en: crab shell
+- hanzi: 大推大扳
+  en: a world of difference
+exercises:
+  translate:
+  - hanzi: 走 是 走 得 快 ， 不过 及勿上 伊 。
+    en: I walk fast, but I'm no match for him.
+  - hanzi: 外头 吃 勿如 屋里 吃 。
+    en: Eating out isn't as good as eating at home.
+  - hanzi: 地铁 呒没 了 ， 手机 也 呒没 电 了 ， 乃 死蟹一只 ！
+    en: 'The last metro''s gone and my phone''s dead: now we''re done for!'
+  - hanzi: 今年 个 生意 比勿过 旧年 。
+    en: Business this year does not match last year.
+  - hanzi: 伊 屋里 远七长八 个 ， 去 一 趟 要 两 个 钟头 。
+    en: 'His place is miles away: it takes two hours to get there.'
+  fill:
+  - hanzi: 烧 开水 是 ＿ ， 啥人 侪 会得 个 。
+    en: 'Boiling water is child''s play: anyone can do it.'
+    answer: 小儿科
+  - hanzi: 讲 上海闲话 ， Sam 哪能 ＿ 阿姨 ！
+    en: At speaking Shanghainese, how could Sam be a match for the auntie!
+    answer: 比得过
+  - hanzi: 碰着 一眼眼 事体 就 讲 勿 做 了 ， 真 是 ＿ ！
+    en: 'The slightest thing and he says he''s giving up: what a weakling!'
+    answer: 软脚蟹
+  - hanzi: 小笼 要 ＿ 吃 ， 冷 了 就 勿 好吃 了 。
+    en: 'Soup dumplings should be eaten hot: cold, they''re no good.'
+    answer: 趁热
+  - hanzi: 照片 浪 好看 ， 真个 物事 ＿ 照片 。
+    en: It looks good in the photo, but the real thing isn't as good.
+    answer: 勿如
+  say:
+  - hanzi: 乃 死蟹一只 ！
+    en: Now we're done for!
+  - hanzi: 搿 是 小儿科 。
+    en: That's child's play.
+  - hanzi: 啥人 也 比勿过 侬 ！
+    en: Nobody's a match for you!

@@ -1,0 +1,187 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 14
+title:
+  en: Winter solstice
+  hanzi: 冬至 夜里
+genre: review
+review: true
+setting: The evening before the winter solstice, at the auntie's. The table is laid for six, and one chair stays empty.
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: Sam ， 侬 来 得 正好 。 搿 盆 菜 帮 我 掇 到 台子 浪 去 ， 轻手轻脚 ， 覅 倒 辣 地浪 ！
+  en: Sam, just in time. Carry this dish to the table for me, gently, and don't spill it!
+- n: 2
+  speaker: Sam
+  hanzi: 好 个 。 阿姨 ， 今朝 哪能 介 许多 小菜 ？ 又 勿 是 过 年 。
+  en: Right. Auntie, why so much food today? It isn't New Year.
+- n: 3
+  speaker: 阿姨
+  hanzi: 冬至 夜里 呀 ！ 老底子 讲究 个 ， 冬至 比 过 年 还要 大 ， 再 远 也 要 转来 吃 饭 。
+  en: 'It''s Winter Solstice Eve! In the old days people took it seriously: the solstice counted for more than New Year,
+    and however far away you were, you came home to dinner.'
+- n: 4
+  speaker: 陈师母
+  hanzi: 对 个 。 今朝 夜里 顶 长 ， 明朝 开始 ， 日脚 一 日[ȵiɪʔ12] 比 一 日[ȵiɪʔ12] 长 了 。
+  en: That's right. Tonight is the longest night; from tomorrow the days get longer again.
+- n: 5
+  speaker: 外孙
+  hanzi: 外婆 ， 汤圆 呢 ？ 侬 又 囥 起来 了 ？
+  en: Grandma, where are the rice balls? Have you hidden them again?
+- n: 6
+  speaker: 阿姨
+  hanzi: 囥 啥 囥 ！ 辣 锅子 里 。 侬 去 汏 手 ， 揩 干 ， 再 来 坐 好 。
+  en: Hidden, my foot! They're in the pot. Go and wash your hands, dry them, and come and sit down.
+- n: 7
+  speaker: Sam
+  hanzi: 外头 冷 是 冷 得来 ！ 小李 爷 上个礼拜 又 带 我 去 混堂 ， 今朝 我 倒 想 日日 去 。
+  en: It's so cold outside! Xiao Li's father took me to the bathhouse again last week. Today I feel like going every day.
+- n: 8
+  speaker: 老王
+  hanzi: 混堂 好 啊 ！ 我 年纪 轻 个 辰光 ， 一 个 礼拜 去 一 趟 ， 汏 好 出来 ， 走 路 也 轻 了 。
+  en: The bathhouse, that's the thing! When I was young I went once a week, and afterwards I walked as if I weighed nothing.
+- n: 9
+  speaker: 外孙
+  hanzi: 老王 爷爷 ， 侬 上趟 讲 倒 走 个 事体 ， 我 讲 拨 同学 听 ， 伊拉 勿 相信 。
+  en: 'Grandpa Wang, that story about walking backwards: I told my classmates, and they don''t believe it.'
+- n: 10
+  speaker: 老王
+  hanzi: 勿 相信 末 ， 叫 伊拉 来 问 我 ！ 我 从来 勿 吹 个 。
+  en: If they don't believe it, tell them to come and ask me! I never boast.
+- n: 11
+  speaker: 陈师母
+  hanzi: 侬 勿 吹 ？ 上趟 讲 着 棋 ， 弄堂 里 啥人 也 比勿过 侬 ！
+  en: You, never boast? Last time you said that nobody in the lane was a match for you at chess!
+- n: 12
+  speaker: 老王
+  hanzi: 搿 勿 是 吹 ， 搿 是 真个 。 不过 今年 末 …… 有 个 小鬼头 比得过 我 了 。
+  en: That isn't boasting, that's a fact. Although this year… there's a little devil who is a match for me.
+- n: 13
+  speaker: 外孙
+  hanzi: （ 笑 ） 老王 爷爷 ， 侬 讲 个 是 啥人 呀 ？
+  en: (laughing) Grandpa Wang, who can you mean?
+- n: 14
+  speaker: Sam
+  hanzi: 小李 今朝 勿 来 啊 ？ 我 讲 过 叫 伊 一道 来 个 。
+  en: Isn't Xiao Li coming? I did tell him to come.
+- n: 15
+  speaker: 阿姨
+  hanzi: 伊 刚刚 打 电话 来 ， 讲 要末 勿 来 ， 要 来 就 两 个 人 来 。
+  en: 'He''s just rung: either he won''t come, he says, or if he does there''ll be two of them.'
+- n: 16
+  speaker: 陈师母
+  hanzi: 两 个 人 ？ 喔唷 ， 小李 有 女朋友 啦 ？
+  en: Two of them? Oh, has Xiao Li got a girlfriend?
+- n: 17
+  speaker: Sam
+  hanzi: 陈师母 ， 等 一歇 侬 覅 问 伊 屋里 辣 啥地方 、 工作 做 啥 。 我 上趟 问 过 ， 吃 了 苦头 ！
+  en: Mrs Chen, when she's here, please don't ask where her family lives or what her job is. I asked last time, and I paid
+    for it!
+- n: 18
+  speaker: 阿姨
+  hanzi: Sam 上趟 坐 辣 当中 做 电灯泡 ， 翎子 掼 过来 三 趟 ， 伊 还要 再 来 一 杯 咖啡 ！
+  en: Last time Sam sat between them being a light bulb. Three hints were dropped, and he ordered another coffee!
+- n: 19
+  speaker: Sam
+  hanzi: 阿姨 ， 侬 哪能 样样 侪 晓得 个 啦 ？
+  en: Auntie, how come you know everything?
+- n: 20
+  speaker: 阿姨
+  hanzi: 小李 姆妈 讲 拨 我 听 个 。 伊 急 得 勿得了 ， 又 勿 敢 问 儿子 。
+  en: Xiao Li's mother told me. She's dying to know, and doesn't dare ask her son.
+- n: 21
+  speaker: 老王
+  hanzi: 有 人 敲 门 ！ 小囡 ， 去 开 门 。
+  en: Someone's knocking! Boy, go and open the door.
+- n: 22
+  speaker: 外孙
+  hanzi: 小李 爷叔 来 了 ！ 还有 一 个 …… 陈师母 ， 是 小林 阿姐 呀 ！
+  en: It's Uncle Xiao Li! And someone else… Mrs Chen, it's Xiao Lin!
+- n: 23
+  speaker: 陈师母
+  hanzi: 小林 ？ 搿 是 阿拉 囡儿 个 小囡 呀 ！ 葛末 小李 就是 侬 讲 个 搿 个 “ 蛮 好 个 同事 个 朋友 ” ？
+  en: Xiao Lin? But that's my daughter's girl! So Xiao Li is this "nice friend of a colleague" you told me about?
+- n: 24
+  speaker: 小李
+  hanzi: 陈师母 …… 我 …… 我 是 ……
+  en: Mrs Chen… I… I'm…
+- n: 25
+  speaker: Sam
+  hanzi: 乃 死蟹一只 ， 伊 又 讲勿出 闲话 了 。
+  en: 'He''s done for: he''s lost his tongue again.'
+- n: 26
+  speaker: 阿姨
+  hanzi: 立 辣 门口 做啥 ， 快点 进来 ！ 与其 立 辣 风 里 难为情 ， 勿如 坐 下来 吃 汤圆 。
+  en: What are you standing in the doorway for, come in! Rather than blush out there in the wind, better sit down and have
+    some rice balls.
+- n: 27
+  speaker: 老王
+  hanzi: 六 个 人 个 台子 坐 七 个 人 ， 螺蛳壳里做道场 ， 闹猛 ！
+  en: 'Seven at a table for six: a temple rite in a snail shell. The more the merrier!'
+- n: 28
+  speaker: 阿姨
+  hanzi: 等 一 等 。 搿 只[ʦᴀʔ55] 凳子 覅 坐 ， 是 留 拨 屋里 勿 辣海 个 人 个 。 冬至 夜里 ， 伊拉 也 转来 。
+  en: 'Just a moment. Don''t sit on this stool: it''s kept for those of the family who are no longer here. On Solstice Eve
+    they come home too.'
+notes:
+- ref: 3
+  topic: culture
+  text: '冬至 夜里 {冬至}: the winter solstice falls on 21 or 22 December. In Shanghai and Suzhou its eve was as important as
+    New Year''s Eve: a full table, 汤圆, and a thought for the dead. Many families visit the graves in the days around it.'
+- ref: 4
+  topic: grammar
+  text: 'Comparison, and what goes with it: 比过年还要大 "counts for even more than New Year"; 一日比一日长 "longer every day".'
+- ref: 6
+  topic: grammar
+  text: '囥啥囥！ "hide? nonsense!": verb + 啥 + verb turns the word back at the speaker (lesson 63).'
+- ref: 7
+  topic: grammar
+  text: '冷是冷得来 "cold it certainly is!": the copy with 是 (进修 9).'
+- ref: 15
+  topic: grammar
+  text: '要么…要… "either… or if…": a choice, like 勿是…就是 and 与其…勿如 (进修 12), all used tonight.'
+- ref: 19
+  topic: grammar
+  text: '哪能…个啦 again: not a question, a protest (进修 13).'
+- ref: 25
+  topic: vocab
+  text: '死蟹一只 (进修 11): nothing to be done for him.'
+- ref: 28
+  topic: culture
+  text: The empty place is an old custom. Nobody explains it further, and nobody at the table needs it explained.
+new_words: []
+exercises:
+  translate:
+  - hanzi: 冬至 夜里 ， 再 忙 也 要 转去 吃 饭 。
+    en: On Solstice Eve, however busy you are, you go home for dinner.
+  - hanzi: 地方 小 是 小 ， 不过 大家 坐 辣 一道 ， 闹猛 ！
+    en: Small it is, but with everyone together it's lively!
+  - hanzi: 侬 哪能 样样 侪 晓得 个 啦 ？
+    en: How come you know everything?
+  - hanzi: 要末 今朝 去 ， 要末 明朝 去 ， 侬 讲 一 句 ！
+    en: 'Either we go today or we go tomorrow: say which!'
+  - hanzi: 搿 只[ʦᴀʔ55] 盒子 囥 辣 台子 下头 ， 覅 拨 小囡 看见 。
+    en: Hide the box under the table so that the child doesn't see it.
+  fill:
+  - hanzi: 搿 碗 汤 侬 慢慢叫 ＿ 过去 ， 老 烫 个 。
+    en: Carry this bowl of soup over slowly, it's very hot.
+    answer: 掇
+  - hanzi: 唱 歌 我 ＿ 伊 ， 跳舞 伊 比勿过 我 。
+    en: At singing I can't match her; at dancing she can't match me.
+    answer: 比勿过
+  - hanzi: ＿ 坐 辣 屋里 想 ， 勿如 打 只[ʦᴀʔ55] 电话 去 问 。
+    en: Rather than sit at home wondering, better ring up and ask.
+    answer: 与其
+  - hanzi: 伊 讲 过 个 闲话 从来 ＿ 个 。
+    en: What he says never counts.
+    answer: 勿作数
+  - hanzi: 伊拉 是 搭 侬 ＿ ， 覅 动气 。
+    en: They're only pulling your leg, don't be angry.
+    answer: 寻开心
+  say:
+  - hanzi: 侬 来 得 正好 ！
+    en: You've come at just the right moment!
+  - hanzi: 快点 进来 ， 外头 冷 ！
+    en: Come in quickly, it's cold outside!
+  - hanzi: 再 坐 一歇 呀 ！
+    en: Do stay a bit longer!

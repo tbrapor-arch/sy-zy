@@ -1,0 +1,257 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 12
+title:
+  en: The third wheel
+  hanzi: 电灯泡
+genre: play
+review: false
+setting: A café on a Friday evening. Xiao Li has met a girl, Xiao Lin, and this is their third date. He has brought Sam
+  along, because he is nervous. Sam has not been told why.
+dialogue:
+- n: 1
+  speaker: 小李
+  hanzi: Sam ， 等 一歇 小林 来 了 ， 侬 稍微 坐 一歇 ， 就 …… 侬 懂 个 。
+  en: Sam, when Xiao Lin comes, sit with us a little while, and then… you know.
+- n: 2
+  speaker: Sam
+  hanzi: 我 懂 个 ， 我 懂 个 。 我 会得 帮 侬 讲 好 闲话 个 ！
+  en: I know, I know. I'll put in a good word for you!
+- n: 3
+  speaker: 小李
+  hanzi: 勿 是 …… 喔唷 ， 伊 来 了 ！ 小林 ， 搿搭 ！
+  en: No, that's not… Oh, here she is! Xiao Lin, over here!
+- n: 4
+  speaker: 小林
+  hanzi: 对勿起 ， 路 浪 塞车 。 搿 位 是 …… ？
+  en: Sorry, the traffic was bad. And this is…?
+- n: 5
+  speaker: 小李
+  hanzi: 搿 是 我 同事 Sam 。 伊 …… 正好 辣 附近 。
+  en: This is my colleague Sam. He… happened to be nearby.
+- n: 6
+  speaker: Sam
+  hanzi: 侬 好 ！ 小李 日日 讲起 侬 。 小林 长 ， 小林 短 ， 生活 也 勿 做 了 ！
+  en: 'Hello! Xiao Li talks about you every day. Xiao Lin this, Xiao Lin that: he''s stopped working!'
+- n: 7
+  speaker: 小林
+  hanzi: 真个 啊 ？ 伊 讲 我 啥 ？
+  en: Really? What does he say about me?
+- n: 8
+  speaker: 小李
+  hanzi: Sam ！ 侬 咖啡 吃 好 了 伐 ？ 侬 勿 是 讲 夜里 还 有 事体 ？
+  en: Sam! Have you finished your coffee? Didn't you say you had something on tonight?
+- n: 9
+  speaker: Sam
+  hanzi: 呒没 啊 ， 我 夜里 空 来死 。 师傅 ， 再 来 一 杯 咖啡 ！
+  en: No, I'm as free as a bird tonight. Waiter, another coffee, please!
+- n: 10
+  speaker: 小李
+  hanzi: （ 轻轻 ） 我 翎子 掼 了 两 趟 了 ， 伊 哪能 接勿着 ！
+  en: (under his breath) That's two hints I've dropped. Why won't he take them!
+- n: 11
+  speaker: 小林
+  hanzi: 小李 讲 侬 住 辣 静安 ， 伊拉 屋里 末 辣 虹口 ， 阿是 ？
+  en: Xiao Li says you live in Jing'an. And his family's in Hongkou, isn't it?
+- n: 12
+  speaker: Sam
+  hanzi: 对 个 。 阿姨 讲 ， 老底子 上只角 、 下只角 是 两样 个 。 侬 讲 虹口 算 上只角 ， 还是 下只角 ？
+  en: That's right. The auntie says that in the old days the upper corner and the lower corner were two different worlds.
+    Is Hongkou upper or lower, would you say?
+- n: 13
+  speaker: 小李
+  hanzi: Sam ！ 啥人 问 侬 搿种 事体 ！ 现在 年纪 轻 个 人 勿 讲究 搿 套 了 。
+  en: Sam! Who asked you! Young people don't care about that sort of thing any more.
+- n: 14
+  speaker: 小林
+  hanzi: 勿碍啥 。 我 自家 是 闸北 长大 个 ， 阿拉 姆妈 总归 讲 ， 与其 住 得 好 ， 勿如 邻舍 好 。
+  en: 'It''s all right. I grew up in Zhabei myself. My mum always says: better good neighbours than a good address.'
+- n: 15
+  speaker: Sam
+  hanzi: 侬 姆妈 讲 得 对 ！ 葛末 侬 欢喜 小李 啥 呢 ？
+  en: Your mum's right! So, what do you like about Xiao Li?
+- n: 16
+  speaker: 小李
+  hanzi: （ 立 起来 ） Sam ， 侬 来 ， 帮 我 去 拿 眼 糖 。
+  en: (getting up) Sam, come and help me get some sugar.
+- n: 17
+  speaker: Sam
+  hanzi: 糖 勿 是 辣 台子 浪 啊 ？
+  en: Isn't that sugar on the table?
+- n: 18
+  speaker: 小李
+  hanzi: （ 带 伊 到 边浪 ） 侬 只[ʦᴀʔ55] 戆大 ！ 侬 看勿出 啊 ？ 阿拉 辣 谈朋友 ， 侬 是 一 只[ʦᴀʔ55] 电灯泡 ！
+  en: (taking him aside) You idiot! Can't you see? We're on a date, and you're a light bulb!
+- n: 19
+  speaker: Sam
+  hanzi: 电灯泡 ？ 我 头发 蛮 多 个呀 。
+  en: A light bulb? But I've got plenty of hair.
+- n: 20
+  speaker: 小李
+  hanzi: 电灯泡 就是 …… 人家 两家头 轧朋友 ， 侬 坐 辣 当中 锃锃亮 ！
+  en: A light bulb is… two people are courting and there you sit between them, shining away!
+- n: 21
+  speaker: Sam
+  hanzi: 喔唷 ！ 侬 哪能 勿 早点 讲 ？ 对勿起 对勿起 ， 我 真 是 洋盘 ， 翎子 也 勿 会得 接 。
+  en: Oh no! Why didn't you say so earlier? Sorry, sorry! I'm such a greenhorn, I can't even take a hint.
+- n: 22
+  speaker: 小李
+  hanzi: 与其 立 辣 搿搭 讲 对勿起 ， 勿如 快点 走 ！
+  en: Instead of standing here saying sorry, you'd do better to go!
+- n: 23
+  speaker: Sam
+  hanzi: （ 走 过来 ） 小林 ， 勿好意思 ， 我 想起来 了 ， 屋里 …… 屋里 灯泡 坏脱 了 ， 我 要 去 买 一 只[ʦᴀʔ55] 。
+  en: '(coming back) Xiao Lin, I''m so sorry, I''ve just remembered: at home… the light bulb''s gone, I have to go and buy
+    one.'
+- n: 24
+  speaker: 小林
+  hanzi: （ 笑 ） 覅 去 买 了 ， 搿搭 勿 是 有 一 只[ʦᴀʔ55] ？
+  en: (laughing) No need to buy one. Isn't there one right here?
+- n: 25
+  speaker: Sam
+  hanzi: 啊呀 ， 侬 侪 听见 啦 ！
+  en: Oh dear, you heard it all!
+- n: 26
+  speaker: 小林
+  hanzi: 侬 坐 下来 ， 拿 咖啡 吃 光 。 有 只[ʦᴀʔ55] 电灯泡 也 蛮 好 ， 否则 伊 一 句 闲话 也 讲勿出 。
+  en: 'Sit down and finish your coffee. It''s rather nice to have a light bulb: without one he can''t say a word.'
+- n: 27
+  speaker: 小李
+  hanzi: 啥人 讲 我 讲勿出 ！ 我 …… 我 是 ……
+  en: Who says I can't! I… I'm…
+- n: 28
+  speaker: 小林
+  hanzi: 侬 看 ， 勿 是 “ 我 ” ， 就是 “ 我 是 ” 。 Sam ， 侬 帮 伊 讲 伐 ！
+  en: 'You see: if it isn''t "I", it''s "I''m". Sam, you say it for him!'
+notes:
+- ref: 1
+  topic: vocab
+  text: '稍微 {稍微} "a little". 侬懂个 "you know what I mean": Xiao Li believes this is a clear hint.'
+- ref: 3
+  topic: vocab
+  text: 塞车 "traffic jam" (lesson 36).
+- ref: 5
+  topic: vocab
+  text: 附近 {附近} "nearby".
+- ref: 6
+  topic: grammar
+  text: '小林长，小林短 "Xiao Lin this, Xiao Lin that": a name with 长 "long" and 短 "short" shows someone who can speak of nothing
+    else.'
+- ref: 10
+  topic: vocab
+  text: 翎子 {翎子} "a hint". 掼翎子 is to drop one, 接翎子 {接翎子} to take it (line 21), 接勿着 to miss it. The feather is that of an
+    actor's headdress on the old stage, which speaks when it moves.
+- ref: 12
+  topic: culture
+  text: 上只角 {上只角} "the upper corner" was the former foreign concessions in the west of the city; 下只角 {下只角} "the lower corner"
+    the poorer districts of the north and the riverside. The auntie's generation still knows which street was which. Hongkou
+    had both, so the question cannot be answered, and should not be asked.
+- ref: 14
+  topic: grammar
+  text: '与其 A，勿如 B {与其} "rather than A, better B": the part after 勿如 is the one the speaker chooses. Xiao Li uses it again
+    in line 22.'
+- ref: 17
+  topic: grammar
+  text: '勿是…啊？ "isn''t it…?": a question that expects yes. Three people use it in this scene, and Sam misses it in line
+    8.'
+- ref: 18
+  topic: vocab
+  text: 戆大 {戆大} "idiot, fool". Among friends it is almost kind; to anyone else it is an insult.
+- ref: 18
+  topic: vocab
+  text: 谈朋友 {谈朋友} and 轧朋友 {轧朋友} (line 20) both mean "to be courting, to go out with". 轧 is the older word; note {轧}, not
+    the reading of 轧闹猛 in every word.
+- ref: 18
+  topic: culture
+  text: '电灯泡 {电灯泡} "a light bulb": the third person on a date, who gives light where nobody wants any. It is also said of
+    a bald head, which is what Sam understands.'
+- ref: 20
+  topic: vocab
+  text: 锃锃亮 {锃锃亮} "shining bright".
+- ref: 21
+  topic: vocab
+  text: '洋盘 {洋盘} "a greenhorn": someone who does not know the ways of the city, and pays too much for everything.'
+- ref: 28
+  topic: grammar
+  text: '勿是 A，就是 B {就是} "if it isn''t A, it''s B": there are only these two. Do not mix it up with 勿是 A，是 B "not A but B".'
+new_words:
+- hanzi: 电灯泡
+  en: light bulb; third wheel
+- hanzi: 小林
+  en: Xiao Lin
+- hanzi: 稍微
+  en: a little
+- hanzi: 讲起
+  en: to speak of
+- hanzi: 轻轻
+  en: softly
+- hanzi: 翎子
+  en: hint
+- hanzi: 接勿着
+  en: cannot catch
+- hanzi: 虹口
+  en: Hongkou
+- hanzi: 静安
+  en: Jing'an
+- hanzi: 上只角
+  en: the better districts
+- hanzi: 下只角
+  en: the poorer districts
+- hanzi: 讲究
+  en: to be particular about
+- hanzi: 套
+  en: set
+- hanzi: 闸北
+  en: Zhabei
+- hanzi: 长大
+  en: to grow up
+- hanzi: 与其
+  en: rather than
+- hanzi: 看勿出
+  en: cannot tell by looking
+- hanzi: 戆大
+  en: idiot
+- hanzi: 谈朋友
+  en: to be courting
+- hanzi: 轧朋友
+  en: to go out with
+- hanzi: 锃锃亮
+  en: shining bright
+- hanzi: 洋盘
+  en: greenhorn
+- hanzi: 灯泡
+  en: light bulb
+exercises:
+  translate:
+  - hanzi: 与其 等 车子 ， 勿如 走 过去 。
+    en: Rather than wait for a car, we'd better walk.
+  - hanzi: 伊 翎子 掼 过来 ， 侬 哪能 勿 接 ？
+    en: 'He dropped you a hint: why didn''t you take it?'
+  - hanzi: 伊拉 两家头 谈朋友 谈 了 三 年 了 。
+    en: The two of them have been going out for three years.
+  - hanzi: 侬 勿 是 讲 今朝 勿 来 个啊 ？
+    en: Didn't you say you weren't coming today?
+  - hanzi: 伊 礼拜天 勿 是 困觉 ， 就是 看 电视 。
+    en: On Sundays, if he isn't sleeping he's watching television.
+  fill:
+  - hanzi: 人家 两家头 去 看 电影 ， 侬 覅 去 做 ＿ ！
+    en: 'Those two are off to the cinema: do not go and play gooseberry!'
+    answer: 电灯泡
+  - hanzi: 一百 块 个 物事 ， 伊 拨 了 三百 ， 真 是 ＿ ！
+    en: 'He paid three hundred for a thing worth a hundred: what a greenhorn!'
+    answer: 洋盘
+  - hanzi: 搿 只[ʦᴀʔ55] 杯子 揩 得 ＿ 。
+    en: This glass is polished till they shine.
+    answer: 锃锃亮
+  - hanzi: ＿ 买 新 个 ， 勿如 拿 旧 个 修 一 修 。
+    en: Rather than buy a new one, better mend the old one.
+    answer: 与其
+  - hanzi: 我 ＿ 伊 已经 七十 岁 了 。
+    en: I'd never have guessed he was seventy already.
+    answer: 看勿出
+  say:
+  - hanzi: 我 勿 想 做 电灯泡 。
+    en: I don't want to be a third wheel.
+  - hanzi: 侬 哪能 勿 早点 讲 ？
+    en: Why didn't you say so earlier?
+  - hanzi: 侬 懂 个 。
+    en: You know what I mean.

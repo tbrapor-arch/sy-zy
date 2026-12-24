@@ -1,8 +1,8 @@
 # Build report (2026-12-24)
 
-- lexicon: 96128 words · app dictionary: 7018 words · lessons: 107 · bridge: 220 characters
+- lexicon: 96179 words · app dictionary: 7142 words · lessons: 114 · bridge: 220 characters
 
-## composed (83)
+## composed (85)
 
 - 有名 → yeu-min (lesson 8 line 3)
 - 米饭 → mi-ve (lesson 8 line 7)
@@ -87,6 +87,8 @@
 - 两百五 → lian-paq-ng (lesson 104 line 20)
 - 两百六 → lian-paq-loq (lesson 104 line 21)
 - 勿搭界 → veq-taq-ka (lesson 105 line 18)
+- 报纸 → pau-tsy (lesson 108 line 5)
+- 浴缸 → yoq-kaon (lesson 109 line 3)
 
 ## stale audio (23)
 

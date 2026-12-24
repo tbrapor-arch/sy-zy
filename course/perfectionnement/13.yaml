@@ -1,0 +1,276 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 13
+title:
+  en: All in fun
+  hanzi: 寻开心
+genre: story
+review: false
+setting: 'The last Saturday before the winter solstice. Told by Sam: three boys, a parcel, and what Old Wang had to say
+  about it.'
+dialogue:
+- n: 1
+  speaker: 我
+  hanzi: 礼拜六 上半日 ， 我 开 门 出去 ， 看见 门口头 摆 了 一 只[ʦᴀʔ55] 盒子 ， 包 得 老 漂亮 。
+  en: On Saturday morning I opened my door and saw a box on the step, beautifully wrapped.
+- n: 2
+  speaker: 我
+  hanzi: 盒子 浪 写 了 五 个 字 ： 送 拨 小法国 。
+  en: 'On the box were the words: For Little France.'
+- n: 3
+  speaker: 我
+  hanzi: 我 想 ， 啥人 介 好 ？ 拆 开 来 一 看 ， 里向 还 有 一 只[ʦᴀʔ55] 小 盒子 。
+  en: 'I thought: who can be so kind? I opened it, and inside was another, smaller box.'
+- n: 4
+  speaker: 我
+  hanzi: 小 盒子 里 还有 一 只[ʦᴀʔ55] 再 小 个 。 我 一 只[ʦᴀʔ55] 一 只[ʦᴀʔ55] 拆 ， 拆 到 第 六 只[ʦᴀʔ55] ……
+  en: In the smaller box was one smaller still. I opened them one after another, and when I got to the sixth…
+- n: 5
+  speaker: 我
+  hanzi: 里向 是 一 张 纸头 ， 写 了 ： 今朝 勿 是 侬 生日 ！
+  en: 'inside was a slip of paper that said: It isn''t your birthday today!'
+- n: 6
+  speaker: 我
+  hanzi: 弄堂 口 三 个 小囡 笑 得 蹲 辣 地浪 。 当中 搿 个 ， 就是 阿姨 个 外孙 。
+  en: At the mouth of the lane three boys were squatting on the ground with laughter. The one in the middle was the auntie's
+    grandson.
+- n: 7
+  speaker: 外孙
+  hanzi: 爷叔 吃药 了 ！ 爷叔 吃药 了 ！
+  en: Uncle's been had! Uncle's been had!
+- n: 8
+  speaker: 我
+  hanzi: 吃药 ？ 我 又 呒没 毛病 ， 吃 啥个 药 ？
+  en: Taken medicine? I'm not ill. What medicine?
+- n: 9
+  speaker: 外孙
+  hanzi: 吃药 就是 上当 呀 ！ 爷叔 ， 侬 哪能 介 好 骗 个 啦 ？
+  en: To take medicine is to be fooled! Uncle, how come you're so easy to trick?
+- n: 10
+  speaker: 我
+  hanzi: 我 刚 想 去 捉 伊拉 ， 三 个 小鬼头 一歇歇 就 逃 光 了 。
+  en: I was just going to catch them, but in no time the three little devils had vanished.
+- n: 11
+  speaker: 我
+  hanzi: 吃 好 中饭 ， 我 去 开 信箱 ， 门 拉勿开 ， 用力 一 拉 ， 厾 出来 一 只[ʦᴀʔ55] 橡皮 老虫 ！
+  en: After lunch I went to open my letter box. The door stuck, I pulled hard, and out dropped a rubber mouse!
+- n: 12
+  speaker: 我
+  hanzi: 我 叫 得来 四 楼 也 听见 了 。 乃 我 出 了 大 洋相 。
+  en: I yelled so loud they heard it on the fourth floor. I'd made a complete fool of myself.
+- n: 13
+  speaker: 阿姨
+  hanzi: 啥 事体 啥 事体 ？ 又 是 侬 只[ʦᴀʔ55] 捣蛋鬼 ！ 人家 上班 忙 了 一 个 礼拜 ， 侬 去 弄松 伊 做啥 ？
+  en: 'What is it, what is it? You again, you little pest! The man''s been working all week: what are you playing tricks
+    on him for?'
+- n: 14
+  speaker: 外孙
+  hanzi: 外婆 ， 阿拉 搭 爷叔 打朋 呀 ， 又 勿 是 打相打 。
+  en: Grandma, we're only having a joke with Uncle. It's not as if we were fighting.
+- n: 15
+  speaker: 阿姨
+  hanzi: 打朋 ？ 有 客人 辣海 ， 侬 就 人来疯 ！ 功课 做 好 了 伐 ？
+  en: A joke? The minute there's company you start showing off! Have you done your homework?
+- n: 16
+  speaker: 我
+  hanzi: 老王 本来 坐 辣 太阳 下头 听 收音机 ， 搿歇 立 起来 了 。
+  en: Old Wang had been sitting in the sun listening to his radio. Now he got up.
+- n: 17
+  speaker: 老王
+  hanzi: 小囡 调皮 眼 勿碍啥 。 搿 还 算 客气 个 唻 ， 阿拉 小 个 辰光 ， 弄堂 里 来 了 新人 ， 吃 个 苦头 再 多 ！
+  en: 'Boys will be boys, there''s no harm in it. And this is polite: when I was small, a newcomer to the lane had it a
+    lot worse!'
+- n: 18
+  speaker: 外孙
+  hanzi: 老王 爷爷 ， 哪能 弄 个 ？ 讲 拨 阿拉 听 呀 ！
+  en: Grandpa Wang, what did you do? Tell us!
+- n: 19
+  speaker: 老王
+  hanzi: 有 一 年 ， 隔壁 搬 来 一 个 新 邻舍 ， 戴 副 眼镜 ， 老茄三千 ， 啥 物事 侪 懂 。
+  en: One year a new neighbour moved in next door, with glasses and a very high opinion of himself. He knew everything.
+- n: 20
+  speaker: 老王
+  hanzi: 阿拉 就 骗 伊 ： 弄堂 里 有 规矩 ， 新 搬 来 个 人 ， 头 一 个 礼拜 要 倒 走 进来 。
+  en: 'So we told him the lane had a rule: for the first week, anyone new had to walk in backwards.'
+- n: 21
+  speaker: 老王
+  hanzi: 伊 真个 倒 走 了 三 日天 ！ 第 四 日[ȵiɪʔ12] 一 脚 踏 到 我 姆妈 个 脚盆 里 去 。
+  en: And he really did walk in backwards, for three days! On the fourth he stepped right into my mother's washtub.
+- n: 22
+  speaker: 老王
+  hanzi: 后首来 呢 ？ 后首来 伊 搭 我 着 棋 着 了 四十 年 ， 是 我 顶 好 个 朋友 。
+  en: And afterwards? Afterwards he played chess with me for forty years, and was the best friend I had.
+- n: 23
+  speaker: 阿姨
+  hanzi: 听见 伐 ？ 搞七廿三 ， 着末脚 自家 也 要 吃 苦头 。
+  en: Do you hear? Fool about like that, and in the end you pay for it yourself.
+- n: 24
+  speaker: 老王
+  hanzi: 我 勿 是 搿 个 意思 …… Sam ， 人家 肯 搭 侬 寻开心 ， 就是 拿 侬 当 自家 人 了 。
+  en: That's not what I meant… Sam, if people take the trouble to pull your leg, it's because they count you as one of their
+    own.
+- n: 25
+  speaker: 阿姨
+  hanzi: 好了 好了 ， 礼拜一 冬至 ， 侪 到 我 屋里 来 吃 汤圆 ！
+  en: 'All right, all right. Monday''s the solstice: you''re all coming to my place for rice balls!'
+- n: 26
+  speaker: 我
+  hanzi: 我 听 了 心里 蛮 暖热 。 不过 小囡 也 要 吃 一 趟 药 ， 对伐 ？
+  en: That warmed my heart. But the boys had to be fooled once too, didn't they?
+- n: 27
+  speaker: 我
+  hanzi: 吃 夜饭 前头 ， 我 拿 搿 只[ʦᴀʔ55] 大 盒子 摆 到 阿姨 门口 ， 写 了 ： 送 拨 三 个 小鬼头 。
+  en: 'Before dinner I put the big box outside the auntie''s door, with: For the three little devils.'
+- n: 28
+  speaker: 我
+  hanzi: 伊拉 拆 了 六 只[ʦᴀʔ55] 盒子 ， 着末脚 一 张 纸头 浪 写 ： 橡皮 老虫 辣 㑚 书包 里 ！
+  en: 'They opened six boxes. On the last slip of paper it said: The rubber mouse is in your schoolbag!'
+- n: 29
+  speaker: 我
+  hanzi: 乃 弄堂 里 又 听见 有 人 叫 了 。 搿 趟 勿 是 我 ！
+  en: And again a yell was heard in the lane. This time it wasn't me!
+notes:
+- ref: 2
+  topic: vocab
+  text: 小法国 "Little France" is Sam's nickname in the lane (lesson 95).
+- ref: 5
+  topic: vocab
+  text: '纸头 {纸头} "a piece of paper": 头 is added to many nouns, as in 门口头.'
+- ref: 7
+  topic: vocab
+  text: 吃药 {吃药} "to be taken in, to be sold a dud". Said slowly to a sick man it is still "to take one's medicine", hence
+    Sam's answer.
+- ref: 9
+  topic: grammar
+  text: '哪能介好骗个啦？ "how come you''re so easy to fool?" 哪能介…个啦 is half question, half reproach or teasing: it expects no answer.
+    好骗 "easy to fool", as in 好吃, 好看.'
+- ref: 10
+  topic: vocab
+  text: '小鬼头 {小鬼头} "little devil", of a clever, naughty child: more fond than angry.'
+- ref: 11
+  topic: vocab
+  text: 老虫 {老虫} "mouse, rat". 橡皮 {橡皮} "rubber".
+- ref: 12
+  topic: vocab
+  text: '出洋相 {出洋相} "to make a spectacle of oneself". The verb can be split, as here: 出了大洋相.'
+- ref: 13
+  topic: vocab
+  text: 捣蛋鬼 {捣蛋鬼} "a pest, a troublemaker", from 捣蛋 {捣蛋} "to make trouble". 弄松 {弄松} "to play tricks on", with a victim in
+    mind.
+- ref: 14
+  topic: vocab
+  text: '打朋 {打朋} "to joke, to fool around" and 打相打 {打相打} "to fight": the boy''s defence rests on the difference.'
+- ref: 15
+  topic: vocab
+  text: '人来疯 {人来疯} "wild when there are guests", literally "people come, mad": a word every Shanghai grandmother needs.'
+- ref: 17
+  topic: vocab
+  text: 调皮 {调皮} "naughty, mischievous". 吃苦头 {吃苦头} "to suffer, to have a hard time".
+- ref: 19
+  topic: vocab
+  text: 老茄三千 {老茄三千} "full of oneself, talking as if one knew it all", said above all of the young.
+- ref: 20
+  topic: vocab
+  text: 规矩 {规矩} "rule, the done thing". 倒走 "to walk backwards".
+- ref: 23
+  topic: vocab
+  text: '搞七廿三 {搞七廿三} "to mess about, to make a muddle": literally "seven, twenty-three".'
+- ref: 24
+  topic: vocab
+  text: 寻开心 {寻开心} "to pull someone's leg", literally "to look for fun". 肯 {肯} "to be willing".
+- ref: 29
+  topic: grammar
+  text: '乃 "and now": the story takes its last turn (进修 11).'
+new_words:
+- hanzi: 寻开心
+  en: to pull someone's leg
+- hanzi: 盒子
+  en: box
+- hanzi: 纸头
+  en: piece of paper
+- hanzi: 吃药
+  en: to be taken in
+- hanzi: 上当
+  en: to be fooled
+- hanzi: 小鬼头
+  en: little devil
+- hanzi: 信箱
+  en: letter box
+- hanzi: 拉勿开
+  en: cannot pull open
+- hanzi: 洋相
+  en: ridiculous sight
+- hanzi: 捣蛋鬼
+  en: pest
+- hanzi: 小法国
+  en: Little France
+- hanzi: 用力
+  en: with all one's strength
+- hanzi: 拉
+  en: to pull
+- hanzi: 捉
+  en: to catch
+- hanzi: 收音机
+  en: radio
+- hanzi: 爷爷
+  en: grandpa
+- hanzi: 冬至
+  en: winter solstice
+- hanzi: 汤圆
+  en: rice balls
+- hanzi: 弄松
+  en: to play tricks on
+- hanzi: 打朋
+  en: to joke
+- hanzi: 打相打
+  en: to fight
+- hanzi: 人来疯
+  en: wild in front of guests
+- hanzi: 调皮
+  en: naughty
+- hanzi: 新人
+  en: newcomer
+- hanzi: 苦头
+  en: suffering
+- hanzi: 老茄三千
+  en: full of oneself
+- hanzi: 规矩
+  en: rule
+- hanzi: 搞七廿三
+  en: to fool about
+- hanzi: 书包
+  en: schoolbag
+exercises:
+  translate:
+  - hanzi: 侬 覅 动气 ， 伊 是 搭 侬 寻开心 。
+    en: Don't be angry, he's only pulling your leg.
+  - hanzi: 搿 件 衣裳 汏 了 一 趟 就 坏脱 ， 我 吃药 了 ！
+    en: 'The dress was ruined after one wash: I''ve been sold a dud!'
+  - hanzi: 侬 哪能 介 笨 个 啦 ？
+    en: How can you be so stupid?
+  - hanzi: 小囡 看见 客人 ， 就 人来疯 了 。
+    en: As soon as the child sees visitors he starts showing off.
+  - hanzi: 有 闲话 好好叫 讲 ， 覅 打相打 ！
+    en: 'If you''ve something to say, say it nicely: no fighting!'
+  fill:
+  - hanzi: 阿拉 办公室 有 ＿ ， 着末脚 走 个 人 关 灯 。
+    en: 'We have a rule in the office: the last to leave turns off the lights.'
+    answer: 规矩
+  - hanzi: 我 讲错 了 名字 ， 出 了 一 趟 ＿ 。
+    en: I got the name wrong and made a fool of myself.
+    answer: 洋相
+  - hanzi: 搿 个 小囡 聪明 是 聪明 ， 就是 忒 ＿ 。
+    en: The child is clever, all right, but far too naughty.
+    answer: 调皮
+  - hanzi: 伊 年纪 轻 ， 讲 闲话 ＿ 。
+    en: He's young, and talks as if he knew it all.
+    answer: 老茄三千
+  - hanzi: 要 开会 了 ， 㑚 还要 ＿ ， 快点 坐 好 ！
+    en: 'The meeting''s about to start and you''re still fooling about: sit down!'
+    answer: 搞七廿三
+  say:
+  - hanzi: 侬 又 辣 寻开心 了 ！
+    en: You're pulling my leg again!
+  - hanzi: 我 吃药 了 ！
+    en: I've been had!
+  - hanzi: 覅 弄松 伊 ！
+    en: Stop teasing him!

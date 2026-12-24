@@ -146,3 +146,17 @@ his first Shanghainese novel (100).
   Remember: the presenter is a woman; Sam sings badly.
 - **P7** (review) November: Old Wang's seventy-ninth birthday in the courtyard; the programme is repeated.
   Remember: the boy gives him a new chess set, half paid by Sam.
+- **P8** December: the auntie's list of winter jobs on Sam's door; she shows him how; the boy looks for his console.
+  Remember: she hides the console; Sam's windows are stuffed with newspaper.
+- **P9** Xiao Li's father takes Sam to an old public bathhouse; Sam has his back scrubbed.
+  Remember: Sam goes back with him (P14); Sam calls his own room a snail shell.
+- **P10** Sam's email to Xiao Zhang about a new colleague, 小金: late, careless, no sense of measure, then an apology.
+  Remember: Xiao Jin writes a fine hand and leaves Sam a coffee; the case is open (P25).
+- **P11** The last hairy crabs at Xiao Li's parents'; for the father nothing equals the old days, except the sesame cakes.
+  Remember: the father's "whole jin of rice wine" (his wife knows better).
+- **P12** Xiao Li's third date with 小林 (grew up in Zhabei); Sam is the "light bulb".
+  Remember: Xiao Li loses his tongue before her; Sam cannot take a hint.
+- **P13** The grandson and two friends fool Sam with six boxes and a rubber mouse; Sam pays them back.
+  Remember: Old Wang's best friend was a newcomer the lane had teased; the boy calls Old Wang 老王爷爷.
+- **P14** (review) Winter solstice at the auntie's: Xiao Lin turns out to be Mrs Chen's daughter's daughter.
+  Remember: an empty stool for the dead; Xiao Li's parents have not met Xiao Lin yet.

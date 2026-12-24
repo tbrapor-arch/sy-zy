@@ -54,9 +54,9 @@ dialogue:
   en: Xiao Li says you live in Jing'an. And his family's in Hongkou, isn't it?
 - n: 12
   speaker: Sam
-  hanzi: 对 个 。 阿姨 讲 ， 老底子 上只角 、 下只角 是 两样 个 。 侬 讲 虹口 算 上只角 ， 还是 下只角 ？
+  hanzi: 对 个 。 阿姨 讲 ， 老底子 上只角 、 下只角 是 两样 个 。 侬 讲 ， 虹口 是 上只角 伐 ？
   en: That's right. The auntie says that in the old days the upper corner and the lower corner were two different worlds.
-    Is Hongkou upper or lower, would you say?
+    Would you say Hongkou was upper?
 - n: 13
   speaker: 小李
   hanzi: Sam ！ 啥人 问 侬 搿种 事体 ！ 现在 年纪 轻 个 人 勿 讲究 搿 套 了 。
@@ -158,8 +158,8 @@ notes:
   text: 戆大 {戆大} "idiot, fool". Among friends it is almost kind; to anyone else it is an insult.
 - ref: 18
   topic: vocab
-  text: 谈朋友 {谈朋友} and 轧朋友 {轧朋友} (line 20) both mean "to be courting, to go out with". 轧 is the older word; note {轧}, not
-    the reading of 轧闹猛 in every word.
+  text: 谈朋友 {谈朋友} and 轧朋友 {轧朋友} (line 20) both mean "to be courting, to go out with". 轧朋友 is the older word, and simply
+    means "to make friends" for some speakers.
 - ref: 18
   topic: culture
   text: '电灯泡 {电灯泡} "a light bulb": the third person on a date, who gives light where nobody wants any. It is also said of

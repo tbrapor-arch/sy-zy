@@ -105,3 +105,9 @@
 - 五百 (lesson 126 line 14)
 - 九十二 (lesson 128 line 22)
 
+## stale audio (3)
+
+- lesson 112 line 12 (run tools/tts.py)
+- lesson 118 line 9 (run tools/tts.py)
+- lesson 120 line 10 (run tools/tts.py)
+

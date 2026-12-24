@@ -220,3 +220,24 @@ his first Shanghainese novel (100).
   Remember: Xiao Zhang still has her old fifth-floor flat.
 - **P49** (review) First Sunday of September, dinner at the auntie's. Remember: Old Wang "went on sitting there"; nobody comments.
 - **P50** Sam's first page in Shanghainese, "The Auntie's Note" (the list of P8); how to spell; end of the first half.
+- **P51** October: the newsletter prints Sam's page; Old Wang's seven red circles; 王 / 黄 confused in print. The last circle is praise.
+- **P52** Sam photographs the breakfast signs for the second issue; the last sign says "closed, a grandchild is born".
+- **P53** Xiao Li types for the auntie on her phone: 囡儿 comes out as "warm fish", 外婆 as "Granny Tooth" (牙婆).
+- **P54** The lane's group chat: Baobei the cat is lost and found in the auntie's wool basket, with the fifth-floor uncle's fish.
+- **P55** A student from Sichuan asks who speaks genuine Shanghainese; an old countryman has called Sam a townsman.
+- **P56** (review) The second issue is put together. Remember: the wedding of Xiao Li and Xiao Lin is put off to the next September
+  (every restaurant is booked); Old Wang's picture of the auntie is printed, small.
+- **P57** December: sorting the auntie's things; Sam's idea of a little book of the lane's words. Remember: the fifth drawer stays shut.
+- **P58** The repairman; Old Wang makes a new leg for the three-legged stool, with a joint and no nail.
+- **P59** The tailor 周师傅 alters Mrs Chen's qipao for the wedding pictures.
+- **P60** The clinic's waiting room. Remember: Old Wang's fingers shake; the auntie goes in to the doctor with him.
+- **P61** Sam's market notebook: 白乌龟 is a goose, but he bought a tortoise. Remember: the boy calls it 蹄髈; it lives at the auntie's.
+- **P62** New Year's Day at Xiao Li's: Xiao Lin (27) greets twenty relatives, and the dead grandfather's photograph.
+- **P63** (review) Lantern Festival: sixty slips on the auntie's wall; a blank one goes on the fifth drawer.
+- **P64** March: Sam's column on loanwords. His name in characters is 山姆.
+- **P65** Radio: Old Ye (70) and Lili (25), two cafés; she puts his father's cocoa on her menu.
+- **P66** The auntie's silver dancing shoes. Remember: her husband couldn't dance and minded her coat; Old Wang "can mind a coat too".
+- **P67** Old Wang's 1992: he gave his two share certificates to the barber 阿四 for a year of haircuts.
+- **P68** Radio quiz, third edition: four boat tickets, for Sam, Old Wang, the auntie and the boy.
+- **P69** Spring 1978: Old Wang moves from Hongkou by goods tricycle; the young woman at the gateway (the auntie, newly married).
+- **P70** (review) End of April: Sam's cousin Claire visits. Remember: she sees that he isn't leaving soon.

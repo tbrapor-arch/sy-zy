@@ -1,0 +1,279 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 65
+title:
+  en: Old café, new café
+  hanzi: 咖喱
+genre: interview
+review: false
+setting: 'The lane''s radio programme. Two café owners at one microphone: Mr Ye, seventy, whose father worked in a Russian
+  restaurant, and Lili, twenty-five, whose machine cost more than her car.'
+dialogue:
+- n: 1
+  speaker: 主持人
+  hanzi: 听众 朋友 ， 今朝 请 来 两 位 咖啡馆 老板 ： 七十 岁 个 老叶 ， 廿五 岁 个 莉莉 。
+  en: 'Listeners, today we have two café owners: Mr Ye, who''s seventy, and Lili, who''s twenty-five.'
+- n: 2
+  speaker: 老叶
+  hanzi: 我 先 讲 清爽 ， 我 勿 是 老板 ， 我 是 西崽 个 儿子 。 阿拉 爷 辣 罗宋 饭店 端 盆子 。
+  en: 'Let me be clear: I''m no boss, I''m a waiter''s son. My father carried plates in a Russian restaurant.'
+- n: 3
+  speaker: 主持人
+  hanzi: 罗宋 就 是 俄国 ， Russian ， 是 伐 ？
+  en: 罗宋 means Russian, doesn't it?
+- n: 4
+  speaker: 老叶
+  hanzi: 对 个 。 罗宋汤 ， 俄国 人 摆 红菜头 ， 上海 买勿着 ， 就 摆 番茄 搭 卷心菜 。
+  en: That's right. For their soup the Russians use beetroot. There was none in Shanghai, so in went tomatoes and cabbage.
+- n: 5
+  speaker: 莉莉
+  hanzi: 现在 啥人 还 吃 罗宋汤 ？ 我 店 里 卖 得 顶 好 个 是 燕麦 拿铁 。
+  en: Who eats that soup nowadays? What sells best in my place is oat latte.
+- n: 6
+  speaker: 老叶
+  hanzi: 燕麦 …… 搿 勿 是 喂 马 个 啊 ？
+  en: Oats… Isn't that what you feed horses?
+- n: 7
+  speaker: 莉莉
+  hanzi: 老先生 ， 时代 两样 了 。
+  en: Times have changed, sir.
+- n: 8
+  speaker: 主持人
+  hanzi: 老叶 ， 老早 吃 西餐 ， 有 点 啥 小菜 ？
+  en: What did people have when they ate Western food in the old days, Mr Ye?
+- n: 9
+  speaker: 老叶
+  hanzi: 老早 勿 叫 西餐 ， 叫 吃 大菜 。 一 客 炸猪排 ， 浇 一 眼 辣酱油 ， 香 得来 ！
+  en: 'It wasn''t called Western food then, it was called 大菜, "the big dishes". A breaded pork cutlet with a dash of Worcester
+    sauce: delicious!'
+- n: 10
+  speaker: 老叶
+  hanzi: 咖喱 鸡 ， 咖喱 牛肉汤 ， 还有 色拉 。 着末脚 吃 布丁 ， 吃 掼奶油 。
+  en: Curried chicken, curried beef soup, and potato salad. And to finish, pudding and whipped cream.
+- n: 11
+  speaker: 莉莉
+  hanzi: 掼奶油 我 晓得 ， 我 外婆 日日 讲 。 一 小 杯 ， 用 调羹 挑 来 吃 。
+  en: I know about whipped cream, my grandmother talks about it every day. A little cup of it, eaten with a spoon.
+- n: 12
+  speaker: 老叶
+  hanzi: 是 个 呀 ！ 小姑娘 谈朋友 ， 就 看 男人 肯 勿 肯 买 掼奶油 。
+  en: That's it! When a girl was being courted, the test was whether the man would buy her whipped cream.
+- n: 13
+  speaker: 主持人
+  hanzi: 香槟 ， 白兰地 有 伐 ？
+  en: Were there champagne and brandy?
+- n: 14
+  speaker: 老叶
+  hanzi: 有 是 有 ， 勿 是 阿拉 吃 个 。 客人 吃 剩 一 口 白兰地 ， 阿拉 爷 倒 辣 可可 里 ， 带 转来 拨 姆妈 。
+  en: There were, but not for us. If a guest left a drop of brandy, my father would pour it into some cocoa and bring it
+    home for Mother.
+- n: 15
+  speaker: 莉莉
+  hanzi: …… 搿个 好 ！ 我 明朝 就 辣 店 里 卖 ： 老叶 可可 ， 四十八 块 一 杯 。
+  en: '…That''s good! I''m putting it on the menu tomorrow: Old Ye''s cocoa, forty-eight yuan a cup.'
+- n: 16
+  speaker: 老叶
+  hanzi: 四十八 块 ？ ！ 阿拉 爷 一 个 号头 个 工钿 ！
+  en: Forty-eight yuan?! That was my father's wages for a month!
+- n: 17
+  speaker: 主持人
+  hanzi: 哈哈 ！ 葛末 面包 呢 ？
+  en: Ha ha! And what about bread?
+- n: 18
+  speaker: 老叶
+  hanzi: 老早 末 ， 只 有 枕头面包 ， 烘 一 烘 ， 搨 白脱 。 现在 末 ， 泡芙 也 有 八 种 。
+  en: In the old days there was only the loaf shaped like a pillow. You toasted it and buttered it. Now even cream puffs
+    come in eight kinds.
+- n: 19
+  speaker: 莉莉
+  hanzi: 夏天 呢 ？ 老早 勿 会得 有 冰 咖啡 个 。
+  en: And in summer? There can't have been any iced coffee.
+- n: 20
+  speaker: 老叶
+  hanzi: 吃 汽水 ， 吃 刨冰 。 赤豆 刨冰 ， 一 角 五 分 ， 两 个 人 吃 一 杯 ， 两 把 调羹 。
+  en: 'We had fizzy drinks and shaved ice. Red bean ice, fifteen cents: one glass for two, and two spoons.'
+- n: 21
+  speaker: 莉莉
+  hanzi: 两 个 人 吃 一 杯 …… 老早 人 真 浪漫 。
+  en: One glass for two… People were so romantic then.
+- n: 22
+  speaker: 老叶
+  hanzi: 浪漫 啥 ， 是 呒没 铜钿 ！
+  en: Romantic, nothing! We had no money!
+- n: 23
+  speaker: 主持人
+  hanzi: 着末脚 ， 请 两 位 交换 一 样 物事 。
+  en: To finish, I'd like you each to give the other something.
+- n: 24
+  speaker: 莉莉
+  hanzi: 老先生 ， 搿 杯 燕麦 拿铁 ， 侬 尝尝 。
+  en: Try this oat latte, sir.
+- n: 25
+  speaker: 老叶
+  hanzi: …… 嗯 。 马 吃 得 蛮 好 末 。
+  en: …Hm. Horses eat rather well.
+- n: 26
+  speaker: 老叶
+  hanzi: 小姑娘 ， 我 拨 侬 一 样 ： 搿 张 是 阿拉 爷 写 个 菜单 ， 罗宋汤 哪能 烧 ， 侪 辣海 。
+  en: 'And here''s something for you, my girl: a menu in my father''s hand. How to make the soup, it''s all there.'
+- n: 27
+  speaker: 莉莉
+  hanzi: （ 看 ） …… “ 番茄 要 炒 透 ， 糖 要 摆 得 看勿出 。 ”
+  en: (reading) …"Fry the tomatoes right through. There must be sugar, and nobody must notice."
+- n: 28
+  speaker: 老叶
+  hanzi: 覅 卖 四十八 块 噢 ！
+  en: Don't you go charging forty-eight for it!
+notes:
+- ref: 2
+  topic: vocab
+  text: '西崽: "Western boy", a waiter in foreign houses and restaurants; an old word with some contempt in it, which he uses
+    on purpose.'
+- ref: 3
+  topic: culture
+  text: 罗宋 comes from "Russian". Thousands of Russians came to Shanghai after 1917, and their restaurants taught the city
+    its first Western dishes.
+- ref: 4
+  topic: vocab
+  text: '罗宋汤 {罗宋汤}: the Shanghai cousin of borscht.'
+- ref: 5
+  topic: culture
+  text: '燕麦拿铁: "latte" is 拿铁, a new loan of the first kind (进修 64).'
+- ref: 9
+  topic: vocab
+  text: '大菜 {大菜}: the old name for Western cooking. 西餐 {西餐} is the present one. 辣酱油 "spicy soy sauce" is Worcester sauce,
+    with nothing of soy.'
+- ref: 9
+  topic: vocab
+  text: 炸猪排 {炸猪排} "breaded pork cutlet". 客 counts portions.
+- ref: 10
+  topic: vocab
+  text: '咖喱 {咖喱} "curry"; 布丁 {布丁} "pudding"; 掼奶油 {掼奶油} "beaten cream": 掼 "to throw" for the beating.'
+- ref: 12
+  topic: grammar
+  text: '肯勿肯 "whether he was willing": verb + 勿 + verb inside a longer sentence.'
+- ref: 14
+  topic: grammar
+  text: '有是有，勿是阿拉吃个: the yes that prepares a but (进修 9).'
+- ref: 14
+  topic: vocab
+  text: '香槟 {香槟}, 白兰地 {白兰地}, 可可 {可可}: champagne, brandy, cocoa.'
+- ref: 16
+  topic: culture
+  text: 'His father earned about fifty yuan a month in the sixties: compare the auntie''s father (进修 17).'
+- ref: 18
+  topic: grammar
+  text: '老早末…，现在末…: then and now, side by side.'
+- ref: 18
+  topic: vocab
+  text: 枕头面包 {枕头面包} "pillow loaf"; 泡芙 {泡芙} "cream puff"; 白脱 "butter".
+- ref: 20
+  topic: vocab
+  text: 汽水 {汽水} "fizzy drink"; 刨冰 {刨冰} "shaved ice". 角 is a tenth of a yuan, 分 a hundredth.
+- ref: 25
+  topic: culture
+  text: Praise from Old Ye.
+- ref: 27
+  topic: grammar
+  text: '炒透 "fry through": 透 as a result, "thoroughly".'
+new_words:
+- hanzi: 咖喱
+  en: curry
+- hanzi: 罗宋汤
+  en: Shanghai borscht
+- hanzi: 掼奶油
+  en: whipped cream
+- hanzi: 枕头面包
+  en: plain loaf
+- hanzi: 香槟
+  en: champagne
+- hanzi: 布丁
+  en: pudding
+- hanzi: 可可
+  en: cocoa
+- hanzi: 白兰地
+  en: brandy
+- hanzi: 泡芙
+  en: cream puff
+- hanzi: 炸猪排
+  en: breaded pork cutlet
+- hanzi: 大菜
+  en: Western food (old word)
+- hanzi: 西餐
+  en: Western food
+- hanzi: 刨冰
+  en: shaved ice
+- hanzi: 汽水
+  en: fizzy drink
+- hanzi: 咖啡馆
+  en: café
+- hanzi: 老叶
+  en: Old Ye
+- hanzi: 莉莉
+  en: Lili
+- hanzi: 西崽
+  en: waiter (old word)
+- hanzi: 罗宋
+  en: Russian (old word)
+- hanzi: 盆子
+  en: plate
+- hanzi: 俄国
+  en: Russia
+- hanzi: 红菜头
+  en: beetroot
+- hanzi: 燕麦
+  en: oats
+- hanzi: 拿铁
+  en: latte
+- hanzi: 辣酱油
+  en: Worcester sauce
+- hanzi: 牛肉汤
+  en: beef soup
+- hanzi: 色拉
+  en: potato salad
+- hanzi: 透
+  en: through, thoroughly
+- hanzi: 白脱
+  en: butter
+- hanzi: 挑
+  en: to scoop
+- hanzi: 客
+  en: portion
+- hanzi: 烘
+  en: to bake, to toast
+- hanzi: 马
+  en: horse
+exercises:
+  translate:
+  - hanzi: 老早 叫 大菜 ， 现在 叫 西餐 。
+    en: It used to be called "big dishes"; now it's called Western food.
+  - hanzi: 我 小 辰光 ， 顶 欢喜 吃 掼奶油 。
+    en: When I was small I liked whipped cream best of all.
+  - hanzi: 炸猪排 要 浇 辣酱油 再 好吃 。
+    en: Breaded cutlet is only good with Worcester sauce on it.
+  - hanzi: 罗宋汤 里 摆 点 啥 ？ 番茄 ， 卷心菜 ， 还有 肉 。
+    en: What goes into the soup? Tomatoes, cabbage and meat.
+  - hanzi: 有 是 有 ， 就 是 忒 贵 。
+    en: They do have it, but it's too dear.
+  fill:
+  - hanzi: 天 介 热 ， 来 一 杯 赤豆 ＿ ！
+    en: It's so hot, a red bean ice please!
+    answer: 刨冰
+  - hanzi: 颜色 黄 个 汤 ， 有 眼 辣 ： 是 ＿ 牛肉汤 。
+    en: 'The soup''s yellow and a bit hot: it''s curried beef soup.'
+    answer: 咖喱
+  - hanzi: 结婚 搿 日天 ， 大家 立 起来 吃 ＿ 。
+    en: On the wedding day everyone stood up and drank champagne.
+    answer: 香槟
+  - hanzi: 面包 烘 一 烘 ， 搨 眼 ＿ ， 香 得来 。
+    en: 'Toast the bread and put some butter on it: delicious.'
+    answer: 白脱
+  - hanzi: 侬 先 看 ＿ ， 要 吃 啥 自家 讲 。
+    en: Look at the menu first and say what you'd like.
+    answer: 菜单
+  say:
+  - hanzi: 时代 两样 了 。
+    en: Times have changed.
+  - hanzi: 侬 尝 一 尝 ！
+    en: Have a taste!
+  - hanzi: 香 得来 ！
+    en: It smells so good!

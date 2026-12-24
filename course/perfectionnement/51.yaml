@@ -1,0 +1,266 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 51
+title:
+  en: The proofreader
+  hanzi: 错字
+genre: dialogue
+review: false
+setting: October. The neighbourhood newsletter has printed Sam's first page, "The Auntie's Note". Old Wang, who repairs
+  watches and forgives nothing, has been through it with a red pen.
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: Sam ， 侬 个 文章 印 出来 了 ！ 我 看 了 三 遍 ， 心里 焐心 得来 ！
+  en: Your piece is out, Sam! I've read it three times, and it does my heart good!
+- n: 2
+  speaker: 小张
+  hanzi: 写 得 顶脱 了 ！ 搿种 文章 ， 上海人 自家 也 写勿出 个 。
+  en: It's superb! Shanghainese people themselves couldn't write a thing like that.
+- n: 3
+  speaker: 外孙
+  hanzi: 爷叔 ， 老王 爷爷 也 看 了 …… 伊 拿 了 一 支 红笔 。
+  en: Old Wang's read it too, Uncle… and he had a red pen.
+- n: 4
+  speaker: 老王
+  hanzi: Sam ， 侬 来 。 我 帮 侬 圈 了 七 个 圈 。 七 个 ！
+  en: Come here, Sam. I've drawn you seven circles. Seven!
+- n: 5
+  speaker: Sam
+  hanzi: 喔唷 ， 红通通 一 片 ， 赛过 出 痱子 。 退招势 ， 退招势 ！
+  en: Goodness, it's red all over, like a heat rash. How embarrassing!
+- n: 6
+  speaker: 阿姨
+  hanzi: 老王 ， 侬 哪能 介 促掐 ？ 人家 头 一 趟 写 ， 侬 就 来 寻 伊 个 错 ！
+  en: How can you be so mean, Old Wang? It's his first try, and off you go hunting for mistakes!
+- n: 7
+  speaker: 老王
+  hanzi: 勿 是 促掐 。 阿拉 修 手表 个 ， 差 一眼眼 也 勿来三 。 写 字 一样 个 。
+  en: It isn't meanness. In watch repairing, a hair's breadth out is no good. It's the same with writing.
+- n: 8
+  speaker: 外孙
+  hanzi: 老王 爷爷 ， 侬 真 是 板板六十四 ！
+  en: You really are a stickler, Grandpa Wang!
+- n: 9
+  speaker: 老王
+  hanzi: 小八腊子 覅 响 ！ 头 一 个 圈 ： “ 葛末 ” ， 侬 前头 写 “ 葛 ” ， 后头 写 “ 格 ” ， 到底 阿里个 ？
+  en: 'Small fry keep quiet! First circle: 葛末. You write 葛 at the top and 格 further down. Which is it?'
+- n: 10
+  speaker: Sam
+  hanzi: 我 写 个 侪 是 “ 葛 ” 呀 ！ 大概 是 印 个 人 弄错 了 。
+  en: But I wrote 葛 every time! The printers must have got it wrong.
+- n: 11
+  speaker: 老王
+  hanzi: 葛末 ， 葛是 ， 葛咾 ， 侪 是 一 家 人 ， 姓 也 要 一样 。
+  en: 葛末, 葛是 and 葛咾 are one family, so they should have the same surname.
+- n: 12
+  speaker: 小张
+  hanzi: 葛末 是 问 下去 ， 葛是 是 “ 当然 ” ， 葛咾 是 “ 所以 ” ， 对 伐 ？
+  en: 葛末 leads on to the next question, 葛是 is "of course", and 葛咾 is "therefore". Right?
+- n: 13
+  speaker: Sam
+  hanzi: “ 葛 ” 搿个 字 ， 本来 是 啥 意思 呢 ？
+  en: And what does the character 葛 mean in itself?
+- n: 14
+  speaker: 老王
+  hanzi: 搭 意思 勿搭界 ！ 从前 有 音 呒没 字 ， 就 借 一 个 声音 像 个 来 用 。
+  en: The meaning's got nothing to do with it! There was a sound with no character, so people borrowed one that sounded
+    like it.
+- n: 15
+  speaker: 外孙
+  hanzi: 借 了 勿 还 啊 ？
+  en: Borrowed it and never gave it back?
+- n: 16
+  speaker: 老王
+  hanzi: …… 借 了 介 许多 年 ， 勿 用 还 了 。
+  en: …After all these years, they don't have to.
+- n: 17
+  speaker: 阿姨
+  hanzi: 哈哈 ， 搿个 小囡 闲话 真 惹劲 ！ 第 二 个 圈 呢 ？ “ 汏 手 ” ， 写 得 对 个 呀 。
+  en: 'Ha ha, he does say funny things! And the second circle? 汏手, "wash your hands": that''s right, isn''t it?'
+- n: 18
+  speaker: 老王
+  hanzi: “ 汏 ” 是 对 个 。 侬 再 看看 ， 伊 印 个 是 “ 大 手 ” ！
+  en: '汏 would be right. Look again: what''s printed is 大手, "big hands"!'
+- n: 19
+  speaker: 外孙
+  hanzi: “ 吃 饭 前头 ， 大家 先 大 手 。 ” 哈哈 ， 哈哈 ！
+  en: '"Before dinner, everybody big hands." Ha ha ha ha!'
+- n: 20
+  speaker: Sam
+  hanzi: 懊闷痛 ！ 我 看 了 五 遍 ， 还 是 呒没 捉准 ！
+  en: I could kick myself! I read it five times and still didn't catch it!
+- n: 21
+  speaker: 阿姨
+  hanzi: 勿 就 是 三 点 水 落脱 了 末 ！ 看得懂 就 好 了 ， 疙瘩 点 啥 ！
+  en: It's only lost its three drops of water! People can read it, so why be so fussy!
+- n: 22
+  speaker: 外孙
+  hanzi: 外婆 ， 侬 是 辣 帮 爷叔 撬边 ！
+  en: You're just talking him up, Grandma!
+- n: 23
+  speaker: 老王
+  hanzi: 着末脚 搿个 ， 我 顶 勿 开心 。 “ 弄堂 里 个 老黄 ， 修 了 四十 年 手表 。 ” 老黄 是 啥人 ？ ！
+  en: The next one annoys me most. "Old Huang in our lane repaired watches for forty years." Who's Old Huang?!
+- n: 24
+  speaker: Sam
+  hanzi: 啊呀 ！ 老王 ， 老黄 …… 声音 一样 个 ， 我 打字 打错 了 ！
+  en: Oh no! Old Wang, Old Huang… They sound the same. I typed it wrong!
+- n: 25
+  speaker: 阿姨
+  hanzi: 哈哈 ！ 王 黄 勿 分 ， 搿 倒 真 是 上海人 写 出来 个 ！
+  en: 'Ha ha! Mixing up Wang and Huang: now that really was written by a Shanghainese!'
+- n: 26
+  speaker: 老王
+  hanzi: （ 尴尬 ） …… 搿 倒 是 真个 。 人家 总归 要 问 我 ： 三 横 王 ， 还 是 草头 黄 ？
+  en: '(awkward) …True enough. People always ask me: Wang with three strokes, or Huang with the grass on top?'
+- n: 27
+  speaker: Sam
+  hanzi: 葛末 还 有 一 个 圈 呢 ？ “ 阿姨 ” 两 个 字 ， 我 呒没 写错 呀 ！
+  en: 'And there''s one more circle. "The auntie": I didn''t get that wrong!'
+- n: 28
+  speaker: 老王
+  hanzi: …… 搿个 勿 是 错 。 搿 一 句 写 得 好 ， 我 就 圈 了 。
+  en: …That's not a mistake. That sentence is well written, so I circled it.
+- n: 29
+  speaker: 外孙
+  hanzi: 拆穿 了 拆穿 了 ！ 老王 爷爷 面孔 红 了 ！
+  en: Caught you, caught you! Grandpa Wang's gone red!
+notes:
+- ref: 1
+  topic: vocab
+  text: '焐心 {焐心} "warm at heart": 焐 is to warm something by holding it against you, as with the quilt or a cold hand.'
+- ref: 2
+  topic: vocab
+  text: '顶脱 {顶脱} "superb, couldn''t be better": 顶 "top" with 脱. 写勿出 "cannot write": V勿出 (进修 27).'
+- ref: 5
+  topic: vocab
+  text: 赛过 "just like" is what older speech prefers to 像…一样. 退招势 {退招势} "to lose face, to be embarrassing".
+- ref: 6
+  topic: vocab
+  text: 促掐 {促掐} "mean, spiteful in a clever way"; also said of an exam question that is hard on purpose.
+- ref: 7
+  topic: grammar
+  text: '差一眼眼也勿来三 "even a tiny bit out won''t do": 一眼眼 + 也 + a negative.'
+- ref: 8
+  topic: culture
+  text: '板板六十四 {板板六十四} "rigid, going by the book": it is usually explained by the old moulds that cast exactly sixty-four
+    coins, no more and no less.'
+- ref: 9
+  topic: vocab
+  text: '小八腊子 {小八腊子} "small fry": children, or people without rank.'
+- ref: 11
+  topic: grammar
+  text: The 葛 family. 葛末 "in that case, and then"; 葛是 "of course, that's just it" (进修 33); 葛咾 "that's why" (进修 22).
+- ref: 14
+  topic: culture
+  text: 'Borrowing by sound: a character is taken for its sound and its meaning is left behind. Many of the small words
+    of written Shanghainese were made so (进修 50).'
+- ref: 17
+  topic: vocab
+  text: '惹劲 {惹劲} "amusing, sweet": said of children and of what they say.'
+- ref: 18
+  topic: culture
+  text: 汏 "to wash" and 大 "big" differ on paper by three drops of water, 三点水, the water element.
+- ref: 20
+  topic: vocab
+  text: 懊闷痛 {懊闷痛} "a regret one can only swallow", stronger than 懊憦 (进修 40). 捉准 {捉准} "to catch exactly".
+- ref: 21
+  topic: grammar
+  text: '疙瘩点啥 "what''s there to be fussy about?": adjective + 点啥, a way of telling someone to stop. 疙瘩 {疙瘩} "hard to please".'
+- ref: 22
+  topic: vocab
+  text: '撬边 {撬边} "to act as a shill": the accomplice in the crowd who praises the goods.'
+- ref: 25
+  topic: culture
+  text: 王 and 黄 are both {王} in Shanghainese. To tell them apart people say 三横王 "three-stroke Wang" or 草头黄 "grass-top Huang".
+- ref: 29
+  topic: vocab
+  text: 拆穿 {拆穿} "to expose, to see through".
+new_words:
+- hanzi: 焐心
+  en: warm at heart
+- hanzi: 退招势
+  en: embarrassing
+- hanzi: 懊闷痛
+  en: silent regret
+- hanzi: 促掐
+  en: mean, spiteful
+- hanzi: 撬边
+  en: to act as a shill
+- hanzi: 小八腊子
+  en: small fry
+- hanzi: 拆穿
+  en: to expose
+- hanzi: 板板六十四
+  en: rigid, by the book
+- hanzi: 疙瘩
+  en: fussy, hard to please
+- hanzi: 顶脱
+  en: superb
+- hanzi: 惹劲
+  en: amusing, sweet
+- hanzi: 捉准
+  en: to catch exactly
+- hanzi: 尴尬
+  en: awkward
+- hanzi: 印
+  en: to print
+- hanzi: 红笔
+  en: red pen
+- hanzi: 支
+  en: (measure for pens)
+- hanzi: 片
+  en: stretch, patch
+- hanzi: 错字
+  en: wrong character
+- hanzi: 音
+  en: sound
+- hanzi: 打字
+  en: to type
+- hanzi: 打错
+  en: to type wrongly
+- hanzi: 写错
+  en: to write wrongly
+- hanzi: 老黄
+  en: Old Huang
+- hanzi: 写勿出
+  en: cannot write
+- hanzi: 草头
+  en: grass element
+- hanzi: 格
+  en: (a rival spelling of 葛)
+exercises:
+  translate:
+  - hanzi: 阿拉 经理 板板六十四 ， 晏 一 分钟 也 勿来三 。
+    en: 'Our manager goes by the book: not even a minute late will do.'
+  - hanzi: 听 了 侬 搿 句 闲话 ， 我 心里 老 焐心 个 。
+    en: It warms my heart to hear you say that.
+  - hanzi: 我 姓 王 ， 三 横 王 ， 勿 是 草头 黄 。
+    en: My name's Wang, with three strokes, not Huang with the grass on top.
+  - hanzi: 侬 覅 帮 伊 撬边 ， 我 勿 会得 买 个 ！
+    en: Stop talking it up for him, I'm not going to buy it!
+  - hanzi: 搿 门 题目 忒 促掐 了 ， 啥人 做 得 出 ？
+    en: That question's too nasty. Who could do it?
+  fill:
+  - hanzi: 当 了 介 许多 人 跌跤 ， 真 ＿ ！
+    en: 'Falling over in front of all those people: how embarrassing!'
+    answer: 退招势
+  - hanzi: 两 张 票子 我 看错 辰光 ， 勿 好 用 了 ， 真 是 ＿ ！
+    en: I misread the time and the two tickets were wasted. I could kick myself!
+    answer: 懊闷痛
+  - hanzi: 伊 吃 小菜 老 ＿ 个 ， 搿个 勿 要 ， 埃个 也 勿 要 。
+    en: 'He''s very fussy about food: doesn''t want this, doesn''t want that.'
+    answer: 疙瘩
+  - hanzi: 伊 讲 伊 勿 辣 屋里 ， 拨 我 一 只[ʦᴀʔ55] 电话 ＿ 了 。
+    en: He said he wasn't at home, and one phone call of mine showed him up.
+    answer: 拆穿
+  - hanzi: 人家 问 伊 几 岁 ， 伊 蛮 ＿ ， 勿响 了 。
+    en: They asked how old she was; it was rather awkward, and she said nothing.
+    answer: 尴尬
+  say:
+  - hanzi: 写 得 顶脱 了 ！
+    en: It's superbly written!
+  - hanzi: 疙瘩 点 啥 ！
+    en: What's all the fuss about?
+  - hanzi: 搿 倒 是 真个 。
+    en: That's true enough.

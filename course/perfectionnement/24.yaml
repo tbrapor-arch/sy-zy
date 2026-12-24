@@ -39,7 +39,7 @@ dialogue:
   en: Three months. Up at half past five every morning, and out running, whatever the weather.
 - n: 8
   speaker: 小金
-  hanzi: 侬 勿 是 上班 也 起勿来 个啊 ？
+  hanzi: 侬 勿 是 上班 也 爬勿起来 个啊 ？
   en: Aren't you the one who can't get up for work?
 - n: 9
   speaker: 小李
@@ -96,7 +96,7 @@ dialogue:
   en: I had no choice! She's sixty, and she kept up with me for two minutes, in leather shoes!
 - n: 22
   speaker: 小李
-  hanzi: 我 想 ， 伊 也 跑得动 ， 我 即使 爬 ， 也 要 爬 到 终点 ！ 乃 横竖横 ， 往 前头 冲 ！
+  hanzi: 我 想 ， 伊 也 跑得动 ， 我 即使 爬 ， 也 要 爬 到 终点 ！ 乃 横竖横 ， 朝 前头 冲 ！
   en: If she can run, I thought, I'll get to the finish even if I have to crawl! So, come what may, on I went!
 - n: 23
   speaker: 小金
@@ -134,7 +134,7 @@ notes:
   text: 勿论 A B，侪… {勿论} "no matter A or B, …all the same". 刮风 {刮风} "to be windy".
 - ref: 8
   topic: vocab
-  text: '起勿来 {起勿来} "can''t get up": Xiao Li has been late since lesson 65.'
+  text: '爬勿起来 {爬勿起来} "can''t get up": Xiao Li has been late since lesson 65.'
 - ref: 10
   topic: grammar
   text: '痛做痛 "painful as it was": word + 做 + the same word grants the point, and what follows overrides it. The lesson''s
@@ -188,7 +188,7 @@ new_words:
   en: no matter
 - hanzi: 刮风
   en: to be windy
-- hanzi: 起勿来
+- hanzi: 爬勿起来
   en: cannot get up
 - hanzi: 辣手
   en: hard, ruthless
@@ -218,11 +218,9 @@ new_words:
   en: finish
 - hanzi: 横竖横
   en: come what may
-- hanzi: 往
-  en: towards
 exercises:
   translate:
-  - hanzi: 哪怕 落雪 ， 伊 也 骑 脚踏车 上班 。
+  - hanzi: 哪怕 落雪 ， 伊 也 踏 脚踏车 上班 。
     en: Even if it snows he cycles to work.
   - hanzi: 勿论 啥人 来 问 ， 侬 侪 讲 勿 晓得 。
     en: No matter who asks, say you don't know.

@@ -1,0 +1,265 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 69
+title:
+  en: Moving house in 1978
+  hanzi: 黄鱼车
+genre: story
+review: false
+setting: On the boat, the second Sunday of April, with the four tickets of the quiz. The boy asks Old Wang how he came to
+  the lane. Old Wang points at the north bank and tells of a day in the spring of 1978.
+dialogue:
+- n: 1
+  speaker: 老王
+  hanzi: 侬 看 ， 河浜 搿面 ， 桥 后头 ， 就 是 虹口 。 我 辣 搿搭 住 到 廿九 岁 。
+  en: 'Look: across the creek, behind the bridge, that''s Hongkou. I lived there till I was twenty-nine.'
+- n: 2
+  speaker: 老王
+  hanzi: 七八 年 春天 ， 厂 里 分 拨 我 一 间 房间 ， 就 辣 阿拉 弄堂 里 ， 十二 个 平方 。
+  en: In the spring of '78 my factory allotted me a room in our lane, twelve square metres.
+- n: 3
+  speaker: 老王
+  hanzi: 搬场 哪能 搬 ？ 搿 辰光 呒没 搬场 公司 ， 自备车 末 ， 只 有 脚踏车 。
+  en: And how do you move house? There were no removal firms then, and the only vehicle people owned was a bicycle.
+- n: 4
+  speaker: 外孙
+  hanzi: 老王 爷爷 ， 侬 坐 公共汽车 搬 个 啊 ？
+  en: Did you move by bus, Grandpa Wang?
+- n: 5
+  speaker: 老王
+  hanzi: 八仙桌 掮 到 公共汽车 浪 ？ 卖票员 要 骂 煞 我 个 ！ 我 借 了 一 部 黄鱼车 。
+  en: Carry a square table on to a bus? The conductress would have skinned me! I borrowed a goods tricycle.
+- n: 6
+  speaker: 老王
+  hanzi: 黄鱼车 有 三 只[ʦᴀʔ55] 轮胎 ， 人 坐 辣 前头 踏 ， 物事 摆 辣 后头 。 从前 装 黄鱼 ， 闻 起来 还 有 味道 。
+  en: It has three tyres. You sit in front and pedal, and your things go behind. It had been used for croakers, and you
+    could still smell them.
+- n: 7
+  speaker: 老王
+  hanzi: 我 从来 呒没 踏 过 。 坐 上去 一 踏 ， 车子 朝 左面 兜 圈子 ， 兜 仔 三 圈 ， 撞 辣 墙头 浪 。
+  en: I'd never ridden one. I got on, pedalled, and it went round and round to the left. After three circles it hit the
+    wall.
+- n: 8
+  speaker: 外孙
+  hanzi: 哈哈 ！ 搭 爷叔 跳 舞 一样 ！
+  en: Ha ha! Just like Uncle Sam dancing!
+- n: 9
+  speaker: 老王
+  hanzi: 孙胖子 来 帮忙 。 我 踏 ， 伊 辣 后头 推 。 一 只[ʦᴀʔ55] 床 ， 一 只[ʦᴀʔ55] 台子 ， 两 只[ʦᴀʔ55] 箱子 ， 就 是 全部 家当 。
+  en: 'Fatty Sun came to help. I pedalled and he pushed from behind. A bed, a table and two chests: all my worldly goods.'
+- n: 10
+  speaker: 老王
+  hanzi: 到 桥 浪 ， 上去 推勿动 。 旁边 有 一 部 老虎榻车 ， 装 仔 煤 ， 四 个 人 拉 ， 拉 得 汗 溚溚渧 。
+  en: At the bridge we couldn't push it up. Beside us was a handcart loaded with coal, four men pulling and dripping with
+    sweat.
+- n: 11
+  speaker: 老王
+  hanzi: 伊拉 讲 ： 兄弟 ， 一道 来 ！ 六 个 人 先 推 上去 一 部 ， 再 走 下来 推 埃 部 。
+  en: '"Come on, brother," they said, "together!" The six of us pushed one up first, then came down and pushed the other.'
+- n: 12
+  speaker: 老王
+  hanzi: 上桥 难 ， 下桥 更加 难 。 刹车 勿 灵 ， 黄鱼车 笔直 冲 下去 ， 孙胖子 辣 后头 一 头 追 一 头 喊 。
+  en: Going up a bridge is hard, and coming down is harder. The brake was no good, the tricycle shot straight down, and
+    Fatty Sun ran after it shouting.
+- n: 13
+  speaker: 老王
+  hanzi: 前头 是 横道线 ， 一 部 有轨电车 “ 当当当 ” 开 过来 。 我 眼睛 一 闭 ， 朝 右面 调头 ……
+  en: Ahead was the crossing, and a tram was coming, ding, ding, ding. I shut my eyes and swung round to the right…
+- n: 14
+  speaker: 外孙
+  hanzi: 撞着 了 ？ ！
+  en: Did you hit it?!
+- n: 15
+  speaker: 老王
+  hanzi: 呒没 。 停 辣 一 只[ʦᴀʔ55] 西瓜 摊头 前头 ， 差 一 寸 。 老板 西瓜 刀 还 捏 辣 手 里 。
+  en: No. I stopped an inch from a watermelon stall. The man still had his knife in his hand.
+- n: 16
+  speaker: Sam
+  hanzi: 春天 有 西瓜 个 啊 ？
+  en: Were there watermelons in spring?
+- n: 17
+  speaker: 老王
+  hanzi: …… 葛末 是 橘子 摊头 。 侬 覅 搭嘴 ！
+  en: …An orange stall, then. Don't interrupt!
+- n: 18
+  speaker: 老王
+  hanzi: 路 又 勿 认得 ， 远兜转 ， 兜 到 外滩 去 了 。 笔直 走 是 半 个 钟头 ， 我 踏 了 三 个 钟头 。
+  en: And I didn't know the way. We went a long way round, as far as the Bund. It's half an hour if you go straight. It
+    took me three.
+- n: 19
+  speaker: 外孙
+  hanzi: 侬 为啥 勿 坐 摆渡船 ？
+  en: Why didn't you take the ferry?
+- n: 20
+  speaker: 老王
+  hanzi: 摆渡船 是 到 浦东 去 个 呀 ！ 搿 辰光 啥人 要 去 浦东 ！
+  en: The ferry goes to Pudong! And who wanted to go to Pudong in those days!
+- n: 21
+  speaker: Text
+  hanzi: 大家 朝 浦东 看 。 高楼 一 幢 比 一 幢 高 ， 亮 得来 看勿清 天 。
+  en: They all look over at Pudong. Each tower's higher than the last, so bright that you can't make out the sky.
+- n: 22
+  speaker: 老王
+  hanzi: 踏 到 弄堂 口 ， 天 暗 了 。 斜对面 搿 只[ʦᴀʔ55] 路灯 刚刚 亮 。 我 腰 也 直勿起来 。
+  en: When I pedalled up to the lane it was getting dark. The street lamp across the way had just come on. I couldn't straighten
+    my back.
+- n: 23
+  speaker: 老王
+  hanzi: 弄堂 口 有 个 小姑娘 立 辣海 ， 旧年 刚刚 结婚 ， 手 里 拎 一 只[ʦᴀʔ55] 热水瓶 。
+  en: A young woman was standing in the gateway. She'd been married the year before, and had a thermos flask in her hand.
+- n: 24
+  speaker: 老王
+  hanzi: 伊 看 了 我 一眼 ， 看 了 八仙桌 一眼 ， 讲 ： “ 门 小 ， 要 侧 过来 搬 。 ”
+  en: 'She looked at me, looked at the table, and said: "The door''s narrow, you''ll have to turn it sideways."'
+- n: 25
+  speaker: 老王
+  hanzi: 乃末 伊 倒 了 两 杯 热水 ， 一 杯 拨 孙胖子 ， 一 杯 拨 我 。 水 里 摆 了 糖 。
+  en: Then she poured two cups of hot water, one for Fatty Sun and one for me. There was sugar in it.
+- n: 26
+  speaker: 外孙
+  hanzi: …… 搿个 小姑娘 是 啥人 ？
+  en: …Who was she?
+- n: 27
+  speaker: 阿姨
+  hanzi: （ 看 江 ） 我 讲 过 搿种 闲话 啊 ？ 我 忘记脱 了 。
+  en: (looking at the river) Did I say that? I've forgotten.
+- n: 28
+  speaker: 老王
+  hanzi: 助动车 ， 地铁 ， 飞机 ， 我 后首来 侪 坐 过 了 。 顶 远 个 路 ， 还 是 搿 一 趟 。
+  en: I've been on mopeds, underground trains and aeroplanes since. But that was still the longest journey I ever made.
+notes:
+- ref: 1
+  topic: vocab
+  text: '河浜 {河浜} "creek": here the Suzhou Creek.'
+- ref: 2
+  topic: culture
+  text: 'Until the nineties housing was given out by one''s place of work, 单位: a room of twelve square metres for a family
+    was normal.'
+- ref: 3
+  topic: vocab
+  text: '自备车 {自备车} "vehicle of one''s own": first a bicycle, today a car.'
+- ref: 6
+  topic: vocab
+  text: '黄鱼车 {黄鱼车}: a three-wheeled goods bicycle, now electric. Why "yellow croaker" is disputed; Old Wang gives the version
+    that he likes. 轮胎 {轮胎} "tyre", half sound and half sense.'
+- ref: 7
+  topic: grammar
+  text: '兜仔三圈，撞辣墙头浪 "after three circles it hit the wall": V仔 before the next event (进修 66).'
+- ref: 10
+  topic: vocab
+  text: '老虎榻车 {老虎榻车}: a heavy handcart on two wheels for loads.'
+- ref: 11
+  topic: grammar
+  text: '推上去, 走下来: chains of verb + direction. In this story everything goes up, down, round or across.'
+- ref: 13
+  topic: vocab
+  text: 横道线 {横道线} "pedestrian crossing"; 有轨电车 {有轨电车} "tram"; 调头 {调头} "to turn round".
+- ref: 15
+  topic: grammar
+  text: 差一寸 "an inch short of it" (进修 51, 59).
+- ref: 17
+  topic: vocab
+  text: 搭嘴 "to butt in" (进修 6).
+- ref: 18
+  topic: vocab
+  text: 远兜转 {远兜转} "a long way round"; also of speech that won't come to the point.
+- ref: 19
+  topic: vocab
+  text: '摆渡船 {摆渡船} "ferry": it still crosses the Huangpu.'
+- ref: 20
+  topic: culture
+  text: 'A saying of the time: better a bed in Puxi than a house in Pudong.'
+- ref: 22
+  topic: vocab
+  text: 斜对面 {斜对面} "diagonally opposite". 直勿起来 "cannot straighten up".
+- ref: 24
+  topic: culture
+  text: 'The same table, the same advice: compare what she says to Sam in 进修 57.'
+- ref: 28
+  topic: vocab
+  text: 助动车 {助动车} "moped, electric scooter".
+new_words:
+- hanzi: 黄鱼车
+  en: goods tricycle
+- hanzi: 有轨电车
+  en: tram
+- hanzi: 公共汽车
+  en: bus
+- hanzi: 摆渡船
+  en: ferry
+- hanzi: 助动车
+  en: moped
+- hanzi: 轮胎
+  en: tyre
+- hanzi: 远兜转
+  en: a long way round
+- hanzi: 横道线
+  en: pedestrian crossing
+- hanzi: 斜对面
+  en: diagonally opposite
+- hanzi: 调头
+  en: to turn round
+- hanzi: 自备车
+  en: one's own vehicle
+- hanzi: 老虎榻车
+  en: heavy handcart
+- hanzi: 河浜
+  en: creek
+- hanzi: 廿九
+  en: twenty-nine
+- hanzi: 平方
+  en: square metre
+- hanzi: 卖票员
+  en: conductor
+- hanzi: 推勿动
+  en: cannot push
+- hanzi: 上桥
+  en: to go up a bridge
+- hanzi: 下桥
+  en: to come down a bridge
+- hanzi: 当当当
+  en: ding, ding, ding
+- hanzi: 撞着
+  en: to hit
+- hanzi: 看勿清
+  en: cannot make out
+- hanzi: 路灯
+  en: street lamp
+- hanzi: 直勿起来
+  en: cannot straighten up
+- hanzi: 圈子
+  en: circle
+exercises:
+  translate:
+  - hanzi: 台子 忒 大 ， 要 侧 过来 搬 。
+    en: The table's too big, you'll have to carry it sideways.
+  - hanzi: 伊 住 辣 我 斜对面 。
+    en: He lives diagonally opposite me.
+  - hanzi: 侬 覅 远兜转 ， 有 闲话 笔直 讲 ！
+    en: Don't go all round the houses. If you've something to say, say it straight!
+  - hanzi: 桥 浪 推勿动 ， 大家 侪 来 帮忙 。
+    en: It couldn't be pushed up the bridge, so everybody came to help.
+  - hanzi: 走 过 横道线 个 辰光 ， 当心 助动车 。
+    en: Mind the mopeds when you cross at the crossing.
+  fill:
+  - hanzi: 从 外滩 到 浦东 ， 坐 ＿ 只要 两 块 洋钿 。
+    en: From the Bund to Pudong the ferry costs only two yuan.
+    answer: 摆渡船
+  - hanzi: 前头 塞车 了 ， 阿拉 ＿ 伐 。
+    en: There's a traffic jam ahead, let's turn round.
+    answer: 调头
+  - hanzi: 脚踏车 踏 勿 动 ， 原来 是 ＿ 瘪脱 了 。
+    en: 'The bicycle would hardly move: it turned out that the tyre was flat.'
+    answer: 轮胎
+  - hanzi: 夜里 弄堂 口 个 ＿ 亮 了 。
+    en: At night the street lamp by the lane comes on.
+    answer: 路灯
+  - hanzi: 从前 南京路 浪 有 ＿ ， 当当当 开 过来 。
+    en: There used to be trams on Nanjing Road, coming along with a ding, ding, ding.
+    answer: 有轨电车
+  say:
+  - hanzi: 要 侧 过来 搬 ！
+    en: You'll have to turn it sideways!
+  - hanzi: 兄弟 ， 一道 来 ！
+    en: Come on, brother, together!
+  - hanzi: 我 忘记脱 了 。
+    en: I've forgotten.

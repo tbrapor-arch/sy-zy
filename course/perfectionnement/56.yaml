@@ -1,0 +1,203 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 56
+title:
+  en: The second issue
+  hanzi: 第 二 张 报纸
+genre: review
+review: true
+setting: 'The first really cold evening, late in November. The auntie''s table is covered with paper: tomorrow the second
+  issue of the lane''s newsletter goes to the printer.'
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: 豪𢜶 进来 ， 外头 冷 煞 ！ 第 二 张 报纸 ， 今朝 夜里 定规 要 弄 好 个 。
+  en: Come in quickly, it's freezing! We absolutely must finish the second issue tonight.
+- n: 2
+  speaker: Sam
+  hanzi: 早点 个 照片 侪 带 来 了 ： 粢饭糕 ， 麻球 ， 老虎脚爪 ， 还有 搿 张 “ 今朝 休息 ” 。
+  en: 'I''ve brought all the breakfast pictures: rice cakes, sesame balls, tiger''s claws, and that "Closed today".'
+- n: 3
+  speaker: 外孙
+  hanzi: 我 看 得 肚皮 也 饿 了 ！ 外婆 ， 饭泡粥 还 有 伐 ？
+  en: They make me hungry! Is there any of that boiled-up rice left, Grandma?
+- n: 4
+  speaker: 阿姨
+  hanzi: 有 个 ， 辣 锅子 里 。 还有 一 只[ʦᴀʔ55] 饭泡粥 ， 坐 辣 门口 。
+  en: There is, in the pot. And there's another one sitting by the door.
+- n: 5
+  speaker: 老王
+  hanzi: 讲 我 啊 ？ 我 今朝 一声勿响 ！
+  en: Do you mean me? I haven't said a word all evening!
+- n: 6
+  speaker: 小张
+  hanzi: 猫 个 故事 我 写 好 了 ， 四十 条 闲话 ， 我 拣 了 廿 条 。
+  en: I've written up the story of the cat. There were forty messages, and I picked twenty.
+- n: 7
+  speaker: Sam
+  hanzi: 五 楼 爷叔 讲 ， 写 伊 可以 ， 覅 写 伊 猛门 。
+  en: The uncle from the fifth floor says we may write about him, but not that he's unreasonable.
+- n: 8
+  speaker: 小张
+  hanzi: 葛末 我 写 ： “ 有 一 位 邻舍 ， 日日 牵记 伊 条 鱼 个 。 ”
+  en: 'Then I''ll put: "One neighbour thinks of nothing but his fish."'
+- n: 9
+  speaker: 阿姨
+  hanzi: 哈哈 ！ 顶脱 了 ！ 搿个 小姑娘 ， 会得 写 ！
+  en: Ha ha! Superb! This girl can write!
+- n: 10
+  speaker: 小李
+  hanzi: 阿姨 ， 暖 鱼 搿 桩 事体 ， 写 勿 写 ？
+  en: What about the warm fish, Auntie? Do we put that in?
+- n: 11
+  speaker: 阿姨
+  hanzi: 勿谈 ， 勿谈 ！ …… 写 是 好 写 个 ， 覅 写 我 名字 。
+  en: No, no, not a word about it! …You may write it, but don't put my name.
+- n: 12
+  speaker: 外孙
+  hanzi: 写 “ 牙 婆 ” 好唻 ！
+  en: Put "Granny Tooth"!
+- n: 13
+  speaker: Sam
+  hanzi: 老王 ， 正宗 勿 正宗 搿 篇 ， 侬 看 过 了 伐 ？ 有 几 个 圈 ？
+  en: Old Wang, have you read the piece about genuine Shanghainese? How many circles?
+- n: 14
+  speaker: 老王
+  hanzi: 一 个 也 呒没 。
+  en: Not one.
+- n: 15
+  speaker: Sam
+  hanzi: 真个 啊 ？ 我 写 得 介 好 啊 ？
+  en: Really? Is it that well written?
+- n: 16
+  speaker: 老王
+  hanzi: …… 红笔 寻勿着 了 。
+  en: …I can't find my red pen.
+- n: 17
+  speaker: 外孙
+  hanzi: 红笔 辣 外婆 搿搭 ！ 伊 囥 辣 绒线 篮头 里 ！
+  en: Grandma's got it! She's hidden it in her wool basket!
+- n: 18
+  speaker: 阿姨
+  hanzi: 小八腊子 ， 啥人 叫 侬 拆穿 个 ！
+  en: You little pest, who told you to give me away!
+- n: 19
+  speaker: 小李
+  hanzi: 我 还有 一 桩 事体 。 年底 个 饭店 侪 订 光 了 ， 阿拉 要 等 到 明年 九月 再 结婚 。
+  en: There's something else. Every restaurant's booked out for the end of the year. We'll have to wait till September to
+    get married.
+- n: 20
+  speaker: 小李
+  hanzi: 小林 笃坦 得来 ， 我 倒 急 得 神志无主 。
+  en: Xiao Lin's perfectly calm about it, but I'm so upset I don't know what I'm doing.
+- n: 21
+  speaker: 阿姨
+  hanzi: 九月 好 ， 勿 冷 勿 热 。 侬 急 点 啥 ， 人 又 勿 会得 逃 走 ！
+  en: September's good, neither cold nor hot. What's the hurry? She's not going to run away!
+- n: 22
+  speaker: 小张
+  hanzi: 搿搭 还 空 了 一 块 ， 摆 啥 好 呢 ？
+  en: There's still a space here. What shall we put in it?
+- n: 23
+  speaker: 老王
+  hanzi: …… 我 手机 里 有 张 照片 ， 五一 拍 个 。
+  en: …There's a picture on my phone. I took it on May Day.
+- n: 24
+  speaker: Text
+  hanzi: 大家 围 过来 看 。 照片 浪 ， 阿姨 立 辣 船 浪 笑 ， 头发 七高八低 。
+  en: Everyone gathers round to look. In the picture the auntie's standing on the boat, laughing, with her hair all over
+    the place.
+- n: 25
+  speaker: 小张
+  hanzi: 喔唷 ， 笑 得 几化 好 ！ 老伯伯 ， 侬 眼火 真 准 ！
+  en: Oh, what a lovely smile! You've a good eye, Mr Wang!
+- n: 26
+  speaker: 阿姨
+  hanzi: 勿 许 印 ！ 头发 像 只[ʦᴀʔ55] 鸡毛掸帚 ， 退招势 煞 了 ！
+  en: You're not printing that! My hair's like a feather duster. How embarrassing!
+- n: 27
+  speaker: Text
+  hanzi: 呒没 人 响 。 外头 风 大 ， 锅子 里 个 粥 开 了 。
+  en: Nobody speaks. Outside the wind's blowing; in the pot the rice has come to the boil.
+- n: 28
+  speaker: 阿姨
+  hanzi: …… 要 印 末 ， 印 得 小 一眼 。
+  en: …If you must print it, print it small.
+notes:
+- ref: 1
+  topic: grammar
+  text: '定规要弄好个 (进修 53): 定规 before the verb, 个 at the end to close the matter.'
+- ref: 4
+  topic: culture
+  text: The second 饭泡粥 is a person (进修 52). Old Wang knows at once which one.
+- ref: 7
+  topic: vocab
+  text: 猛门 (进修 54).
+- ref: 8
+  topic: culture
+  text: '牵记 "to miss, to think fondly of" (lesson 1 of this part): saying it politely says it all the same.'
+- ref: 10
+  topic: vocab
+  text: 'The warm fish and Granny Tooth: the telephone''s inventions (进修 53).'
+- ref: 11
+  topic: grammar
+  text: '写是好写个 "as for writing it, you may": verb + 是 + verb, a yes with a condition behind it (进修 9).'
+- ref: 13
+  topic: vocab
+  text: 正宗 (进修 55), 圈 (进修 51).
+- ref: 18
+  topic: vocab
+  text: 拆穿 (进修 51).
+- ref: 20
+  topic: vocab
+  text: 笃坦 (进修 55) against 神志无主 (进修 54).
+- ref: 21
+  topic: grammar
+  text: '急点啥 "what''s the hurry?": adjective + 点啥 (进修 51).'
+- ref: 23
+  topic: culture
+  text: May Day at Zhujiajiao (进修 35). The boy saw then what was on that telephone.
+- ref: 25
+  topic: vocab
+  text: '眼火 (进修 53): the aim of the eye, here of a photographer.'
+- ref: 26
+  topic: vocab
+  text: 退招势 (进修 51) + 煞了.
+- ref: 28
+  topic: grammar
+  text: '要印末，印得小一眼: V末 "if it must be", a consent that keeps its dignity (进修 23).'
+new_words: []
+exercises:
+  translate:
+  - hanzi: 今朝 夜里 定规 要 弄 好 。
+    en: It absolutely must be finished tonight.
+  - hanzi: 饭店 侪 订 光 了 ， 只好 等 到 九月 。
+    en: All the restaurants are booked out, so we'll have to wait till September.
+  - hanzi: 侬 囥 个 物事 ， 拨 小囡 拆穿 了 。
+    en: The child's given away what you were hiding.
+  - hanzi: 要 去 末 ， 早点 去 ， 覅 弄 到 夜里 。
+    en: If you must go, go early, and don't leave it till night.
+  - hanzi: 搿 句 闲话 顶脱 了 ， 啥人 想 出来 个 ？
+    en: That's a superb line. Who thought of it?
+  fill:
+  - hanzi: 人家 小囡 来 问 ， 侬 覅 介 ＿ ， 好好叫 讲 。
+    en: When a child comes and asks, don't be so unreasonable. Speak nicely.
+    answer: 猛门
+  - hanzi: 大家 侪 帮 我 过 生日 ， 我 心里 老 ＿ 个 。
+    en: Everyone celebrated my birthday, and it warmed my heart.
+    answer: 焐心
+  - hanzi: 侬 来 得 ＿ ， 茶 刚刚 泡 好 。
+    en: 'You''ve come at just the right moment: the tea''s just made.'
+    answer: 贴准
+  - hanzi: 伊 辣 市区 住 了 十 年 ， 上海 闲话 讲 得 老 ＿ 个 。
+    en: She's lived in town for ten years, and her Shanghainese is the real thing.
+    answer: 正宗
+  - hanzi: 一 听见 电话 响 ， 伊 ＿ 跑 过去 。
+    en: As soon as she heard the phone she rushed to it.
+    answer: 来煞勿及
+  say:
+  - hanzi: 勿 许 印 ！
+    en: You're not printing that!
+  - hanzi: 侬 急 点 啥 ！
+    en: What's the hurry?
+  - hanzi: 摆 啥 好 呢 ？
+    en: What shall we put?

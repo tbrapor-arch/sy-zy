@@ -1,0 +1,259 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 61
+title:
+  en: New Year shopping
+  hanzi: 买 小菜
+genre: diary
+review: false
+setting: Three mornings at the market before Chinese New Year. The auntie has given Sam a list and an empty trolley. He
+  keeps a notebook.
+dialogue:
+- n: 1
+  speaker: Sam
+  hanzi: 年 廿六 。 阿姨 拨 我 一 张 单子 ， 叫 我 三 个 早浪 买 好 。
+  en: The twenty-sixth. The auntie's given me a list and told me to have it all bought in three mornings.
+- n: 2
+  speaker: Sam
+  hanzi: 伊 讲 ： 贵 个 覅 买 ， 便宜 个 也 覅 买 。
+  en: 'She said: "Don''t buy what''s dear, and don''t buy what''s cheap either."'
+- n: 3
+  speaker: Sam
+  hanzi: 咸菜 一 斤 。 摊头 老板 问 ： 炒 毛豆 ， 还是 烧 黄鱼 ？ 我 讲 ： 侪 要 。
+  en: 'Salted greens, one jin. The stallholder asked: "To fry with green soya beans, or to cook with yellow croaker?" I
+    said both.'
+- n: 4
+  speaker: Sam
+  hanzi: 绿豆芽 半 斤 ， 要 拣 短 个 。 豆腐衣 五 张 ， 覅 压破 。
+  en: 'Bean sprouts, half a jin: choose the short ones. Bean curd skin, five sheets: don''t crush them.'
+- n: 5
+  speaker: Sam
+  hanzi: 卷心菜 要 拣 扁 个 ， 圆 个 勿 甜 。 搿 是 旁边 一 位 阿婆 教 我 个 。
+  en: 'Cabbage: take the flat ones, the round ones aren''t sweet. An old woman beside me taught me that.'
+- n: 6
+  speaker: Sam
+  hanzi: 洋山芋 搭 芋艿头 ， 我 分勿清 。 阿婆 又 讲 ： 有 毛 个 是 芋艿头 ！
+  en: 'Potatoes and taros: I couldn''t tell which was which. "The hairy ones are taros!" said the old woman.'
+- n: 7
+  speaker: Sam
+  hanzi: 荸荠 斤 把 。 汏 清爽 ， 皮 削脱 ， 雪白 ， 咬 一 口 ， 又 脆 又 甜 。
+  en: Water chestnuts, about a jin. Wash them, peel them, and they're snow-white. You bite into one, and it's crisp and
+    sweet.
+- n: 8
+  speaker: Sam
+  hanzi: 年 廿七 。 今朝 买 鱼 咾 虾 。 地浪 侪 是 水 ， 我 着错 鞋子 了 。
+  en: The twenty-seventh. Today it was fish and prawns. The floor was all water, and I'd put on the wrong shoes.
+- n: 9
+  speaker: Sam
+  hanzi: 黄鳝 辣 盆 里 游来游去 ， 我 头 一 眼 当仔 是 蛇 。
+  en: The eels were swimming round in a basin. At first glance I took them for snakes.
+- n: 10
+  speaker: Sam
+  hanzi: 螺蛳 有个 ， 老板 劝 我 覅 买 ： 清明 前头 个 螺蛳 顶 奘 ， 现在 忒 早 。
+  en: 'There were river snails, but the man advised me not to: they''re at their fattest just before Qingming, and it''s
+    too early now.'
+- n: 11
+  speaker: Sam
+  hanzi: 甲鱼 我 问 了 问 价钿 ， 就 走 开 了 。
+  en: I asked the price of a turtle, and walked on.
+- n: 12
+  speaker: Sam
+  hanzi: 黄鱼鲞 两 条 ， 阿姨 要 用 伊 烧 肉 。 闻 一 闻 ， 是 臭 个 ， 烧 出来 是 香 个 。
+  en: 'Two dried croakers: the auntie cooks them with pork. They stink when you smell them and are delicious when they''re
+    cooked.'
+- n: 13
+  speaker: Sam
+  hanzi: 虾 要 拣 活 个 ， 两 斤 多 一眼 ， 油爆虾 用 。 有 一 只[ʦᴀʔ55] 跳 出来 ， 跳 到 我 袋袋 里 。
+  en: Prawns, live ones, a bit over two jin, for frying. One of them jumped out and landed in my pocket.
+- n: 14
+  speaker: Sam
+  hanzi: 年 廿八 。 蹄髈 一 只[ʦᴀʔ55] ， 三 斤 上下 。 师傅 讲 ： 后脚 肉 多 ， 前脚 好吃 。
+  en: The twenty-eighth. A leg of pork, three jin or so. "There's more meat on the hind leg," said the butcher, "but the
+    front one tastes better."
+- n: 15
+  speaker: Sam
+  hanzi: 单子 浪 还 写 了 “ 门腔 两 根 ” 。 门腔 是 啥 ？ 我 问 师傅 。
+  en: The list also said "two 门腔". What's that? I asked the butcher.
+- n: 16
+  speaker: Sam
+  hanzi: 师傅 勿响 ， 舌头 伸 出来 拨 我 看 。
+  en: He didn't say a word. He put out his tongue and showed me.
+- n: 17
+  speaker: Sam
+  hanzi: 原来 “ 舌头 ” 个 “ 舌 ” ， 声音 搭 “ 折[zəʔ12] 本 ” 个 “ 折[zəʔ12] ” 一样 ， 做 生意 个 人 勿 欢喜 讲 。
+  en: It turns out that 舌 "tongue" sounds like 折 in "to lose money", and people in business don't care to say it.
+- n: 18
+  speaker: Sam
+  hanzi: 着末脚 一 样 ： 白乌龟 一 只[ʦᴀʔ55] 。 搿个 我 懂 ， 白 个 乌龟 。
+  en: 'Last item: one 白乌龟. I understood that one: a white tortoise.'
+- n: 19
+  speaker: Sam
+  hanzi: 小菜场 里 呒没 。 我 跑 了 三 个 地方 ， 着末脚 辣 花鸟 市场 寻着 一 只[ʦᴀʔ55] 小 个 。
+  en: The market had none. I went to three places and finally found a small one at the bird and flower market.
+- n: 20
+  speaker: Sam
+  hanzi: 颜色 是 绿 个 。 老板 讲 ， 白 个 伊 从来 呒没 看见 过 。
+  en: It was green. The owner said he'd never seen a white one in all his life.
+- n: 21
+  speaker: 阿姨
+  hanzi: 白乌龟 是 鹅 呀 ！ 啥人 叫 侬 买 真个 乌龟 ！ 搿 只[ʦᴀʔ55] 众牲 ， 摆 辣 屋里 做啥 ？ ！
+  en: 白乌龟 is a goose! Who told you to buy a real tortoise! What am I to do with this creature in the house?!
+- n: 22
+  speaker: Sam
+  hanzi: 上海 闲话 里 ， “ 鹅 ” 搭 “ 我 ” 声音 一样 个 。 “ 杀 鹅 ” ， “ 吃 鹅 ” ， 听 起来 忒 吓人 ， 就 换 了 一 个 名字 。
+  en: 'In Shanghainese 鹅 "goose" sounds the same as 我 "I". "Kill a goose", "eat a goose": it''s too frightening to hear,
+    so it was given another name.'
+- n: 23
+  speaker: Sam
+  hanzi: 外孙 开心 煞 了 ， 帮 乌龟 倒 了 一 盆 水 ， 还 取 了 一 个 名字 ， 叫 “ 蹄髈 ” 。
+  en: 'The grandson was delighted. He poured the tortoise a basin of water and gave it a name: "Pork Leg".'
+- n: 24
+  speaker: Sam
+  hanzi: 单子 浪 我 自家 加 了 一 句 ： 十八 样 物事 ， 买 对 十七 样 ， 还有 一 样 ， 勿 好 吃 。
+  en: 'I''ve added a line of my own to the list: eighteen items, seventeen right, and one not for eating.'
+notes:
+- ref: 1
+  topic: culture
+  text: '年廿六: the twenty-sixth of the last lunar month. The last days before the New Year are counted like this up to 年三十.'
+- ref: 3
+  topic: vocab
+  text: '咸菜 {咸菜}: leaf mustard in brine, green and sour. 毛豆 {毛豆} "young soya beans".'
+- ref: 4
+  topic: vocab
+  text: '绿豆芽 {绿豆芽} "mung bean sprouts"; 豆腐衣 {豆腐衣}: the skin that forms on hot soya milk, dried in sheets.'
+- ref: 5
+  topic: vocab
+  text: 卷心菜 {卷心菜} "cabbage with a rolled heart".
+- ref: 6
+  topic: vocab
+  text: '洋山芋 {洋山芋} "foreign sweet potato": the potato. 芋艿头 {芋艿头} "taro".'
+- ref: 7
+  topic: grammar
+  text: '斤把 "about a jin": measure + 把 for a rough quantity. 荸荠 {荸荠} "water chestnut".'
+- ref: 9
+  topic: vocab
+  text: 黄鳝 {黄鳝} "rice-field eel".
+- ref: 11
+  topic: vocab
+  text: 甲鱼 {甲鱼} "soft-shelled turtle", a costly dish.
+- ref: 12
+  topic: vocab
+  text: 黄鱼鲞 {黄鱼鲞} "salted and dried croaker".
+- ref: 13
+  topic: grammar
+  text: 两斤多一眼 "a bit over two jin"; 三斤上下 (line 14) "three jin or so".
+- ref: 14
+  topic: vocab
+  text: '蹄髈 {蹄髈}: the upper part of the pig''s leg, braised whole for the New Year.'
+- ref: 15
+  topic: culture
+  text: 门腔 {门腔} "tongue" of a pig or an ox. The other way round the bad luck is the cheerful 赚头 (进修 52), also used for a
+    pig's tongue.
+- ref: 18
+  topic: vocab
+  text: '白乌龟 {白乌龟}: said for the goose, whatever the dictionary of zoology thinks.'
+- ref: 21
+  topic: vocab
+  text: '众牲 {众牲} "beast, creature": of an animal it scolds gently, of a person it is a grave insult.'
+- ref: 22
+  topic: culture
+  text: 'Words that change because of a sound: 鹅, 舌. The lane''s little book will want a page on them.'
+new_words:
+- hanzi: 咸菜
+  en: salted greens
+- hanzi: 毛豆
+  en: green soya beans
+- hanzi: 绿豆芽
+  en: bean sprouts
+- hanzi: 豆腐衣
+  en: bean curd skin
+- hanzi: 卷心菜
+  en: cabbage
+- hanzi: 洋山芋
+  en: potato
+- hanzi: 芋艿头
+  en: taro
+- hanzi: 荸荠
+  en: water chestnut
+- hanzi: 黄鳝
+  en: rice-field eel
+- hanzi: 甲鱼
+  en: soft-shelled turtle
+- hanzi: 黄鱼鲞
+  en: dried croaker
+- hanzi: 蹄髈
+  en: leg of pork
+- hanzi: 油爆虾
+  en: fried prawns
+- hanzi: 白乌龟
+  en: goose
+- hanzi: 门腔
+  en: (pig's) tongue
+- hanzi: 众牲
+  en: beast, creature
+- hanzi: 单子
+  en: list
+- hanzi: 压破
+  en: to crush
+- hanzi: 分勿清
+  en: cannot tell apart
+- hanzi: 削脱
+  en: to peel off
+- hanzi: 游来游去
+  en: to swim to and fro
+- hanzi: 蛇
+  en: snake
+- hanzi: 上下
+  en: or so
+- hanzi: 后脚
+  en: hind leg
+- hanzi: 前脚
+  en: front leg
+- hanzi: 乌龟
+  en: tortoise
+- hanzi: 花鸟
+  en: flowers and birds
+- hanzi: 鹅
+  en: goose
+- hanzi: 吓人
+  en: frightening
+- hanzi: 虾
+  en: prawn
+- hanzi: 黄鱼
+  en: yellow croaker
+- hanzi: 舌
+  en: tongue (the character)
+exercises:
+  translate:
+  - hanzi: 荸荠 买 斤 把 就 够 了 。
+    en: About a jin of water chestnuts will do.
+  - hanzi: 洋山芋 搭 芋艿头 ， 我 总归 分勿清 。
+    en: I can never tell potatoes from taros.
+  - hanzi: 蹄髈 要 炖 三 个 钟头 ， 覅 急 。
+    en: Leg of pork has to stew for three hours, don't be in a hurry.
+  - hanzi: 价钿 问 了 一 问 ， 伊 就 走 了 。
+    en: She asked the price and walked off.
+  - hanzi: 豆腐衣 看看叫 拿 ， 覅 压破 ！
+    en: Take care with the bean curd skin, don't crush it!
+  fill:
+  - hanzi: ＿ 炒 毛豆 ， 夏天 吃 粥 顶 好 。
+    en: 'Salted greens fried with soya beans: the best thing with rice porridge in summer.'
+    answer: 咸菜
+  - hanzi: 单子 浪 写 个 ＿ ， 就 是 鹅 。
+    en: What the list calls that is a goose.
+    answer: 白乌龟
+  - hanzi: 皮 ＿ 再 吃 ， 汏 清爽 也 勿来三 。
+    en: 'Peel it before you eat it: washing isn''t enough.'
+    answer: 削脱
+  - hanzi: 双胞胎 面孔 一样 ， 我 总归 ＿ 。
+    en: The twins have the same face, and I can never tell them apart.
+    answer: 分勿清
+  - hanzi: 辣 橱 下头 着生头里 看见 一 只[ʦᴀʔ55] 老虫 ， 真 ＿ ！
+    en: 'Suddenly seeing a mouse under the cupboard: how frightening!'
+    answer: 吓人
+  say:
+  - hanzi: 要 活 个 ！
+    en: I want live ones!
+  - hanzi: 贵 个 覅 买 。
+    en: Don't buy what's dear.
+  - hanzi: 门腔 是 啥 ？
+    en: What's 门腔?

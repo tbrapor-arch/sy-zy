@@ -1,0 +1,206 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 70
+title:
+  en: The cousin from Lyon
+  hanzi: 走 一 走
+genre: review
+review: true
+setting: The last weekend of April. Sam's cousin Claire is in Shanghai for a week. She's learnt some Shanghainese from his
+  letters; Xiao Zhang and A-Qiang come along, and Sam plays the guide in the streets of the old concessions.
+dialogue:
+- n: 1
+  speaker: Sam
+  hanzi: Claire ， 侬 当心 脚 下头 ， 搿 是 弹硌路 ， 侬 双 鞋子 跟 忒 高 。
+  en: Mind your feet, Claire, these are cobbles, and your heels are too high.
+- n: 2
+  speaker: Claire
+  hanzi: 我 吃得消 ！ Sam ， 信 里 侬 教 我 个 闲话 ， 我 今朝 侪 要 用 一 遍 。
+  en: I can take it! I'm going to use everything you've taught me in your letters today, Sam.
+- n: 3
+  speaker: 小张
+  hanzi: 伊 讲 得 几化 好 ！ 有 眼 法国 来路 ， 不过 蛮 正宗 。
+  en: How well she speaks! There's something French in it, but it's the real thing.
+- n: 4
+  speaker: Sam
+  hanzi: 朝 前头 看 ， 搿 幢 是 花园洋房 。 听说 从前 是 一 个 董事长 个 ， 后首来 住 了 十二 家 人家 。
+  en: 'Look ahead: that''s a villa with a garden. I''ve heard it belonged to a company chairman, and that later twelve families
+    lived in it.'
+- n: 5
+  speaker: 阿强
+  hanzi: 楼梯 浪 有 十二 只[ʦᴀʔ55] 电灯 ， 十二 只[ʦᴀʔ55] 朴落 。 啥人 上去 ， 开 啥人 自家 个 灯 。
+  en: There were twelve lamps on the stairs, with twelve plugs. Whoever went up switched on their own.
+- n: 6
+  speaker: Claire
+  hanzi: 真个 啊 ？ 搿 勿 是 滑稽戏 啊 ？
+  en: Really? Isn't that out of a comedy?
+- n: 7
+  speaker: Sam
+  hanzi: 是 真个 。 老早 末 ， 十二 家 人家 一道 用 一 间 灶披间 ； 现在 末 ， 一 杯 咖啡 四十八 块 。
+  en: It's true. In the old days twelve families shared one kitchen; now a cup of coffee costs forty-eight yuan.
+- n: 8
+  speaker: 小张
+  hanzi: 就 是 搿 爿 咖啡馆 ！ 侬 看 牌子 ： 老叶 可可 。
+  en: 'This is the very café! Look at the sign: Old Ye''s cocoa.'
+- n: 9
+  speaker: 老叶
+  hanzi: 小姐 ， 尝尝 看 ！ 里向 有 一 滴 白兰地 ， 开 车子 个 人 覅 吃 。
+  en: Have a taste, miss! There's a drop of brandy in it, not for drivers.
+- n: 10
+  speaker: Claire
+  hanzi: …… 嗲 得来 ！
+  en: …It's divine!
+- n: 11
+  speaker: 老叶
+  hanzi: 啥人 教 伊 个 ？ ！
+  en: Who taught her that?!
+- n: 12
+  speaker: Claire
+  hanzi: 老板 ， 几钿 ？ 我 来 付 ！ 我 派头一六 ！
+  en: How much is it? I'm paying! I'm doing things in style!
+- n: 13
+  speaker: 阿强
+  hanzi: Claire ， 侬 搿 句 闲话 从 啥地方 学 来 个 ？
+  en: Where did you pick that up, Claire?
+- n: 14
+  speaker: Claire
+  hanzi: 收音机 里 ！ Sam 拿 节目 侪 发 拨 我 ， 我 辣 法国 一 头 烧 小菜 一 头 听 。
+  en: From the radio! Sam sends me all the programmes, and I listen in Lyon while I cook.
+- n: 15
+  speaker: Text
+  hanzi: 四 个 人 朝 前头 走 ， 走 到 一 只[ʦᴀʔ55] 大厦 门口 。 里向 有 人 辣 拉 梵哑铃 。
+  en: The four walk on till they come to the door of a big building. Inside someone's playing the violin.
+- n: 16
+  speaker: Sam
+  hanzi: 搿搭 从前 是 俱乐部 。 阿姨 讲 ， 伊 个 爷 辣 里向 揩 过 地板 ， 用 个 是 腊克 。
+  en: This used to be a club. The auntie says her father polished the floors here, with lacquer.
+- n: 17
+  speaker: Claire
+  hanzi: 阿姨 ？ 就 是 信 里 搿个 阿姨 啊 ？ 我 啥 辰光 好 看见 伊 ？
+  en: The auntie? The one in your letters? When can I see her?
+- n: 18
+  speaker: 小张
+  hanzi: 今朝 夜里 。 伊 三 日天 前头 就 开始 烧 了 ， 搁落三姆 侪 为仔 侬 。
+  en: This evening. She started cooking three days ago, and the whole lot's for you.
+- n: 19
+  speaker: 阿强
+  hanzi: 侬 肚皮 空 好 伐 ？ 伊 讲 “ 再 吃 一眼眼 ” ， 就 是 再 吃 三 碗 。
+  en: Have you kept some room? When she says "just a tiny bit more", it means three more bowls.
+- n: 20
+  speaker: Claire
+  hanzi: 我 晓得 个 ， Sam 信 里 写 过 ！
+  en: I know, Sam put it in a letter!
+- n: 21
+  speaker: Text
+  hanzi: 转去 个 路 浪 ， Sam 远兜转 ， 兜 到 河浜 旁边 。 路灯 亮 了 ， 霓虹灯 也 亮 了 。
+  en: On the way back Sam goes a long way round, by the creek. The street lamps have come on, and the neon too.
+- n: 22
+  speaker: Claire
+  hanzi: Sam ， 侬 几时 转来 ？ 我 是 讲 ， 转 法国 。
+  en: When are you coming back, Sam? I mean, to France.
+- n: 23
+  speaker: Sam
+  hanzi: 我 …… 旧年 夏天 我 对 自家 讲 ， 再 过 一 年 。 前年 夏天 也 是 搿能 讲 个 。
+  en: 'I… Last summer I told myself: one more year. I said the same the summer before.'
+- n: 24
+  speaker: Claire
+  hanzi: 侬 勿 用 讲 。 我 走 了 一 日天 ， 看 仔 ， 吃 仔 ， 听 仔 ， 我 就 懂 了 。
+  en: You needn't say. I've been walking all day, I've seen and eaten and listened, and I understand.
+- n: 25
+  speaker: 小张
+  hanzi: 喔唷 ， 弄堂 口 有 人 立 辣海 ！ 是 阿姨 ， 还 有 老王 。
+  en: Oh, there's someone standing in the gateway! It's the auntie, and Old Wang too.
+- n: 26
+  speaker: 阿姨
+  hanzi: 来 了 来 了 ！ 小姑娘 ， 路 浪 吃力 伐 ？ 肚皮 饿 伐 ？ 豪𢜶 进来 ！
+  en: Here they are! Are you tired, my dear? Are you hungry? Come in, come in!
+- n: 27
+  speaker: Claire
+  hanzi: 阿姨 ， 侬 好 ！ 我 是 Sam 爷叔 个 囡儿 。 …… 我 认得 侬 ， 认得 三 年 了 ！
+  en: 'How do you do, Auntie! I''m Sam''s uncle''s daughter. …I know you: I''ve known you for three years!'
+- n: 28
+  speaker: Text
+  hanzi: 阿姨 看看 伊 ， 又 看看 Sam ， 伸 出 手 来 ， 拉牢 伊 。
+  en: The auntie looks at her, looks at Sam, holds out her hand and takes hers.
+- n: 29
+  speaker: 阿姨
+  hanzi: …… 瘦 得来 ！ 圆台面 摆 好 了 ， 坐 当中 ！
+  en: …You're so thin! The round table's laid. You sit in the middle!
+notes:
+- ref: 1
+  topic: vocab
+  text: 弹硌路 (进修 64), 跟 "heel" (进修 66).
+- ref: 3
+  topic: vocab
+  text: '来路, 正宗 (进修 55): of accents, as of goods.'
+- ref: 4
+  topic: grammar
+  text: '听说从前是…，后首来…: reported history (进修 67). 董事长 (进修 67).'
+- ref: 5
+  topic: culture
+  text: 'Twelve lamps for one staircase: each family paid for its own electricity, so each had its own switch. 朴落 (进修 64).'
+- ref: 7
+  topic: grammar
+  text: '老早末…；现在末…: then and now (进修 65).'
+- ref: 8
+  topic: vocab
+  text: '老叶可可: Lili kept the name (进修 65), and Mr Ye seems to have moved in.'
+- ref: 12
+  topic: vocab
+  text: 派头一六 (进修 68).
+- ref: 15
+  topic: vocab
+  text: 大厦 (进修 64), 梵哑铃 and, in line 16, 俱乐部 (进修 66).
+- ref: 16
+  topic: culture
+  text: The auntie's father, of the ten peanuts (进修 17).
+- ref: 18
+  topic: vocab
+  text: 搁落三姆 (进修 68); 为仔 "for the sake of".
+- ref: 19
+  topic: culture
+  text: '再吃一眼眼: Sam''s arithmetic in 进修 31.'
+- ref: 21
+  topic: vocab
+  text: 远兜转, 河浜, 路灯 (进修 69).
+- ref: 24
+  topic: grammar
+  text: '看仔，吃仔，听仔，我就懂了: three times V仔, then the result (进修 66).'
+- ref: 29
+  topic: culture
+  text: She says to Claire what she said to Xiao Zhang on her return (进修 49).
+new_words: []
+exercises:
+  translate:
+  - hanzi: 听说 搿 幢 花园洋房 ， 从前 是 俱乐部 。
+    en: I've heard that this villa used to be a club.
+  - hanzi: 老早 末 呒没 人 来 ， 现在 末 轧 得来 。
+    en: Nobody used to come here; now it's so crowded.
+  - hanzi: 阿姨 烧 了 三 日天 ， 侪 是 为仔 侬 。
+    en: The auntie's been cooking for three days, and all for you.
+  - hanzi: 看 仔 电影 ， 再 去 吃 刨冰 。
+    en: We'll see the film first, then go for a shaved ice.
+  - hanzi: 笔直 走 五 分钟 ， 伊 远兜转 ， 走 了 半 个 钟头 。
+    en: It's five minutes if you go straight. He went the long way round and took half an hour.
+  fill:
+  - hanzi: 楼浪 有 人 辣 拉 ＿ ， 好听 得来 。
+    en: Someone upstairs is playing the violin, and it's lovely.
+    answer: 梵哑铃
+  - hanzi: 房间 里 个 物事 ， ＿ 侪 搬 光 了 。
+    en: The things in the room, the whole lot, have been moved out.
+    answer: 搁落三姆
+  - hanzi: 搿 桩 事体 昨日 ＿ 了 ， 下个礼拜 就 开始 。
+    en: The matter was settled yesterday, and we start next week.
+    answer: 敲定
+  - hanzi: 冬天 屋里 有 ＿ ， 一眼 也 勿 冷 。
+    en: In winter there's a radiator in the flat, and it isn't cold at all.
+    answer: 水汀
+  - hanzi: 客人 吃 罗宋汤 ， 还 要 一 客 ＿ 。
+    en: The guest had the soup, and wanted a breaded cutlet too.
+    answer: 炸猪排
+  say:
+  - hanzi: 我 认得 侬 ！
+    en: I know you!
+  - hanzi: 侬 几时 转 法国 ？
+    en: When are you going back to France?
+  - hanzi: 侪 是 为仔 侬 。
+    en: It's all for you.

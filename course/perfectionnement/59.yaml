@@ -1,0 +1,251 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 59
+title:
+  en: At the tailor
+  hanzi: 旗袍
+genre: dialogue
+review: false
+setting: 'Mid-December, the shop of old Master Zhou, tailor for forty years, who approves of nothing ready-made. Mrs Chen
+  has brought her own qipao of 1975 to be altered: her granddaughter''s wedding photographs are to be taken next month.'
+dialogue:
+- n: 1
+  speaker: 裁缝
+  hanzi: 陈师母 ， 长远勿见 ！ 今朝 做 啥 ？
+  en: Mrs Chen, it's been a long time! What can I make you today?
+- n: 2
+  speaker: 陈师母
+  hanzi: 勿 是 做 ， 是 改 。 搿 件 旗袍 ， 是 侬 师傅 做 个 ， 几十 年 了 。
+  en: Not make, alter. Your master made this qipao, decades ago.
+- n: 3
+  speaker: 裁缝
+  hanzi: 让 我 看看 …… 夹里 是 真丝 个 ， 领头 三 层 ， 纽子 一 粒 一 粒 是 手 做 个 。 啧啧啧 ！
+  en: Let me see… Lined with silk, three layers in the collar, every button made by hand. Tut, tut, tut!
+- n: 4
+  speaker: 裁缝
+  hanzi: 现在 啥人 还 做得出 ！ 外头 卖 个 旗袍 ， 赛过 被单 开 了 两 只[ʦᴀʔ55] 洞 ！
+  en: Who can still make a thing like that? What they sell now is a bed sheet with two holes in it!
+- n: 5
+  speaker: 小林
+  hanzi: 师傅 ， 我 身浪 搿 件 羊毛衫 ， 就 是 外头 买 个 ……
+  en: This cardigan I've got on came from a shop, Master…
+- n: 6
+  speaker: 裁缝
+  hanzi: 小姐 ， 我 看出来 了 。 我 呒没 讲 ， 是 客气 。
+  en: I can see that, miss. I was too polite to mention it.
+- n: 7
+  speaker: 陈师母
+  hanzi: 覅 听 伊 ， 伊 就 是 搿 张 嘴 。 周师傅 ， 外甥囡 个 小囡 拍 结婚 照片 ， 我 要 着 搿 件 。
+  en: Take no notice, he's all tongue. Master Zhou, my granddaughter's having her wedding pictures taken, and I want to
+    wear this.
+- n: 8
+  speaker: 裁缝
+  hanzi: 侬 着 辣海 我 看看 。 手 放 下来 ， 人 立 直 …… 嗯 。
+  en: Put it on and let me look. Hands down, stand straight… Hm.
+- n: 9
+  speaker: 陈师母
+  hanzi: 哪能 ？ 讲 真 闲话 ！
+  en: Well? The truth!
+- n: 10
+  speaker: 裁缝
+  hanzi: 腰身 紧 了 一 寸 ， 袖子管 长 了 半 寸 。 人 末 ， 还 是 老样子 。
+  en: It's an inch too tight at the waist and half an inch too long in the sleeve. The lady's just the same as ever.
+- n: 11
+  speaker: 小林
+  hanzi: 哈哈 ， 周师傅 ， 侬 倒 会得 讲 闲话 ！
+  en: Ha ha! You do have a way with words, Master Zhou!
+- n: 12
+  speaker: 陈师母
+  hanzi: 腰身 放出来 一 寸 ， 有 料作 伐 ？
+  en: 'Let the waist out an inch: is there enough cloth?'
+- n: 13
+  speaker: 裁缝
+  hanzi: 有 个 。 老底子 师傅 做 衣裳 ， 两边 侪 留 好 辣海 ， 晓得 人 要 胖 个 。
+  en: There is. The old masters always left some on both sides. They knew people get fatter.
+- n: 14
+  speaker: 裁缝
+  hanzi: 袖子管 收进去 ， 做 两 只[ʦᴀʔ55] 褶裥 就 看勿出 了 。
+  en: I'll take the sleeves up with two pleats, and nobody will see.
+- n: 15
+  speaker: 小林
+  hanzi: 外婆 ， 侬 看 搿 块 料作 ， 细洁 得来 ， 摸 上去 像 水 一样 ！
+  en: Look at this stuff, Grandma, how fine it is! It feels like water!
+- n: 16
+  speaker: 裁缝
+  hanzi: 小姐 眼光 好 。 搿 是 真丝 ， 杭州 来 个 。 旁边 埃 块 是 灯心绒 ， 做 罩衫 顶 暖热 。
+  en: You've a good eye, miss. That's silk, from Hangzhou. The one beside it is corduroy, the warmest for a jacket.
+- n: 17
+  speaker: 小林
+  hanzi: 我 小 辰光 ， 外婆 帮 我 做 过 一 条 百裥裙 ， 还有 一 只[ʦᴀʔ55] 大红 个 蝴蝶结 。
+  en: When I was small Grandma made me a pleated skirt, and a bright red bow.
+- n: 18
+  speaker: 陈师母
+  hanzi: 侬 着 了 三 日天 ， 就 爬 树 钩破 了 。
+  en: You wore it for three days, then climbed a tree and tore it.
+- n: 19
+  speaker: 小林
+  hanzi: 外婆 ！
+  en: Grandma!
+- n: 20
+  speaker: 裁缝
+  hanzi: 小姐 ， 侬 结婚 着 啥 ？ 外头 租 个 白 纱 ？
+  en: And what are you getting married in, miss? A hired white dress?
+- n: 21
+  speaker: 小林
+  hanzi: 白 个 是 租 个 。 还有 一 件 ， 蓝 个 旗袍 ， 我 买 好 了 …… 也 是 外头 买 个 。
+  en: The white one's hired. There's a blue qipao too, I've bought it… That's from a shop as well.
+- n: 22
+  speaker: 裁缝
+  hanzi: 侬 拿 得来 。 我 勿 讲 ， 我 光 看 。
+  en: Bring it in. I shan't say anything. I'll only look.
+- n: 23
+  speaker: 陈师母
+  hanzi: 几化 工钿 ？
+  en: How much do I owe you?
+- n: 24
+  speaker: 裁缝
+  hanzi: 侬 搿 件 ， 我 勿 收 。 我 师傅 个 物事 ， 我 摸 一 摸 ， 就 是 工钿 了 。
+  en: For this one, nothing. To have my master's work in my hands is pay enough.
+- n: 25
+  speaker: Text
+  hanzi: 陈师母 拿 绢头 揩 了 揩 眼睛 ， 讲 是 店 里 灰尘 大 。
+  en: Mrs Chen wipes her eyes with a handkerchief and says it's the dust in the shop.
+- n: 26
+  speaker: 裁缝
+  hanzi: 礼拜五 来 拿 。 …… 小姐 ， 搿 件 羊毛衫 ， 纽子 要 落脱 了 ， 脱 下来 ， 我 帮 侬 钉 一 钉 。
+  en: Come for it on Friday. …Miss, that cardigan's about to lose a button. Take it off and I'll sew it on for you.
+notes:
+- ref: 2
+  topic: grammar
+  text: '勿是做，是改 "not make, alter": correcting one word by setting two verbs side by side.'
+- ref: 3
+  topic: vocab
+  text: '夹里 {夹里} "lining". 领头 {领头} "collar": on a qipao it stands up stiffly. 纽子 {纽子} "button".'
+- ref: 4
+  topic: grammar
+  text: 赛过 "just like" opens the comparison; the rest is the tailor's own.
+- ref: 5
+  topic: vocab
+  text: 羊毛衫 {羊毛衫} "woollen cardigan or jumper".
+- ref: 7
+  topic: vocab
+  text: '就是搿张嘴 "it''s just his way of talking". 外甥囡 {外甥囡}: here "my daughter''s daughter"; the word is also used for a sister''s
+    daughter.'
+- ref: 10
+  topic: grammar
+  text: '紧了一 寸, 长了半寸 "an inch too tight, half an inch too long": adjective + 了 + quantity says by how much it is wrong.'
+- ref: 10
+  topic: culture
+  text: The tailor's inch is a third of a foot, about 3.3 centimetres.
+- ref: 10
+  topic: vocab
+  text: 袖子管 {袖子管} "sleeve", beside 袖子 (进修 36).
+- ref: 12
+  topic: grammar
+  text: '放出来一 寸 "let out an inch", 收进去 "take in": the two movements of every alteration.'
+- ref: 14
+  topic: vocab
+  text: 褶裥 {褶裥} "pleat".
+- ref: 15
+  topic: vocab
+  text: '细洁 {细洁} "fine and smooth": of cloth, and of skin.'
+- ref: 16
+  topic: vocab
+  text: '灯心绒 {灯心绒} "corduroy", lamp-wick velvet. 罩衫 {罩衫}: a jacket worn over a padded one.'
+- ref: 17
+  topic: vocab
+  text: '百裥裙 {百裥裙} "skirt of a hundred pleats". 蝴蝶结 {蝴蝶结} "butterfly knot": a bow.'
+- ref: 21
+  topic: culture
+  text: The blue qipao she chose in 进修 36.
+- ref: 22
+  topic: vocab
+  text: '光看 "only look": the auntie''s highest praise (进修 36) is the tailor''s worst threat.'
+- ref: 25
+  topic: vocab
+  text: 绢头 {绢头} "handkerchief".
+new_words:
+- hanzi: 领头
+  en: collar
+- hanzi: 袖子管
+  en: sleeve
+- hanzi: 纽子
+  en: button
+- hanzi: 夹里
+  en: lining
+- hanzi: 百裥裙
+  en: pleated skirt
+- hanzi: 罩衫
+  en: over-jacket
+- hanzi: 羊毛衫
+  en: cardigan, jumper
+- hanzi: 灯心绒
+  en: corduroy
+- hanzi: 绢头
+  en: handkerchief
+- hanzi: 蝴蝶结
+  en: bow
+- hanzi: 褶裥
+  en: pleat
+- hanzi: 细洁
+  en: fine and smooth
+- hanzi: 外甥囡
+  en: granddaughter; niece
+- hanzi: 啧啧啧
+  en: tut-tut
+- hanzi: 做得出
+  en: able to make
+- hanzi: 被单
+  en: bed sheet
+- hanzi: 看出来
+  en: to make out, to see
+- hanzi: 寸
+  en: inch
+- hanzi: 放出来
+  en: to let out
+- hanzi: 收进去
+  en: to take in
+- hanzi: 直
+  en: straight
+- hanzi: 周师傅
+  en: Master Zhou
+- hanzi: 钩破
+  en: to catch and tear
+- hanzi: 钉
+  en: to sew on (a button)
+- hanzi: 嘴
+  en: mouth
+exercises:
+  translate:
+  - hanzi: 搿 件 衣裳 袖子管 长 了 一 寸 。
+    en: This garment's an inch too long in the sleeve.
+  - hanzi: 我 胖 了 ， 腰身 要 放出来 一眼 。
+    en: I've put on weight, the waist needs letting out a little.
+  - hanzi: 搿 块 料作 细洁 ， 做 旗袍 正好 。
+    en: This cloth's fine and smooth, just right for a qipao.
+  - hanzi: 侬 纽子 落脱 了 ， 我 帮 侬 钉 。
+    en: You've lost a button, I'll sew it on for you.
+  - hanzi: 外头 买 个 衣裳 ， 哪能 比得过 师傅 做 个 ！
+    en: How can shop clothes compare with a tailor's?
+  fill:
+  - hanzi: 天 冷 ， ＿ 要 侪 弄 好 。
+    en: 'It''s cold: do up all your buttons.'
+    answer: 纽子
+  - hanzi: 大衣 个 ＿ 坏脱 了 ， 外头 倒 看勿出 。
+    en: The coat's lining is torn, but you can't see it from outside.
+    answer: 夹里
+  - hanzi: 伊 哭 了 ， 我 拿 ＿ 拨 伊 揩 眼睛 。
+    en: She was crying, and I gave her a handkerchief to wipe her eyes.
+    answer: 绢头
+  - hanzi: 小姑娘 头发 浪 戴 了 一 只[ʦᴀʔ55] ＿ 。
+    en: The little girl has a bow in her hair.
+    answer: 蝴蝶结
+  - hanzi: 搿 件 旗袍 是 ＿ 个 ， 只 着 一 趟 ， 勿要 买 。
+    en: 'This qipao is hired: it''s only for one day, no need to buy it.'
+    answer: 租
+  say:
+  - hanzi: 讲 真 闲话 ！
+    en: The truth!
+  - hanzi: 还 是 老样子 。
+    en: Just the same as ever.
+  - hanzi: 覅 听 伊 ！
+    en: Take no notice of him!

@@ -1,0 +1,255 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 54
+title:
+  en: The group chat
+  hanzi: 要紧勿煞
+genre: letter
+review: false
+setting: One evening in November, in the lane's group chat. Baobei the cat has vanished. Old Wang only sends voice messages;
+  the telephone writes them out.
+dialogue:
+- n: 1
+  speaker: 楼浪娘
+  hanzi: 各 位 邻舍 ， 宝贝 勿见脱 了 ！ 白 个 ， 胖 个 。 啥人 看见 ， 讲 一 声 ！
+  en: Neighbours, Baobei has disappeared! White, and fat. If anyone sees him, please say!
+- n: 2
+  speaker: 楼浪娘
+  hanzi: 阿拉 囡儿 哭出乌拉 ， 夜饭 也 勿 肯 吃 。
+  en: My daughter's in tears and won't touch her dinner.
+- n: 3
+  speaker: Sam
+  hanzi: 闲话一句 ！ 我 马上 下去 寻 。
+  en: Say no more! I'm going down to look right now.
+- n: 4
+  speaker: 邻舍
+  hanzi: 一 只[ʦᴀʔ55] 猫 末 ， 有 啥 稀奇勿煞 ！ 肚皮 饿 了 ， 伊 自家 会得 转来 个 。
+  en: It's only a cat, what's so special about it! He'll come back by himself when he's hungry.
+- n: 5
+  speaker: 阿姨
+  hanzi: 五 楼 爷叔 ， 侬 忒 猛门 了 ！ 人家 小囡 急煞 ， 侬 还 讲 搿种 闲话 ！
+  en: That's outrageous, Uncle from the fifth floor! The child's frantic, and you talk like that!
+- n: 6
+  speaker: 邻舍
+  hanzi: 啥人 猛门 ？ 我 屋里 一 条 鱼 呒没 了 ！ 廿八 块 ！ 啥人 赔 ？
+  en: Who's outrageous? There's a fish gone from my flat! Twenty-eight yuan! Who's going to pay?
+- n: 7
+  speaker: 老娘舅
+  hanzi: 覅 吵 ！ 我 来 发调头 ： 三 楼 寻 楼梯 ， 四 楼 寻 阳台 ， 老王 看牢 弄堂 口 。
+  en: 'No quarrelling! I''ll give the orders: third floor, the stairs; fourth floor, the balconies; Old Wang, watch the
+    gateway.'
+- n: 8
+  speaker: 老王
+  hanzi: （ 语音 ） 我 立 辣 弄堂 口 十 分钟 了 。 猫 呒没 ， 风 倒 有 个 。
+  en: (voice message) I've been at the gateway ten minutes. No cat. There's a wind, though.
+- n: 9
+  speaker: Sam
+  hanzi: 我 看见 一 只[ʦᴀʔ55] 白 个 ， 来煞勿及 追 过去 ， 追 到 一 看 ， 是 只[ʦᴀʔ55] 马甲袋 。
+  en: I saw something white and rushed after it. When I caught up with it, it was a carrier bag.
+- n: 10
+  speaker: 外孙
+  hanzi: 哈哈 ， 爷叔 捉牢 一 只[ʦᴀʔ55] 马甲袋 ！
+  en: Ha ha, Uncle's caught a carrier bag!
+- n: 11
+  speaker: 楼浪娘
+  hanzi: 我 寻 得 神志无主 ， 拖鞋 也 着错 了 。 会 勿 会得 跑 到 马路 浪 去 ？
+  en: I've been searching till I don't know what I'm doing, I've even got odd slippers on. Could he have run into the street?
+- n: 12
+  speaker: 小张
+  hanzi: 侬 拿 伊 吃 饭 个 碗 敲敲 看 ！ 英国 隔壁 老太太 就 是 搿能 叫 猫 个 。
+  en: Try tapping his bowl! That's how the old lady next door in England called hers.
+- n: 13
+  speaker: 楼浪囡
+  hanzi: 敲 了 十 分钟 了 ， 只 来 了 一 个 外孙 。
+  en: I've been tapping for ten minutes, and all that came was the auntie's grandson.
+- n: 14
+  speaker: 外孙
+  hanzi: 我 是 来 帮 忙 个 ！
+  en: I came to help!
+- n: 15
+  speaker: 阿姨
+  hanzi: 老王 ， 外头 冷 ， 我 茶 泡 好 辣海 。
+  en: It's cold out there, Old Wang. I've made some tea.
+- n: 16
+  speaker: 老王
+  hanzi: （ 语音 ） 勿要紧 ， 我 勿 冷 。
+  en: (voice message) Never mind, I'm not cold.
+- n: 17
+  speaker: 陈师母
+  hanzi: 老王 啊 ， 人家 翎子 豁 拨 侬 了 ， 侬 接着 伐 ？
+  en: Oh, Old Wang! She's dropped you a hint. Did you catch it?
+- n: 18
+  speaker: 外孙
+  hanzi: 老王 爷爷 ， 搿搭 是 大 群 ， 勿 是 㑚 搭讪头 个 地方 ！
+  en: This is the big group, Grandpa Wang. It isn't for you two to pass the time of day!
+- n: 19
+  speaker: 夜神仙
+  hanzi: 我 刚刚 起来 。 啥 事体 介 要紧勿煞 ？ 手机 响 得来 ！
+  en: I've just got up. What's all this terribly urgent business? My phone won't stop!
+- n: 20
+  speaker: 夜神仙
+  hanzi: 喔 ， 猫 啊 ！ 早浪 三 点钟 ， 伊 坐 辣 我 窗 门口 ， 嗲勿煞 ， 一定 要 我 摸 伊 个 头 。
+  en: Oh, the cat! At three this morning he was at my window, terribly sweet, and insisted on having his head stroked.
+- n: 21
+  speaker: 楼浪娘
+  hanzi: 乃末 呢 ？ ！
+  en: And then?!
+- n: 22
+  speaker: 夜神仙
+  hanzi: 后首来 末 ， 朝 阿姨 屋里 去 了 。
+  en: Then he went off towards the auntie's.
+- n: 23
+  speaker: 阿姨
+  hanzi: 我 屋里 ？ 勿 会得 个 ！ …… 㑚 等一等 。
+  en: My place? Impossible! …Wait a moment, all of you.
+- n: 24
+  speaker: Text
+  hanzi: 阿姨 发 来 一 张 照片 。 绒线 篮头 里 ， 宝贝 困 得 眯花眼笑 ， 旁边 一 根 鱼 骨头 。
+  en: The auntie sends a picture. In her wool basket Baobei's asleep with a smile all over his face, and beside him there's
+    a fishbone.
+- n: 25
+  speaker: 楼浪囡
+  hanzi: 宝贝 ！ ！ 谢谢 阿姨 ！ 我 来 抱 伊 ！
+  en: Baobei!! Thank you, Auntie! I'm coming to fetch him!
+- n: 26
+  speaker: 老娘舅
+  hanzi: 好 ， 寻着 了 。 四十 条 闲话 ， 有了 ！ 大家 困觉 ！
+  en: Good, he's found. Forty messages, that'll do! Everybody to bed!
+- n: 27
+  speaker: 邻舍
+  hanzi: 葛末 我 条 鱼 呢 ？
+  en: And what about my fish?
+- n: 28
+  speaker: Sam
+  hanzi: 有数有脉 。 明朝 我 请 侬 吃 鱼 ， 冷面 也 有 ， 浇头 侬 拣 。
+  en: I haven't forgotten. Tomorrow the fish is on me, and noodles too, with whatever topping you like.
+- n: 29
+  speaker: 老王
+  hanzi: （ 语音 ） …… 茶 还 热 伐 ？
+  en: (voice message) …Is the tea still hot?
+notes:
+- ref: 2
+  topic: vocab
+  text: 哭出乌拉 {哭出乌拉} "tearful, on the verge of tears"; also of someone who is always complaining of being poor.
+- ref: 3
+  topic: vocab
+  text: '闲话一句 {闲话一句} "one word is enough": consider it done.'
+- ref: 4
+  topic: grammar
+  text: '稀奇勿煞 {稀奇勿煞}: adjective + 勿煞 "ever so…", nearly always ironic. 有啥稀奇勿煞 "what''s so wonderful about it?".'
+- ref: 5
+  topic: vocab
+  text: 猛门 {猛门} "unreasonable, brazen". The person is a 猛门人.
+- ref: 7
+  topic: vocab
+  text: 发调头 {发调头} "to give the word, to issue orders".
+- ref: 9
+  topic: vocab
+  text: '来煞勿及 {来煞勿及} "in great haste, unable to wait". 马甲袋 "waistcoat bag": the plastic bag with two handles.'
+- ref: 11
+  topic: vocab
+  text: 神志无主 {神志无主} "distracted, not in one's right mind".
+- ref: 12
+  topic: grammar
+  text: '敲敲看 "try tapping": a doubled verb + 看 "and see" (猜猜看 进修 3).'
+- ref: 15
+  topic: culture
+  text: 'An invitation in disguise: she says that it''s cold and that there is tea. In the lane, that is enough.'
+- ref: 17
+  topic: vocab
+  text: '豁翎子 {豁翎子} "to drop a hint": the same feather as in 掼翎子 and 接翎子 (进修 12).'
+- ref: 18
+  topic: vocab
+  text: '搭讪头 {搭讪头} "to make small talk", the noun of 搭讪 (进修 26). 群 "group": 大 群 is the chat of the whole lane.'
+- ref: 19
+  topic: vocab
+  text: '要紧勿煞 {要紧勿煞} "ever so important": from the Night Owl it isn''t quite sincere.'
+- ref: 20
+  topic: vocab
+  text: 嗲勿煞 {嗲勿煞} "ever so sweet", also a rebuke to someone who thinks highly of himself.
+- ref: 24
+  topic: vocab
+  text: 眯花眼笑 {眯花眼笑} "beaming, eyes narrowed with pleasure".
+- ref: 26
+  topic: vocab
+  text: 有了 "that's enough", said to stop something; not "there is".
+- ref: 28
+  topic: vocab
+  text: 有数有脉 {有数有脉} "I know, leave it to me"; between two people, "we understand each other".
+new_words:
+- hanzi: 要紧勿煞
+  en: ever so important
+- hanzi: 稀奇勿煞
+  en: ever so special
+- hanzi: 嗲勿煞
+  en: ever so sweet
+- hanzi: 来煞勿及
+  en: in great haste
+- hanzi: 有数有脉
+  en: leave it to me
+- hanzi: 搭讪头
+  en: to make small talk
+- hanzi: 闲话一句
+  en: consider it done
+- hanzi: 神志无主
+  en: distracted
+- hanzi: 哭出乌拉
+  en: tearful
+- hanzi: 眯花眼笑
+  en: beaming
+- hanzi: 发调头
+  en: to give the orders
+- hanzi: 豁
+  en: to give (a hint)
+- hanzi: 有了
+  en: that's enough
+- hanzi: 猛门
+  en: unreasonable, brazen
+- hanzi: 勿见脱
+  en: to disappear
+- hanzi: 语音
+  en: voice message
+- hanzi: 马甲袋
+  en: plastic carrier bag
+- hanzi: 追
+  en: to chase
+- hanzi: 接着
+  en: to catch, to receive
+- hanzi: 声
+  en: (measure for a call, a word)
+- hanzi: 等一等
+  en: wait a moment
+exercises:
+  translate:
+  - hanzi: 闲话一句 ， 搿 桩 事体 我 来 办 ！
+    en: Consider it done, I'll see to it!
+  - hanzi: 伊 坐 了 半日天 ， 就 是 想 寻 人 搭讪头 。
+    en: He sat there for ages, just looking for someone to chat to.
+  - hanzi: 一 听见 有 蛋糕 ， 伊 来煞勿及 跑 过来 了 。
+    en: As soon as he heard there was cake he came running.
+  - hanzi: 侬 覅 哭出乌拉 ， 铜钿 我 来 想 办法 。
+    en: Don't look so tearful, I'll find a way to get the money.
+  - hanzi: 伊 豁 翎子 拨 我 ， 叫 我 早点 走 。
+    en: She dropped me a hint to leave early.
+  fill:
+  - hanzi: 外婆 收着 外孙 个 信 ， 看 得 ＿ 。
+    en: Grandma's had a letter from her grandson and is beaming over it.
+    answer: 眯花眼笑
+  - hanzi: 今朝 老板 ＿ 了 ， 一 个 人 也 勿 许 早 走 。
+    en: 'The boss has given the word today: no one''s to leave early.'
+    answer: 发调头
+  - hanzi: 是 侬 自家 弄坏 个 ， 还 要 我 赔 ， 真 ＿ ！
+    en: 'You broke it yourself and want me to pay: how unreasonable!'
+    answer: 猛门
+  - hanzi: ＿ ！ 再 倒 就 吃勿光 了 。
+    en: That's enough! Any more and I shan't be able to finish it.
+    answer: 有了
+  - hanzi: 夜里 呒没 困 ， 早浪 走 路 也 ＿ 。
+    en: I didn't sleep, and this morning I don't even know where I'm walking.
+    answer: 神志无主
+  say:
+  - hanzi: 有 啥 稀奇勿煞 ！
+    en: What's so special about that!
+  - hanzi: 闲话一句 ！
+    en: Consider it done!
+  - hanzi: 茶 还 热 伐 ？
+    en: Is the tea still hot?

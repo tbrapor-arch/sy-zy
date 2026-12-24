@@ -1,0 +1,256 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 68
+title:
+  en: Words for people
+  hanzi: 拿摩温
+genre: quiz
+review: false
+setting: 'April. The radio quiz, third edition, with new teams: Sam and Old Wang against the auntie and her grandson. Every
+  answer is a word for a person or what a person is like, and behind most of them there is English.'
+dialogue:
+- n: 1
+  speaker: 主持人
+  hanzi: 欢迎 大家 ！ 今朝 讲 人 。 我 讲 样子 ， 㑚 讲 词 。 讲得出 英文 ， 再 加 五 分 ！
+  en: Welcome! Today it's about people. I describe, you give the word. Five extra points if you can guess the English!
+- n: 2
+  speaker: 外孙
+  hanzi: 爷叔 ， 今朝 侬 是 外国人 ， 侬 便宜 了 ！
+  en: You're a foreigner, Uncle, that gives you an advantage today!
+- n: 3
+  speaker: Sam
+  hanzi: 我 是 法国人 呀 ！
+  en: But I'm French!
+- n: 4
+  speaker: 主持人
+  hanzi: 第 一 题 ： 老底子 厂 里 管 工人 个 ， 上班 第 一 个 到 ， 骂 人 也 第 一 个 骂 。
+  en: 'First question: in the old factories he was in charge of the workers. He was the first to arrive and the first to
+    shout.'
+- n: 5
+  speaker: 老王
+  hanzi: 拿摩温 ！ 阿拉 师傅 日日 讲 ， 侬 覅 像 拿摩温 一样 ！
+  en: '拿摩温! My master used to say every day: "Don''t behave like a 拿摩温!"'
+- n: 6
+  speaker: Sam
+  hanzi: 拿摩温 …… number one ！
+  en: 拿摩温… number one!
+- n: 7
+  speaker: 主持人
+  hanzi: 十五 分 ！ 第 二 题 ： 立 辣 马路 边浪 ， 眼睛 东看看 西看看 ， 轻轻叫 问 侬 ： “ 外币 要 伐 ？ ”
+  en: 'Fifteen points! Second: he stands at the side of the street, looks this way and that, and asks you under his breath:
+    "Foreign currency?"'
+- n: 8
+  speaker: 阿姨
+  hanzi: 打桩模子 ！ 从前 银行 门口 ， 一 根 一 根 立 得 像 木桩 一样 。
+  en: 打桩模子! There used to be rows of them outside the bank, standing there like posts.
+- n: 9
+  speaker: 主持人
+  hanzi: 对 ！ 搿个 呒没 英文 。 第 三 题 ： 做 人 忒 老实 ， 人家 骗 伊 ， 伊 还 讲 谢谢 。
+  en: 'Right! No English in that one. Third: a man so simple that when he''s cheated he says thank you.'
+- n: 10
+  speaker: 外孙
+  hanzi: 寿头 ！
+  en: 寿头!
+- n: 11
+  speaker: 主持人
+  hanzi: 加 十 分 ！ 第 四 题 ： 搿个 人 正好 相反 ， 讲 得 好听 ， 做 起来 溜 得 快 。
+  en: 'Ten points! Fourth: just the opposite. He talks nicely, and when there''s work to do he slips away.'
+- n: 12
+  speaker: Sam
+  hanzi: 滑头 ！
+  en: 滑头!
+- n: 13
+  speaker: 主持人
+  hanzi: 第 五 题 ： 袋袋 里 一 分 洋钿 也 呒没 ， 连得 空 个 分 头 也 呒没 。
+  en: 'Fifth: he hasn''t a cent in his pocket, not even an empty one.'
+- n: 14
+  speaker: 老王
+  hanzi: 瘪的生司 ！ 我 廿 岁 个 辰光 ， 月底 总归 是 瘪的生司 。
+  en: 瘪的生司! When I was twenty that's what I was at the end of every month.
+- n: 15
+  speaker: Sam
+  hanzi: 瘪的生司 …… empty cents ？ 有 搿种 英文 个 啊 ？
+  en: 瘪的生司… empty cents? Is there such a thing in English?
+- n: 16
+  speaker: 主持人
+  hanzi: 勿管 ， 上海 有 个 ！ 十五 分 ！ 第 六 题 ： 一 位 老先生 ， 头发 锃亮 ， 皮鞋 锃亮 ， 会得 跳 舞 ， 会得 吃 咖啡 。
+  en: 'Never mind, there is in Shanghai! Fifteen points! Sixth: an old gentleman, his hair gleaming, his shoes gleaming,
+    who can dance and knows his coffee.'
+- n: 17
+  speaker: 阿姨
+  hanzi: 老克拉 ！
+  en: An old 克拉!
+- n: 18
+  speaker: 主持人
+  hanzi: 对 ！ 有 人 讲 是 colour ， 有 人 讲 是 class ， 还 有 人 讲 是 carat 。 啥人 也 吃勿准 。
+  en: Right! Some say it's "colour", some say "class", and others say "carat". Nobody's sure.
+- n: 19
+  speaker: 主持人
+  hanzi: 第 七 题 ： 一 个 人 进 饭店 ， 点 顶 贵 个 小菜 ， 请 一 台子 人 ， 小费 也 拨 得 大 。
+  en: 'Seventh: a man walks into a restaurant, orders the dearest dishes, treats the whole table and leaves a big tip.'
+- n: 20
+  speaker: 外孙
+  hanzi: 派头一六 ！
+  en: 派头一六!
+- n: 21
+  speaker: 老王
+  hanzi: 错 了 ！ 是 大亨郎头 ！
+  en: Wrong! It's 大亨郎头!
+- n: 22
+  speaker: 主持人
+  hanzi: 侪 对 ！ 派头一六 讲 样子 ， 大亨郎头 讲 人 。 两 队 侪 加 十 分 。
+  en: Both are right! The first is for the manner, the second for the man. Ten points to each team.
+- n: 23
+  speaker: 主持人
+  hanzi: 第 八 题 ： 小囡 看见 外婆 吃力 ， 马上 掇 凳子 ， 倒 茶 ， 再 问 ： 外婆 ， 有 糖 伐 ？
+  en: 'Eighth: a child sees that Grandma''s tired, brings a stool at once, pours her some tea, and then asks: "Any sweets,
+    Grandma?"'
+- n: 24
+  speaker: 阿姨
+  hanzi: 搿个 我 屋里 就 有 一 只[ʦᴀʔ55] ！ 着乖 ！
+  en: I've got one of those at home! 着乖!
+- n: 25
+  speaker: 外孙
+  hanzi: 外婆 ！
+  en: Grandma!
+- n: 26
+  speaker: 主持人
+  hanzi: 哈哈 ！ 现在 四十 比 四十 。 着末脚 一 题 ： “ 屋里 旧 物事 ， 搁落三姆 侪 送 脱 ！ ” 搁落三姆 是 啥 英文 ？
+  en: 'Ha ha! It''s forty all. Last question: "All the old stuff in the flat, 搁落三姆, give it all away!" What English is that?'
+- n: 27
+  speaker: Sam
+  hanzi: 搁落三姆 …… 是 人 个 名字 伐 ？ 我 也 叫 三姆 ！
+  en: 搁落三姆… Is it somebody's name? I'm called 三姆 too!
+- n: 28
+  speaker: 老王
+  hanzi: 我 晓得 啥 意思 ， 勿 晓得 啥 英文 ！ 就 是 “ 全部 ” 呀 ！
+  en: I know what it means, I don't know what English it is! It's "the whole lot"!
+- n: 29
+  speaker: 外孙
+  hanzi: gross sum ！ 阿拉 英文 老师 讲 过 ！
+  en: Gross sum! Our English teacher told us!
+- n: 30
+  speaker: 主持人
+  hanzi: 对 ！ 小朋友 赢 了 ！ 奖品 是 四 张 黄浦江 个 船票 ， 搁落三姆 ， 侪 拨 㑚 ！
+  en: Right! The boy wins! The prize is four boat tickets for the Huangpu, and the whole lot's yours!
+- n: 31
+  speaker: 老王
+  hanzi: …… 四 张 啊 。 正好 ， 四 个 人 。
+  en: …Four, eh? Just right for four people.
+notes:
+- ref: 5
+  topic: vocab
+  text: '拿摩温 {拿摩温} "number one": the foreman in the foreign mills. Said without the factory, simply "the best".'
+- ref: 7
+  topic: grammar
+  text: '东看看，西看看 "looking here and there": 东…西… round a verb.'
+- ref: 8
+  topic: vocab
+  text: '打桩模子 {打桩模子}: 打桩 "to drive in posts". The black-market dealers of the eighties and nineties stood as still as posts.
+    模子 is "fellow".'
+- ref: 10
+  topic: vocab
+  text: 寿头 {寿头} "simpleton, someone easy to cheat".
+- ref: 12
+  topic: grammar
+  text: '做起来溜得快 "when it comes to doing it he''s quick to slip off": verb + 起来 "when it comes to…" (讲起来 进修 11).'
+- ref: 12
+  topic: vocab
+  text: 滑头 {滑头} (进修 37) "slippery fellow"; also an adjective.
+- ref: 14
+  topic: vocab
+  text: 瘪的生司 {瘪的生司} "penniless". The dictionaries explain it as "empty cents"; 瘪 is "deflated".
+- ref: 17
+  topic: vocab
+  text: '克拉 {克拉}: 老克拉 is the old-style gentleman (lesson 88). The origin is disputed, and the presenter is right to say
+    so.'
+- ref: 20
+  topic: vocab
+  text: 派头一六 {派头一六} "with great style". Nobody can explain the one and the six.
+- ref: 21
+  topic: vocab
+  text: 大亨郎头 {大亨郎头} "big shot".
+- ref: 24
+  topic: vocab
+  text: '着乖 {着乖} "knowing how to please": of a child who reads faces well.'
+- ref: 25
+  topic: culture
+  text: The boy has been standing next to his grandmother all along.
+- ref: 26
+  topic: vocab
+  text: '搁落三姆 {搁落三姆} "the whole lot": usually explained as "gross sum".'
+- ref: 27
+  topic: culture
+  text: 三姆 and 山姆, Sam's name in characters (进修 64), are the same in sound.
+- ref: 31
+  topic: culture
+  text: Four tickets, and four people at the microphones. Old Wang can count.
+new_words:
+- hanzi: 拿摩温
+  en: foreman; number one
+- hanzi: 打桩模子
+  en: black-market dealer
+- hanzi: 寿头
+  en: simpleton
+- hanzi: 瘪的生司
+  en: penniless
+- hanzi: 着乖
+  en: knowing how to please
+- hanzi: 派头一六
+  en: with great style
+- hanzi: 大亨郎头
+  en: big shot
+- hanzi: 搁落三姆
+  en: the whole lot
+- hanzi: 东看看
+  en: to look here
+- hanzi: 西看看
+  en: to look there
+- hanzi: 外币
+  en: foreign currency
+- hanzi: 木桩
+  en: wooden post
+- hanzi: 相反
+  en: the opposite
+- hanzi: 溜
+  en: to slip away
+- hanzi: 小费
+  en: tip
+- hanzi: 三姆
+  en: Sam
+- hanzi: 工人
+  en: worker
+exercises:
+  translate:
+  - hanzi: 伊 棋 着 得 好 ， 是 阿拉 弄堂 里 个 拿摩温 。
+    en: He plays chess so well that he's our lane's number one.
+  - hanzi: 人家 骗 侬 ， 侬 还 谢谢 伊 ， 真 是 寿头 ！
+    en: 'They cheat you and you thank them: what a simpleton!'
+  - hanzi: 旧 书 旧 报纸 ， 搁落三姆 侪 卖脱 。
+    en: 'Old books, old newspapers: sell the whole lot.'
+  - hanzi: 到 了 月底 ， 我 又 是 瘪的生司 了 。
+    en: It's the end of the month and I'm penniless again.
+  - hanzi: 搿个 小囡 着乖 ， 大家 侪 欢喜 伊 。
+    en: That child knows how to please, and everybody likes her.
+  fill:
+  - hanzi: 伊 讲 得 好听 ， 一 做 生活 就 寻勿着 人 ， 真 ＿ ！
+    en: 'He talks nicely, and when there''s work he''s nowhere to be found: a slippery one!'
+    answer: 滑头
+  - hanzi: 请 廿 个 人 吃 饭 ， 自家 一家头 付 钞票 ， ＿ ！
+    en: 'He treats twenty people to dinner and pays for it all himself: what style!'
+    answer: 派头一六
+  - hanzi: 老早 银行 门口 立 辣海 个 ， 侪 是 ＿ 。
+    en: The men who used to stand outside the bank were all black-market dealers.
+    answer: 打桩模子
+  - hanzi: 我 勿 是 上海人 ， 我 是 ＿ 。
+    en: I'm not Shanghainese, I'm French.
+    answer: 法国人
+  - hanzi: 小囡 困着 了 ， ＿ 走 。
+    en: The child's asleep, walk softly.
+    answer: 轻轻叫
+  say:
+  - hanzi: 啥人 也 吃勿准 。
+    en: Nobody's sure.
+  - hanzi: 侪 对 ！
+    en: Both are right!
+  - hanzi: 真 是 寿头 ！
+    en: What a simpleton!

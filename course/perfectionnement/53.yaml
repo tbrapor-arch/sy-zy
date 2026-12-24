@@ -1,0 +1,247 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 53
+title:
+  en: Thumbs
+  hanzi: 豪𢜶
+genre: play
+review: false
+setting: The auntie's flat, a Friday evening in November. Xiao Li has put a Shanghainese keyboard on her telephone. She
+  dictates a message for her daughter; he types; the telephone has ideas of its own.
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: 小李 ， 侬 来 得 贴准 ！ 我 要 发 几 句 闲话 拨 我 囡儿 ， 只[ʦᴀʔ55] 手机 勿 听 闲话 。
+  en: You've come at just the right moment, Xiao Li! I want to send my daughter a few words, and the phone won't do as it's
+    told.
+- n: 2
+  speaker: 小李
+  hanzi: 我 帮 侬 装 了 一 样 新 物事 ， 好 打 上海 闲话 个 。 联网 了 伐 ？
+  en: I've put something new on it for you, so that you can type Shanghainese. Is it online?
+- n: 3
+  speaker: 阿姨
+  hanzi: 联 了 联 了 。 侬 来 打 ， 我 眼火 勿 准 ， 字 又 小 。
+  en: It is, it is. You type. My eye isn't sure any more, and the characters are so small.
+- n: 4
+  speaker: 小李
+  hanzi: 好 ， 侬 讲 ， 我 打 。
+  en: All right, you talk and I'll type.
+- n: 5
+  speaker: 阿姨
+  hanzi: “ 囡儿 啊 ， 礼拜天 定规 要 转来 吃 饭 。 ”
+  en: '"Daughter, you absolutely must come home for dinner on Sunday."'
+- n: 6
+  speaker: 小李
+  hanzi: “ 囡儿 啊 ” …… 出来 个 是 “ 暖 鱼 啊 ” 。
+  en: '"Daughter"… It''s come out as "warm fish".'
+- n: 7
+  speaker: 阿姨
+  hanzi: 啥 个 暖 鱼 ？ 我 又 勿 是 辣 买 小菜 ！
+  en: Warm fish? I'm not shopping for food!
+- n: 8
+  speaker: 小李
+  hanzi: 勿 是 我 ， 是 手机 呀 ！ …… 改 好 了 。 下头 呢 ？
+  en: It's not me, it's the phone! …There, I've changed it. What next?
+- n: 9
+  speaker: 阿姨
+  hanzi: “ 我 烧 红烧肉 。 ”
+  en: '"I''m making red-cooked pork."'
+- n: 10
+  speaker: 小李
+  hanzi: “ 红烧肉 ” 倒 一记头 就 打 对 了 ！
+  en: It got "red-cooked pork" right first time!
+- n: 11
+  speaker: 阿姨
+  hanzi: 搿 是 呆板 对 个 ！ 上海 个 手机 ， 红烧肉 也 勿 懂 ， 还 好 用 啊 ？
+  en: Of course it did! What use is a Shanghai phone that doesn't know red-cooked pork?
+- n: 12
+  speaker: 小李
+  hanzi: 再 下头 ？
+  en: And then?
+- n: 13
+  speaker: 阿姨
+  hanzi: “ 侬 日日 讲 忙 ， 忙 煞 也 要 吃 饭 个 呀 。 叫 小囡 也 豪𢜶 来 ！ ”
+  en: '"You''re always telling me you''re busy. Busy people have to eat too. And tell the boy to hurry over!"'
+- n: 14
+  speaker: 小李
+  hanzi: “ 叫 小囡 也 号 扫 来 ” ……
+  en: '"And tell the boy to number-sweep over"…'
+- n: 15
+  speaker: 阿姨
+  hanzi: 号 扫 是 啥 物事 ？ 叫 伊 来 扫地 啊 ？
+  en: Number-sweep? What's that? He's to come and sweep the floor?
+- n: 16
+  speaker: 小李
+  hanzi: 伊 缠勿清 。 豪𢜶 后头 搿个 字 ， 手机 里 寻勿着 。
+  en: It's got muddled. It can't find the second character of 豪𢜶.
+- n: 17
+  speaker: 阿姨
+  hanzi: 葛末 勿谈 了 ！ 打 “ 快点 ” 好唻 ！
+  en: Then forget it! Just put "quickly"!
+- n: 18
+  speaker: 小李
+  hanzi: 勿来三 ！ Sam 讲 个 ， 阿拉 自家 个 闲话 ， 要 写 得 准准足足 。 让 我 慢慢叫 寻 ……
+  en: Oh no! Sam says we must write our own language exactly as it is. Let me look for it…
+- n: 19
+  speaker: Text
+  hanzi: 着生头里 ， 手机 响 了 。
+  en: All of a sudden the phone rings.
+- n: 20
+  speaker: 阿姨
+  hanzi: 喔唷 ！ 吓 我 一 跳 ！ 啥人 ？
+  en: Goodness! It made me jump! Who is it?
+- n: 21
+  speaker: 小李
+  hanzi: 是 侬 囡儿 …… 阿姨 ， 我 手 一 滑 ， 刚刚 搿 眼 像煞 侪 发 出去 了 。
+  en: It's your daughter… My thumb slipped, Auntie. I think all of that has just been sent.
+- n: 22
+  speaker: 阿姨
+  hanzi: 啥 ？ ！ 暖 鱼 也 发 出去 了 ？ ！
+  en: What?! The warm fish as well?!
+- n: 23
+  speaker: 囡儿
+  hanzi: 姆妈 ， 侬 想 吃 鱼 啊 ？ 我 礼拜天 带 一 条 来 好唻 ！ 号 扫 是 啥 ？ 牙 婆 是 啥人 ？
+  en: You fancy some fish, Mum? I'll bring one on Sunday! What's "number-sweep"? And who's "Granny Tooth"?
+- n: 24
+  speaker: 阿姨
+  hanzi: 牙 婆 ？ ！ 我 牙齿 准准足足 廿八 只[ʦᴀʔ55] ， 一 只[ʦᴀʔ55] 也 勿 少 ！
+  en: Granny Tooth?! I've exactly twenty-eight teeth, not one missing!
+- n: 25
+  speaker: 小李
+  hanzi: “ 外婆 ” 两 个 字 ， 手机 当仔 “ 牙 婆 ” 了 。 我 来 改 ， 我 来 改 ！
+  en: The phone took "Grandma" for "Granny Tooth". I'll change it, I'll change it!
+- n: 26
+  speaker: 囡儿
+  hanzi: （ 笑 ） 姆妈 ， 侬 覅 改 。 我 一 日天 呒没 笑 过 ， 现在 眼泪水 也 笑 出来 了 。
+  en: (laughing) Don't change it, Mum. I hadn't laughed all day, and now I'm crying with laughter.
+- n: 27
+  speaker: 阿姨
+  hanzi: …… 葛末 小李 ， 照相机 开开来 ， 帮 我 拍 一 张 。 牙齿 要 看得见 ！
+  en: …Then turn the camera on, Xiao Li, and take a picture of me. The teeth must show!
+- n: 28
+  speaker: 小李
+  hanzi: 拍 好 了 。 辣末 再 写 一 句 啥 ？
+  en: Done. And what shall I write at the end?
+- n: 29
+  speaker: 阿姨
+  hanzi: 辣末 一 句 末 …… “ 牙 婆 辣 屋里 等 㑚 。 ”
+  en: At the end… "Granny Tooth is waiting for you at home."
+notes:
+- ref: 1
+  topic: vocab
+  text: 贴准 {贴准} "just right, at the very moment"; before a verb, "exactly".
+- ref: 3
+  topic: vocab
+  text: '眼火 {眼火} "the aim of one''s eye": a billiard player needs 眼火, and so does anyone threading a needle.'
+- ref: 5
+  topic: grammar
+  text: 定规 {定规} "absolutely, without fail" stands before the verb, like 板定 (进修 32).
+- ref: 6
+  topic: grammar
+  text: '囡儿 "daughter" is {囡儿} and 暖鱼 "warm fish" {暖}{鱼}: 儿 and 鱼 share the hummed ŋ, and only the tone of the first syllable
+    differs. A telephone doesn''t hear tones.'
+- ref: 10
+  topic: vocab
+  text: 一记头 "at one go", from 记 "a blow, a stroke".
+- ref: 11
+  topic: grammar
+  text: '呆板 {呆板} before a sentence: "it''s certain". As an adjective, "stiff, wooden".'
+- ref: 13
+  topic: vocab
+  text: '豪𢜶 {豪𢜶} "hurry up, quickly": an old Shanghai word, often written 豪燥 because telephones have no 𢜶.'
+- ref: 16
+  topic: grammar
+  text: '缠勿清 {缠勿清} "to be muddled": of a person who mixes everything up, or who won''t let a matter go.'
+- ref: 17
+  topic: vocab
+  text: '勿谈 {勿谈} "let''s say no more"; after an adjective, "beyond words": 好得勿谈了.'
+- ref: 18
+  topic: vocab
+  text: '准足 {准足} "exact": 准准足足 is the full, emphatic form.'
+- ref: 19
+  topic: grammar
+  text: 着生头里 {着生头里} "all of a sudden". The dictionary notes a story that it comes from English "suddenly"; the likeness
+    is probably chance.
+- ref: 21
+  topic: grammar
+  text: '像煞 "it seems": what one says when one hopes to be wrong.'
+- ref: 23
+  topic: culture
+  text: '牙婆 and 外婆 "grandmother" are both {外婆}: the old reading of 外 has the same ŋ as 牙 "tooth".'
+- ref: 28
+  topic: vocab
+  text: 辣末 {辣末} "last of all", beside 着末脚.
+- ref: 29
+  topic: grammar
+  text: '等㑚 "wait for you all": her daughter and the family, not the daughter alone.'
+new_words:
+- hanzi: 豪𢜶
+  en: quickly, hurry up
+- hanzi: 定规
+  en: without fail
+- hanzi: 贴准
+  en: just right, exactly
+- hanzi: 着生头里
+  en: all of a sudden
+- hanzi: 辣末
+  en: last of all
+- hanzi: 勿谈
+  en: say no more
+- hanzi: 呆板
+  en: certainly; wooden
+- hanzi: 照相机
+  en: camera
+- hanzi: 联网
+  en: to be online
+- hanzi: 准准足足
+  en: exactly
+- hanzi: 眼火
+  en: aim, eye
+- hanzi: 缠勿清
+  en: to be muddled
+- hanzi: 牙
+  en: tooth
+- hanzi: 婆
+  en: old woman
+- hanzi: 眼泪水
+  en: tears
+- hanzi: 联
+  en: to connect
+- hanzi: 开开来
+  en: to open up, to turn on
+- hanzi: 廿八
+  en: twenty-eight
+exercises:
+  translate:
+  - hanzi: 豪𢜶 起来 ， 车子 要 开 了 ！
+    en: Get up quickly, the bus is about to leave!
+  - hanzi: 侬 来 得 贴准 ， 阿拉 正好 开饭 。
+    en: 'You''ve come at just the right moment: we''re about to eat.'
+  - hanzi: 礼拜天 侬 定规 要 来 ， 覅 忘记 脱 ！
+    en: You must come on Sunday without fail, don't forget!
+  - hanzi: 着生头里 ， 电灯 侪 暗 脱 了 。
+    en: All of a sudden the lights went out.
+  - hanzi: 搿 桩 事体 覅 再 讲 了 ， 勿谈 了 ！
+    en: Let's not talk about it any more. Forget it!
+  fill:
+  - hanzi: 伊 年纪 大 了 ， 名字 总归 ＿ 。
+    en: She's getting old and always muddles names.
+    answer: 缠勿清
+  - hanzi: 打 乒乓 ， ＿ 要 准 。
+    en: In ping-pong you need a good eye.
+    answer: 眼火
+  - hanzi: 从 屋里 到 公司 ， ＿ 四十 分钟 。
+    en: From home to the office is exactly forty minutes.
+    answer: 准准足足
+  - hanzi: 介 重 个 箱子 ， 伊 ＿ 就 拎 起来 了 ！
+    en: Such a heavy case, and he lifted it at one go!
+    answer: 一记头
+  - hanzi: 侬 只[ʦᴀʔ55] 手机 ＿ 了 伐 ？
+    en: Is your phone online?
+    answer: 联网
+  say:
+  - hanzi: 侬 来 得 贴准 ！
+    en: You've come at just the right moment!
+  - hanzi: 葛末 勿谈 了 ！
+    en: Then forget it!
+  - hanzi: 豪𢜶 来 ！
+    en: Come quickly!

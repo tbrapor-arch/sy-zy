@@ -1,0 +1,278 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 58
+title:
+  en: The repairman again
+  hanzi: 榫头
+genre: play
+review: false
+setting: A few days later. The auntie has saved up her repairs, and nothing works on the same day. The repairman kneels,
+  the grandson passes the tools, Old Wang looks on with his hands behind his back.
+dialogue:
+- n: 1
+  speaker: 修理师傅
+  hanzi: 阿姨 ， 今朝 要 修 几 样 ？
+  en: How many jobs today, Auntie?
+- n: 2
+  speaker: 阿姨
+  hanzi: 五 样 。 锁 ， 水龙头 ， 莲蓬头 ， 窗门 ， 还有 搿 只[ʦᴀʔ55] 三 只[ʦᴀʔ55] 脚 个 矮凳 。
+  en: Five. The lock, the tap, the shower head, the window, and that three-legged stool.
+- n: 3
+  speaker: 修理师傅
+  hanzi: 覅 急 ， 一 样 一 样 来 。 小朋友 ， 捻凿 拿 拨 我 ！
+  en: No hurry, one at a time. Pass me the screwdriver, young man!
+- n: 4
+  speaker: 外孙
+  hanzi: 喏 ！
+  en: Here!
+- n: 5
+  speaker: 修理师傅
+  hanzi: 搿个 是 榔头 。 侬 要 我 拿 锁 敲碎 啊 ？
+  en: That's a hammer. Do you want me to smash the lock?
+- n: 6
+  speaker: 外孙
+  hanzi: …… 葛末 搿个 ？
+  en: …This one, then?
+- n: 7
+  speaker: 修理师傅
+  hanzi: 搿 是 老虎钳 。 捻凿 末 ， 就 是 捻 螺丝 个 ， 头 扁 个 搿个 。
+  en: Those are pliers. The screwdriver's the one for turning screws, with the flat tip.
+- n: 8
+  speaker: 老王
+  hanzi: 小囡 ， 搿个 也 勿 懂 ！ 我 修 手表 ， 捻凿 有 廿 把 ， 顶 小 个 像 引线 一样 。
+  en: Fancy not knowing that, boy! I had twenty screwdrivers for my watches. The smallest was like a needle.
+- n: 9
+  speaker: 修理师傅
+  hanzi: 锁 好 了 。 侬 看 ， 螺丝 松脱 了 ， 捻紧 就 好 。 水龙头 辣 滴 水 ， 换 只[ʦᴀʔ55] 垫圈 。
+  en: 'The lock''s done. The screw had come loose, that''s all, and I''ve tightened it. The tap drips: it needs a new washer.'
+- n: 10
+  speaker: 阿姨
+  hanzi: 师傅 ， 侬 总水门 关 了 伐 ？
+  en: Have you turned the water off at the mains?
+- n: 11
+  speaker: 修理师傅
+  hanzi: 关 个 关 个 ， 我 做 了 三十 年 ……
+  en: Of course, of course, I've been doing this for thirty years…
+- n: 12
+  speaker: Text
+  hanzi: 水 “ 啪 ” 一 声 冲 出来 ， 冲 到 天花板 浪 。 三 个 人 侪 湿脱 了 。
+  en: With a bang the water shoots out, right up to the ceiling. All three are soaked.
+- n: 13
+  speaker: 老王
+  hanzi: 三十 年 ！
+  en: Thirty years!
+- n: 14
+  speaker: 修理师傅
+  hanzi: 小朋友 ， 豪𢜶 去 关 ！ 辣 门 背后头 ， 朝 右面 捻 ， 捻到底 ！
+  en: Quick, young man, go and turn it off! Behind the door, to the right, as far as it goes!
+- n: 15
+  speaker: 外孙
+  hanzi: 捻勿动 …… 捻动 了 ！ 关脱 了 ！
+  en: It won't turn… It's turning! It's off!
+- n: 16
+  speaker: 阿姨
+  hanzi: 好唻 ， 莲蓬头 勿 要 修 了 ， 我 汏浴 也 汏 过 了 。
+  en: 'Well, no need to repair the shower: I''ve had my bath.'
+- n: 17
+  speaker: 修理师傅
+  hanzi: 对勿起 ， 对勿起 ， 水门 勿 收 侬 钞票 。 窗门 呢 ？
+  en: I'm so sorry, I shan't charge you for the tap. What about the window?
+- n: 18
+  speaker: 阿姨
+  hanzi: 窗门 关勿紧 ， 铰链 锈脱 了 ， 插销 也 插勿进 。
+  en: It won't close properly. The hinge is rusted and the bolt won't go in.
+- n: 19
+  speaker: 修理师傅
+  hanzi: 铰链 换 一 只[ʦᴀʔ55] ， 洋钉 敲敲进 …… 好 了 。 侬 听 ， 风 声音 呒没 了 。
+  en: 'A new hinge, a few nails tapped in… There. Listen: you can''t hear the wind any more.'
+- n: 20
+  speaker: 外孙
+  hanzi: 师傅 ， 矮凳 哪能 弄 ？ 用 洋钉 敲 好 伐 ？
+  en: And the stool? Shall we nail it?
+- n: 21
+  speaker: 老王
+  hanzi: 洋钉 勿来三 ！ 搿 只[ʦᴀʔ55] 凳子 是 老师傅 做 个 ， 一 根 洋钉 也 呒没 ， 侪 是 榫头 。
+  en: No nails! That stool was made by a craftsman. There isn't a nail in it, it's all joints.
+- n: 22
+  speaker: 修理师傅
+  hanzi: 老先生 懂经 。 不过 做 榫头 我 勿 会得 ， 我 只 会得 敲 。
+  en: The gentleman knows. But I can't make joints. I only hammer.
+- n: 23
+  speaker: 老王
+  hanzi: …… 我 来 试试看 。 柴爿 有 伐 ？ 要 硬 一眼 个 。
+  en: …Let me have a try. Have you got a bit of firewood? A hard piece.
+- n: 24
+  speaker: Text
+  hanzi: 老王 蹲 辣 地浪 ， 削 了 一 个 钟头 。 外孙 拿 电筒 帮 伊 照 。
+  en: Old Wang squats on the floor and whittles for an hour. The boy holds the torch for him.
+- n: 25
+  speaker: 老王
+  hanzi: 好 ， 榫头 对准 …… 小囡 ， 侬 来 敲 。 轻 一眼 ， 一 记 ， 两 记 ……
+  en: 'Now line up the joint… You tap it in, boy. Gently: one, two…'
+- n: 26
+  speaker: 外孙
+  hanzi: 进去 了 ！ 外婆 ， 侬 看 ， 四 只[ʦᴀʔ55] 脚 ！
+  en: It's in! Look, Grandma, four legs!
+- n: 27
+  speaker: 阿姨
+  hanzi: …… 五十 年 了 ， 我 当仔 修勿好 个 。
+  en: …Fifty years. I thought it could never be mended.
+- n: 28
+  speaker: 修理师傅
+  hanzi: 今朝 我 只 收 一半 。 还有 一半 ， 侬 拨 搿 位 老先生 。
+  en: I'm only taking half today. Give the other half to this gentleman.
+- n: 29
+  speaker: 老王
+  hanzi: 我 勿 收 钞票 个 。 …… 有 碗 热 面 就 好 。
+  en: I don't take money. …A bowl of hot noodles will do.
+notes:
+- ref: 1
+  topic: culture
+  text: The repairman of lesson 94 and 进修 30 is back.
+- ref: 3
+  topic: vocab
+  text: '捻凿 {捻凿} "screwdriver": the chisel that you twist.'
+- ref: 5
+  topic: vocab
+  text: '榔头 {榔头} "hammer". 敲碎 "to smash": 敲 + result.'
+- ref: 7
+  topic: vocab
+  text: 老虎钳 {老虎钳} "pliers", tiger pincers. 螺丝 {螺丝} "screw".
+- ref: 8
+  topic: vocab
+  text: '引线 {引线} "needle": what leads the thread. 把 counts tools with a handle.'
+- ref: 9
+  topic: grammar
+  text: '松脱, 捻紧: the verb says what is done, the second word how things stand afterwards.'
+- ref: 10
+  topic: vocab
+  text: 水门 "tap" in older speech; 总水门 "the mains tap".
+- ref: 14
+  topic: grammar
+  text: '朝右面捻，捻到底: direction before the verb, limit after it.'
+- ref: 15
+  topic: grammar
+  text: 捻勿动 "it won't turn", 捻动了 "it turns now".
+- ref: 18
+  topic: vocab
+  text: 铰链 {铰链} "hinge". 插销 {插销} "bolt". 插勿进 "won't go in".
+- ref: 19
+  topic: grammar
+  text: '敲敲进 "tap it in": a doubled verb with its result, as in 揩揩清爽 (进修 19).'
+- ref: 21
+  topic: vocab
+  text: 榫头 {榫头} "tenon", the tongue of wood that fits into a slot. The plural tools of the title need nails; the stool does
+    not.
+- ref: 22
+  topic: vocab
+  text: 懂经 "to know the business".
+- ref: 23
+  topic: vocab
+  text: 柴爿 {柴爿} "split firewood".
+- ref: 25
+  topic: grammar
+  text: 对准 "to line up exactly" (贴准 进修 53, 捉准 进修 51).
+- ref: 27
+  topic: culture
+  text: Her daughter broke that leg; her grandson has put it back.
+new_words:
+- hanzi: 榔头
+  en: hammer
+- hanzi: 老虎钳
+  en: pliers
+- hanzi: 捻凿
+  en: screwdriver
+- hanzi: 洋钉
+  en: nail
+- hanzi: 螺丝
+  en: screw
+- hanzi: 莲蓬头
+  en: shower head
+- hanzi: 引线
+  en: needle
+- hanzi: 插销
+  en: bolt
+- hanzi: 铰链
+  en: hinge
+- hanzi: 榫头
+  en: tenon, joint
+- hanzi: 柴爿
+  en: firewood
+- hanzi: 捻
+  en: to twist, to turn
+- hanzi: 敲碎
+  en: to smash
+- hanzi: 扁
+  en: flat
+- hanzi: 松脱
+  en: to come loose
+- hanzi: 捻紧
+  en: to tighten
+- hanzi: 垫圈
+  en: washer
+- hanzi: 水门
+  en: tap
+- hanzi: 总水门
+  en: mains tap
+- hanzi: 捻勿动
+  en: won't turn
+- hanzi: 关勿紧
+  en: won't close tight
+- hanzi: 锈脱
+  en: rusted
+- hanzi: 插勿进
+  en: won't go in
+- hanzi: 削
+  en: to whittle
+- hanzi: 电筒
+  en: torch
+- hanzi: 对准
+  en: to line up
+- hanzi: 修勿好
+  en: cannot be mended
+- hanzi: 老师傅
+  en: craftsman
+- hanzi: 捻到底
+  en: to turn all the way
+- hanzi: 捻动
+  en: to turn
+- hanzi: 敲敲进
+  en: to tap in
+- hanzi: 锁
+  en: lock
+- hanzi: 老先生
+  en: old gentleman
+exercises:
+  translate:
+  - hanzi: 螺丝 松脱 了 ， 拿 捻凿 捻 一 捻 。
+    en: 'The screw''s come loose: tighten it with the screwdriver.'
+  - hanzi: 窗门 关勿紧 ， 夜里 冷 得来 。
+    en: The window won't close properly, and it's so cold at night.
+  - hanzi: 搿 只[ʦᴀʔ55] 凳子 ， 一 根 洋钉 也 呒没 用 。
+    en: There isn't a single nail in this stool.
+  - hanzi: 侬 覅 用 榔头 敲 ， 要 敲碎 个 ！
+    en: Don't use the hammer, you'll smash it!
+  - hanzi: 老师傅 做 个 物事 ， 五十 年 也 勿 会得 坏 。
+    en: What a craftsman makes won't break in fifty years.
+  fill:
+  - hanzi: 袖子 破 脱 了 ， ＿ 拿 拨 我 ， 我 来 帮 侬 弄 。
+    en: Your sleeve's torn. Pass me a needle and I'll see to it.
+    answer: 引线
+  - hanzi: 墙头 浪 敲 一 只[ʦᴀʔ55] ＿ ， 好 挂 照片 。
+    en: Put a nail in the wall to hang the picture on.
+    answer: 洋钉
+  - hanzi: 汏浴 个 辰光 ， ＿ 里 呒没 水 。
+    en: When I wanted a shower no water came out of the head.
+    answer: 莲蓬头
+  - hanzi: 外头 落雨 ， 脚踏车 停 辣海 ， 侪 ＿ 了 。
+    en: The bicycle stood out in the rain and it's all rusted.
+    answer: 锈脱
+  - hanzi: 灯 坏脱 了 ， 用 ＿ 照 一 照 。
+    en: The light's gone, shine the torch on it.
+    answer: 电筒
+  say:
+  - hanzi: 一 样 一 样 来 ！
+    en: One thing at a time!
+  - hanzi: 我 来 试试看 。
+    en: Let me have a try.
+  - hanzi: 要 硬 一眼 个 。
+    en: I need a harder one.

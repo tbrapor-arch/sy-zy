@@ -1,0 +1,260 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 55
+title:
+  en: Is there a correct Shanghainese?
+  hanzi: 正宗
+genre: interview
+review: false
+setting: 'Mid-November. A student is writing her thesis and has asked three people to talk to her: Mrs Chen, who used to
+  teach, the auntie, and Sam.'
+dialogue:
+- n: 1
+  speaker: 学生
+  hanzi: 三 位 老师 好 ！ 我 个 题目 是 ： 啥人 讲 个 上海 闲话 顶 正宗 ？
+  en: 'Good afternoon to you all! My subject is: who speaks the most genuine Shanghainese?'
+- n: 2
+  speaker: 阿姨
+  hanzi: 老师 勿敢当 。 侬 问 顶 正宗 个 啊 ？ 葛末 当然 是 我 。
+  en: I'm no teacher! The most genuine, you say? Me, of course.
+- n: 3
+  speaker: 陈师母
+  hanzi: 侬 末 ， 就 是 声音 响 。 照道理 讲 ， 顶 老 个 上海 闲话 ， 辣 乡下头 。
+  en: You're only the loudest. Strictly speaking, the oldest Shanghainese is out in the country.
+- n: 4
+  speaker: 陈师母
+  hanzi: 侬 去 听 一 段 浦东说书 ， 搿个 就 是 本地 闲话 ， 搭 阿拉 讲 个 两样 。
+  en: Go and listen to some Pudong storytelling. That's the local speech, and it isn't like ours.
+- n: 5
+  speaker: 阿姨
+  hanzi: 我 小 辰光 ， 城 里 人 听见 本地 闲话 ， 还 要 笑 人家 是 乡下人 。 现在 想想 ， 真 勿作兴 。
+  en: When I was small, people in town used to hear it and laugh at the speakers as country folk. When I think of it now,
+    that was wrong.
+- n: 6
+  speaker: 学生
+  hanzi: 葛末 市区 里 个 上海 闲话 ， 来路 是 啥 ？
+  en: Then where does the Shanghainese of the city come from?
+- n: 7
+  speaker: 陈师母
+  hanzi: 来路 多 唻 ！ 苏州 个 ， 宁波 个 ， 苏北 个 ， 大家 蹲 辣 一 条 弄堂 里 ， 日日 讲 ， 讲讲 就 差勿多 了 。
+  en: 'From all over! From Suzhou, Ningbo, northern Jiangsu: they all lived in one lane and talked every day, and little
+    by little they came to sound alike.'
+- n: 8
+  speaker: 学生
+  hanzi: 像煞 一 锅子 汤 。
+  en: Like a pot of soup.
+- n: 9
+  speaker: 阿姨
+  hanzi: 对 呀 ！ 汤 末 ， 阿里 一 滴 水 顶 正宗 ， 侬 讲得出 伐 ？
+  en: Exactly! And in a soup, can you say which drop of water is the genuine one?
+- n: 10
+  speaker: 学生
+  hanzi: 照 侬 看 ， 弄堂 里 啥人 讲 得 顶 好 ？
+  en: In your view, who speaks it best in the lane?
+- n: 11
+  speaker: 阿姨
+  hanzi: 小菜场 里 卖 葱 个 阿婆 。 伊 人头 熟 ， 啥 地方 来 个 人 ， 伊 侪 讲得来 。
+  en: The old woman who sells spring onions at the market. She knows everybody, and she can talk to people from anywhere.
+- n: 12
+  speaker: 学生
+  hanzi: Sam 先生 ， 侬 呢 ？ 侬 觉着 自家 讲 得 正宗 伐 ？
+  en: And you, Sam? Do you think yours is genuine?
+- n: 13
+  speaker: Sam
+  hanzi: 我 啊 ？ 我 个 上海 闲话 ， 是 法国 来路 。
+  en: Mine? My Shanghainese is of French origin.
+- n: 14
+  speaker: Sam
+  hanzi: 不过 前两日 我 到 落乡 去 拍照片 ， 路 走错 了 ， 只好 问 一 个 老伯伯 。
+  en: But a few days ago I went out to the edge of town to take photographs, lost my way and had to ask an old man.
+- n: 15
+  speaker: Sam
+  hanzi: 伊 讲 十 句 ， 我 听得懂 三 句 。 我 心里 想 ： 乃 好 了 ， 三 年 白 学 了 ！
+  en: 'For every ten sentences he said, I understood three. I thought: there we are, three years for nothing!'
+- n: 16
+  speaker: 学生
+  hanzi: 乃末 哪能 呢 ？
+  en: What happened?
+- n: 17
+  speaker: Sam
+  hanzi: 伊 笃坦 得来 ， 讲 第 二 遍 ， 讲 第 三 遍 ， 还 帮 我 画 了 一 张 地图 。
+  en: He wasn't put out in the least. He said it a second time, and a third, and even drew me a map.
+- n: 18
+  speaker: Sam
+  hanzi: 着末脚 伊 讲 ： 小伙子 ， 侬 搿个 是 城 里 闲话 ， 阿拉 听勿惯 。
+  en: 'And at the end he said: "That''s town talk you speak, young man. We''re not used to it."'
+- n: 19
+  speaker: 陈师母
+  hanzi: 侬 看 ， 辣 伊拉 眼睛 里 ， Sam 是 城 里 人 ！
+  en: You see? In their eyes Sam's a townsman!
+- n: 20
+  speaker: Sam
+  hanzi: 我 开心 煞 了 。 头一趟 有 陌生人 讲 我 是 城 里 人 。
+  en: I was so pleased. It was the first time a stranger had called me that.
+- n: 21
+  speaker: 学生
+  hanzi: 有 眼 年纪 轻 个 人 勿 敢 讲 ， 怕 讲 得 勿 准 ， 拨 人家 笑 。
+  en: Some young people don't dare speak it, in case they get it wrong and are laughed at.
+- n: 22
+  speaker: 阿姨
+  hanzi: 笑 点 啥 ！ 侬 一 笑 ， 伊 索性 勿 讲 了 。 我 是 大路 个 ： 讲错 总比 勿 讲 好 。
+  en: 'What is there to laugh at! Laugh once and they''ll give it up altogether. I''m easy-going: speaking it badly beats
+    not speaking it.'
+- n: 23
+  speaker: 陈师母
+  hanzi: 作兴 一百 年 以后 ， 伊拉 讲 个 ， 也 叫 老派 了 。
+  en: In a hundred years theirs may be called the old school too.
+- n: 24
+  speaker: 学生
+  hanzi: 着末脚 一 个 问题 ： 眼门前 顶 要紧 个 ， 是 啥 ？
+  en: 'One last question: what matters most, right now?'
+- n: 25
+  speaker: 阿姨
+  hanzi: 顶 要紧 个 啊 ？ 有 人 讲 ， 有 人 听 。
+  en: What matters most? Someone who speaks, and someone who listens.
+- n: 26
+  speaker: 学生
+  hanzi: 谢谢 㑚 ！ …… 阿姨 ， 侬 听听看 ， 我 是 啥 路道 ？
+  en: 'Thank you all! …Auntie, listen to me: where would you say I''m from?'
+- n: 27
+  speaker: 阿姨
+  hanzi: 侬 啊 ， 讲 得 老 清爽 ， 稍微 慢 一眼 …… 松江 ？
+  en: You? You speak very clearly, a touch slow… Songjiang?
+- n: 28
+  speaker: 学生
+  hanzi: 四川 。 来 了 两 年 。
+  en: Sichuan. I've been here two years.
+- n: 29
+  speaker: 阿姨
+  hanzi: …… 明朝 老辰光 ， 来 吃 饭 ！
+  en: …Same time tomorrow, come to dinner!
+notes:
+- ref: 1
+  topic: vocab
+  text: '正宗 {正宗} "genuine, of the true line": of a dish, a school of singing, an accent.'
+- ref: 3
+  topic: grammar
+  text: '照道理讲 "in principle, strictly speaking": opens an opinion that one could dispute.'
+- ref: 4
+  topic: culture
+  text: '浦东说书 {浦东说书}: storytelling to the beat of a small cymbal, from the country east of the river. 本地闲话 is the speech
+    of the old villages round the city, older than that of the centre.'
+- ref: 5
+  topic: culture
+  text: 乡下人 "country person" was used by townspeople as an insult; the auntie says so herself. 乡下头 is simply "the country".
+- ref: 7
+  topic: culture
+  text: Shanghai grew by immigration, above all from Jiangsu and Zhejiang; the mixed speech of the city is little more than
+    a century and a half old.
+- ref: 7
+  topic: grammar
+  text: '讲讲就差勿多了 "with talking and talking it became much the same": a doubled verb + 就 for a slow change.'
+- ref: 9
+  topic: grammar
+  text: '讲得出 "can say": V得出, the opposite of 讲勿出 (进修 12).'
+- ref: 11
+  topic: vocab
+  text: 人头熟 {人头熟} "to know a lot of people". 讲得来 "able to get on in talk".
+- ref: 13
+  topic: vocab
+  text: '来路 {来路} "origin": of goods, of words, and here, as a joke, of a Frenchman''s accent.'
+- ref: 14
+  topic: vocab
+  text: 落乡 {落乡} "out where the town ends".
+- ref: 15
+  topic: grammar
+  text: '白学 "to learn for nothing": 白 + verb, "in vain" or "without paying" (吃白食 进修 46).'
+- ref: 17
+  topic: vocab
+  text: '笃坦 {笃坦} "calm, in no hurry": related to 笃定.'
+- ref: 22
+  topic: vocab
+  text: 大路 {大路} "easy-going, generous", literally "the high road"; of goods, "ordinary".
+- ref: 24
+  topic: vocab
+  text: '眼门前 {眼门前} "before one''s eyes": here and now.'
+- ref: 26
+  topic: vocab
+  text: '路道 {路道} "ways, connections": 啥路道 asks what sort of person this is, and where from.'
+- ref: 29
+  topic: vocab
+  text: 老辰光 {老辰光} "the same time as before", not "the old days", which is 老底子.
+new_words:
+- hanzi: 正宗
+  en: genuine
+- hanzi: 乡下人
+  en: country person
+- hanzi: 乡下头
+  en: the country
+- hanzi: 浦东说书
+  en: Pudong storytelling
+- hanzi: 本地
+  en: local
+- hanzi: 眼门前
+  en: here and now
+- hanzi: 老辰光
+  en: the usual time
+- hanzi: 大路
+  en: easy-going, generous
+- hanzi: 笃坦
+  en: calm, unhurried
+- hanzi: 落乡
+  en: on the edge of town
+- hanzi: 来路
+  en: origin
+- hanzi: 人头
+  en: people one knows
+- hanzi: 路道
+  en: sort, background
+- hanzi: 陌生人
+  en: stranger
+- hanzi: 照道理
+  en: strictly speaking
+- hanzi: 讲得出
+  en: can say
+- hanzi: 讲得来
+  en: to get on in talk
+- hanzi: 听勿惯
+  en: not used to hearing
+- hanzi: 城
+  en: town
+- hanzi: 苏北
+  en: northern Jiangsu
+- hanzi: 总比
+  en: always better than
+- hanzi: 听听看
+  en: listen and see
+exercises:
+  translate:
+  - hanzi: 照道理 讲 ， 搿 桩 事体 应该 侬 去 办 。
+    en: Strictly speaking, you're the one who ought to see to it.
+  - hanzi: 明朝 老辰光 ， 我 辣 地铁站 等 侬 。
+    en: Same time tomorrow, I'll wait for you at the underground station.
+  - hanzi: 搿 家 饭店 个 本帮菜 老 正宗 个 。
+    en: That restaurant's Shanghai cooking is the real thing.
+  - hanzi: 伊 人头 熟 ， 啥 地方 侪 有 朋友 。
+    en: He knows everybody and has friends everywhere.
+  - hanzi: 勿要 搭 陌生人 讲 屋里 个 事体 。
+    en: Don't tell strangers about family matters.
+  fill:
+  - hanzi: 爷叔 住 辣 ＿ ， 屋里 有 鸡 ， 有 羊 。
+    en: My uncle lives in the country, and has chickens and sheep.
+    answer: 乡下头
+  - hanzi: 大家 侪 急煞 ， 伊 倒 蛮 ＿ ， 还 辣 吃 茶 。
+    en: Everyone's frantic, while he's quite calm and goes on drinking his tea.
+    answer: 笃坦
+  - hanzi: 搿 眼 货色 ， ＿ 勿 清爽 ， 覅 去 买 。
+    en: 'Nobody knows where those goods come from: don''t buy them.'
+    answer: 来路
+  - hanzi: ＿ 个 事体 先 做 好 ， 再 想 明年 个 。
+    en: Get done what's in front of you before you think about next year.
+    answer: 眼门前
+  - hanzi: 伊 讲 上海 闲话 ， 我 一 句 也 ＿ 勿 懂 。
+    en: When he speaks Shanghainese I don't understand a word.
+    answer: 听
+  say:
+  - hanzi: 明朝 老辰光 ！
+    en: Same time tomorrow!
+  - hanzi: 笑 点 啥 ！
+    en: What is there to laugh at!
+  - hanzi: 我 听勿惯 。
+    en: I'm not used to hearing it.

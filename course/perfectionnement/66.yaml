@@ -1,0 +1,262 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 66
+title:
+  en: Records and dance shoes
+  hanzi: 梵哑铃
+genre: dialogue
+review: false
+setting: A rainy Sunday in March. The auntie's record player is out on the square table again. Xiao Zhang, who is helping
+  to write labels, has just found a pair of shoes at the bottom of the wardrobe.
+dialogue:
+- n: 1
+  speaker: 小张
+  hanzi: 阿姨 ， 搿 双 鞋子 是 啥人 个 ？ 银 个 ， 跟 介 高 ！
+  en: Whose are these shoes, Auntie? Silver, and with such high heels!
+- n: 2
+  speaker: 阿姨
+  hanzi: …… 我 个 。 侬 从 啥 地方 翻 出来 个 ？
+  en: …Mine. Where did you dig them out?
+- n: 3
+  speaker: 小张
+  hanzi: 侬 跳 过 舞 ？ ！ 侬 从来 呒没 讲 过 ！
+  en: You used to dance?! You've never said!
+- n: 4
+  speaker: 阿姨
+  hanzi: 侬 从来 呒没 问 过 呀 。 八十 年代 ， 啥人 勿 跳 舞 ？ 厂 里 ， 学堂 里 ， 礼拜六 侪 有 派对 。
+  en: You've never asked. Who didn't dance in the eighties? At the factories, at the schools, there was a party every Saturday.
+- n: 5
+  speaker: Sam
+  hanzi: 辣 啥 地方 跳 ？ 俱乐部 ？
+  en: Where did you dance? In a club?
+- n: 6
+  speaker: 阿姨
+  hanzi: 食堂 里 ！ 台子 搬开 ， 地浪 撒 一眼 滑石粉 ， 一边 滑 ， 一边 跳 。
+  en: In the canteen! We moved the tables, sprinkled talcum on the floor, and slid and danced at the same time.
+- n: 7
+  speaker: Sam
+  hanzi: 音乐 呢 ？ 有 乐队 伐 ？
+  en: And the music? Was there a band?
+- n: 8
+  speaker: 阿姨
+  hanzi: 顶 好 个 辰光 ， 有 一 只[ʦᴀʔ55] 披耶那 ， 一 把 梵哑铃 ， 还有 萨克斯风 。
+  en: At the best of times there was a piano, a violin, and a saxophone.
+- n: 9
+  speaker: 小张
+  hanzi: 梵哑铃 是 啥 ？ 铃 啊 ？
+  en: What's a 梵哑铃? A bell?
+- n: 10
+  speaker: 陈师母
+  hanzi: 就 是 小提琴 ， violin 。 老派 人 搿能 叫 。
+  en: It's a violin. That's what the old school calls it.
+- n: 11
+  speaker: 阿姨
+  hanzi: 平常 末 ， 就 是 一 只[ʦᴀʔ55] 电唱机 。 喏 ， 就 是 搿 只[ʦᴀʔ55] 。
+  en: Ordinarily there was just a record player. This one here.
+- n: 12
+  speaker: Sam
+  hanzi: 比 留声机器 好 ， 勿 要 用 手 摇 。
+  en: Better than a gramophone, you don't have to wind it.
+- n: 13
+  speaker: 阿姨
+  hanzi: 让 我 来 放 一 张 。 …… 针 放 下去 ， 覅 响 。
+  en: Let me put one on. …The needle goes down. Quiet now.
+- n: 14
+  speaker: Text
+  hanzi: 唱片 沙沙沙 响 了 一歇 ， 乃末 音乐 来 了 ： 蓬拆拆 ， 蓬拆拆 。
+  en: 'The record crackles for a moment, and then comes the music: one-two-three, one-two-three.'
+- n: 15
+  speaker: 小张
+  hanzi: 是 华尔兹舞 ！ 阿姨 ， 侬 跳 拨 阿拉 看看 ！
+  en: It's a waltz! Show us, Auntie!
+- n: 16
+  speaker: 阿姨
+  hanzi: 覅 覅 ， 我 几化 年纪 了 ！ 脚馒头 也 勿 灵 了 。
+  en: No, no, at my age! My knees aren't up to it.
+- n: 17
+  speaker: 陈师母
+  hanzi: 侬 覅 假客气 。 当年 礼堂 里 ， 啥人 有 侬 跳 得 好 ？ 赛过 好莱坞 ！
+  en: Don't be so modest. Who danced better than you in that hall, in those days? It was like Hollywood!
+- n: 18
+  speaker: 阿姨
+  hanzi: …… 葛末 就 一 步 。 小张 ， 侬 来 ， 手 摆 辣 我 肩胛 浪 。
+  en: …Just one step, then. Come here, Xiao Zhang, put your hand on my shoulder.
+- n: 19
+  speaker: 阿姨
+  hanzi: 男人 朝 前头 走 ， 女人 朝 后头 退 ， 走 仔 一 步 ， 再 并拢 ， 转 过来 。
+  en: The man goes forward, the lady goes back. You take one step, then close, and turn.
+- n: 20
+  speaker: Sam
+  hanzi: 我 拍 下来 ！ …… 开麦拉 ！
+  en: I'm filming this! …Camera!
+- n: 21
+  speaker: 阿姨
+  hanzi: 覅 拍 ！ 一 拍 ， 我 脚 也 勿 会得 动 了 。 侬 也 来 ， 立 辣海 看 做啥 ！
+  en: Don't! If you film me I shan't be able to move my feet. You come too, what are you standing there for!
+- n: 22
+  speaker: Text
+  hanzi: Sam 走 了 两 步 ， 踏 辣 小张 个 脚 浪 ， 又 撞 辣 八仙桌 浪 。
+  en: Sam takes two steps, treads on Xiao Zhang's foot, and bumps into the table.
+- n: 23
+  speaker: 阿姨
+  hanzi: 侬 开 车子 倒 会得 让 鸽子 ， 跳 舞 哪能 勿 会得 让 人 ！
+  en: You give way to pigeons when you drive. Can't you give way to people when you dance!
+- n: 24
+  speaker: 小张
+  hanzi: 阿姨 ， 当年 搭 侬 跳 个 ， 是 外孙 个 外公 啊 ？
+  en: Auntie, the man you danced with, was that your husband?
+- n: 25
+  speaker: 阿姨
+  hanzi: …… 伊 勿 会得 跳 。 伊 坐 辣 边头 ， 帮 我 看牢 大衣 ， 一 坐 就 是 一 夜 。
+  en: …He couldn't dance. He'd sit at the side and mind my coat, the whole evening long.
+- n: 26
+  speaker: Text
+  hanzi: 唱片 放 好 了 ， 针 还 辣 转 ， 沙沙沙 ， 沙沙沙 。
+  en: The record has finished. The needle goes on turning, and crackles.
+- n: 27
+  speaker: 老王
+  hanzi: （ 辣 门口 ） …… 音乐 哪能 停 了 ？ 我 辣 楼下 听 ， 刚刚 听 到 好听 个 地方 。
+  en: (at the door) …Why's the music stopped? I was listening downstairs, and it had just come to the best part.
+- n: 28
+  speaker: 阿姨
+  hanzi: 老王 ， 侬 会得 跳 舞 伐 ？
+  en: Can you dance, Old Wang?
+- n: 29
+  speaker: 老王
+  hanzi: 勿 会得 。 …… 不过 大衣 ， 我 也 会得 看 个 。
+  en: No. …But I can mind a coat too.
+notes:
+- ref: 1
+  topic: vocab
+  text: '跟 "heel": 高跟 "high heels".'
+- ref: 4
+  topic: culture
+  text: Ballroom dancing came back to Shanghai around 1980, after many years when it had been impossible. 派对 {派对} "party".
+- ref: 5
+  topic: vocab
+  text: '俱乐部 {俱乐部} "club": sound and sense together, "all-pleasure-department".'
+- ref: 6
+  topic: grammar
+  text: '一边…，一边…: two actions at once, beside 一头…一头… (进修 24).'
+- ref: 8
+  topic: vocab
+  text: 披耶那 {披耶那} "piano"; 梵哑铃 {梵哑铃} "violin", whose last character means "bell"; 萨克斯风 {萨克斯风} "saxophone".
+- ref: 10
+  topic: vocab
+  text: '小提琴 {小提琴} "small lifted lute": the modern word.'
+- ref: 11
+  topic: vocab
+  text: 电唱机 {电唱机} "electric record player"; 留声机器 {留声机器} (line 12) "machine that keeps the voice".
+- ref: 14
+  topic: vocab
+  text: '蓬拆拆 {蓬拆拆}: the beat of the waltz, drum and cymbals; also a joking word for ballroom dancing.'
+- ref: 15
+  topic: vocab
+  text: '华尔兹舞 {华尔兹舞}: sound + class noun, the second kind of loan (进修 64).'
+- ref: 17
+  topic: vocab
+  text: '假客气 "false politeness": refusing for form''s sake. 好莱坞 {好莱坞} "Hollywood".'
+- ref: 19
+  topic: grammar
+  text: '走仔一步，再并拢: V + 仔, then the next action. 仔 is the older 了.'
+- ref: 20
+  topic: vocab
+  text: '开麦拉 {开麦拉} "camera!": what film directors shouted.'
+- ref: 23
+  topic: culture
+  text: The pigeon of the driving test (进修 32).
+- ref: 25
+  topic: culture
+  text: The first thing she has said in this course about the husband whose clock she keeps (进修 19).
+- ref: 29
+  topic: grammar
+  text: '大衣，我也会得看个: the object first. Old Wang says it in as few words as possible.'
+new_words:
+- hanzi: 梵哑铃
+  en: violin (old word)
+- hanzi: 披耶那
+  en: piano (old word)
+- hanzi: 萨克斯风
+  en: saxophone
+- hanzi: 好莱坞
+  en: Hollywood
+- hanzi: 开麦拉
+  en: camera!
+- hanzi: 派对
+  en: party
+- hanzi: 蓬拆拆
+  en: one-two-three, the waltz
+- hanzi: 华尔兹舞
+  en: waltz
+- hanzi: 电唱机
+  en: record player
+- hanzi: 留声机器
+  en: gramophone
+- hanzi: 小提琴
+  en: violin
+- hanzi: 俱乐部
+  en: club
+- hanzi: 双
+  en: pair
+- hanzi: 银
+  en: silver
+- hanzi: 搬开
+  en: to move aside
+- hanzi: 撒
+  en: to sprinkle
+- hanzi: 滑石粉
+  en: talcum powder
+- hanzi: 一边
+  en: on the one hand
+- hanzi: 乐队
+  en: band
+- hanzi: 摇
+  en: to wind, to shake
+- hanzi: 针
+  en: needle
+- hanzi: 沙沙沙
+  en: (crackling)
+- hanzi: 假客气
+  en: polite for form's sake
+- hanzi: 当年
+  en: in those days
+- hanzi: 礼堂
+  en: hall
+- hanzi: 并拢
+  en: to close, to put together
+- hanzi: 舞
+  en: dance
+exercises:
+  translate:
+  - hanzi: 八十 年代 ， 大家 辣 食堂 里 跳 舞 。
+    en: In the eighties people danced in the canteen.
+  - hanzi: 伊 会得 拉 小提琴 ， 也 会得 唱 歌 。
+    en: She can play the violin, and she can sing too.
+  - hanzi: 侬 覅 假客气 ， 多 吃 一眼 ！
+    en: Don't stand on ceremony, have some more!
+  - hanzi: 走 仔 一 步 ， 再 转 过来 。
+    en: Take one step, then turn.
+  - hanzi: 我 勿 会得 跳 ， 我 坐 辣 边头 看 。
+    en: I can't dance, I'll sit at the side and watch.
+  fill:
+  - hanzi: 礼拜六 夜里 小张 屋里 有 ＿ ， 侬 来 伐 ？
+    en: There's a party at Xiao Zhang's on Saturday evening. Are you coming?
+    answer: 派对
+  - hanzi: ＿ 坏脱 了 ， 唱片 一眼 声音 也 呒没 。
+    en: The record player's broken, there's no sound from the records.
+    answer: 电唱机
+  - hanzi: 外婆 ＿ 烧 小菜 ， ＿ 唱 沪剧 。
+    en: Grandma cooks and sings opera at the same time.
+    answer: 一边
+  - hanzi: 地方 忒 小 ， 拿 台子 ＿ 再 跳 。
+    en: There isn't enough room, move the table before you dance.
+    answer: 搬开
+  - hanzi: ＿ 辰光 ， 一 张 票子 只要 一 角 洋钿 。
+    en: In those days a ticket cost only ten cents.
+    answer: 当年
+  say:
+  - hanzi: 侬 会得 跳 舞 伐 ？
+    en: Can you dance?
+  - hanzi: 我 几化 年纪 了 ！
+    en: At my age!
+  - hanzi: 侬 从来 呒没 问 过 呀 。
+    en: You've never asked.

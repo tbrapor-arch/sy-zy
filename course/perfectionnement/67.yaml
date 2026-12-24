@@ -1,0 +1,272 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 67
+title:
+  en: The year of the certificates
+  hanzi: 赚钞票
+genre: news
+review: false
+setting: A weekday morning in late March, the auntie's kitchen. First the business news on the radio; then Old Wang's own
+  business news, from 1992, when all Shanghai argued whether to buy a slip of paper that gave the right to apply for shares.
+dialogue:
+- n: 1
+  speaker: 主持人
+  hanzi: 各 位 听众 ， 早浪 好 。 现在 是 生意经 节目 。
+  en: Good morning, listeners. Here is our business programme.
+- n: 2
+  speaker: 主持人
+  hanzi: 一 家 点心 公司 个 董事长 昨日 讲 ， 伊拉 预备 三 年 里向 开 五十 爿 店 。
+  en: The chairman of a snack company said yesterday that they plan to open fifty shops within three years.
+- n: 3
+  speaker: 主持人
+  hanzi: 记者 问 铜钿 从 啥地方 来 ， 董事长 讲 ， 搿 桩 事体 已经 敲定 了 。
+  en: Asked by our reporter where the money would come from, he said that the matter was settled.
+- n: 4
+  speaker: 主持人
+  hanzi: 不过 有 个 老 户头 讲 ， 旧年 伊拉 也 是 搿能 讲 个 ， 结果 是 一 张 空头支票 。
+  en: But one long-standing customer says they said the same last year, and it turned out to be a promise that bounced.
+- n: 5
+  speaker: 主持人
+  hanzi: 再 讲 工钿 。 听说 今年 白领 个 工钿 ， 平均 加 了 百分之三 。
+  en: Now for wages. This year, we hear, the pay of office workers has gone up by three per cent on average.
+- n: 6
+  speaker: 主持人
+  hanzi: 小 店 老板 讲 ， 做生意 越来越 难 ： 一百 块 生意 ， 赚头 只 有 八 块 。
+  en: 'Shopkeepers say business is getting harder and harder: on a hundred yuan of sales they make eight.'
+- n: 7
+  speaker: 阿姨
+  hanzi: （ 关脱 收音机 ） 一早 就 讲 钞票 ， 听 得 我 头 也 大 了 。
+  en: (switching off the radio) Money first thing in the morning! It makes my head swim.
+- n: 8
+  speaker: 阿强
+  hanzi: 阿姨 ， 我 倒 想 听 个 。 我 也 想 赚钞票 ， 结婚 要 用 。
+  en: I'd rather like to hear it, Auntie. I want to make some money too. I'll need it for the wedding.
+- n: 9
+  speaker: 老王
+  hanzi: 赚钞票 啊 ？ 侬 要是 早 生 三十 年 就 好 了 。 九二 年 ， 侬 晓得 伐 ？
+  en: Make money? You should have been born thirty years sooner. Do you know about 1992?
+- n: 10
+  speaker: 阿强
+  hanzi: 听 我 爷 讲 过 。 是 勿 是 排队 买 股票 ？
+  en: My father's told me. People queued up for shares, didn't they?
+- n: 11
+  speaker: 老王
+  hanzi: 还 勿 是 股票 ， 是 一 张 纸头 ， 叫 认购证 。 三十 块 一 张 ， 买 了 ， 就 好 去 摇号 。
+  en: 'Not even shares: a slip of paper called a subscription certificate. Thirty yuan each. If you had one, you could take
+    part in the draw.'
+- n: 12
+  speaker: 老王
+  hanzi: 三十 块 ， 是 我 五 日天 个 工钿 。 大家 侪 讲 是 骗 人 个 ， 立 辣 银行 门口 看 ， 就 是 勿 买 。
+  en: Thirty yuan was five days' wages for me. Everybody said it was a swindle. They stood outside the bank and looked,
+    and didn't buy.
+- n: 13
+  speaker: 阿姨
+  hanzi: 我 记得 个 。 居委会 上门 来 劝 ： “ 帮帮忙 ， 买 一 张 伐 ！ ” 像 卖勿脱 个 卷心菜 。
+  en: 'I remember. The residents'' committee went from door to door: "Do us a favour, buy one!" Like cabbages nobody wanted.'
+- n: 14
+  speaker: 阿强
+  hanzi: 葛末 侬 买 了 伐 ？
+  en: And did you buy any?
+- n: 15
+  speaker: 老王
+  hanzi: 买 了 两 张 。 孙胖子 买 了 十 张 ， 还 立 辣 弄堂 口 卖样 ， 拨 我 骂 了 一 顿 。
+  en: I bought two. Fatty Sun bought ten, and stood showing them off in the gateway till I gave him a piece of my mind.
+- n: 16
+  speaker: 阿强
+  hanzi: 后首来 呢 ？ 发财 了 ？
+  en: And then? Did you get rich?
+- n: 17
+  speaker: 老王
+  hanzi: 过 了 两 个 号头 ， 一 张 纸头 好 卖 几百 块 ； 再 过 几 日天 ， 好 卖 几千 。
+  en: Two months later one slip sold for hundreds, and a few days after that, for thousands.
+- n: 18
+  speaker: 老王
+  hanzi: 弄堂 里 人 侪 疯脱 了 。 有 个 小开 ， 开 部 摩托车 来 ， 问 ： 啥人 有 认购证 ？ 我 现开销 ！
+  en: 'The whole lane went mad. A rich man''s son came on a motorbike and asked: "Who''s got certificates? I''ll settle
+    on the spot!"'
+- n: 19
+  speaker: 阿强
+  hanzi: 侬 两 张 卖脱 了 伐 ？ ！
+  en: Did you sell him your two?!
+- n: 20
+  speaker: 老王
+  hanzi: …… 我 两 张 ， 已经 呒没 了 。
+  en: …I didn't have them any more.
+- n: 21
+  speaker: 阿强
+  hanzi: 啊 ？ ！ 落脱 了 ？
+  en: What?! You'd lost them?
+- n: 22
+  speaker: 老王
+  hanzi: 开头 我 当仔 呒没 用场 ， 就 拨 了 剃头 个 阿四 。 伊 帮 我 剃头 ， 剃 一 年 ， 勿 收 钞票 。
+  en: At first I thought they were useless, so I gave them to A-Si the barber. He cut my hair for a year, free of charge.
+- n: 23
+  speaker: 阿姨
+  hanzi: 上海滩 顶 贵 个 头 ， 就 辣 搿搭 ！
+  en: 'There you have it: the most expensive haircut in Shanghai!'
+- n: 24
+  speaker: 老王
+  hanzi: 阿四 倒 是 好 人 。 伊 发财 以后 ， 特为 来 寻 我 ， 讲 ： 爷叔 ， 一 人 一半 。
+  en: 'But A-Si was a decent man. When he''d made his fortune he came to find me and said: "Half each, Uncle."'
+- n: 25
+  speaker: 阿强
+  hanzi: 侬 拿 了 伐 ？
+  en: Did you take it?
+- n: 26
+  speaker: 老王
+  hanzi: 拿 啥 ！ 讲 好 个 事体 ， 哪能 好 弹脱 ？ 我 讲 ： 侬 再 帮 我 剃 十 年 ， 就 清爽 了 。
+  en: 'Of course not! A deal''s a deal, how could I go back on it? I told him: "Cut my hair for another ten years and we''re
+    quits."'
+- n: 27
+  speaker: 阿姨
+  hanzi: 葛末 孙胖子 个 十 张 呢 ？
+  en: And Fatty Sun's ten?
+- n: 28
+  speaker: 老王
+  hanzi: 伊 卖 得 顶 好 ， 买 了 电视 ， 冰箱 …… 还 请 一 条 弄堂 吃 蹄髈 。 过 了 三 年 ， 又 买 了 别个 股票 ， 拆空老寿星 。
+  en: He sold at the very top, bought a television and a fridge… and treated the whole lane to leg of pork. Three years
+    later he bought other shares and lost the lot.
+- n: 29
+  speaker: 阿强
+  hanzi: （ 想 ） …… 葛末 到底 应该 买 ， 还是 勿 买 呢 ？
+  en: (thinking) …So should one buy or not?
+- n: 30
+  speaker: 老王
+  hanzi: 小伙子 ， 钞票 会得 跑路 个 。 蹄髈 吃 过 了 ， 是 侬 个 。
+  en: Money runs away, young man. A leg of pork that you've eaten is yours.
+notes:
+- ref: 1
+  topic: vocab
+  text: 生意经 "the art of business"; 勿是生意经 "that's no way to go on".
+- ref: 2
+  topic: grammar
+  text: 'The voice of the news: 昨日讲, 听说, 结果是… report without taking sides. In the lane one says 人家讲 and 伊讲 (进修 5).'
+- ref: 3
+  topic: vocab
+  text: 敲定 {敲定} "to settle, to clinch"; also "steady boyfriend or girlfriend".
+- ref: 4
+  topic: vocab
+  text: '户头 {户头} "customer" or "bank account". 空头支票 {空头支票} "a cheque with nothing behind it": an empty promise.'
+- ref: 5
+  topic: vocab
+  text: '白领 {白领} "white collar". 百分之三 "three per cent": 百分之 comes first, then the figure.'
+- ref: 6
+  topic: vocab
+  text: 做生意 {做生意} "to do business"; 赚头 (进修 52).
+- ref: 11
+  topic: culture
+  text: '认购证: at the start of 1992 the right to apply for new shares was sold as numbered certificates at thirty yuan. Few
+    wanted them; within months they were worth many times the price.'
+- ref: 13
+  topic: grammar
+  text: '卖勿脱 "cannot get rid of by selling": 脱 "off, away" as a result.'
+- ref: 15
+  topic: vocab
+  text: '孙胖子: his late partner (进修 26). 卖样 {卖样} "to show off what one has".'
+- ref: 18
+  topic: vocab
+  text: 小开 {小开} "the owner's son". 现开销 {现开销} "to settle it here and now", money or quarrels.
+- ref: 22
+  topic: culture
+  text: 'Barbers were called by the order of birth: 阿四 "number four".'
+- ref: 26
+  topic: vocab
+  text: '弹脱 {弹脱} "to bounce off": to refuse, to go back on.'
+- ref: 28
+  topic: vocab
+  text: '拆空老寿星 {拆空老寿星} "all gone, nothing left": a rhyming joke that brings in the god of long life.'
+- ref: 28
+  topic: culture
+  text: 'One man''s luck and another''s: neither proves anything about shares.'
+- ref: 30
+  topic: vocab
+  text: 跑路 {跑路} "to walk off, to make off".
+new_words:
+- hanzi: 户头
+  en: customer; account
+- hanzi: 做生意
+  en: to do business
+- hanzi: 赚钞票
+  en: to make money
+- hanzi: 跑路
+  en: to make off
+- hanzi: 敲定
+  en: to settle
+- hanzi: 弹脱
+  en: to go back on, to refuse
+- hanzi: 现开销
+  en: to settle on the spot
+- hanzi: 空头支票
+  en: empty promise
+- hanzi: 卖样
+  en: to show off
+- hanzi: 董事长
+  en: chairman
+- hanzi: 白领
+  en: office worker
+- hanzi: 拆空老寿星
+  en: nothing left
+- hanzi: 小开
+  en: owner's son
+- hanzi: 平均
+  en: on average
+- hanzi: 百分之三
+  en: three per cent
+- hanzi: 认购证
+  en: subscription certificate
+- hanzi: 摇号
+  en: to draw lots by number
+- hanzi: 卖勿脱
+  en: cannot be sold
+- hanzi: 疯脱
+  en: to go mad
+- hanzi: 摩托车
+  en: motorbike
+- hanzi: 卖脱
+  en: to sell
+- hanzi: 剃
+  en: to shave, to cut
+- hanzi: 阿四
+  en: A-Si
+- hanzi: 一早
+  en: early in the morning
+- hanzi: 开头
+  en: at first
+- hanzi: 几百
+  en: several hundred
+- hanzi: 几千
+  en: several thousand
+exercises:
+  translate:
+  - hanzi: 讲 好 个 事体 ， 侬 哪能 好 弹脱 ？
+    en: It was agreed. How can you go back on it?
+  - hanzi: 听说 伊拉 公司 要 开 三 爿 新 店 。
+    en: I hear their company's going to open three new shops.
+  - hanzi: 伊 讲 个 侪 是 空头支票 ， 侬 覅 相信 。
+    en: It's all empty promises, don't believe him.
+  - hanzi: 做生意 勿容易 ， 有 赚头 就 蛮 好 了 。
+    en: Business isn't easy. If there's any profit at all, be content.
+  - hanzi: 买 只[ʦᴀʔ55] 新 手机 末 ， 覅 日日 卖样 ！
+    en: 'So you''ve bought a new phone: don''t go showing it off every day!'
+  fill:
+  - hanzi: 搿 桩 事体 已经 ＿ 了 ， 覅 再 改 了 。
+    en: The matter's settled, let's not change it again.
+    answer: 敲定
+  - hanzi: 伊 买 股票 ， 三 年 以后 ＿ 。
+    en: He bought shares, and three years later he'd nothing left.
+    answer: 拆空老寿星
+  - hanzi: 伊 是 阿拉 店 里 个 老 ＿ ， 便宜 眼 拨 伊 。
+    en: He's an old customer of ours, let him have it cheaper.
+    answer: 户头
+  - hanzi: 头发 长 了 ， 礼拜六 去 ＿ 。
+    en: My hair's got long. I'll have it cut on Saturday.
+    answer: 剃头
+  - hanzi: 买 票子 个 人 多 得来 ， 要 ＿ 一 个 钟头 。
+    en: There are so many people buying tickets that you have to queue for an hour.
+    answer: 排队
+  say:
+  - hanzi: 我 当仔 呒没 用场 ！
+    en: I thought it was useless!
+  - hanzi: 一 人 一半 。
+    en: Half each.
+  - hanzi: 哪能 好 弹脱 ？
+    en: How could I go back on it?

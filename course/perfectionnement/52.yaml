@@ -1,0 +1,266 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 52
+title:
+  en: Breakfast signs
+  hanzi: 粢饭糕
+genre: document
+review: false
+setting: Late October, six in the morning. For the second issue of the newsletter Sam photographs the hand-written signs
+  of the breakfast stalls and adds a line of his own under some of them.
+dialogue:
+- n: 1
+  speaker: Sam
+  hanzi: 编辑 叫 我 写 早点 。 我 早浪 六 点钟 爬起来 ， 从 弄堂 口 一直 拍 到 马路 底 。
+  en: The editor's asked me to write about breakfast. I got up at six and took photographs all the way from the lane to
+    the end of the street.
+- n: 2
+  speaker: Text
+  hanzi: 粢饭糕 ， 一 块 三 块 洋钿 。 外头 脆 ， 里向 糯 ， 咸 个 。
+  en: 'Fried rice cake: three yuan a piece. Crisp outside, soft inside, salted.'
+- n: 3
+  speaker: Sam
+  hanzi: 三 块 一 块 ， 一 块 三 块 ， 我 立 辣海 算 了 半日天 。
+  en: 'Three a piece, a piece for three: I stood there quite a while working it out.'
+- n: 4
+  speaker: Text
+  hanzi: 油墩子 ， 五 块 。 萝卜丝 自家 切 ， 油 日日 换 。
+  en: 'Radish fritters: five yuan. Radish shredded by hand, oil changed every day.'
+- n: 5
+  speaker: 摊主
+  hanzi: 侬 看 伊 ， 矮墩墩 ， 胖墩墩 ， 勿 叫 墩子 叫 啥 ？
+  en: 'Look at it: short and fat. What else would you call it but a "stump"?'
+- n: 6
+  speaker: Text
+  hanzi: 豆腐浆 ， 甜 个 三 块 ， 咸 个 四 块 。 淡 个 勿 卖 ， 勿 好吃 。
+  en: 'Soya milk: sweet three, savoury four. Plain not sold, it isn''t nice.'
+- n: 7
+  speaker: Text
+  hanzi: 锅贴 ， 一 两 四 只[ʦᴀʔ55] ， 八 块 。 底 勿 黄 勿 卖 ， 焦 脱 也 勿 卖 。
+  en: 'Fried dumplings: eight yuan a liang, that is four. Not sold if the bottoms aren''t golden, not sold if they''re burnt.'
+- n: 8
+  speaker: Sam
+  hanzi: “ 一 两 ” 是 讲 面粉 ， 勿 是 讲 锅贴 。 我 问 了 三 个 人 才 懂 。
+  en: The liang is the weight of the flour, not of the dumplings. I had to ask three people before I understood.
+- n: 9
+  speaker: Text
+  hanzi: 葱油饼 ， 七 块 。 一 个 人 顶 多 两 只[ʦᴀʔ55] ， 后头 还 有 人 ！
+  en: 'Spring onion pancakes: seven yuan. Two each at most, there are people behind you!'
+- n: 10
+  speaker: Text
+  hanzi: 老虎脚爪 ， 四 块 。 会得 做 个 人 ， 呒没 几 个 了 。
+  en: 'Tiger''s claws: four yuan. There aren''t many left who can make them.'
+- n: 11
+  speaker: 摊主
+  hanzi: 搿 是 阿拉 爷 教 我 个 。 六 只[ʦᴀʔ55] 角 ， 少 一 只[ʦᴀʔ55] ， 就 勿 是 老虎 ， 是 猫 。
+  en: My father taught me. It has six points; one less and it isn't a tiger, it's a cat.
+- n: 12
+  speaker: Text
+  hanzi: 麻球 ， 两 块 半 。 里向 空 个 ， 勿 是 我 拆烂污 ， 伊 本来 就 空 。
+  en: 'Sesame balls: two and a half. They''re hollow. That isn''t shoddy work, that''s how they are.'
+- n: 13
+  speaker: Text
+  hanzi: 春卷 ， 荠菜 肉丝 ， 十 块 三 只[ʦᴀʔ55] 。 烫 ， 看看叫 咬 ！
+  en: 'Spring rolls with shepherd''s purse and shredded pork: three for ten. Hot, mind how you bite!'
+- n: 14
+  speaker: Text
+  hanzi: 冷面 ， 十二 块 。 浇头 自家 拣 ： 辣酱 ， 排骨 ， 素鸡 。
+  en: 'Cold noodles: twelve yuan. Choose your topping: spicy sauce, pork chop, mock chicken.'
+- n: 15
+  speaker: Text
+  hanzi: 烂糊面 ， 十 块 。 牙齿 勿 好 个 人 ， 吃 伊 正好 。
+  en: 'Soft-boiled noodles: ten yuan. Just the thing if your teeth are bad.'
+- n: 16
+  speaker: Text
+  hanzi: 面疙瘩 ， 九 块 。 难看 是 难看 ， 味道 勿 推板 。
+  en: 'Dough drops in soup: nine yuan. Ugly they are, but they taste all right.'
+- n: 17
+  speaker: Text
+  hanzi: 粽子 ， 肉 个 八 块 ， 赤豆 个 五 块 。 啥人 讲 只 好 端午 吃 ？
+  en: 'Rice dumplings: pork eight, red bean five. Who says they''re only for the Dragon Boat Festival?'
+- n: 18
+  speaker: Text
+  hanzi: 甜酒酿 ， 六 块 一 碗 。 开 车子 个 人 覅 吃 ！
+  en: 'Sweet fermented rice: six yuan a bowl. Not for drivers!'
+- n: 19
+  speaker: Sam
+  hanzi: 我 有 驾驶证 了 ， 立 辣 牌子 前头 想 了 三 分钟 。 结果 我 是 走 转去 个 。
+  en: I've got my licence now, so I stood before that sign for three minutes. In the end I walked home.
+- n: 20
+  speaker: Text
+  hanzi: 炒麦粉 ， 开水 冲 ， 七 块 。 六十 岁 以上 个 人 ， 看见 就 想 姆妈 。
+  en: 'Roasted flour, just add boiling water: seven yuan. Anyone over sixty thinks of their mother.'
+- n: 21
+  speaker: 阿姨
+  hanzi: 是 个 呀 ！ 搿 辰光 糖 少 ， 姆妈 帮 我 多 摆 一 调羹 ， 阿弟 就 哭 。
+  en: It's true! Sugar was scarce then. Mother gave me an extra spoonful, and my little brother cried.
+- n: 22
+  speaker: Text
+  hanzi: 饭泡粥 ， 两 块 。 酱瓜 勿 收 钞票 。
+  en: 'Rice boiled up again: two yuan. No charge for the pickles.'
+- n: 23
+  speaker: 摊主
+  hanzi: 饭泡粥 呒没 赚头 个 。 有 几 个 老人 一家头 过 ， 日日 来 坐 一歇 ， 讲讲 闲话 。
+  en: There's no profit in it. But a few old people live alone, and they come every day to sit and talk.
+- n: 24
+  speaker: Sam
+  hanzi: 阿姨 讲 ， 讲 闲话 啰嗦 个 人 ， 也 叫 饭泡粥 。 伊 讲 个 辰光 ， 看 了 老王 一眼 。
+  en: The auntie says a long-winded person is also called "boiled-up rice". She glanced at Old Wang as she said it.
+- n: 25
+  speaker: Text
+  hanzi: 今朝 休息 。 我 新妇 养 小囡 了 ！ 明朝 来 ， 麻球 勿 收 钞票 。
+  en: Closed today. My daughter-in-law's had a baby! Come tomorrow, sesame balls are free.
+- n: 26
+  speaker: Sam
+  hanzi: 搿 张 牌子 ， 价钿 也 呒没 ， 我 顶 欢喜 。 我 拿 伊 摆 辣 着末脚 。
+  en: That sign hasn't even got a price on it, and it's my favourite. I've put it last.
+notes:
+- ref: 2
+  topic: grammar
+  text: '一块三块洋钿: the first 块 is a piece, the second is the yuan. A price needs no verb: thing + measure + price.'
+- ref: 2
+  topic: vocab
+  text: '粢饭糕 {粢饭糕}: a slab of salted rice, deep-fried. People also pun on it to tease a tiresome girl (粢 like 痴 "silly",
+    饭 like 烦 "a bother").'
+- ref: 4
+  topic: vocab
+  text: '油墩子 {油墩子}: grated radish in batter, fried in an oval ladle. 墩 is a stump or a block.'
+- ref: 6
+  topic: vocab
+  text: 豆腐浆 {豆腐浆}, Mandarin 豆浆. The savoury one comes with soy sauce, pickle and bits of 油条.
+- ref: 7
+  topic: vocab
+  text: '锅贴 {锅贴} "stuck to the pan": dumplings fried on one side. 焦脱 "burnt".'
+- ref: 8
+  topic: culture
+  text: In Shanghai dumplings are ordered by 两, fifty grams, and the two liang you ask for are the flour that went into
+    them.
+- ref: 10
+  topic: vocab
+  text: '老虎脚爪 {老虎脚爪}: a sweetish flat loaf cut on top so that it opens like a paw.'
+- ref: 12
+  topic: vocab
+  text: '麻球 {麻球}: a ball of sticky rice flour in sesame seeds. 拆烂污 "to do a slovenly job" (进修 25).'
+- ref: 14
+  topic: vocab
+  text: '浇头 {浇头} "what is poured on": whatever goes on top of noodles or rice. 素鸡 is pressed bean curd, no chicken in it.'
+- ref: 15
+  topic: grammar
+  text: '吃伊正好 "it''s just right to eat": the thing comes first and 伊 takes it up again after the verb.'
+- ref: 16
+  topic: vocab
+  text: '面疙瘩 {面疙瘩}: lumps of dough. The same 疙瘩 as "fussy" in 进修 51: something that won''t go smooth. 勿推板 "not bad": the
+    usual praise.'
+- ref: 18
+  topic: vocab
+  text: '甜酒酿 {甜酒酿}: rice left to ferment with yeast, sweet and slightly alcoholic.'
+- ref: 20
+  topic: culture
+  text: '炒麦粉 {炒麦粉}: flour roasted dry in the pan, mixed with sugar and boiling water. A snack of the years when there was
+    little else.'
+- ref: 22
+  topic: vocab
+  text: '饭泡粥 {饭泡粥}: yesterday''s rice boiled up with water. For a person, "long-winded": 饭 sounds like 烦 "tiresome".'
+- ref: 23
+  topic: grammar
+  text: '赚头 "profit": verb + 头, what there is to V (讲头 进修 25, 吃头 进修 41).'
+- ref: 25
+  topic: vocab
+  text: '养小囡 "to have a baby": 养 is both to give birth and to bring up.'
+new_words:
+- hanzi: 粢饭糕
+  en: fried rice cake
+- hanzi: 油墩子
+  en: radish fritter
+- hanzi: 豆腐浆
+  en: soya milk
+- hanzi: 锅贴
+  en: fried dumpling
+- hanzi: 老虎脚爪
+  en: '"tiger''s claw" (a flat loaf)'
+- hanzi: 麻球
+  en: sesame ball
+- hanzi: 春卷
+  en: spring roll
+- hanzi: 浇头
+  en: topping
+- hanzi: 粽子
+  en: rice dumpling in leaves
+- hanzi: 甜酒酿
+  en: sweet fermented rice
+- hanzi: 冷面
+  en: cold noodles
+- hanzi: 排骨
+  en: pork chop
+- hanzi: 烂糊面
+  en: soft-boiled noodles
+- hanzi: 面疙瘩
+  en: dough drops
+- hanzi: 炒麦粉
+  en: roasted flour
+- hanzi: 饭泡粥
+  en: boiled-up rice; long-winded
+- hanzi: 萝卜丝
+  en: shredded radish
+- hanzi: 矮墩墩
+  en: short and stocky
+- hanzi: 焦
+  en: burnt
+- hanzi: 素鸡
+  en: mock chicken
+- hanzi: 赚头
+  en: profit
+- hanzi: 端午
+  en: Dragon Boat Festival
+- hanzi: 啰嗦
+  en: long-winded
+- hanzi: 肉丝
+  en: shredded pork
+- hanzi: 酱瓜
+  en: pickled cucumber
+- hanzi: 以上
+  en: above
+- hanzi: 墩子
+  en: stump, block
+- hanzi: 葱油饼
+  en: spring onion pancake
+- hanzi: 爬起来
+  en: to get up
+- hanzi: 角
+  en: corner, point
+- hanzi: 辣酱
+  en: spicy sauce
+exercises:
+  translate:
+  - hanzi: 冷面 十二 块 ， 浇头 自家 拣 。
+    en: 'Cold noodles, twelve yuan: choose your own topping.'
+  - hanzi: 伊 讲 闲话 像 饭泡粥 ， 一 桩 事体 要 讲 半 个 钟头 。
+    en: 'He''s long-winded: one thing takes him half an hour.'
+  - hanzi: 搿个 摊头 个 锅贴 ， 底 黄 ， 里向 有 汤 。
+    en: That stall's dumplings are golden underneath and have soup inside.
+  - hanzi: 豆腐浆 侬 要 甜 个 还是 咸 个 ？
+    en: Do you want your soya milk sweet or savoury?
+  - hanzi: 伊 阿姐 养 小囡 了 ， 阿拉 去 看看 伊 。
+    en: His sister's had a baby, let's go and see her.
+  fill:
+  - hanzi: 端午 到快了 ， 外婆 辣 裹 ＿ 。
+    en: It's nearly the Dragon Boat Festival, and Grandma's making rice dumplings.
+    answer: 粽子
+  - hanzi: 做 搿种 小 生意 ， 一 日 忙 到 夜 ， 呒没 啥 ＿ 。
+    en: With a small business like that you're busy all day and there's not much profit.
+    answer: 赚头
+  - hanzi: 油 忒 热 ， 春卷 ＿ 脱 了 ！
+    en: The oil was too hot and the spring rolls are burnt!
+    answer: 焦
+  - hanzi: 汤 忒 ＿ 了 ， 再 摆 眼 盐 。
+    en: The soup's too bland, put in a bit more salt.
+    answer: 淡
+  - hanzi: 侬 覅 介 ＿ ， 一 句 闲话 讲 三 遍 ！
+    en: Don't go on so, saying everything three times!
+    answer: 啰嗦
+  say:
+  - hanzi: 开 车子 个 人 覅 吃 ！
+    en: Not for drivers!
+  - hanzi: 味道 勿 推板 。
+    en: It tastes all right.
+  - hanzi: 浇头 自家 拣 。
+    en: Choose your own topping.

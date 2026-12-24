@@ -1,8 +1,8 @@
 # Build report (2026-12-24)
 
-- lexicon: 96481 words · app dictionary: 7746 words · lessons: 150 · bridge: 220 characters
+- lexicon: 96655 words · app dictionary: 8116 words · lessons: 170 · bridge: 220 characters
 
-## composed (94)
+## composed (96)
 
 - 有名 → yeu-min (lesson 8 line 3)
 - 米饭 → mi-ve (lesson 8 line 7)
@@ -24,7 +24,6 @@
 - 密码 → miq-mo (lesson 24 line 7)
 - 以后 → i-gheu (lesson 24 line 8)
 - 机器 → ci-chi (lesson 24 line 9)
-- 廿五 → gnie-ng (lesson 25 line 8)
 - 廿二 → gnie-gni (lesson 25 line 10)
 - 公交车 → kon-ciau-tsho (lesson 26 title)
 - 机票 → ci-phiau (lesson 29 line 8)
@@ -93,13 +92,16 @@
 - 三千 → se-chi (lesson 123 line 15)
 - 五十八 → ng-zeq-paq (lesson 124 line 24)
 - 九十二 → cieu-zeq-gni (lesson 128 line 22)
-- 廿九 → gnie-cieu (lesson 132 line 11)
 - 六百 → loq-paq (lesson 133 line 4)
-- 廿八 → gnie-paq (lesson 138 line 20)
 - 三十六 → se-zeq-loq (lesson 144 line 8)
 - 七十九 → chiq-zeq-cieu (lesson 147 line 26)
+- 三十二 → se-zeq-gni (lesson 160 line 20)
+- 廿六 → gnie-loq (lesson 161 line 1)
+- 廿七 → gnie-chiq (lesson 161 line 8)
+- 四十八 → sy-zeq-paq (lesson 165 line 15)
+- 九二 → cieu-gni (lesson 167 line 9)
 
-## no gloss (13)
+## no gloss (16)
 
 - 六七十 (lesson 104 line 9)
 - 两百五 (lesson 104 line 20)
@@ -109,9 +111,30 @@
 - 五十八 (lesson 124 line 24)
 - 五百 (lesson 126 line 14)
 - 九十二 (lesson 128 line 22)
-- 廿九 (lesson 132 line 11)
 - 六百 (lesson 133 line 4)
-- 廿八 (lesson 138 line 20)
 - 三十六 (lesson 144 line 8)
 - 七十九 (lesson 147 line 26)
+- 三十二 (lesson 160 line 20)
+- 廿六 (lesson 161 line 1)
+- 廿七 (lesson 161 line 8)
+- 四十八 (lesson 165 line 15)
+- 九二 (lesson 167 line 9)
+
+## stale audio (15)
+
+- lesson 107 line 16 (run tools/tts.py)
+- lesson 109 line 16 (run tools/tts.py)
+- lesson 113 line 16 (run tools/tts.py)
+- lesson 122 line 5 (run tools/tts.py)
+- lesson 122 line 14 (run tools/tts.py)
+- lesson 124 line 8 (run tools/tts.py)
+- lesson 124 line 22 (run tools/tts.py)
+- lesson 127 line 1 (run tools/tts.py)
+- lesson 127 line 9 (run tools/tts.py)
+- lesson 132 line 20 (run tools/tts.py)
+- lesson 134 line 21 (run tools/tts.py)
+- lesson 137 line 1 (run tools/tts.py)
+- lesson 137 line 29 (run tools/tts.py)
+- lesson 139 line 6 (run tools/tts.py)
+- lesson 145 line 22 (run tools/tts.py)
 

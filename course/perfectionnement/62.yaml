@@ -1,0 +1,251 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 62
+title:
+  en: Around the table
+  hanzi: 毛脚
+genre: story
+review: false
+setting: 'New Year''s Day by the western calendar, a few weeks before the shopping of the last lesson. Xiao Lin tells how
+  she was introduced to Xiao Li''s family: twenty relatives at two tables, and each to be called by the right name.'
+dialogue:
+- n: 1
+  speaker: 小林
+  hanzi: 元旦 中浪向 ， 小李 屋里 摆 了 两 台子 。 廿 个 亲眷 ， 我 一 个 一 个 侪 要 叫 。
+  en: At noon on New Year's Day there were two tables laid at Xiao Li's. Twenty relatives, and I had to greet every one
+    of them by name.
+- n: 2
+  speaker: 小林
+  hanzi: 隔夜 ， 小李 帮 我 画 了 一 张 地图 ： 啥人 坐 啥 地方 ， 叫 啥 。
+  en: 'The night before, Xiao Li had drawn me a map: who''d be sitting where, and what to call them.'
+- n: 3
+  speaker: 小李
+  hanzi: 覅 吓 ！ 叫错 了 也 勿要紧 ， 大家 最多 笑 侬 半 年 。
+  en: Don't be scared! It doesn't matter if you get one wrong. They'll laugh at you for six months at most.
+- n: 4
+  speaker: 小林
+  hanzi: 头 一 个 是 阿娘 ， 搿个 我 会 。 阿娘 拉牢 我 个 手 ， 叫 我 “ 乖囡 ” 。
+  en: The first was his grandmother, and that one I knew. She took my hand and called me "good child".
+- n: 5
+  speaker: 小林
+  hanzi: 第 二 个 ， 照 地图 是 姨夫 。 我 叫 ： 姨夫 ， 新年好 ！
+  en: The second, according to the map, was Uncle on the mother's side. "Happy New Year, 姨夫!" I said.
+- n: 6
+  speaker: 爷叔
+  hanzi: 我 勿 是 姨夫 ， 我 是 爷叔 ！ 姨夫 辣 厨房间 里 ！
+  en: I'm not 姨夫, I'm 爷叔! 姨夫's in the kitchen!
+- n: 7
+  speaker: 小林
+  hanzi: 我 地图 拿 出来 一 看 …… 小李 画 倒 了 ， 上头 个 辣 下头 ， 左面 个 辣 右面 。
+  en: I took out the map and looked… Xiao Li had drawn it upside down. What was at the top was at the bottom, and the left
+    was on the right.
+- n: 8
+  speaker: 婶娘
+  hanzi: 覅 紧张 ！ 我 头一趟 上门 ， 拿 阿公 叫 “ 师傅 ” ， 大家 笑 到 今朝 。
+  en: Don't be nervous! The first time I came here I called my father-in-law "driver", and they're laughing about it to
+    this day.
+- n: 9
+  speaker: 小林
+  hanzi: 搿 是 婶娘 ， 爷叔 个 家主婆 。 小李 姆妈 叫 伊 弟新妇 ， 阿娘 叫 伊 新妇 ， 我 叫 伊 婶娘 。
+  en: That was 婶娘, 爷叔's wife. Xiao Li's mother calls her 弟新妇, his grandmother calls her 新妇, and I call her 婶娘.
+- n: 10
+  speaker: 小林
+  hanzi: 一 个 人 ， 三 个 名字 。 上海人 个 屋里 ， 比 地铁 还 难 换 。
+  en: One person, three names. A Shanghai family's harder to change lines in than the underground.
+- n: 11
+  speaker: 姨妈
+  hanzi: 哪能 样子 ， 哪能 样子 ？ 让 我 看看 毛脚新妇 ！ 喔唷 ， 比 照片 还要 登样 ！
+  en: Well, well, let me look at the bride-to-be! Oh, she's even prettier than her picture!
+- n: 12
+  speaker: 小林
+  hanzi: 姨妈 是 小李 姆妈 个 阿姐 。 伊 讲 小李 是 伊 顶 好 个 外甥 。 伊 只 有 一 个 外甥 。
+  en: 姨妈 is Xiao Li's mother's elder sister. She says Xiao Li's her best nephew. She only has one nephew.
+- n: 13
+  speaker: 小林
+  hanzi: 有 个 小姑娘 七 岁 ， 是 爷叔 个 孙囡 ， 立 辣 我 前头 ， 看 了 我 半日天 。
+  en: A little girl of seven, 爷叔's granddaughter, stood in front of me and studied me for a long time.
+- n: 14
+  speaker: 孙囡
+  hanzi: 阿娘 ， 我 叫 伊 啥 ？ 叫 阿姐 好 伐 ？
+  en: What do I call her, Great-granny? Can I call her "big sister"?
+- n: 15
+  speaker: 阿娘
+  hanzi: 勿 好 叫 阿姐 个 ， 要 叫 婶娘 ！
+  en: Not "sister"! You must call her 婶娘!
+- n: 16
+  speaker: 小林
+  hanzi: 我 廿七 岁 ， 一 顿 饭 还 呒没 吃 ， 已经 做 婶娘 了 。
+  en: I'm twenty-seven. I hadn't even had my dinner, and I was an aunt already.
+- n: 17
+  speaker: 小林
+  hanzi: 还有 一 对 老夫妻 ， 地图 浪 呒没 个 。 我 勿敢 叫 ， 只好 笑 。
+  en: There was also an old couple who weren't on the map. I didn't dare call them anything, so I smiled.
+- n: 18
+  speaker: 过房娘
+  hanzi: 小姑娘 ， 我 是 小李 个 过房娘 ， 搿 是 过房爷 。 小李 小 辰光 ， 吃 过 我 三 年 饭 ！
+  en: I'm Xiao Li's godmother, dear, and this is his godfather. He ate at my table for three years when he was small!
+- n: 19
+  speaker: 小林
+  hanzi: 一 只[ʦᴀʔ55] 电铃 ， 我 爷娘 来 了 。 两 家 爷娘 “ 亲家 ， 亲家 ” 叫 得 老 亲热 。
+  en: The bell rang, and there were my parents. The four of them called each other 亲家 with great warmth.
+- n: 20
+  speaker: 小林
+  hanzi: 乃末 轮 到 小李 了 。 伊 立 起来 ， 筷子 也 落脱 。
+  en: And then it was Xiao Li's turn. He stood up and dropped his chopsticks.
+- n: 21
+  speaker: 小李
+  hanzi: …… 丈人 ！ 丈姆娘 ！ …… 新年好 ！
+  en: …Father-in-law! Mother-in-law! …Happy New Year!
+- n: 22
+  speaker: 小林爷
+  hanzi: 覅 急 ， 覅 急 ！ 九月 里 再 叫 ， 也 来得及 ！ 现在 还 是 毛脚 ！
+  en: Take your time! September will be soon enough for that! You're only the fiancé!
+- n: 23
+  speaker: 小林
+  hanzi: 大家 笑 得 台子 也 抖 了 。 小李 面孔 红 得来 ， 搭 油爆虾 一样 。
+  en: Everyone laughed till the tables shook. Xiao Li went as red as a fried prawn.
+- n: 24
+  speaker: 小林
+  hanzi: 吃 好 饭 ， 阿娘 拉 我 到 里向 房间 去 。 墙头 浪 挂 了 一 张 老 照片 。
+  en: After the meal his grandmother drew me into the back room. An old photograph was hanging on the wall.
+- n: 25
+  speaker: 阿娘
+  hanzi: 还有 一 个 ， 侬 呒没 叫 过 。 阿拉 老早 勿 叫 爷爷 ， 叫 老爹 。
+  en: There's one you haven't greeted. In my day we didn't say 爷爷, we said 老爹.
+- n: 26
+  speaker: 小林
+  hanzi: 我 立立好 ， 叫 了 一 声 ： 老爹 ， 新年好 。
+  en: 'I stood up straight and said: "Happy New Year, 老爹."'
+- n: 27
+  speaker: 阿娘
+  hanzi: …… 今朝 叫 了 廿 个 ， 就 搿 一 声 顶 好 。
+  en: …You've greeted twenty today, and that was the best of them all.
+notes:
+- ref: 1
+  topic: vocab
+  text: '元旦 is New Year''s Day by the western calendar. 叫 "to call" is also "to greet by one''s title": in a Chinese family
+    that is the greeting.'
+- ref: 4
+  topic: vocab
+  text: '乖囡 {乖囡} "good child": from the old to the young, whatever their age.'
+- ref: 5
+  topic: culture
+  text: '姨夫 {姨夫}: husband of the mother''s sister. 爷叔: the father''s younger brother. The two sides of the family have different
+    words.'
+- ref: 8
+  topic: vocab
+  text: '婶娘 {婶娘}: wife of the father''s younger brother. 师傅 is what one calls a driver or a workman.'
+- ref: 9
+  topic: vocab
+  text: '弟新妇 {弟新妇}: "younger brother''s wife".'
+- ref: 11
+  topic: vocab
+  text: '姨妈 {姨妈}: the mother''s elder sister. 毛脚新妇 {毛脚新妇} "bride-to-be".'
+- ref: 12
+  topic: vocab
+  text: '外甥 {外甥}: a sister''s son. A brother''s son has another name, 阿侄.'
+- ref: 13
+  topic: vocab
+  text: 孙囡 {孙囡} "granddaughter", the son's daughter.
+- ref: 15
+  topic: culture
+  text: 'Age counts for nothing, generation for everything: Xiao Li is the cousin of the girl''s father, and so his wife
+    is an aunt.'
+- ref: 18
+  topic: culture
+  text: '过房娘 {过房娘}, 过房爷 {过房爷}: friends of the parents who take a child "across into their house" in name, and keep an eye
+    on it for life.'
+- ref: 19
+  topic: vocab
+  text: '亲家 {亲家}: what the parents of the couple call each other.'
+- ref: 21
+  topic: vocab
+  text: '丈人 {丈人}, 丈姆娘 {丈姆娘}: the wife''s father and mother.'
+- ref: 22
+  topic: vocab
+  text: 毛脚 {毛脚} "the fiancé", literally "hairy-footed", still rough and clumsy. The wedding is in September (进修 56).
+- ref: 25
+  topic: culture
+  text: 老爹 {老爹} is an old Shanghai word for the grandfather. This one is dead (进修 28); the photograph is greeted all the
+    same.
+new_words:
+- hanzi: 毛脚
+  en: fiancé
+- hanzi: 毛脚新妇
+  en: bride-to-be
+- hanzi: 丈人
+  en: wife's father
+- hanzi: 丈姆娘
+  en: wife's mother
+- hanzi: 姨妈
+  en: aunt (mother's elder sister)
+- hanzi: 姨夫
+  en: uncle (her husband)
+- hanzi: 婶娘
+  en: aunt (father's younger brother's wife)
+- hanzi: 外甥
+  en: nephew (sister's son)
+- hanzi: 过房娘
+  en: godmother
+- hanzi: 过房爷
+  en: godfather
+- hanzi: 亲家
+  en: parents of the other half of a couple
+- hanzi: 弟新妇
+  en: younger brother's wife
+- hanzi: 孙囡
+  en: granddaughter
+- hanzi: 老爹
+  en: grandfather
+- hanzi: 乖囡
+  en: good child
+- hanzi: 元旦
+  en: New Year's Day
+- hanzi: 叫错
+  en: to call wrongly
+- hanzi: 最多
+  en: at most
+- hanzi: 阿公
+  en: father-in-law
+- hanzi: 老夫妻
+  en: old couple
+- hanzi: 电铃
+  en: doorbell
+- hanzi: 亲热
+  en: warm, affectionate
+- hanzi: 轮
+  en: to be the turn of
+exercises:
+  translate:
+  - hanzi: 伊 是 我 姆妈 个 阿姐 ， 我 叫 伊 姨妈 。
+    en: She's my mother's elder sister, and I call her 姨妈.
+  - hanzi: 丈人 欢喜 吃 老酒 ， 伊 趟趟 带 一 瓶 去 。
+    en: His father-in-law likes his wine, and he takes a bottle every time.
+  - hanzi: 名字 叫错 了 ， 大家 笑 煞 。
+    en: I got the name wrong, and everyone laughed their heads off.
+  - hanzi: 覅 急 ， 明朝 去 也 来得及 。
+    en: No hurry, tomorrow will be soon enough.
+  - hanzi: 两 家 亲家 坐 辣 一道 ， 老 亲热 个 。
+    en: The two pairs of parents sat together and were very warm with each other.
+  fill:
+  - hanzi: 外婆 讲 ： “ ＿ ， 快点 来 吃 点心 ！ ”
+    en: '"Come and have a snack, good child!" said Grandma.'
+    answer: 乖囡
+  - hanzi: 爷叔 个 家主婆 ， 我 叫 伊 ＿ 。
+    en: I call my father's younger brother's wife 婶娘.
+    answer: 婶娘
+  - hanzi: 还 呒没 结婚 ， 伊 还 是 ＿ ， 重 个 物事 侪 是 伊 拎 。
+    en: They aren't married yet and he's still the fiancé, so he does all the heavy carrying.
+    answer: 毛脚
+  - hanzi: 搿 张 照片 挂 ＿ 了 ， 头 朝 下头 ！
+    en: That picture's hanging upside down, with the head at the bottom!
+    answer: 倒
+  - hanzi: ＿ 响 了 ， 啥人 去 开 门 ？
+    en: The bell's ringing. Who'll open the door?
+    answer: 电铃
+  say:
+  - hanzi: 我 叫 伊 啥 ？
+    en: What do I call her?
+  - hanzi: 勿 好 叫 阿姐 个 ！
+    en: You can't call her "big sister"!
+  - hanzi: 也 来得及 。
+    en: There's still time.

@@ -1,0 +1,186 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 63
+title:
+  en: Everyone tests everyone
+  hanzi: 考 一 考
+genre: review
+review: true
+setting: 'The Lantern Festival, the fifteenth of the first month. In the auntie''s flat the slips of paper have moved from
+  the furniture to the wall: there are sixty of them by now, and everyone tests everyone.'
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: 汤团 下 好 了 ！ 圆台面 摆 起来 ， 八仙桌 坐 勿 下 介 许多 人 。
+  en: The dumplings are ready! Put up the round top, there are too many of us for the square table.
+- n: 2
+  speaker: 外孙
+  hanzi: 外婆 ， 先 考 再 吃 ！ 讲错 个 人 ， 少 吃 一 只[ʦᴀʔ55] ！
+  en: Test first, Grandma, then eat! One dumpling less for every mistake!
+- n: 3
+  speaker: 小张
+  hanzi: 好 ， 我 来 考 。 搿 样 物事 ， 从前 囥 夜壶 ， 现在 囥 眼镜 。
+  en: All right, I'll ask. This once held a chamber pot, and now holds a pair of glasses.
+- n: 4
+  speaker: 老王
+  hanzi: 夜壶箱 ！ 忒 便当 了 。
+  en: The bedside cabinet! Too easy.
+- n: 5
+  speaker: 老王
+  hanzi: 我 来 考 。 有 一 根 物事 ， 裁缝 日日 用 ， 我 也 用 ， 屁股 后头 跟 一 根 线 。
+  en: My turn. A tailor uses it every day, so do I, and it trails a thread behind it.
+- n: 6
+  speaker: 小林
+  hanzi: 引线 ！ 周师傅 帮 我 钉 纽子 ， 就 用 伊 。
+  en: A needle! Master Zhou used one to sew my button on.
+- n: 7
+  speaker: 陈师母
+  hanzi: 搿 趟 照片 拍 得 真 好 。 我 件 旗袍 ， 腰身 放出来 一 寸 ， 赛过 新 个 。
+  en: The photographs have come out so well. With the waist let out an inch my qipao's as good as new.
+- n: 8
+  speaker: 阿姨
+  hanzi: 小林 着 白 个 好看 ， 着 蓝 个 更加 登样 。 就 是 小李 ， 每 张 侪 像 辣 拍 驾驶证 。
+  en: 'Xiao Lin''s lovely in white, and in blue lovelier still. It''s just Xiao Li: in every one he looks as if he''s having
+    his licence picture taken.'
+- n: 9
+  speaker: 小李
+  hanzi: 我 紧张 呀 ！ 元旦 叫 了 两 声 丈人 ， 到 现在 手底心 还 辣 出 汗 ！
+  en: I was nervous! I said "father-in-law" twice on New Year's Day, and my palms are still sweating!
+- n: 10
+  speaker: 外孙
+  hanzi: 覅 讲 闲话 ， 考试 ！ Sam 爷叔 ， 侬 来 ： 四 只[ʦᴀʔ55] 脚 ， 走 得 慢 ， 名字 叫 蹄髈 。
+  en: 'No chatting, this is an exam! Uncle Sam, this one''s yours: four legs, walks slowly, and its name is Pork Leg.'
+- n: 11
+  speaker: Sam
+  hanzi: …… 是 我 只[ʦᴀʔ55] 白乌龟 。 覅 笑 了 ！
+  en: …My white tortoise. Stop laughing!
+- n: 12
+  speaker: 阿姨
+  hanzi: 只[ʦᴀʔ55] 众牲 ， 昨日 爬 到 我 拖鞋 里 困觉 ， 我 一 脚 踏 下去 ， 吓 得 叫 起来 ！
+  en: That creature crawled into my slipper yesterday to sleep. I put my foot in it, and what a scream I gave!
+- n: 13
+  speaker: 老王
+  hanzi: 我 辣 楼下 也 听见 了 ， 来煞勿及 跑 上来 ， 脚馒头 也 撞 痛 了 。
+  en: I heard it from downstairs and came rushing up, and banged my knee.
+- n: 14
+  speaker: 陈师母
+  hanzi: 喔唷 ， 老王 ， 侬 耳朵 勿 是 勿 灵 啊 ？
+  en: Really, Old Wang? I thought your hearing was bad?
+- n: 15
+  speaker: 老王
+  hanzi: …… 有 辰光 好 个 。
+  en: …It has its moments.
+- n: 16
+  speaker: 小张
+  hanzi: 我 数 过 了 ， 墙头 浪 有 六十 张 。 吃 个 廿 张 ， 用 个 廿 张 ， 叫 人 个 廿 张 。
+  en: 'I''ve counted: there are sixty on the wall. Twenty for food, twenty for things, and twenty for what to call people.'
+- n: 17
+  speaker: Sam
+  hanzi: 好 做 一 本 小书 个 头 了 。 庎橱 我 写 好 了 ， 写 了 半 张 纸头 。
+  en: 'That''s the beginning of a little book. I''ve done the food cupboard: it came to half a page.'
+- n: 18
+  speaker: 阿姨
+  hanzi: 读 拨 阿拉 听 一 听 。
+  en: Read it to us.
+- n: 19
+  speaker: Sam
+  hanzi: “ 庎橱 。 门 浪 有 纱 ， 风 进得去 ， 苍蝇 进勿去 。 阿姨 屋里 还有 一 只[ʦᴀʔ55] ， 里向 囥 糖 。 ”
+  en: '"Food cupboard. There''s gauze in the doors: air can get in, flies can''t. The auntie still has one, and keeps sweets
+    in it."'
+- n: 20
+  speaker: 阿姨
+  hanzi: 啥人 叫 侬 写 糖 个 ！ 现在 侪 晓得 了 ！
+  en: Who told you to put in the sweets! Now everyone knows!
+- n: 21
+  speaker: 外孙
+  hanzi: 我 老早 晓得 了 。
+  en: I've known for ages.
+- n: 22
+  speaker: Text
+  hanzi: 外孙 又 写 了 一 张 纸头 ， 走 到 五斗橱 前头 ， 蹲 下来 ， 要 贴 辣 第 五 只[ʦᴀʔ55] 抽斗 浪 。
+  en: The boy writes another slip, goes to the chest of drawers, squats down and is about to stick it on the fifth drawer.
+- n: 23
+  speaker: 外孙
+  hanzi: 外婆 ， 搿 只[ʦᴀʔ55] 抽斗 里 是 啥 ？ 我 写 啥 好 ？
+  en: What's in this drawer, Grandma? What shall I write?
+- n: 24
+  speaker: 阿姨
+  hanzi: …… 搿 张 ， 侬 先 空 辣海 。
+  en: …Leave that one blank for now.
+- n: 25
+  speaker: Text
+  hanzi: 外孙 看看 外婆 ， 拿 空 个 纸头 贴 好 ， 揿 了 揿 牢 。
+  en: The boy looks at his grandmother, sticks the blank slip on, and presses it down firmly.
+- n: 26
+  speaker: 老王
+  hanzi: 汤团 要 烂脱 了 。 来 ， 我 来 掇 。
+  en: The dumplings are going soft. Come on, I'll carry them in.
+notes:
+- ref: 1
+  topic: vocab
+  text: 圆台面, 八仙桌 (进修 57). 坐 勿 下 "cannot seat".
+- ref: 3
+  topic: vocab
+  text: 夜壶箱 (进修 57).
+- ref: 6
+  topic: vocab
+  text: 引线 (进修 58), 纽子 (进修 59).
+- ref: 7
+  topic: grammar
+  text: 放出来一寸 (进修 59); 赛过新个 "as good as new".
+- ref: 9
+  topic: vocab
+  text: 丈人 (进修 62), 手底心 (进修 60).
+- ref: 11
+  topic: culture
+  text: 白乌龟 "goose" (进修 61), and the animal it wasn't.
+- ref: 13
+  topic: vocab
+  text: 来煞勿及 (进修 54), 脚馒头 (进修 60).
+- ref: 15
+  topic: grammar
+  text: '有辰光好个: a man whose deafness has its hours.'
+- ref: 19
+  topic: vocab
+  text: 进得去, 进勿去 (进修 57). This is the first entry of the little book.
+- ref: 22
+  topic: culture
+  text: The fifth drawer (进修 57) is still shut.
+- ref: 24
+  topic: grammar
+  text: '空辣海 "leave it blank": verb + 辣海, keep it that way (进修 60).'
+new_words: []
+exercises:
+  translate:
+  - hanzi: 八仙桌 坐 勿 下 十二 个 人 。
+    en: A square table won't seat twelve.
+  - hanzi: 搿 件 旗袍 改 得 好 ， 赛过 新 个 。
+    en: That qipao's been altered so well that it's as good as new.
+  - hanzi: 讲错 一 趟 ， 少 吃 一 只[ʦᴀʔ55] 汤团 ！
+    en: One dumpling less for every mistake!
+  - hanzi: 搿 张 纸头 先 空 辣海 ， 以后 再 写 。
+    en: Leave that slip blank for now, and write it later.
+  - hanzi: 伊 紧张 得来 ， 手底心 侪 是 汗 。
+    en: He's so nervous that his palms are all sweat.
+  fill:
+  - hanzi: 螺丝 松脱 了 ， 拿 ＿ 来 捻 一 捻 。
+    en: The screw's come loose. Get a screwdriver and turn it.
+    answer: 捻凿
+  - hanzi: 阿姨 拿 眼镜 摆 辣 ＿ 里 。
+    en: The auntie keeps her glasses in the bedside cabinet.
+    answer: 夜壶箱
+  - hanzi: 袖子管 忒 长 ， 要 ＿ 半 寸 。
+    en: 'The sleeves are too long: take them in by half an inch.'
+    answer: 收进去
+  - hanzi: 我 只 会得 吃 ， 洋山芋 搭 芋艿头 侪 ＿ 。
+    en: I only know how to eat. I can't even tell a potato from a taro.
+    answer: 分勿清
+  - hanzi: 走 了 一 日天 ， ＿ 煞 了 。
+    en: I've been walking all day, and I'm worn out.
+    answer: 衰瘏
+  say:
+  - hanzi: 忒 便当 了 ！
+    en: Too easy!
+  - hanzi: 先 考 再 吃 ！
+    en: Test first, then eat!
+  - hanzi: 我 写 啥 好 ？
+    en: What shall I write?

@@ -1,0 +1,265 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 64
+title:
+  en: Foreign words underfoot
+  hanzi: 水门汀
+genre: essay
+review: false
+setting: March. Sam's column in the newsletter. He walks from the lane to the Bund and counts the foreign words under his
+  feet, over his head and in his pocket.
+dialogue:
+- n: 1
+  speaker: Sam
+  hanzi: 礼拜天 我 从 弄堂 走 到 外滩 ， 走 了 一 个 钟头 。 我 勿 看 风景 ， 我 数 外国 闲话 。
+  en: On Sunday I walked from the lane to the Bund. It took an hour. I didn't look at the sights, I counted foreign words.
+- n: 2
+  speaker: Sam
+  hanzi: 一 出门 ， 脚 下头 就 是 一 个 ： 水门汀 。
+  en: 'The first was under my feet as soon as I stepped out: 水门汀.'
+- n: 3
+  speaker: Sam
+  hanzi: 英文 叫 cement ， 上海人 听 了 听 ， 写 了 三 个 字 ： 水 ， 门 ， 汀 。
+  en: 'The English is "cement". Shanghai people listened and wrote it with three characters: water, door, sandbank.'
+- n: 4
+  speaker: Sam
+  hanzi: 水门汀 前头 呢 ？ 是 弹硌路 ， 石头 一 块 一 块 ， 车子 开 过去 ， 人 要 弹 起来 。
+  en: And before cement? Cobbles, stone by stone. A car going over them would bounce you in your seat.
+- n: 5
+  speaker: Sam
+  hanzi: 弹硌路 是 自家 个 闲话 ， 听 一 听 ， 屁股 就 痛 了 。
+  en: That one's a home-made word. You've only to hear it and your bottom hurts.
+- n: 6
+  speaker: Sam
+  hanzi: 抬头 看 ， 是 过街楼 。 楼 造 辣 弄堂 口 高头 ， 人 辣 下头 走 ， 落雨 也 勿 怕 。
+  en: Look up, and there's the room over the gateway. It's built across the mouth of the lane; people walk underneath, and
+    rain doesn't bother them.
+- n: 7
+  speaker: Sam
+  hanzi: 过街楼 下头 ， 从前 总归 有 一 爿 烟纸店 ， 卖 香烟 ， 草纸 ， 引线 ， 也 卖 一 粒 一 粒 个 糖 。
+  en: Under it there always used to be a tobacco-and-paper shop, which sold cigarettes, toilet paper, needles, and sweets
+    one at a time.
+- n: 8
+  speaker: Sam
+  hanzi: 走 出来 是 街面房子 。 我 推 开 一 扇 门 ， 门 自家 会得 关 ： 司必灵锁 ， spring 。
+  en: 'Then come the houses on the street. I pushed a door, and it shut by itself: a "sping" lock, from "spring".'
+- n: 9
+  speaker: Sam
+  hanzi: 门 浪 个 把手 锃锃亮 ， 是 克罗米 ， chromium 。 地板 浪 揩 过 腊克 ， lacquer 。
+  en: 'The handle shone: that was 克罗米, chromium. The floor had been done with 腊克, lacquer.'
+- n: 10
+  speaker: Sam
+  hanzi: 墙头 浪 有 一 条 画镜线 ， 挂 照片 用 个 。 搿个 是 自家 想 出来 个 名字 。
+  en: Along the wall ran a picture rail. That name they thought up themselves.
+- n: 11
+  speaker: Sam
+  hanzi: 我 问 屋里 个 爷叔 ： 侬 晓得 “ 朴落 ” 是 啥地方 闲话 伐 ？
+  en: 'I asked the man who lived there: "Do you know what language 朴落 is?"'
+- n: 12
+  speaker: 爷叔
+  hanzi: 朴落 就 是 朴落 呀 ！ 电灯 插头 ！ 上海 闲话 末 ！
+  en: 朴落's 朴落! What you plug a lamp in with! It's Shanghainese, of course!
+- n: 13
+  speaker: Sam
+  hanzi: 我 讲 ， 搿 是 英文 ， plug 。 伊 勿 相信 ： 我 爷爷 就 搿能 讲 个 ， 伊 一 句 英文 也 勿 会 ！
+  en: 'I said it was English, "plug". He wouldn''t believe me: "My grandfather used to say it, and he didn''t know a word
+    of English!"'
+- n: 14
+  speaker: Sam
+  hanzi: 我 觉着 ， 搿 句 闲话 顶 灵 。 一 个 词 ， 呒没 人 记得 伊 是 外头 来 个 ， 伊 就 是 本地人 了 。
+  en: I like that better than anything. When nobody remembers any more that a word came from outside, it's a local.
+- n: 15
+  speaker: Sam
+  hanzi: 再 朝 前头 走 ， 是 花园洋房 ， 是 大楼房子 。 房子 里 有 水汀 ， steam ， 冬天 暖热 。
+  en: Further on come the villas with their gardens, and the apartment buildings. They had 水汀 in them, "steam", and were
+    warm in winter.
+- n: 16
+  speaker: Sam
+  hanzi: 卫生间 里 有 马赛克 ， mosaic 。 水 漏 了 ， 是 凡尔 坏脱 ， valve 。
+  en: In the bathrooms there was 马赛克, mosaic. If the water leaked, the 凡尔 was broken, the "valve".
+- n: 17
+  speaker: Sam
+  hanzi: 水 要 打 到 楼浪 去 ， 靠 马达 ， motor 。
+  en: To get the water upstairs you needed a 马达, a "motor".
+- n: 18
+  speaker: Sam
+  hanzi: 我 数 到 搿搭 ， 发现 有 三 种 办法 。
+  en: When I'd counted this far I noticed that there were three ways of doing it.
+- n: 19
+  speaker: Sam
+  hanzi: 第 一 种 ， 声音 全部 借 过来 ： 马达 ， 凡尔 ， 腊克 。
+  en: 'The first is to borrow the whole sound: 马达, 凡尔, 腊克.'
+- n: 20
+  speaker: Sam
+  hanzi: 第 二 种 ， 声音 后头 加 一 个 自家 个 字 ， 讲 清爽 是 啥 物事 ： 司必灵 “ 锁 ” ， 霓虹 “ 灯 ” 。
+  en: 'The second is to add a word of one''s own after the sound, to make clear what the thing is: sping-lock, neon-lamp.'
+- n: 21
+  speaker: Sam
+  hanzi: 第 三 种 ， 声音 覅 ， 拿 意思 翻 过来 。 “ 花园洋房 ” 就 是 搿能 来 个 。
+  en: The third is to drop the sound and translate the meaning. That's how "garden foreign-house" came about.
+- n: 22
+  speaker: Sam
+  hanzi: 走 到 外滩 ， 天 暗 了 。 霓虹灯 一 只[ʦᴀʔ55] 一 只[ʦᴀʔ55] 亮 起来 ， 一 幢 幢 大厦 ， 赛过 着 了 新 衣裳 。
+  en: When I got to the Bund it was dark. The neon lights came on one by one, and the great buildings looked as if they'd
+    put on new clothes.
+- n: 23
+  speaker: Sam
+  hanzi: 我 数 了 廿三 个 。 立 辣 江 边浪 ， 我 想 ： 我 自家 呢 ？ 我 也 是 外头 来 个 。
+  en: 'I''d counted twenty-three. Standing by the river I thought: and what about me? I came from outside too.'
+- n: 24
+  speaker: Sam
+  hanzi: 转来 辰光 ， 阿姨 立 辣 弄堂 口 喊 ： “ 山姆 ！ 吃 饭 了 ！ ” 我 一 听 ， 两 个 字 ， 上海 声音 。
+  en: 'When I came back the auntie was standing in the gateway, calling: "山姆! Dinner!" I listened: two characters, in Shanghai
+    sounds.'
+- n: 25
+  speaker: Sam
+  hanzi: 乃末 我 是 第 廿四 个 。
+  en: So I'm number twenty-four.
+notes:
+- ref: 2
+  topic: vocab
+  text: 水门汀 {水门汀} "cement", also "the pavement". The characters were chosen for their sound; the sense is an accident.
+- ref: 3
+  topic: grammar
+  text: '听了听 "listened a moment": verb + 了 + verb, one short action (看了看 进修 31).'
+- ref: 4
+  topic: vocab
+  text: '弹硌路 {弹硌路}: 弹 "to bounce", 硌 "to hurt underfoot".'
+- ref: 6
+  topic: culture
+  text: '过街楼 {过街楼} "the storey that crosses the lane": a room over the entrance of a 弄堂.'
+- ref: 7
+  topic: culture
+  text: '烟纸店 {烟纸店}: the smallest of shops, where one could buy a single cigarette. 草纸 "toilet paper", once made of straw.'
+- ref: 8
+  topic: vocab
+  text: 街面房子 {街面房子} "house on the street front". 司必灵锁 {司必灵锁} "spring lock".
+- ref: 9
+  topic: vocab
+  text: '克罗米 {克罗米}, 腊克 {腊克}: both are still heard from people over sixty.'
+- ref: 10
+  topic: vocab
+  text: '画镜线 {画镜线} "picture-and-mirror line": pictures hang from it, and the wall stays whole.'
+- ref: 11
+  topic: vocab
+  text: 朴落 {朴落} "plug", sometimes "socket".
+- ref: 14
+  topic: culture
+  text: '本地人 "local": the same word as the old villages of 进修 55.'
+- ref: 15
+  topic: vocab
+  text: '花园洋房 {花园洋房}: a detached villa of the former concessions. 大楼房子 {大楼房子} "apartment building". 水汀 {水汀} "radiator".'
+- ref: 16
+  topic: vocab
+  text: 凡尔 {凡尔} "valve"; 马赛克 {马赛克} "mosaic, small tiles", now also the blurring of a face on television.
+- ref: 18
+  topic: grammar
+  text: 'The three ways: the sound alone, the sound with a class noun, the sense translated. A new word begins its life
+    in one of them.'
+- ref: 22
+  topic: vocab
+  text: 霓虹灯 {霓虹灯} "neon light"; 大厦 {大厦} "tall building", with the old reading of 大.
+- ref: 24
+  topic: culture
+  text: '山姆 is the usual way of writing "Sam" in Chinese: loan by sound, first kind.'
+new_words:
+- hanzi: 水门汀
+  en: cement; pavement
+- hanzi: 弹硌路
+  en: cobbled street
+- hanzi: 过街楼
+  en: room over a gateway
+- hanzi: 烟纸店
+  en: tobacco and paper shop
+- hanzi: 街面房子
+  en: house on the street
+- hanzi: 司必灵锁
+  en: spring lock
+- hanzi: 克罗米
+  en: chromium
+- hanzi: 腊克
+  en: lacquer
+- hanzi: 画镜线
+  en: picture rail
+- hanzi: 朴落
+  en: plug
+- hanzi: 花园洋房
+  en: villa with a garden
+- hanzi: 大楼房子
+  en: apartment building
+- hanzi: 水汀
+  en: radiator
+- hanzi: 马赛克
+  en: mosaic
+- hanzi: 凡尔
+  en: valve
+- hanzi: 马达
+  en: motor
+- hanzi: 霓虹灯
+  en: neon light
+- hanzi: 大厦
+  en: tall building
+- hanzi: 汀
+  en: sandbank
+- hanzi: 弹
+  en: to bounce
+- hanzi: 抬头
+  en: to look up
+- hanzi: 草纸
+  en: toilet paper
+- hanzi: 把手
+  en: handle
+- hanzi: 本地人
+  en: local person
+- hanzi: 山姆
+  en: Sam
+- hanzi: 霓虹
+  en: neon
+- hanzi: 司必灵
+  en: spring (in 司必灵锁)
+- hanzi: 扇
+  en: (measure for doors)
+- hanzi: 全部
+  en: all, whole
+- hanzi: 廿三
+  en: twenty-three
+- hanzi: 廿四
+  en: twenty-four
+- hanzi: 楼浪
+  en: upstairs
+- hanzi: 风景
+  en: sights, scenery
+exercises:
+  translate:
+  - hanzi: 弹硌路 浪 踏 脚踏车 ， 屁股 要 痛 个 。
+    en: Riding a bicycle on cobbles makes your bottom hurt.
+  - hanzi: 搿个 词 是 从 英文 来 个 。
+    en: That word comes from English.
+  - hanzi: 过街楼 下头 有 一 爿 烟纸店 。
+    en: Under the room over the gateway there's a little tobacco shop.
+  - hanzi: 朴落 坏脱 了 ， 电灯 勿 亮 。
+    en: The plug's broken and the lamp won't light.
+  - hanzi: 伊 住 辣 花园洋房 里 ， 屋里 有 水汀 。
+    en: He lives in a villa with a garden, with radiators in the rooms.
+  fill:
+  - hanzi: 夜里 南京路 浪 ， ＿ 一 只[ʦᴀʔ55] 比 一 只[ʦᴀʔ55] 亮 。
+    en: On Nanjing Road at night each neon light's brighter than the last.
+    answer: 霓虹灯
+  - hanzi: 照片 挂 辣 ＿ 浪 ， 墙头 就 勿 会得 坏 。
+    en: Hang the pictures from the rail and the wall won't be damaged.
+    answer: 画镜线
+  - hanzi: 小囡 掼 辣 ＿ 浪 ， 哭 了 。
+    en: The child fell on the pavement and cried.
+    answer: 水门汀
+  - hanzi: 水龙头 里 个 ＿ 坏脱 了 ， 一直 滴 水 。
+    en: The valve in the tap's broken, and it keeps dripping.
+    answer: 凡尔
+  - hanzi: 门 浪 个 ＿ 落脱 了 ， 拉勿开 。
+    en: The door handle's come off, and it won't open.
+    answer: 把手
+  say:
+  - hanzi: 是 啥地方 闲话 ？
+    en: What language is that?
+  - hanzi: 我 爷爷 就 搿能 讲 个 。
+    en: My grandfather used to say it.
+  - hanzi: 伊 一 句 英文 也 勿 会 。
+    en: He doesn't know a word of English.

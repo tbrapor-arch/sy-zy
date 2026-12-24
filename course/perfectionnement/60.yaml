@@ -1,0 +1,257 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 60
+title:
+  en: Aches and pains
+  hanzi: 头颈
+genre: dialogue
+review: false
+setting: The end of December, half past eight in the morning, the waiting room of the neighbourhood clinic. Half the lane
+  is sitting there and compares ailments. Sam only came about his neck.
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: 喔唷 ， Sam ！ 侬 哪能 也 辣 搿搭 ？ 头颈 歪 辣海 做啥 ？
+  en: Goodness, Sam! What are you doing here? And why's your neck all crooked?
+- n: 2
+  speaker: Sam
+  hanzi: 早浪 困醒 ， 头颈 就 勿 好 动 了 。 我 只好 朝 左面 看 。
+  en: I woke up and couldn't move my neck. I can only look left.
+- n: 3
+  speaker: 老王
+  hanzi: 葛末 侬 坐 辣 我 右面 ， 正好 看 我 。
+  en: Then sit on my right and you'll be looking straight at me.
+- n: 4
+  speaker: 阿姨
+  hanzi: 是 落枕 呀 。 侬 困 个 辰光 ， 窗门 关 了 伐 ？
+  en: It's a stiff neck from the way you slept. Did you shut the window at night?
+- n: 5
+  speaker: Sam
+  hanzi: 关 了 。 我 是 辣 沙发 浪 困着 个 ， 手 里 还 捏 了 手机 。
+  en: I did. I fell asleep on the sofa with my phone in my hand.
+- n: 6
+  speaker: 邻舍
+  hanzi: 年纪 轻 ， 两 日天 就 好 。 我 末 ， 腰眼 痛 ， 脚馒头 也 痛 ， 一 落雨 就 晓得 。
+  en: You're young, you'll be fine in two days. With me it's my back and my knees. They know when it's going to rain.
+- n: 7
+  speaker: 阿姨
+  hanzi: 五 楼 爬 上来 爬 下去 ， 当然 痛 。 侬 看 我 ， 手底心 冷 ， 眼泡 倒 肿 了 。
+  en: 'Up and down five floors, no wonder. Look at me: my palms are cold and my eyelids are swollen.'
+- n: 8
+  speaker: 陈师母
+  hanzi: 侬 昨日 夜里 又 看 电视 看 到 两 点钟 ， 眼泡 哪能 勿 肿 ！
+  en: You were watching television till two again last night. Of course your eyelids are swollen!
+- n: 9
+  speaker: 阿姨
+  hanzi: 侬 哪能 会得 晓得 ？
+  en: How do you know?
+- n: 10
+  speaker: 陈师母
+  hanzi: 我 夜里 起来 ， 看见 侬 窗门 亮 辣海 。
+  en: I got up in the night and saw the light in your window.
+- n: 11
+  speaker: 老王
+  hanzi: 陈师母 ， 侬 半夜 里 起来 做啥 ？
+  en: And what were you doing up in the middle of the night, Mrs Chen?
+- n: 12
+  speaker: 陈师母
+  hanzi: 抽筋 呀 ！ 脚 一 抽 ， 痛 得 跳 起来 。 我 又 勿敢 叫 ， 怕 吵醒 人家 。
+  en: Cramp! My leg seizes up and it hurts so much I jump out of bed. And I daren't cry out in case I wake people.
+- n: 13
+  speaker: 邻舍
+  hanzi: 侬 倒 蛮 好 ！ 隔壁 个 打昏涂 ， 打 得来 像 火车 开 过去 ， 从来 勿 怕 吵醒 我 。
+  en: That's good of you! My neighbour snores like a train going by, and never worries about waking me.
+- n: 14
+  speaker: Text
+  hanzi: 大家 侪 朝 夜神仙 看 。 夜神仙 打 了 一 只[ʦᴀʔ55] 呵唏 。
+  en: Everyone looks at the Night Owl. The Night Owl yawns.
+- n: 15
+  speaker: 夜神仙
+  hanzi: 看 我 做啥 ？ 我 夜里 勿 困 个 呀 ！ 搿歇 末 ， 倒 有 眼 瞌𥅻 。
+  en: What are you looking at me for? I don't sleep at night! Though I do feel a bit drowsy just now.
+- n: 16
+  speaker: Sam
+  hanzi: 老王 ， 葛末 侬 呢 ？ 侬 啥 地方 勿 适意 ？
+  en: And you, Old Wang? What's wrong with you?
+- n: 17
+  speaker: 老王
+  hanzi: 我 啊 ？ 我 人 末 蛮 好 ， 胃口 末 也 好 ， 就是 节头管 有 眼 抖 。
+  en: Me? I'm fine, and I eat well. It's just that my fingers shake a little.
+- n: 18
+  speaker: Text
+  hanzi: 呒没 人 响 了 。 大家 侪 晓得 ， 伊 个 节头管 ， 修 了 四十 年 手表 。
+  en: Nobody speaks. They all know that those fingers repaired watches for forty years.
+- n: 19
+  speaker: 阿姨
+  hanzi: …… 是 削 榫头 削 出来 个 。 侬 搿 两 日天 衰瘏 了 ， 要 歇歇 。
+  en: …It's from whittling that joint. You've tired yourself out these few days. You must rest.
+- n: 20
+  speaker: 护士
+  hanzi: 三十二 号 ！ 啥人 是 三十二 号 ？
+  en: Number thirty-two! Who's number thirty-two?
+- n: 21
+  speaker: Sam
+  hanzi: 是 我 ！ 不过 …… 老王 ， 侬 几 号 ？ 三十八 ？ 我 搭 侬 换 。
+  en: That's me! But… what number have you got, Old Wang? Thirty-eight? Let's swap.
+- n: 22
+  speaker: 老王
+  hanzi: 换 啥 换 ！ 侬 头颈 歪 得来 像 只[ʦᴀʔ55] 茶壶 ， 侬 先 去 ！
+  en: Swap, nothing! With your neck you look like a teapot. You go first!
+- n: 23
+  speaker: Text
+  hanzi: 十 分钟 以后 ， Sam 走 出来 ， 头颈 直 了 ， 一 只[ʦᴀʔ55] 手 揿牢 肋棚骨 。
+  en: Ten minutes later Sam comes out. His neck's straight, and he's holding his ribs.
+- n: 24
+  speaker: 阿姨
+  hanzi: 头颈 好 了 ， 肋棚骨 哪能 啦 ？
+  en: Your neck's better. What's happened to your ribs?
+- n: 25
+  speaker: Sam
+  hanzi: 医生 帮 我 扳 头颈 ， 手 碰着 我 胳肋竹 ， 我 怕痒 ， 笑 得 从 床 浪 掼 下来 了 ！
+  en: 'The doctor was working on my neck and touched me under the arm. I''m ticklish: I laughed so much I fell off the couch!'
+- n: 26
+  speaker: 老王
+  hanzi: 哈哈哈 ！ …… 喔唷 ， 我 勿 好 笑 ， 我 一 笑 ， 肩胛 也 痛 了 ！
+  en: Ha ha ha! …Ouch, I mustn't laugh, it makes my shoulder hurt!
+- n: 27
+  speaker: 护士
+  hanzi: 三十八 号 ！
+  en: Number thirty-eight!
+- n: 28
+  speaker: 阿姨
+  hanzi: 走 ， 我 陪 侬 进去 。 侬 讲勿清爽 个 。
+  en: Come on, I'm going in with you. You'd never explain it properly.
+notes:
+- ref: 2
+  topic: vocab
+  text: '头颈 {头颈} "neck". 困醒 "to wake up": 困 + 醒.'
+- ref: 4
+  topic: vocab
+  text: '落枕 "to fall off the pillow": a stiff neck from sleeping badly.'
+- ref: 6
+  topic: vocab
+  text: 腰眼 {腰眼} "the small of the back"; 脚馒头 {脚馒头} "knee", literally "leg bun", beside 膝馒头 (进修 22).
+- ref: 7
+  topic: vocab
+  text: 手底心 {手底心} "palm"; 眼泡 {眼泡} "eyelid".
+- ref: 10
+  topic: grammar
+  text: '亮辣海 "was lit": 辣海 after a verb for a state that lasts.'
+- ref: 12
+  topic: vocab
+  text: 抽筋 {抽筋} "to have a cramp"; the verb alone is 抽.
+- ref: 13
+  topic: vocab
+  text: 打昏涂 {打昏涂} "to snore".
+- ref: 14
+  topic: vocab
+  text: '打呵唏 "to yawn": 呵唏 {呵唏}.'
+- ref: 15
+  topic: vocab
+  text: 瞌𥅻 {瞌𥅻} "drowsiness, a nap". 𥅻 is rare; many write 瞌𥄫 or 瞌充.
+- ref: 17
+  topic: grammar
+  text: '我人末蛮好，胃口末也好，就是…: the person is the topic, and each part has its own little sentence with 末.'
+- ref: 17
+  topic: vocab
+  text: 节头管 {节头管} "finger", older than 手节头 (进修 8).
+- ref: 19
+  topic: vocab
+  text: 衰瘏 {衰瘏} "worn out".
+- ref: 22
+  topic: grammar
+  text: 换啥换 "swap, nothing!" (囥啥囥 进修 14).
+- ref: 23
+  topic: vocab
+  text: 肋棚骨 {肋棚骨} "ribs".
+- ref: 25
+  topic: vocab
+  text: 胳肋竹 {胳肋竹} "armpit"; 怕痒 "ticklish".
+- ref: 28
+  topic: grammar
+  text: '讲勿清爽个 (进修 4): said of Old Wang, who can explain a watch and not himself.'
+new_words:
+- hanzi: 头颈
+  en: neck
+- hanzi: 腰眼
+  en: small of the back
+- hanzi: 脚馒头
+  en: knee
+- hanzi: 肋棚骨
+  en: ribs
+- hanzi: 胳肋竹
+  en: armpit
+- hanzi: 手底心
+  en: palm
+- hanzi: 眼泡
+  en: eyelid
+- hanzi: 节头管
+  en: finger
+- hanzi: 呵唏
+  en: yawn
+- hanzi: 打昏涂
+  en: to snore
+- hanzi: 抽筋
+  en: to have a cramp
+- hanzi: 衰瘏
+  en: worn out
+- hanzi: 瞌𥅻
+  en: drowsy; nap
+- hanzi: 落枕
+  en: to have a stiff neck
+- hanzi: 困醒
+  en: to wake up
+- hanzi: 肿
+  en: swollen
+- hanzi: 半夜
+  en: middle of the night
+- hanzi: 抽
+  en: to seize up
+- hanzi: 抖
+  en: to shake
+- hanzi: 揿牢
+  en: to press, to hold
+- hanzi: 扳
+  en: to pull back
+- hanzi: 怕痒
+  en: ticklish
+- hanzi: 左面
+  en: left
+- hanzi: 哈哈哈
+  en: ha ha ha
+- hanzi: 勿敢
+  en: not to dare
+exercises:
+  translate:
+  - hanzi: 我 头颈 痛 ， 只好 朝 左面 看 。
+    en: My neck hurts and I can only look left.
+  - hanzi: 伊 打昏涂 打 得来 ， 一 家 人 侪 困勿着 。
+    en: He snores so much that nobody in the family can sleep.
+  - hanzi: 走 了 一 日天 ， 真 衰瘏 。
+    en: I've been walking all day and I'm worn out.
+  - hanzi: 天 冷 ， 我 手底心 也 是 冷 个 。
+    en: It's cold; even my palms are cold.
+  - hanzi: 半夜 里 抽筋 ， 痛 煞 了 。
+    en: I had a cramp in the middle of the night, and it hurt terribly.
+  fill:
+  - hanzi: 昨日 呒没 困 好 ， 今朝 一 只[ʦᴀʔ55] ＿ 接 一 只[ʦᴀʔ55] ＿ 。
+    en: I didn't sleep well yesterday, and today it's one yawn after another.
+    answer: 呵唏
+  - hanzi: 侬 走 路 轻 一眼 ， 覅 ＿ 小囡 。
+    en: Tread softly, don't wake the child.
+    answer: 吵醒
+  - hanzi: 伊 哭 了 半日天 ， ＿ 侪 肿 了 。
+    en: She's been crying for ages, and her eyelids are swollen.
+    answer: 眼泡
+  - hanzi: 天 冷 得来 ， 伊 立 辣 门口 ， 人 侪 ＿ 了 。
+    en: It's so cold that he's standing at the door shaking all over.
+    answer: 抖
+  - hanzi: 吃 好 中饭 ， 我 总归 有 眼 ＿ 。
+    en: After lunch I'm always a bit drowsy.
+    answer: 瞌𥅻
+  say:
+  - hanzi: 我 陪 侬 进去 。
+    en: I'm going in with you.
+  - hanzi: 侬 几 号 ？
+    en: What number have you got?
+  - hanzi: 侬 要 歇歇 ！
+    en: You must rest!

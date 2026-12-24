@@ -33,7 +33,7 @@ lessons:
 - {n: 22, en: 'The neighbours', focus: '隔壁邻舍, 楼高头/高头, 埃 "that", 侪 "all", 人家, 自家, 勿好 + verb, 好好叫'}
 - {n: 23, en: 'Lost keys', focus: '寻勿着 / 寻着 (着 as result), 啥个, 物事, 里头, 是勿是, 落脱, 蹲 "live", 只好'}
 - {n: 24, en: 'At the bank', focus: '办, 开, 存/取, 万, 请侬 + verb, 以后, 用勿着, 介 "so", 便当 (false friend)'}
-- {n: 25, en: 'A market morning', focus: '闹忙, 邪气, 赛过…一样, 咾 (list), 帮 + person, 拣, 刚刚, 统统'}
+- {n: 25, en: 'A market morning', focus: '闹猛, 邪气, 赛过…一样, 咾 (list), 帮 + person, 拣, 刚刚, 统统'}
 - {n: 26, en: 'On the bus', focus: '部, 第, 浪 "on", 立, 下一站, 拎, 转来/转去, 当心'}
 - {n: 27, en: 'Too hot!', focus: '煞 (热煞), 黄梅天, 用, 一日到夜, 冰过个, 弄堂里, 乘风凉'}
 - {n: 28, en: 'Review', review: true, focus: 'place words after nouns (里/里头/浪/高头), all and very, coming back, results with 着'}
@@ -52,7 +52,7 @@ lessons:
 - {n: 41, en: 'Feelings', focus: '眼睛, 哭, 难过, 欺负, 分手, 脾气, 一歇, 动气, 伤心, 会 "will", 懂, 戆, 陪, 应该'}
 - {n: 42, en: 'Review', review: true, focus: 'can/can''t (听得懂, 修得好, 弄勿来), praise words, 更加/顶, measure words 埭 条 部, directions'}
 - {n: 43, en: 'Comparing', focus: '掼, 两样, 比 + 交关, 加二, 旧, 推扳, 越来越, 勿及, 舍勿得, 颜色'}
-- {n: 44, en: 'Shanghai sayings', focus: '嘎讪胡, 昨日, 拎勿清, 识相, 面孔, 难为情, 老克勒, 老底子, 洋泾浜, 吹牛皮, 坍台'}
+- {n: 44, en: 'Shanghai sayings', focus: '嘎讪胡, 昨日, 拎勿清, 识相, 面孔, 难为情, 老克拉, 老底子, 洋泾浜, 吹牛皮, 坍台'}
 - {n: 45, en: 'Spring soup', focus: '腌笃鲜, 笋, 嫩, 笃, 火, 滚, 闻到, 一记头, 肚皮, 饿煞, 心急吃勿着热豆腐'}
 - {n: 46, en: 'Online shopping', focus: '网浪, 收到, 合身, 着着看, 着勿落, 退, 回, 寄转去, 算是, 道理, 拨 passive, 骗'}
 - {n: 47, en: 'An argument', focus: '吵相骂, 插队, 帮帮忙, 让, 先来后到, 搭侬啥搭界, 管闲事, 凶, 倒霉, 骂'}

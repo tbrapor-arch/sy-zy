@@ -145,7 +145,7 @@ notes:
 - ref: 14
   topic: vocab
   text: >-
-    闹猛 {闹猛} "lively, bustling".
+    闹猛 {闹猛} "lively, bustling" (lesson 25).
 - ref: 15
   topic: culture
   text: >-
@@ -194,8 +194,6 @@ new_words:
   en: (insult) ghost
 - hanzi: 瘪三
   en: (insult) tramp
-- hanzi: 闹猛
-  en: lively
 - hanzi: 花头
   en: tricks, stories
 - hanzi: 名堂

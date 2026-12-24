@@ -38,8 +38,8 @@ dialogue:
   en: Don't be embarrassed, all foreigners are like that at first.
 - n: 8
   speaker: Sam
-  hanzi: 还有 老克勒 ， 是 啥个 样子 个 人 ？
-  en: And 老克勒, what sort of people are they?
+  hanzi: 还有 老克拉 ， 是 啥个 样子 个 人 ？
+  en: And 老克拉, what sort of people are they?
 - n: 9
   speaker: 阿姨
   hanzi: 老底子 个 先生 ， 着 得 老 清爽 。
@@ -50,7 +50,7 @@ dialogue:
   en: The old man at the mouth of the lane is one.
 - n: 11
   speaker: Sam
-  hanzi: 我 以后 也 要 做 一 个 老克勒 ！
+  hanzi: 我 以后 也 要 做 一 个 老克拉 ！
   en: I want to be one too one day!
 - n: 12
   speaker: 阿姨
@@ -93,8 +93,8 @@ notes:
 - ref: 8
   topic: culture
   text: >-
-    老克勒 "old-style gentleman" (from English "class" or "colour"): a man of old Shanghai taste, well dressed, fond of coffee
-    and jazz.
+    老克拉 "old-style gentleman" (from English "carat", the measure of a diamond): a man of old Shanghai taste, well
+    dressed, fond of coffee and jazz. You will also see it written 老克勒.
 - ref: 9
   topic: vocab
   text: >-
@@ -142,7 +142,7 @@ new_words:
   en: oh dear, oh no
 - hanzi: 难为情
   en: embarrassed, shy
-- hanzi: 老克勒
+- hanzi: 老克拉
   en: old-style Shanghai gentleman
 - hanzi: 老底子
   en: in the old days

@@ -10,7 +10,7 @@ setting: >-
 dialogue:
 - n: 1
   speaker: 阿姨
-  hanzi: 礼拜六 菜场 邪气 闹忙 。
+  hanzi: 礼拜六 菜场 邪气 闹猛 。
   en: The market is really busy on Saturdays.
 - n: 2
   speaker: Sam
@@ -56,7 +56,7 @@ notes:
 - ref: 1
   topic: vocab
   text: >-
-    闹忙 is "lively, bustling, crowded", a very Shanghainese word (Mandarin 热闹). 邪气 is "really, terribly", stronger than
+    闹猛 is "lively, bustling, crowded", a very Shanghainese word (Mandarin 热闹). 邪气 is "really, terribly", stronger than
     老 and 交关.
 - ref: 2
   topic: grammar
@@ -95,7 +95,7 @@ new_words:
   en: wet market
 - hanzi: 邪气
   en: really, terribly
-- hanzi: 闹忙
+- hanzi: 闹猛
   en: lively, busy, bustling
 - hanzi: 赛过
   en: just like, as if
@@ -129,7 +129,7 @@ new_words:
   en: to kill; to gut (a fish)
 exercises:
   translate:
-  - hanzi: 今朝 外滩 邪气 闹忙 。
+  - hanzi: 今朝 外滩 邪气 闹猛 。
     en: The Bund is really busy today.
   - hanzi: 帮 我 拣 两 只[ʦᴀʔ55] 苹果 。
     en: Pick two apples for me.

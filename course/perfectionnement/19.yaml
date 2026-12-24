@@ -1,0 +1,261 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 19
+title:
+  en: The big clean
+  hanzi: 大扫除
+genre: play
+review: false
+setting: Early February, a week before New Year. The auntie has tied a scarf round her head. Sam and her grandson are on
+  duty, and nothing in the flat will be left where it was.
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: 今朝 大扫除 ！ Sam 掸 灰尘 ， 小囡 收作 自家 个 书 ， 我 来 揩 窗门 。 开始 ！
+  en: Today's the big clean! Sam does the dusting, the boy tidies up his books, and I'll do the windows. Go!
+- n: 2
+  speaker: 外孙
+  hanzi: 外婆 ， 我 今朝 手 痛 ……
+  en: Grandma, my hand hurts today…
+- n: 3
+  speaker: 阿姨
+  hanzi: 手 痛 ？ 游戏机 白相 半日天 ， 手 也 勿 痛 ！ 快点 ， 去 拿 扫帚 、 畚箕 ！
+  en: Hurts? You can play your console for hours, and it doesn't hurt then! Quick, go and get the broom and the dustpan!
+- n: 4
+  speaker: Sam
+  hanzi: 阿姨 ， 搿 是 啥 ？ 像 只[ʦᴀʔ55] 鸡 一样 。
+  en: Auntie, what's this? It looks like a chicken.
+- n: 5
+  speaker: 阿姨
+  hanzi: 搿 是 鸡毛掸帚 ， 掸 灰尘 个 。 侬 立 到 凳子 浪 去 ， 从 上头 掸 到 下头 。
+  en: That's a feather duster. Stand on the stool, and dust from top to bottom.
+- n: 6
+  speaker: Sam
+  hanzi: 啊 …… 啊嚏 ！ 灰尘 哪能 介 多 ！
+  en: Ah… atishoo! How can there be so much dust!
+- n: 7
+  speaker: 阿姨
+  hanzi: 嘴巴 关关好 ， 掸 个 辰光 覅 讲 闲话 ！
+  en: Keep your mouth shut tight. No talking while you're dusting!
+- n: 8
+  speaker: 外孙
+  hanzi: 外婆 ， 书 我 侪 叠叠好 了 ， 可以 去 白相 了 伐 ？
+  en: Grandma, my books are all stacked up. Can I go and play now?
+- n: 9
+  speaker: 阿姨
+  hanzi: 侬 搿 叫 叠叠好 ？ 歪 得来 要 倒脱 了 ！ 重新 来 过 ！
+  en: You call that stacked? They're so crooked they'll fall over! Do it again!
+- n: 10
+  speaker: Sam
+  hanzi: 阿姨 ， 搿 只[ʦᴀʔ55] 镬子 瘪脱 了 ， 还 要 伐 ？
+  en: Auntie, this pan's dented. Do you still want it?
+- n: 11
+  speaker: 阿姨
+  hanzi: 要 个 要 个 ！ 敲敲平 还 好 用 。 搿 是 我 结婚 个 辰光 买 个 ！
+  en: I do, I do! Knock it flat and it's still good. I bought it for my wedding!
+- n: 12
+  speaker: 外孙
+  hanzi: 搿 只[ʦᴀʔ55] 钟 呢 ？ 老早 废脱 了 ， 勿 走 个 。
+  en: And this clock? It's been dead for ages, it doesn't go.
+- n: 13
+  speaker: 阿姨
+  hanzi: 看看叫 ！ 覅 碰 伊 ！ 搿 是 侬 外公 个 。
+  en: Careful with that! Don't touch it! That was your grandfather's.
+- n: 14
+  speaker: Sam
+  hanzi: 我 拿 去 拨 老王 看看 ， 作兴 修得好 个 。
+  en: I'll take it to Old Wang. Perhaps it can be repaired.
+- n: 15
+  speaker: 阿姨
+  hanzi: …… 好 。 用 布 包包好 ， 看看叫 走 ， 覅 跌跤 。
+  en: …All right. Wrap it up well in a cloth, watch your step, and don't fall.
+- n: 16
+  speaker: 外孙
+  hanzi: 爷叔 ， 侬 看 ， 橱 下头 有 物事 ！ 是 …… 一 只[ʦᴀʔ55] 袜子 ， 硬 得 像 石头 ， 僵脱 了 。
+  en: Uncle, look, there's something under the cupboard! It's… a sock, hard as a rock, gone completely stiff.
+- n: 17
+  speaker: Sam
+  hanzi: 侬 看 ， 还 有 一 副 眼镜 ！ 阿姨 ， 是 侬 旧年 寻勿着 个 搿 副 伐 ？
+  en: Look, a pair of glasses as well! Auntie, are they the ones you couldn't find last year?
+- n: 18
+  speaker: 阿姨
+  hanzi: 喔唷 ， 我 个 眼镜 ！ 揩揩清爽 拨 我 。 我 当仔 小偷 偷 得 去 了 ！
+  en: Oh, my glasses! Wipe them clean and give them to me. I thought a thief had made off with them!
+- n: 19
+  speaker: 外孙
+  hanzi: 外婆 ， 地板 我 拖 好 了 ！
+  en: Grandma, I've mopped the floor!
+- n: 20
+  speaker: 阿姨
+  hanzi: 拖 好 了 ？ 水 也 呒没 挤 干 ， 侬 看看 ， 一天世界 ！ 做 事体 覅 拖泥带水 ！
+  en: 'Mopped? You haven''t even wrung out the mop: look, what a mess! Don''t do things by halves!'
+- n: 21
+  speaker: Sam
+  hanzi: 阿姨 ， 侬 坐 一歇 伐 ， 从 早浪 到 现在 ， 侬 一 口 水 也 呒没 吃 。
+  en: 'Auntie, do sit down for a bit: you haven''t had a drop of water since this morning.'
+- n: 22
+  speaker: 阿姨
+  hanzi: 坐 啥 坐 ！ 人 一 坐 下来 就 疲脱 了 。 揩台布 呢 ？ 拨 我 ！
+  en: Sit down, my foot! Once you sit down you lose your drive. Where's the cloth? Give it here!
+- n: 23
+  speaker: Sam
+  hanzi: 墙头 浪 搿 个 黑 个 也 揩脱 伐 ？
+  en: Shall I wipe off this black mark on the wall too?
+- n: 24
+  speaker: 阿姨
+  hanzi: 搿 个 覅 揩 ！ 搿 是 我 儿子 小 个 辰光 ， 一 年 划[ɦuᴀʔ12] 一 条 ， 看看 伊 长 了 几化 。
+  en: 'Not that! That''s from when my son was small: one line a year, to see how much he''d grown.'
+- n: 25
+  speaker: 外孙
+  hanzi: 葛末 我 也 要 划[ɦuᴀʔ12] ！ 外婆 ， 侬 帮 我 划[ɦuᴀʔ12] 一 条 ！
+  en: Then I want one too! Grandma, draw a line for me!
+- n: 26
+  speaker: 阿姨
+  hanzi: 立立好 ， 头 覅 动 …… 喔唷 ， 比 侬 娘舅 十 岁 个 辰光 还 长 ！
+  en: Stand up straight, keep your head still… Goodness, you're taller than your uncle was at ten!
+- n: 27
+  speaker: Sam
+  hanzi: 阿姨 ， 我 也 来 划[ɦuᴀʔ12] 一 条 ！
+  en: Auntie, draw one for me as well!
+- n: 28
+  speaker: 阿姨
+  hanzi: 侬 ？ 侬 要 划[ɦuᴀʔ12] 到 天花板 浪 去 了 ！ 好 了 好 了 ， 大家 汏汏 手 ， 吃 点心 。
+  en: You? Yours would be on the ceiling! All right, all right, wash your hands, everybody, and have something to eat.
+notes:
+- ref: 1
+  topic: culture
+  text: '大扫除 {大扫除}: every home is cleaned from top to bottom before New Year, to sweep out the old year''s bad luck. Nobody
+    sweeps on the first day of the new one, for fear of sweeping out the good.'
+- ref: 1
+  topic: vocab
+  text: 掸 {掸} "to dust, to flick". The tool comes in line 5.
+- ref: 3
+  topic: vocab
+  text: 扫帚 {扫帚} "broom", 畚箕 {畚箕} "dustpan".
+- ref: 5
+  topic: vocab
+  text: 鸡毛掸帚 {鸡毛掸帚} "feather duster". Its bamboo handle was once feared by naughty children.
+- ref: 7
+  topic: grammar
+  text: '关关好 {关关好}: verb twice + result, "shut it properly". The pattern gives friendly orders: 叠叠好 {叠叠好} "stack them properly",
+    敲敲平 "knock it flat", 包包好 "wrap it up well", 揩揩清爽 "wipe it clean", 立立好 "stand straight". Count them as you listen.'
+- ref: 10
+  topic: grammar
+  text: '瘪脱 {瘪脱} "dented": adjective + 脱 for a change for the worse that cannot be undone. The lesson has several: 废脱 {废脱}
+    "ruined, past use", 僵脱 {僵脱} "gone stiff", 疲脱 {疲脱} "to have lost one''s drive".'
+- ref: 13
+  topic: vocab
+  text: '看看叫 {看看叫} "careful! mind what you do": A A 叫, like 慢慢叫, but made from a verb.'
+- ref: 14
+  topic: grammar
+  text: 修得好 "can be repaired".
+- ref: 18
+  topic: vocab
+  text: 小偷 {小偷} "thief". The glasses have been a joke since lesson 52.
+- ref: 20
+  topic: vocab
+  text: '拖 {拖} "to mop". 拖泥带水 {拖泥带水}, literally "dragging mud and water": to do things in a slovenly, dragging way. Here
+    it is also exactly what the floor looks like.'
+- ref: 22
+  topic: grammar
+  text: 坐啥坐！ "sit? nonsense!" (lesson 63, 进修 14).
+- ref: 22
+  topic: vocab
+  text: 揩台布 {揩台布} "wiping cloth".
+- ref: 23
+  topic: vocab
+  text: '揩脱 {揩脱} "to wipe off": this 脱 is "off, away".'
+- ref: 24
+  topic: vocab
+  text: 划[ɦuᴀʔ12] {划} "to draw a line". 长 is read {长[ʦã34]} "to grow" here, and {长[zã13]} "tall" in line 26.
+new_words:
+- hanzi: 啊嚏
+  en: atishoo
+- hanzi: 掸
+  en: to dust
+- hanzi: 扫帚
+  en: broom
+- hanzi: 畚箕
+  en: dustpan
+- hanzi: 鸡
+  en: chicken
+- hanzi: 鸡毛掸帚
+  en: feather duster
+- hanzi: 关关好
+  en: to shut properly
+- hanzi: 叠叠好
+  en: to stack properly
+- hanzi: 歪
+  en: crooked
+- hanzi: 倒脱
+  en: to fall over
+- hanzi: 瘪脱
+  en: dented
+- hanzi: 敲敲平
+  en: to knock flat
+- hanzi: 钟
+  en: clock
+- hanzi: 废脱
+  en: ruined
+- hanzi: 看看叫
+  en: careful!
+- hanzi: 修得好
+  en: can be repaired
+- hanzi: 包包好
+  en: to wrap up well
+- hanzi: 袜子
+  en: sock
+- hanzi: 石头
+  en: stone
+- hanzi: 僵脱
+  en: gone stiff
+- hanzi: 揩揩清爽
+  en: to wipe clean
+- hanzi: 小偷
+  en: thief
+- hanzi: 拖泥带水
+  en: slovenly
+- hanzi: 疲脱
+  en: to lose one's drive
+- hanzi: 揩台布
+  en: wiping cloth
+- hanzi: 揩脱
+  en: to wipe off
+- hanzi: 划[ɦuᴀʔ12]
+  en: to draw (a line)
+- hanzi: 立立好
+  en: to stand up straight
+exercises:
+  translate:
+  - hanzi: 门 关关好 ， 外头 冷 ！
+    en: Shut the door properly, it's cold outside!
+  - hanzi: 搿 只[ʦᴀʔ55] 杯子 老 贵 个 ， 看看叫 ！
+    en: 'This cup''s very expensive: careful!'
+  - hanzi: 侬 做 事体 拖泥带水 ， 几时 好 做 好 ？
+    en: The way you drag things out, when will you ever be done?
+  - hanzi: 外头 冷 ， 我 手 也 僵脱 了 。
+    en: 'It''s cold out: my hands have gone stiff.'
+  - hanzi: 搿 部 旧 脚踏车 还 修得好 伐 ？
+    en: Can this old bicycle still be repaired?
+  fill:
+  - hanzi: 地浪 侪 是 米 ， 拿 ＿ 来 扫 一 扫 。
+    en: 'There''s rice all over the floor: get the broom and sweep it up.'
+    answer: 扫帚
+  - hanzi: 书 看 好 了 ， 要 ＿ ， 覅 掼 辣 地浪 。
+    en: When you've finished with the books, stack them properly, don't throw them on the floor.
+    answer: 叠叠好
+  - hanzi: 电脑 里 进 了 水 ， ＿ 了 。
+    en: 'Water got into the computer: it''s ruined.'
+    answer: 废脱
+  - hanzi: 墙头 浪 个 字 ＿ 伊 ， 覅 拨 人家 看见 。
+    en: 'Wipe off the writing on the wall: don''t let people see it.'
+    answer: 揩脱
+  - hanzi: 橱 浪 有 灰尘 ， 侬 去 ＿ 一 ＿ 。
+    en: 'There''s dust on the cupboard: go and give it a flick.'
+    answer: 掸
+  say:
+  - hanzi: 看看叫 ！
+    en: Careful!
+  - hanzi: 重新 来 过 ！
+    en: Do it again!
+  - hanzi: 拨 我 ！
+    en: Give it here!

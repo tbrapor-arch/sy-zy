@@ -160,3 +160,17 @@ his first Shanghainese novel (100).
   Remember: Old Wang's best friend was a newcomer the lane had teased; the boy calls Old Wang 老王爷爷.
 - **P14** (review) Winter solstice at the auntie's: Xiao Lin turns out to be Mrs Chen's daughter's daughter.
   Remember: an empty stool for the dead; Xiao Li's parents have not met Xiao Lin yet.
+- **P15** January: Xiao Li's mother is sixty; two identical scarves, tickets for the wrong week, no cake; Xiao Lin brings one.
+  Remember: the parents meet Xiao Lin and like her at once; the opera tickets are for the week after.
+- **P16** Xiao Li's mother's card on wontons and other dishes, with her opinions.
+  Remember: she fetched loose soy sauce as a child; her secret is a dash of cold water.
+- **P17** The auntie's article on thrift for the neighbourhood newsletter: her father's ten peanuts, her daughter's fridge.
+  Remember: five in the family on sixty yuan a month; the daughter bought her a new fridge.
+- **P18** Radio interview: Old Wang repaired watches for forty years, apprentice at seventeen on Nanjing Road.
+  Remember: he repaired Sam's grandfather's watch; "first wipe the table clean".
+- **P19** The big clean before New Year at the auntie's: the lost glasses, the dead clock, the pencil lines on the wall.
+  Remember: the clock was her late husband's; the boy (ten) is taller than her son was at ten.
+- **P20** Sam's diary of New Year's Eve at the auntie's; her daughter's family drives over from Hangzhou.
+  Remember: the son in America calls by video; Sam is over thirty and gets a red envelope.
+- **P21** (review) New Year's Day: a box of cake goes round four homes and comes back; the clock runs again.
+  Remember: Mrs Chen and Xiao Li's parents now visit each other.

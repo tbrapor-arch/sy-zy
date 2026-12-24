@@ -1,0 +1,252 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 15
+title:
+  en: Do me a favour
+  hanzi: 帮帮忙
+genre: dialogue
+review: false
+setting: A Sunday in January, at Xiao Li's parents'. It is his mother's sixtieth birthday. Xiao Li has asked Xiao Lin to
+  come, and has told nobody but Sam.
+dialogue:
+- n: 1
+  speaker: 小李
+  hanzi: Sam ， 帮帮忙 ， 蛋糕 侬 摆 辣 阿里搭 了 ？ 小林 马上 就 到 ！
+  en: 'Sam, help me out: where did you put the cake? Xiao Lin will be here any minute!'
+- n: 2
+  speaker: Sam
+  hanzi: 蛋糕 ？ 侬 勿 是 讲 侬 去 拿 个啊 ？
+  en: The cake? Didn't you say you were picking it up?
+- n: 3
+  speaker: 小李
+  hanzi: 我 讲 过 叫 侬 去 拿 呀 ！ 谢谢 侬 一家门 ， 乃 做 生日 呒没 蛋糕 ！
+  en: I told you to pick it up! Well, thanks a lot! Now we've got a birthday and no cake!
+- n: 4
+  speaker: 小李姆妈
+  hanzi: 啥 事体 啊 ？ 蛋糕 呒没 就 呒没 ， 阿拉 有 寿桃 。 Sam ， 拿 只[ʦᴀʔ55] 寿桃 吃 吃 。
+  en: 'What''s the matter? If there''s no cake, there''s no cake: we''ve got longevity peaches. Sam, have one.'
+- n: 5
+  speaker: Sam
+  hanzi: 阿姨 ， 生日 快乐 ！ 搿 条 围巾 是 我 送拨 侬 个 。
+  en: Happy birthday, Auntie! This scarf is from me.
+- n: 6
+  speaker: 小李姆妈
+  hanzi: 喔唷 ， 谢谢 侬 ！ 颜色 真 好 。 咦 ， 阿拉 儿子 送 个 也 是 围巾 ， 颜色 也 一样 ！
+  en: 'Oh, thank you! What a lovely colour. That''s funny: my son''s present is a scarf too, in the very same colour!'
+- n: 7
+  speaker: 小李
+  hanzi: Sam ， 侬 哪能 …… 我 勿 是 搭 侬 讲 过 ， 我 买 围巾 ？
+  en: Sam, how could you… Didn't I tell you I was buying a scarf?
+- n: 8
+  speaker: Sam
+  hanzi: 侬 讲 “ 买 围巾 ” ， 我 当仔 侬 叫 我 去 买 。
+  en: 'You said "buy a scarf": I thought you were telling me to.'
+- n: 9
+  speaker: 小李爷
+  hanzi: 两 条 围巾 插上插下 ， 今朝 围 搿 条 ， 明朝 围 伊条 ， 蛮 好 ！
+  en: 'There''s nothing to choose between the two. This one today, that one tomorrow: perfect!'
+- n: 10
+  speaker: 小李姆妈
+  hanzi: 侬 覅 讲 人家 。 侬 自家 送 啥 拨 我 ？
+  en: Don't you talk. What are you giving me?
+- n: 11
+  speaker: 小李爷
+  hanzi: 我 …… 我 老早 预备 好 了 ！ 两 张 沪剧 票子 ， 就 辣 今朝 夜里 。
+  en: I… I've had it ready for ages! Two tickets for the Shanghai opera, for this very evening.
+- n: 12
+  speaker: 小李姆妈
+  hanzi: 今朝 夜里 ？ 屋里 一 台子 个 人 ， 侬 叫 我 去 看 戏 ？ 帮帮忙 噢 ！
+  en: This evening? With a tableful of guests at home, you want me to go to the theatre? Oh, do me a favour!
+- n: 13
+  speaker: 小李爷
+  hanzi: 票子 好 退 个 …… 我 去 打 只[ʦᴀʔ55] 电话 问 一 问 。
+  en: Tickets can be returned… I'll ring up and ask.
+- n: 14
+  speaker: 小李姆妈
+  hanzi: 阿拉老头子 就是 搿能 ， 急吼吼 个 ， 事体 勿 问 清爽 ， 先 拿 钞票 拨 人家 。
+  en: 'That''s my old man all over: always in a rush: he hands over the money before he''s asked a single question.'
+- n: 15
+  speaker: 小李爷
+  hanzi: 问 过 了 ， 退 是 好 退 个 ， 不过 只 退 一半 。
+  en: I've asked. They can be returned, only we get half back.
+- n: 16
+  speaker: Sam
+  hanzi: 爷叔 ， 票子 覅 退 ， 借拨 我 看看 伐 ？ 喏 ， 搿 是 下个礼拜 个 呀 ！
+  en: 'Uncle, don''t return them. May I have a look at the tickets? There: they''re for next week!'
+- n: 17
+  speaker: 小李爷
+  hanzi: 真个 ？ 哈哈 ！ 我 讲 我 勿 会得 弄错 个 ！
+  en: Really? Ha ha! I said I couldn't have made a mistake!
+- n: 18
+  speaker: 小李
+  hanzi: 有 人 敲 门 了 。 姆妈 ， 爷 ， 我 …… 我 请 了 一 个 朋友 。
+  en: Someone's knocking. Mum, Dad, I… I've invited a friend.
+- n: 19
+  speaker: 小林
+  hanzi: 阿姨 ， 爷叔 ， 㑚 好 ！ 阿姨 生日 快乐 ！ 我 带 了 一 只[ʦᴀʔ55] 蛋糕 来 。
+  en: Hello, Auntie, hello, Uncle! Happy birthday, Auntie! I've brought a cake.
+- n: 20
+  speaker: 小李姆妈
+  hanzi: （ 看看 儿子 ， 看看 小林 ） 快点 进来 ， 快点 进来 ！ 外头 冷 ！ 老头子 ， 倒 茶 ！
+  en: (looking at her son, then at Xiao Lin) Come in, come in, it's cold out! Old man, pour some tea!
+- n: 21
+  speaker: 小林
+  hanzi: 阿姨 ， 勿要紧 ， 我 自家 来 。 喔唷 ， 两 条 围巾 一模一样 ， 是 双胞胎 啊 ？
+  en: 'Don''t trouble, Auntie, I''ll do it myself. Oh, two identical scarves: are they twins?'
+- n: 22
+  speaker: 小李姆妈
+  hanzi: 哈哈 ！ 搿 个 小姑娘 会得 讲 闲话 ， 我 欢喜 ！ 勿 是 尖嘴姑娘 ， 是 脑子 活络 。
+  en: Ha ha! This girl knows how to talk, I like that! Not sharp-tongued, just quick-witted.
+- n: 23
+  speaker: 小李
+  hanzi: 姆妈 ， 伊 还 呒没 坐 下来 唻 ……
+  en: Mum, she hasn't even sat down yet…
+- n: 24
+  speaker: 小李姆妈
+  hanzi: 大人 讲 闲话 ， 侬 覅 来 轧一脚 ！ 去 ， 面 下 好 了 ， 热吹潽烫 个 ， 掇 出来 ！
+  en: 'Don''t butt in when grown-ups are talking! Go on, the noodles are done, piping hot: bring them in!'
+- n: 25
+  speaker: Sam
+  hanzi: 小李 ， 上趟 侬 姆妈 寻 媒人 帮 侬 介绍 女朋友 ， 侬 哪能 回头 伊 个 ？
+  en: Xiao Li, last time, when your mum got a matchmaker to find you a girlfriend, what did you tell her, to put her off?
+- n: 26
+  speaker: 小李
+  hanzi: （ 轻轻 ） 我 讲 我 忙 。 侬 覅 响 ！ 搿 桩 事体 勿 好 拨拉 小林 晓得 。
+  en: (under his breath) That I was busy. Quiet! Xiao Lin mustn't find out about that.
+- n: 27
+  speaker: 小林
+  hanzi: 我 听见 了 。 忙 个 人 ， 寿面 要 多 吃 一 碗 ！
+  en: I heard that. A busy man needs a second bowl of birthday noodles!
+- n: 28
+  speaker: 小李姆妈
+  hanzi: 今年 搿 个 生日 做 得 好 。 两 条 围巾 ， 两 张 票子 ， 还 有 …… 覅 讲 了 ， 吃 面 ！
+  en: 'What a good birthday this is. Two scarves, two tickets, and… I''ll say no more: eat your noodles!'
+notes:
+- ref: 1
+  topic: vocab
+  text: '帮帮忙 "help me out" is a request here. In line 12 the same words mean "you must be joking!": the tone is flat and
+    tired, and 噢 follows. You will hear the second at least as often as the first.'
+- ref: 3
+  topic: vocab
+  text: '谢谢侬一家门 {谢谢} {一家门} "thanks to you and your whole family": thanks turned upside down, for someone who has made a
+    mess of things.'
+- ref: 4
+  topic: culture
+  text: 寿桃 {寿桃} are steamed buns in the shape of a peach, the fruit of long life, for birthdays from sixty on. They go with
+    寿面 {寿面} "birthday noodles", which must be long.
+- ref: 5
+  topic: grammar
+  text: '送拨 {送拨} "to give to": 拨 {拨} joins the giver''s verb to the person. So does 借拨 {借拨} "to lend to" (line 16).'
+- ref: 8
+  topic: vocab
+  text: 当仔 "to have taken it that…", wrongly (lesson 94).
+- ref: 9
+  topic: vocab
+  text: 插上插下 {插上插下} "much of a muchness", of two things or two people nearly equal.
+- ref: 10
+  topic: grammar
+  text: '拨 after a thing given: 送啥拨我 "give what to me?". Word for word 拨我 comes last, after the thing.'
+- ref: 14
+  topic: vocab
+  text: '阿拉老头子 {阿拉老头子} "my old man": a wife of a certain age about her husband. To his face she says 老头子 (line 20).'
+- ref: 16
+  topic: grammar
+  text: '借拨我看看 "let me have a look", literally "lend it me to look at": polite and very common.'
+- ref: 22
+  topic: vocab
+  text: 尖嘴姑娘 {尖嘴姑娘} "a sharp-tongued girl" who lets nothing pass. The mother defends Xiao Lin before anyone has attacked
+    her.
+- ref: 24
+  topic: vocab
+  text: '轧一脚 {轧一脚} "to put one''s foot in", to meddle. 热吹潽烫 {热吹潽烫} "piping hot": straight from the pan, too hot to eat.'
+- ref: 24
+  topic: grammar
+  text: '面下好了: 下面 "to put noodles into the pot" (进修 16), with the object in front.'
+- ref: 25
+  topic: vocab
+  text: 回头 {回头} here is "to turn down, to say no to". It can also be "to tell, to answer".
+- ref: 26
+  topic: grammar
+  text: '勿好拨拉小林晓得 "Xiao Lin mustn''t get to know": 拨 "to let". 拨拉 {拨拉} is the longer, older form of 拨; you need only understand
+    it.'
+new_words:
+- hanzi: 急吼吼
+  en: in a mad rush
+- hanzi: 活络
+  en: nimble, quick-witted
+- hanzi: 媒人
+  en: matchmaker
+- hanzi: 下个礼拜
+  en: next week
+- hanzi: 寿桃
+  en: longevity bun
+- hanzi: 送拨
+  en: to give to
+- hanzi: 插上插下
+  en: about equal
+- hanzi: 伊条
+  en: that one
+- hanzi: 围
+  en: to wear (round the neck)
+- hanzi: 预备
+  en: to prepare
+- hanzi: 阿拉老头子
+  en: my old man
+- hanzi: 借拨
+  en: to lend to
+- hanzi: 弄错
+  en: to get wrong
+- hanzi: 老头子
+  en: old man (husband)
+- hanzi: 一模一样
+  en: identical
+- hanzi: 双胞胎
+  en: twins
+- hanzi: 尖嘴姑娘
+  en: sharp-tongued girl
+- hanzi: 大人
+  en: grown-up
+- hanzi: 轧一脚
+  en: to butt in
+- hanzi: 热吹潽烫
+  en: piping hot
+- hanzi: 回头
+  en: to turn down
+- hanzi: 拨拉
+  en: to let, to give (older)
+- hanzi: 寿面
+  en: birthday noodles
+exercises:
+  translate:
+  - hanzi: 搿 本 书 是 啥人 借拨 侬 个 ？
+    en: Who lent you this book?
+  - hanzi: 覅 拨 姆妈 晓得 ！
+    en: Don't let Mum find out!
+  - hanzi: 三 点钟 个 飞机 ， 侬 两 点 半 出门 ？ 帮帮忙 噢 ！
+    en: The plane's at three and you're leaving at half past two? You must be joking!
+  - hanzi: 人家 请 我 去 吃 饭 ， 我 回头 伊 了 。
+    en: He asked me to dinner, and I turned him down.
+  - hanzi: 伊拉 两 个 人 ， 讲 上海闲话 插上插下 。
+    en: At speaking Shanghainese the two of them are about equal.
+  fill:
+  - hanzi: 搿 碗 汤 ＿ ， 等 一歇 再 吃 。
+    en: 'This soup is piping hot: wait a bit before you eat it.'
+    answer: 热吹潽烫
+  - hanzi: 搿 是 伊拉 自家 个 事体 ， 侬 覅 去 ＿ 。
+    en: 'That''s their own business: don''t go and meddle.'
+    answer: 轧一脚
+  - hanzi: 搿 只[ʦᴀʔ55] 手表 是 女朋友 ＿ 我 个 。
+    en: This watch was given to me by my girlfriend.
+    answer: 送拨
+  - hanzi: 搿 两 只[ʦᴀʔ55] 杯子 ＿ ， 阿里个 是 我 个 ？
+    en: 'These two cups are identical: which one''s mine?'
+    answer: 一模一样
+  - hanzi: 搿 张 票子 我 勿 要 了 ， 好 ＿ 伐 ？
+    en: 'I don''t want this ticket any more: can I return it?'
+    answer: 退
+  say:
+  - hanzi: 帮帮忙 噢 ！
+    en: You must be joking!
+  - hanzi: 借拨 我 看看 伐 ？
+    en: May I have a look?
+  - hanzi: 生日 快乐 ！
+    en: Happy birthday!

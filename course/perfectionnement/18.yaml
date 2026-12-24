@@ -1,0 +1,267 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 18
+title:
+  en: The old master
+  hanzi: 老法师
+genre: interview
+review: false
+setting: The Shanghainese radio programme that once put Sam on the air (进修 6) has rung Old Wang back. This time it wants
+  to know what he did for a living. Late January.
+dialogue:
+- n: 1
+  speaker: 主持人
+  hanzi: 听众 朋友 ， 㑚 好 ！ 今朝 阿拉 请 来 一 位 老法师 ， 修 了 四十 年 手表 个 王师傅 。
+  en: 'Good morning, listeners! Today we have an old master with us: Master Wang, who repaired watches for forty years.'
+- n: 2
+  speaker: 老王
+  hanzi: 老法师 勿敢当 ， 就是 一 个 修 手表 个 。 我 声音 要 响 一眼 伐 ？
+  en: An old master? You flatter me, I'm just a watch repairer. Should I speak up a bit?
+- n: 3
+  speaker: 主持人
+  hanzi: 响 得来 正好 。 王师傅 ， 侬 几 岁 开始 学 生活 个 ？
+  en: It's just right. Master Wang, how old were you when you started learning the trade?
+- n: 4
+  speaker: 老王
+  hanzi: 十七 岁 。 搿 个 辰光 辣 南京路 浪 一 爿 钟表 店 里 做 徒弟 。
+  en: Seventeen. I was an apprentice in a clock and watch shop on Nanjing Road.
+- n: 5
+  speaker: 主持人
+  hanzi: 做 徒弟 苦 伐 ？
+  en: Was it hard, being an apprentice?
+- n: 6
+  speaker: 老王
+  hanzi: 哪能 勿 苦 ？ 头 一 年 ， 师傅 勿 许 我 碰 手表 个 ， 只 好 扫地 、 倒 茶 、 揩 台子 。
+  en: How could it not be? The first year my master wouldn't let me touch a watch. All I did was sweep, pour tea and wipe
+    tables.
+- n: 7
+  speaker: 主持人
+  hanzi: 一 年 侪 勿 碰 ？
+  en: You didn't touch one for a whole year?
+- n: 8
+  speaker: 老王
+  hanzi: 勿 碰 。 师傅 讲 ： 侬 台子 也 揩勿清爽 ， 哪能 修 手表 ？ 我 心里 勿 服气 ， 嘴巴 浪 勿 敢 响 。
+  en: Not one. If you can't even wipe a table clean, my master said, how will you repair a watch? I didn't agree, but I
+    didn't dare say so.
+- n: 9
+  speaker: 主持人
+  hanzi: 后首来 呢 ？
+  en: And later?
+- n: 10
+  speaker: 老王
+  hanzi: 后首来 我 懂 了 。 修 手表 个 台子 浪 ， 有 一眼眼 灰尘 ， 手表 就 停脱 了 。
+  en: Later I understood. One speck of dust on a watchmaker's bench, and the watch stops.
+- n: 11
+  speaker: 主持人
+  hanzi: 所以 做 搿 一 行 ， 人 要 把细 。
+  en: So in this trade one has to be careful.
+- n: 12
+  speaker: 老王
+  hanzi: 把细 ， 还 要 顶真 。 一 只[ʦᴀʔ55] 手表 一百 多 样 零件 ， 一点一划 ， 侪 要 对 。
+  en: Careful, and conscientious too. There are more than a hundred parts in a watch, and every one, to the last dot, has
+    to be right.
+- n: 13
+  speaker: 主持人
+  hanzi: 侬 修坏 歇过 伐 ？
+  en: Did you ever ruin one?
+- n: 14
+  speaker: 老王
+  hanzi: 有 歇过 个 。 我 廿 岁 个 辰光 ， 觉着 自家 已经 是 老手 了 ， 生活 做 得 快 得来 。
+  en: Yes, I did. At twenty I thought I was an old hand already, and I worked terribly fast.
+- n: 15
+  speaker: 老王
+  hanzi: 有 一 日[ȵiɪʔ12] ， 一 位 老 先生 拿 来 一 只[ʦᴀʔ55] 金表 ， 是 伊 爷 留 下来 个 。
+  en: One day an old gentleman brought in a gold watch that his father had left him.
+- n: 16
+  speaker: 老王
+  hanzi: 我 手 一 滑 ， 一 样 零件 落 辣 地板 缝 里 ， 寻勿着 了 。
+  en: My hand slipped, and one of the parts fell into a crack in the floor. It was nowhere to be found.
+- n: 17
+  speaker: 主持人
+  hanzi: 喔唷 ！ 葛末 哪能 办 ？
+  en: Oh no! So what did you do?
+- n: 18
+  speaker: 老王
+  hanzi: 师傅 一 句 也 呒没 骂 我 。 伊 坐 下来 ， 自家 动手 做 了 一 样 零件 ， 做 了 三 日天 。
+  en: My master didn't say one harsh word. He sat down and made the part himself, by hand. It took him three days.
+- n: 19
+  speaker: 老王
+  hanzi: 搿 个 是 真生活 ！ 我 立 辣 旁边 看 ， 后首来 ， 生活 再 也 勿 敢 做 得 快 了 。
+  en: Now that was real work! I stood beside him and watched, and I never dared to work fast again.
+- n: 20
+  speaker: 主持人
+  hanzi: 侬 手 浪 有 老茧 ， 也 是 搿 个 辰光 来 个 ？
+  en: The calluses on your hands, do they date from then too?
+- n: 21
+  speaker: 老王
+  hanzi: 喏 ， 搿搭 ， 还 有 搿搭 。 退休 介 许多 年 了 ， 还 辣海 。
+  en: Here, you see, and here. I've been retired all these years, and they're still there.
+- n: 22
+  speaker: 主持人
+  hanzi: 现在 大家 侪 看 手机 ， 戴 手表 个 人 少 了 。 侬 觉着 可惜 伐 ？
+  en: Nowadays everybody looks at a phone, and few people wear a watch. Do you think that's a pity?
+- n: 23
+  speaker: 老王
+  hanzi: 可惜 是 可惜 个 。 不过 手机 用 两 年 就 厾脱 ， 我 修 过 个 手表 ， 有眼 走 了 五十 年 。
+  en: It is a pity. But a phone is thrown away after two years, and some of the watches I've repaired have been going for
+    fifty.
+- n: 24
+  speaker: 主持人
+  hanzi: 最近 还 有 人 寻 侬 修 伐 ？
+  en: Does anyone still come to you with a watch?
+- n: 25
+  speaker: 老王
+  hanzi: 有 个 。 隔壁 有 个 法国 小伙子 ， 拿 伊 爷爷 个 手表 来 ， 停 了 廿 年 了 。 我 修 过 ， 又 走 了 。
+  en: They do. A young Frenchman next door brought me his grandfather's watch. It had been standing for twenty years. I
+    went over it, and it's going again.
+- n: 26
+  speaker: 主持人
+  hanzi: 侬 看 ， 老法师 就是 老法师 ， 生活 硬横 ！
+  en: 'You see? Once a master, always a master: that''s solid work!'
+- n: 27
+  speaker: 老王
+  hanzi: 勿 是 我 硬横 ， 是 搿 只[ʦᴀʔ55] 表 做 得 好 。 人家 从前 做 物事 ， 是 想 用 一辈子 个 。
+  en: It's not my work that's solid, it's the watch that was well made. In the old days people made things to last a lifetime.
+- n: 28
+  speaker: 主持人
+  hanzi: 王师傅 ， 搿 句 闲话 好 ！ 着末脚 ， 侬 想 搭 年纪 轻 个 人 讲 啥 ？
+  en: 'Master Wang, that''s well said! To finish: what would you like to say to young people?'
+- n: 29
+  speaker: 老王
+  hanzi: 先 拿 台子 揩 清爽 。
+  en: First wipe the table clean.
+notes:
+- ref: 1
+  topic: vocab
+  text: '老法师 {老法师} "an old master" of any craft: literally a senior monk or priest. A 老克拉 (lesson 100) has style; a 老法师
+    has skill.'
+- ref: 2
+  topic: vocab
+  text: '勿敢当 {勿敢当} "I don''t deserve it": the polite answer to praise.'
+- ref: 4
+  topic: vocab
+  text: 徒弟 {徒弟} "apprentice", the other half of 师傅. 爿 {爿} counts shops.
+- ref: 6
+  topic: grammar
+  text: '勿许我碰 "did not allow me to touch": 许 (进修 17).'
+- ref: 8
+  topic: vocab
+  text: 服气 {服气} "to accept that someone is right, to be convinced", nearly always with 勿.
+- ref: 11
+  topic: vocab
+  text: 把细 {把细} "careful, attentive to detail". 行 {行[ɦɑ̃13]} "line of business".
+- ref: 12
+  topic: vocab
+  text: '顶真 {顶真} "conscientious, taking things seriously". 一点一划 {一点一划} "every dot and every stroke", as in writing: down
+    to the last detail.'
+- ref: 13
+  topic: grammar
+  text: '修坏歇过伐？ "have you ever ruined one?": 歇过 {歇过} after the verb is "ever, at some time in one''s life", older and fuller
+    than 过. The answer picks it up: 有歇过个.'
+- ref: 14
+  topic: vocab
+  text: 老手 {老手} "an old hand".
+- ref: 19
+  topic: vocab
+  text: 真生活 {真生活} "real work", either because it is so good, as here, or because it is so hard.
+- ref: 19
+  topic: grammar
+  text: '再也勿敢 "never again dared": 再 + 也 + 勿.'
+- ref: 20
+  topic: vocab
+  text: 老茧 {老茧} "callus".
+- ref: 23
+  topic: grammar
+  text: '有眼 "some of them": the same word as 有眼 "a bit" (lesson 86), here before a verb.'
+- ref: 25
+  topic: grammar
+  text: '我修过，又走了: this 过 is not "ever". It says that the whole job was gone through once: "I gave it a going-over" (compare
+    汏过了 "it''s been washed").'
+- ref: 26
+  topic: vocab
+  text: 硬横 {硬横} "solid, sound", of work, skill or goods.
+new_words:
+- hanzi: 老法师
+  en: old master
+- hanzi: 王师傅
+  en: Master Wang
+- hanzi: 勿敢当
+  en: I don't deserve it
+- hanzi: 爿
+  en: (counts shops)
+- hanzi: 钟表
+  en: clocks and watches
+- hanzi: 徒弟
+  en: apprentice
+- hanzi: 碰
+  en: to touch
+- hanzi: 揩勿清爽
+  en: cannot wipe clean
+- hanzi: 服气
+  en: convinced
+- hanzi: 灰尘
+  en: dust
+- hanzi: 行
+  en: trade
+- hanzi: 把细
+  en: careful
+- hanzi: 顶真
+  en: conscientious
+- hanzi: 扫地
+  en: to sweep the floor
+- hanzi: 停脱
+  en: to stop (running)
+- hanzi: 一点一划
+  en: every detail
+- hanzi: 歇过
+  en: ever (after a verb)
+- hanzi: 修坏
+  en: to ruin (when repairing)
+- hanzi: 老手
+  en: old hand
+- hanzi: 金表
+  en: gold watch
+- hanzi: 动手
+  en: to set to work with one's hands
+- hanzi: 真生活
+  en: real work
+- hanzi: 老茧
+  en: callus
+- hanzi: 硬横
+  en: solid, sound
+- hanzi: 表
+  en: watch
+exercises:
+  translate:
+  - hanzi: 搿 个 医生 看 毛病 老 把细 个 。
+    en: This doctor examines you very carefully.
+  - hanzi: 侬 去 歇过 四川 伐 ？
+    en: Have you ever been to Sichuan?
+  - hanzi: 伊 做 事体 忒 顶真 ， 一 个 字 也 勿 许 错 。
+    en: 'He takes things too seriously: not one word may be wrong.'
+  - hanzi: 衣裳 我 汏 过 了 ， 侬 覅 再 汏 了 。
+    en: I've done the washing, don't do it again.
+  - hanzi: 我 再 也 勿 敢 瞎讲 了 ！
+    en: I'll never dare talk nonsense again!
+  fill:
+  - hanzi: 人家 讲 伊 是 专家 ， 伊 讲 ： ＿ 。
+    en: 'People call him an expert, and he says: you flatter me.'
+    answer: 勿敢当
+  - hanzi: 开 车子 ， 伊 是 ＿ 了 ， 侬 放心 坐 好唻 。
+    en: 'When it comes to driving he''s an old hand: just sit back.'
+    answer: 老手
+  - hanzi: 师傅 搭 ＿ 坐 辣 一道 吃 饭 。
+    en: The master and the apprentice sat down to eat together.
+    answer: 徒弟
+  - hanzi: 台子 浪 侪 是 ＿ ， 长远 呒没 人 揩 了 。
+    en: 'The table''s covered in dust: nobody''s wiped it for ages.'
+    answer: 灰尘
+  - hanzi: 大家 讲 伊 勿 对 ， 伊 就是 勿 ＿ 。
+    en: Everyone says he's wrong, but he won't accept it.
+    answer: 服气
+  say:
+  - hanzi: 勿敢当 ， 勿敢当 ！
+    en: You flatter me!
+  - hanzi: 生活 要 慢慢叫 做 。
+    en: Work should be done slowly.
+  - hanzi: 葛末 哪能 办 ？
+    en: So what do we do?

@@ -1,0 +1,292 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 16
+title:
+  en: Wrapping wontons
+  hanzi: 裹馄饨
+genre: document
+review: false
+setting: After the birthday, Sam asked Xiao Li's mother how she makes her wontons. She sent him a card, written on both
+  sides, with everything on it, including her opinion of Sam's cooking.
+dialogue:
+- n: 1
+  speaker: Text
+  hanzi: 荠菜 肉 馄饨 ， 四 个 人 吃 。 Sam ， 看勿懂 就 打 电话 来 问 。
+  en: Wontons with shepherd's purse and pork, for four. Sam, ring me if there's anything you don't understand.
+- n: 2
+  speaker: Text
+  hanzi: 荠菜 一 斤 ， 夹 心 肉 半 斤 ， 馄饨 皮子 一 斤 半 。 皮子 去 店 里 买 ， 侬 自家 做 是 做勿来 个 。
+  en: 'One jin of shepherd''s purse, half a jin of pork shoulder, one and a half jin of wrappers. Buy the wrappers: you
+    can''t make them yourself.'
+- n: 3
+  speaker: Text
+  hanzi: 第 一 步 ， 拿 荠菜 汏 清爽 ， 开水 里 煠 一歇歇 ， 就 拿 出来 。
+  en: 'Step one: wash the shepherd''s purse and scald it for a moment in boiling water, and take it out.'
+- n: 4
+  speaker: Text
+  hanzi: 煠 好 ， 拿 水 挤 干 ， 再 拿 刀 斩 细 。 水 勿 挤 干 ， 馄饨 要 破 个 。
+  en: When it's scalded, squeeze out the water and chop it fine with a knife. If you don't squeeze it dry the wontons will
+    burst.
+- n: 5
+  speaker: Text
+  hanzi: 第 二 步 ， 劗肉 。 店 里 个 覅 买 ， 要 自家 来 ， 自家 来 个 香 。
+  en: 'Step two: mince the meat. Don''t buy it minced from the shop. Do it yourself: it tastes better.'
+- n: 6
+  speaker: Text
+  hanzi: 侬 楼上 个 人家 要是 来 讲 声音 响 ， 侬 就 送 一 碗 馄饨 拨 伊拉 吃 。
+  en: If the people upstairs complain about the noise, take them a bowl of wontons.
+- n: 7
+  speaker: Text
+  hanzi: 第 三 步 ， 拿 肉 搭 荠菜 摆 辣 一道 ， 加 盐 、 酱油 、 糖 ， 用 筷子 朝 一 个 方向 拌 。
+  en: 'Step three: put the meat and the greens together, add salt, soy sauce and sugar, and stir with chopsticks, always
+    in the same direction.'
+- n: 8
+  speaker: Text
+  hanzi: 糖 覅 忘记 ！ 上海 小菜 呒没 糖 ， 就 勿 鲜 了 。
+  en: Don't forget the sugar! Without sugar, Shanghai food has no taste.
+- n: 9
+  speaker: Text
+  hanzi: 第 四 步 ， 裹馄饨 。 皮子 摆 辣 手 浪 ， 馅子 摆 辣 当中 ， 对 折 ， 再 拿 两 头 捏 牢 。
+  en: 'Step four: wrap the wontons. Lay the wrapper on your hand and the filling in the middle, fold it in two, then pinch
+    the two ends together.'
+- n: 10
+  speaker: Text
+  hanzi: 头 一 只[ʦᴀʔ55] 难看 勿碍啥 ， 裹 到 第 五十 只[ʦᴀʔ55] ， 就 登样 了 。
+  en: 'Never mind if the first one is ugly: by the fiftieth they''ll look right.'
+- n: 11
+  speaker: Text
+  hanzi: 第 五 步 ， 下 馄饨 。 水 开 了 再 下去 ， 浮 起来 了 ， 加 半 碗 冷水 ， 再 烧 开 。
+  en: 'Step five: boil the wontons. Put them in when it boils; when they float, add half a cup of cold water and bring it
+    back to the boil.'
+- n: 12
+  speaker: Text
+  hanzi: 搿 是 我 姆妈 教 我 个 ： 加 一 趟 冷水 ， 皮子 就 勿 会得 破 。
+  en: 'My mother taught me that: with a dash of cold water, the wrappers don''t burst.'
+- n: 13
+  speaker: Text
+  hanzi: 汤 末 ， 勿 难 。 碗 里 摆 眼 酱油 、 猪油 、 葱 ， 舀 一眼 热 汤 下去 ， 就 香 得 勿得了 。
+  en: The soup isn't difficult. Put some soy sauce, lard and spring onion in the bowl, ladle hot stock over it, and it smells
+    heavenly.
+- n: 14
+  speaker: Text
+  hanzi: 吃勿光 个 馄饨 ， 第 二 日[ȵiɪʔ12] 熯 来 吃 。 一眼眼 油 ， 小 火 ， 底 要 熯 得 黄 。
+  en: Any wontons left over are for next day, dry-fried. Use a tiny drop of oil, keep the flame low, and let the bottoms
+    turn golden.
+- n: 15
+  speaker: Text
+  hanzi: 覅 用 油 氽 ， 油 氽 个 侬 吃 了 要 咳嗽 。
+  en: 'Don''t deep-fry them: deep-fried food makes you cough.'
+- n: 16
+  speaker: Text
+  hanzi: 还 有 ， 侬 勿 好 日日 吃 外卖 。 下头 几 样 侬 也 好 烧 ， 侪 勿 难 个 。
+  en: 'One more thing: you can''t live on takeaways. Here are a few things you can cook too. None of them is difficult.'
+- n: 17
+  speaker: Text
+  hanzi: 青菜 ： 起油镬 ， 火 要 大 ， 煸 两 分钟 就 好 。
+  en: 'Greens: heat the oil, high flame, stir-fry for two minutes, done.'
+- n: 18
+  speaker: Text
+  hanzi: 油 焖 笋 ： 先 煸 ， 再 加 酱油 搭 糖 ， 摆 好 盖头 ， 慢慢叫 焖 。
+  en: 'Braised bamboo shoots: stir-fry them first, add soy sauce and sugar, put the lid on, and let them simmer slowly.'
+- n: 19
+  speaker: Text
+  hanzi: 炖蛋 ： 水 要 用 暖 个 ， 炖 十 分钟 ， 筷子 覅 去 戳 伊 ！
+  en: 'Steamed egg: use warm water, steam it for ten minutes, and don''t go poking it with your chopsticks!'
+- n: 20
+  speaker: Text
+  hanzi: 汤 末 ， 鱼 汆 汤 顶 快 ； 要 身体 好 ， 就 用 小 火 煨 一 只[ʦᴀʔ55] 老 鸭 ， 煨 一 个 下半日 。
+  en: For soup, fish poached in broth is quickest. For your health, simmer an old duck on a low flame for a whole afternoon.
+- n: 21
+  speaker: Text
+  hanzi: 忙 个 日脚 ， 小菜场 里 有 盆菜 ， 人家 侪 切 好 个 ， 侬 倒 下去 烧 一 烧 就 好 。
+  en: 'On busy days the market has ready-cut dishes, everything sliced for you: you just tip it in and cook it.'
+- n: 22
+  speaker: Text
+  hanzi: 冷 饭 覅 厾脱 ， 舀 点 热 汤 ， 淘汤 吃 。 不过 覅 日日 搿能 吃 ， 对 身体 勿 好 。
+  en: 'Don''t throw cold rice away: ladle some hot soup over it and eat it like that. But not every day, it''s bad for you.'
+- n: 23
+  speaker: Text
+  hanzi: 小 辰光 ， 姆妈 叫 我 去 拷酱油 ， 五 分 洋钿 一 瓶 。 我 路 浪 要 偷 吃 一 口 。
+  en: 'When I was little, my mother used to send me for soy sauce: five cents a bottle, poured from the jar. I always stole
+    a sip on the way.'
+- n: 24
+  speaker: Text
+  hanzi: 现在 啥 物事 侪 好 买 ， 不过 自家 烧 个 ， 味道 两样 。
+  en: Now you can buy anything, but what you cook yourself tastes different.
+- n: 25
+  speaker: Text
+  hanzi: 开饭 个 辰光 ， 人 要 坐 辣 台子 旁边 。 手机 末 ， 囥 起来 。
+  en: When the meal is served, everybody should be sitting at the table. And the phones are put away.
+- n: 26
+  speaker: Text
+  hanzi: 好 了 ， 呒没 地方 写 了 。 裹 好 了 ， 倒 点 热 茶 自家 吃 ， 再 拍 张 照片 拨 我 看 。
+  en: That's all, there's no more room. When you've finished wrapping, pour yourself some hot tea, and send me a photo.
+notes:
+- ref: 1
+  topic: vocab
+  text: '荠菜 {荠菜} "shepherd''s purse": a wild green that Shanghai eats from winter to spring, in wontons above all.'
+- ref: 3
+  topic: grammar
+  text: '拿 {拿} + thing + verb: "take the greens and wash them clean". In recipes 拿 brings in what is worked on; in line
+    4 it also brings in the tool (拿刀斩细 "chop with a knife").'
+- ref: 3
+  topic: vocab
+  text: 煠 {煠} "to scald, to boil briefly" in plain water, then take out.
+- ref: 4
+  topic: vocab
+  text: 挤 {挤} "to squeeze". 斩 {斩} "to chop".
+- ref: 5
+  topic: vocab
+  text: '劗肉 {劗肉} "to mince meat" with the knife, on a board: the noise carries, hence line 6.'
+- ref: 9
+  topic: vocab
+  text: '裹馄饨 {裹馄饨} "to wrap wontons": 裹 where Mandarin has 包. 捏牢 "to pinch together".'
+- ref: 11
+  topic: grammar
+  text: '下 "to put into the pot": 下馄饨, and 下面 {下面} "to cook noodles". It is not the 下 of 下头.'
+- ref: 13
+  topic: vocab
+  text: 舀 {舀} "to ladle". 猪油 {猪油} "lard".
+- ref: 14
+  topic: vocab
+  text: 熯 {熯} "to dry-fry" with next to no oil. 吃勿光个 "what one cannot finish".
+- ref: 15
+  topic: vocab
+  text: 氽 {氽} "to deep-fry", so called because the food floats. 油条 is 油氽.
+- ref: 17
+  topic: vocab
+  text: '起油镬 {起油镬} "to heat the oil": the first step of every stir-fry. 煸 {煸} "to stir-fry quickly".'
+- ref: 18
+  topic: vocab
+  text: 焖 {焖} "to braise with the lid on".
+- ref: 19
+  topic: vocab
+  text: '炖 {炖} "to steam over water, in a bowl": 炖蛋 is a soft savoury custard. In Mandarin the same character is a slow
+    stew.'
+- ref: 20
+  topic: vocab
+  text: '汆 {汆} "to poach, to drop into boiling broth": look closely, it is not 氽. 煨 {煨} "to simmer for hours on a tiny flame".'
+- ref: 21
+  topic: vocab
+  text: 盆菜 {盆菜} "a dish sold cut and ready to cook", an invention of the Shanghai markets.
+- ref: 22
+  topic: vocab
+  text: 淘汤 {淘汤} "with soup poured over", of rice.
+- ref: 23
+  topic: culture
+  text: '拷酱油 {拷酱油} "to fetch soy sauce": it was sold loose, and the shop filled your bottle with a bamboo dipper. The errand
+    belongs to every Shanghai childhood of the 1960s and 70s.'
+- ref: 25
+  topic: vocab
+  text: 开饭 {开饭} "to serve the meal".
+- ref: 26
+  topic: grammar
+  text: '倒点热茶自家吃 "pour some hot tea to drink yourself": what comes after the thing says who will have it and what for, with
+    no 拨 and no "for".'
+new_words:
+- hanzi: 荠菜
+  en: shepherd's purse
+- hanzi: 皮子
+  en: wrapper
+- hanzi: 做勿来
+  en: cannot make
+- hanzi: 步
+  en: step
+- hanzi: 煠
+  en: to scald
+- hanzi: 挤
+  en: to squeeze
+- hanzi: 细
+  en: fine
+- hanzi: 劗肉
+  en: to mince meat
+- hanzi: 方向
+  en: direction
+- hanzi: 拌
+  en: to mix
+- hanzi: 裹馄饨
+  en: to wrap wontons
+- hanzi: 裹
+  en: to wrap
+- hanzi: 馅子
+  en: filling
+- hanzi: 捏
+  en: to pinch
+- hanzi: 浮
+  en: to float
+- hanzi: 猪油
+  en: lard
+- hanzi: 舀
+  en: to ladle
+- hanzi: 熯
+  en: to dry-fry
+- hanzi: 氽
+  en: to deep-fry; to float
+- hanzi: 起油镬
+  en: to heat the oil
+- hanzi: 煸
+  en: to stir-fry
+- hanzi: 焖
+  en: to braise
+- hanzi: 盖头
+  en: lid
+- hanzi: 炖蛋
+  en: steamed egg
+- hanzi: 炖
+  en: to steam over water
+- hanzi: 汆
+  en: to poach
+- hanzi: 煨
+  en: to simmer
+- hanzi: 鸭
+  en: duck
+- hanzi: 盆菜
+  en: ready-cut dish
+- hanzi: 淘汤
+  en: with soup poured over
+- hanzi: 拷酱油
+  en: to fetch soy sauce
+- hanzi: 开饭
+  en: to serve the meal
+- hanzi: 分
+  en: cent; to divide
+- hanzi: 厾脱
+  en: to throw away
+- hanzi: 吃勿光
+  en: cannot finish (eating)
+- hanzi: 看勿懂
+  en: cannot understand (reading)
+exercises:
+  translate:
+  - hanzi: 拿 窗门 关 好 ， 落雨 了 。
+    en: Shut the window, it's raining.
+  - hanzi: 青菜 煠 一 煠 就 好 ， 覅 煠 忒 长远 。
+    en: Just scald the greens, not for too long.
+  - hanzi: 侬 倒 杯 热 茶 我 吃 ， 好 伐 ？
+    en: Would you pour me a cup of hot tea?
+  - hanzi: 搿 只[ʦᴀʔ55] 鸭 要 用 小 火 煨 ， 煨 三 个 钟头 。
+    en: This duck should be simmered on a low flame, for three hours.
+  - hanzi: 开饭 了 ， 小囡 去 汏 手 ！
+    en: 'Dinner''s ready: children, wash your hands!'
+  fill:
+  - hanzi: 冷 馄饨 用 小 火 ＿ 一 ＿ ， 又 香 又 脆 。
+    en: Dry-fry cold wontons over a low flame and they're fragrant and crisp.
+    answer: 熯
+  - hanzi: 过 年 前头 ， 阿姨 叫 我 来 帮 伊 ＿ 馄饨 。
+    en: Before New Year the auntie asked me to come and help her wrap wontons.
+    answer: 裹
+  - hanzi: 先 ＿ ， 油 热 了 再 摆 青菜 。
+    en: Heat the pan first, and put the greens in when the oil is hot.
+    answer: 起油镬
+  - hanzi: 侬 ＿ 一 碗 汤 拨 外婆 。
+    en: Ladle out a bowl of soup for Grandma.
+    answer: 舀
+  - hanzi: 今朝 呒没 辰光 烧 小菜 ， 去 买 两 只[ʦᴀʔ55] ＿ 。
+    en: 'There''s no time to cook today: go and buy a couple of ready-cut dishes.'
+    answer: 盆菜
+  say:
+  - hanzi: 开饭 了 ！
+    en: Dinner's ready!
+  - hanzi: 自家 烧 个 味道 两样 。
+    en: What you cook yourself tastes different.
+  - hanzi: 看勿懂 就 打 电话 来 问 。
+    en: If you don't understand, ring me.

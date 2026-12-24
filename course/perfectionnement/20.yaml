@@ -1,0 +1,277 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 20
+title:
+  en: New Year's Eve
+  hanzi: 年夜头
+genre: diary
+review: false
+setting: 'From Sam''s diary: the last day of the old year. He has been in Shanghai for more than two years, but it is his
+  first New Year''s Eve at the auntie''s.'
+dialogue:
+- n: 1
+  speaker: 我
+  hanzi: 年三十 ， 阴天 ， 老 冷 。 明朝 就是 春节 了 。
+  en: New Year's Eve. Overcast and very cold. Tomorrow is the Spring Festival.
+- n: 2
+  speaker: 我
+  hanzi: 早浪 出去 ， 路 浪 空 得来 ， 像 换 了 一 只[ʦᴀʔ55] 城市 。
+  en: I went out in the morning, and the streets were so empty that it might have been another city.
+- n: 3
+  speaker: 我
+  hanzi: 外地人 侪 转去 过 年 了 ， 早饭 摊头 、 快递 、 剃头 店 ， 侪 关 了 。
+  en: 'Everyone from outside has gone home for New Year: the breakfast stall, the couriers and the barber''s are all closed.'
+- n: 4
+  speaker: 我
+  hanzi: 碰着 小李 ， 伊 拎 了 四 只[ʦᴀʔ55] 袋袋 ， 跑 得 一身 汗 。
+  en: I met Xiao Li, carrying four bags and dripping with sweat from running.
+- n: 5
+  speaker: 我
+  hanzi: 我 问 伊 急 啥 ， 伊 讲 ： 年糕 忘记 买 了 ， 姆妈 一时三刻 要 ， 急煞人 ！
+  en: 'I asked him what the hurry was. He''d forgotten the rice cake, he said, and his mother wanted it that very minute:
+    it was enough to drive one mad!'
+- n: 6
+  speaker: 我
+  hanzi: 三 点钟 ， 我 到 阿姨 屋里 去 帮忙 。 门 一 开 ， 热气 扑 出来 ， 眼镜 也 看勿见 了 。
+  en: At three I went to the auntie's to help. The door opened, and such a cloud of steam came out that I couldn't see a
+    thing.
+- n: 7
+  speaker: 我
+  hanzi: 台子 浪 侪 是 物事 ： 松糕 、 年糕 、 圆子 ， 还 有 一 只[ʦᴀʔ55] 老 大 个 鱼 。
+  en: 'The table was covered: sponge cake, rice cake, rice dumplings, and an enormous fish.'
+- n: 8
+  speaker: 我
+  hanzi: 阿姨 讲 ， 鱼 今朝 勿 好 吃 光 ， 要 剩 一眼 到 明年 ， 搿 叫 “ 年年 有 余 ” 。
+  en: 'We mustn''t finish the fish today, the auntie said. Some has to be left for next year: that''s "plenty year after
+    year".'
+- n: 9
+  speaker: 我
+  hanzi: 我 讲 ： 明年 勿 就是 明朝 啊 ？ 伊 讲 ： 对 呀 ， 所以 只 要 剩 一眼眼 ！
+  en: 'But isn''t next year tomorrow, I asked. Exactly, she said: so a tiny bit will do!'
+- n: 10
+  speaker: 我
+  hanzi: 天 暗 下来 了 ， 阿姨 立 辣 窗门 前头 看 。 伊 囡儿 一家门 要 从 杭州 开 车子 过来 。
+  en: It grew dark. The auntie stood at the window, looking out. Her daughter's family was driving over from Hangzhou.
+- n: 11
+  speaker: 我
+  hanzi: 五 点钟 ， 伊 讲 ： 到快了 。 五 点 半 ， 伊 又 讲 ： 到快了 。
+  en: 'At five she said: they''re nearly here. At half past five she said again: they''re nearly here.'
+- n: 12
+  speaker: 我
+  hanzi: 六 点钟 ， 楼梯 浪 响 起来 了 ， 伊 围裙 也 呒没 脱脱 就 跑 出去 。
+  en: At six there was a noise on the stairs, and she ran out without even taking off her apron.
+- n: 13
+  speaker: 我
+  hanzi: 外孙 头 一 个 冲 进来 ， 喊 ： 外婆 ， 饭 开快了 伐 ？ 我 饿 煞 了 ！
+  en: 'The grandson burst in first, shouting: Grandma, is it nearly ready? I''m starving!'
+- n: 14
+  speaker: 我
+  hanzi: 年夜饭 吃 了 三 个 钟头 。 十二 样 小菜 ， 我 数 过 个 。
+  en: 'The dinner lasted three hours. Twelve dishes: I counted them.'
+- n: 15
+  speaker: 我
+  hanzi: 吃 到 一半 ， 美国 个 儿子 打 视频 电话 来 拜年 ， 伊拉 搿面 是 早浪 。
+  en: Halfway through, the son in America made a video call to wish us a happy New Year. It was still morning over there.
+- n: 16
+  speaker: 我
+  hanzi: 阿姨 拿 手机 对牢 台子 ， 一 样 一 样 拨 伊 看 。 伊 勿响 ， 着末脚 讲 ： 姆妈 ， 我 闻得着 个 。
+  en: 'The auntie pointed the phone at the table and showed him one dish after another. He said nothing. Then: Mum, I can
+    smell it.'
+- n: 17
+  speaker: 我
+  hanzi: 阿姨 讲 屋里 油烟 忒 大 ， 揩 了 揩 眼睛 。
+  en: The auntie said the kitchen was too smoky, and wiped her eyes.
+- n: 18
+  speaker: 我
+  hanzi: 吃 好 饭 ， 我 搭 外孙 到 弄堂 里 去 掼炮 。
+  en: After dinner I went down to the lane with the boy to throw bangers.
+- n: 19
+  speaker: 我
+  hanzi: 市区 里 勿 许 放 鞭炮 了 ， 只 好 掼 搿种 小 个 。 厾 辣 地浪 ， 啪 一声 。
+  en: Real firecrackers aren't allowed in town any more, so one makes do with these little ones. You throw them on the ground,
+    and they go snap.
+- n: 20
+  speaker: 我
+  hanzi: 老王 坐 辣 门口 讲 ： 老底子 搿 个 辰光 ， 弄堂 里 响 得 闲话 也 听勿见 。
+  en: 'Old Wang, sitting at his door, said: in the old days, at this hour, the lane was so loud that you couldn''t hear
+    yourself speak.'
+- n: 21
+  speaker: 我
+  hanzi: 外孙 讲 ： 老王 爷爷 ， 侬 现在 也 听勿见 呀 ！
+  en: You can't hear anything now either, Grandpa Wang, said the boy!
+- n: 22
+  speaker: 我
+  hanzi: 十一 点钟 ， 阿姨 拿 出来 烘山芋 ， 大家 一道 守岁 ， 看 电视 。
+  en: At eleven the auntie brought out baked sweet potatoes, and we all stayed up to see the New Year in, watching television.
+- n: 23
+  speaker: 我
+  hanzi: 小囡 讲 要 等 到 天亮 ， 十一 点 半 就 困着 了 ， 手 里 还 捏 了 半 只[ʦᴀʔ55] 山芋 。
+  en: The boy said he'd stay up till dawn. By half past eleven he was asleep, half a sweet potato still in his hand.
+- n: 24
+  speaker: 我
+  hanzi: 十二 点钟 到快了 ， 电视 里 开始 数 ： 五 、 四 、 三 、 两 、 一 ！
+  en: 'It was almost twelve. On television they began to count: five, four, three, two, one!'
+- n: 25
+  speaker: 我
+  hanzi: 阿姨 塞 拨 我 一 只[ʦᴀʔ55] 红包 。 我 讲 我 三十 几 岁 了 ， 勿 好 拿 个 。
+  en: The auntie pushed a red envelope into my hand. I said I was over thirty, I couldn't take it.
+- n: 26
+  speaker: 我
+  hanzi: 伊 讲 ： 呒没 结婚 ， 就是 小囡 。
+  en: If you're not married, she said, you're still a child.
+- n: 27
+  speaker: 我
+  hanzi: 红包 里 是 两百 块 新 钞票 ， 还 有 一 张 纸头 ： Sam ， 早点 困 ， 少 吃 咖啡 。
+  en: 'In the envelope were two hundred yuan in new notes and a slip of paper: Sam, go to bed early and drink less coffee.'
+- n: 28
+  speaker: 我
+  hanzi: 一 点钟 了 。 外头 静 得来 ， 只 听见 远 个 地方 有 人 放 炮仗 。
+  en: One o'clock. It's so quiet outside. Only, somewhere far away, somebody is letting off fireworks.
+notes:
+- ref: 1
+  topic: vocab
+  text: 年三十 {年三十} "the last day of the lunar year"; 年夜头 {年夜头} "the days at the very end of the year"; 春节 {春节} "Spring Festival".
+- ref: 3
+  topic: culture
+  text: 'At New Year the city empties: millions of people who work in Shanghai go home to other provinces, and for a week
+    it belongs to those who were born here.'
+- ref: 4
+  topic: vocab
+  text: '一身汗 {一身} "sweat all over": 一 before a noun is "covered in, full of", as in 一台子个人 "a tableful of people".'
+- ref: 5
+  topic: vocab
+  text: 一时三刻 {一时三刻} "at once, this very minute", always of what is hard to do so fast. 急煞人 {急煞人} "enough to drive one mad
+    with worry".
+- ref: 7
+  topic: culture
+  text: '松糕 {松糕} is a big soft cake of rice flour with bean paste, 年糕 {年糕} the dense white rice cake eaten sliced and fried,
+    and 圆子 {圆子} small dumplings of sticky rice. 糕 sounds like 高 "high": may the year climb.'
+- ref: 8
+  topic: culture
+  text: 余 "surplus" and 鱼 "fish" sound alike, so there must be fish, and there must be some left.
+- ref: 11
+  topic: grammar
+  text: '到快了 {到快了} "they''re nearly here": verb + 快了 "is about to". Shanghainese puts 快 after the verb, where Mandarin has
+    快到了. See 开快了 {开快了} "nearly ready to be served" in line 13, and line 24.'
+- ref: 12
+  topic: vocab
+  text: 围裙 {围裙} "apron".
+- ref: 15
+  topic: vocab
+  text: 拜年 {拜年} "to wish a happy New Year". 视频 {视频} "video".
+- ref: 16
+  topic: grammar
+  text: '闻得着 "can smell": verb + 得着 "to manage to get" (as in 寻得着). It isn''t true, of course.'
+- ref: 18
+  topic: vocab
+  text: '掼炮 {掼炮}: little paper bangers that go off when thrown down. Firecrackers {鞭炮} have been banned inside the city
+    since 2016.'
+- ref: 22
+  topic: culture
+  text: '守岁 {守岁} "to watch over the year": to stay up until midnight, for the long life of one''s parents. 烘山芋 {烘山芋} "baked
+    sweet potato".'
+- ref: 24
+  topic: grammar
+  text: '十二点钟到快了 "it''s nearly twelve": the same pattern with an hour.'
+- ref: 25
+  topic: culture
+  text: 红包 at New Year is given by the married to children and to the unmarried, whatever their age.
+new_words:
+- hanzi: 年夜头
+  en: end of the lunar year
+- hanzi: 年三十
+  en: New Year's Eve
+- hanzi: 春节
+  en: Spring Festival
+- hanzi: 一身
+  en: all over one's body
+- hanzi: 年糕
+  en: rice cake
+- hanzi: 一时三刻
+  en: this very minute
+- hanzi: 急煞人
+  en: maddening
+- hanzi: 热气
+  en: steam
+- hanzi: 扑
+  en: to rush out
+- hanzi: 看勿见
+  en: cannot see
+- hanzi: 松糕
+  en: soft rice-flour cake
+- hanzi: 圆子
+  en: sticky-rice dumplings
+- hanzi: 明年
+  en: next year
+- hanzi: 余
+  en: surplus
+- hanzi: 到快了
+  en: nearly there
+- hanzi: 年年
+  en: every year
+- hanzi: 啪
+  en: snap, bang
+- hanzi: 围裙
+  en: apron
+- hanzi: 冲
+  en: to rush
+- hanzi: 开快了
+  en: nearly served
+- hanzi: 数
+  en: to count
+- hanzi: 视频
+  en: video
+- hanzi: 拜年
+  en: to wish a happy New Year
+- hanzi: 闻得着
+  en: can smell
+- hanzi: 油烟
+  en: cooking fumes
+- hanzi: 掼炮
+  en: paper bangers
+- hanzi: 鞭炮
+  en: firecrackers
+- hanzi: 山芋
+  en: sweet potato
+- hanzi: 烘山芋
+  en: baked sweet potato
+- hanzi: 守岁
+  en: to see the New Year in
+- hanzi: 天亮
+  en: daybreak
+- hanzi: 静
+  en: quiet
+exercises:
+  translate:
+  - hanzi: 车子 到快了 ， 㑚 快点 下来 ！
+    en: 'The car''s nearly here: come down quickly!'
+  - hanzi: 年糕 要 切 得 薄 一眼 ， 再 用 油 煸 。
+    en: Slice the rice cake thinly, then stir-fry it.
+  - hanzi: 年初一 早浪 ， 小囡 侪 来 拨 外婆 拜年 。
+    en: On New Year's morning all the children come to wish Grandma a happy New Year.
+  - hanzi: 伊 讲 一时三刻 要 走 ， 坐 了 两 个 钟头 还 辣海 。
+    en: He said he had to leave that very minute, and two hours later he's still sitting there.
+  - hanzi: 外头 一眼 声音 也 呒没 ， 静 得来 。
+    en: There isn't a sound outside, it's so quiet.
+  fill:
+  - hanzi: 小囡 要 ＿ ， 结果 九 点钟 就 困着 了 。
+    en: The child wanted to see the New Year in, and at nine he was asleep.
+    answer: 守岁
+  - hanzi: 钥匙 寻勿着 ， 车子 又 要 开 了 ， 真 ＿ ！
+    en: 'Can''t find the keys, and the train''s about to leave: it''s maddening!'
+    answer: 急煞人
+  - hanzi: 市区 里 勿 许 放 ＿ 。
+    en: Firecrackers aren't allowed in the city.
+    answer: 鞭炮
+  - hanzi: 烧 饭 个 辰光 ， 伊 总归 戴 一 条 ＿ 。
+    en: When she cooks she always wears an apron.
+    answer: 围裙
+  - hanzi: 饭 ＿ ， 大家 去 汏 手 ！
+    en: 'Dinner''s nearly ready: everyone go and wash your hands!'
+    answer: 开快了
+  say:
+  - hanzi: 到快了 ， 到快了 ！
+    en: Nearly there, nearly there!
+  - hanzi: 侬 急 啥 ？
+    en: What's the hurry?
+  - hanzi: 新年好 ！
+    en: Happy New Year!

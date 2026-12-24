@@ -1,0 +1,188 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 21
+title:
+  en: Paying New Year calls
+  hanzi: 拜年
+genre: review
+review: true
+setting: New Year's Day in the lane. Everyone calls on everyone, nobody comes with empty hands, and one box of cake travels
+  further than all of them.
+dialogue:
+- n: 1
+  speaker: Sam
+  hanzi: 阿姨 ， 新年好 ！ 祝 侬 身体 健康 ， 样样 侪 好 ！ 搿 盒 松糕 是 我 送拨 侬 个 。
+  en: Happy New Year, Auntie! I wish you good health and everything you want! This box of cake is for you.
+- n: 2
+  speaker: 阿姨
+  hanzi: 喔唷 ， 自家 人 还 带 物事 来 ！ 谢谢 侬 ， 摆 辣海 ， 摆 辣海 。
+  en: Oh, you're family, you shouldn't have brought anything! Thank you, put it down, put it down.
+- n: 3
+  speaker: 阿姨
+  hanzi: 快点 坐 ， 圆子 开快了 ， 热吹潽烫 个 ， 侬 先 吃 一 碗 。
+  en: 'Sit down, the dumplings are nearly ready, piping hot: have a bowl first.'
+- n: 4
+  speaker: 外孙
+  hanzi: 外婆 ， 陈师母 来 拜年 了 ！
+  en: Grandma, Mrs Chen's here to wish us a happy New Year!
+- n: 5
+  speaker: 陈师母
+  hanzi: 新年好 ， 新年好 ！ 我 坐 一歇歇 就 走 ， 还 要 去 看 小李 爷娘 。
+  en: Happy New Year! I'll only stay a moment, I've still got to call on Xiao Li's parents.
+- n: 6
+  speaker: 阿姨
+  hanzi: 侬 去 拨 伊拉 拜年 ？ 乃 好 了 ， 要 做 亲眷 了 ！
+  en: You're calling on them? Well, well, so you'll be related soon!
+- n: 7
+  speaker: 陈师母
+  hanzi: 瞎讲 ！ 就是 去 坐 一 坐 。 啊呀 ， 我 带 个 水果 摆 辣 车子 里 ， 空 仔 手 哪能 去 ？
+  en: Nonsense! It's just a visit. Oh no, I've left the fruit in the taxi! How can I go there empty-handed?
+- n: 8
+  speaker: 阿姨
+  hanzi: 覅 急 ！ 喏 ， 搿 盒 松糕 侬 拿 去 ， 正好 。
+  en: Don't worry! Here, take this box of cake, it's just the thing.
+- n: 9
+  speaker: Sam
+  hanzi: （ 轻轻 ） 阿姨 ， 搿 盒 勿 是 ……
+  en: (under his breath) Auntie, isn't that the box…
+- n: 10
+  speaker: 阿姨
+  hanzi: （ 轻轻 ） 轻 点 ！ 侬 个 心 我 收 下来 了 ， 松糕 末 ， 借拨 伊 用 一 用 。
+  en: (under her breath) Hush! Your kindness I'll keep. The cake I'm only lending her.
+- n: 11
+  speaker: Sam
+  hanzi: 我 也 要 去 小李 屋里 ， 陈师母 ， 阿拉 一道 去 。 盒子 我 来 拎 。
+  en: I'm going to Xiao Li's too. Let's go together, Mrs Chen. I'll carry the box.
+- n: 12
+  speaker: 小李姆妈
+  hanzi: 喔唷 ， 陈师母 ！ 侬 哪能 来 啦 ！ 老头子 ， 倒 茶 ！ 小李 ， 台子 揩揩清爽 ！
+  en: Oh, Mrs Chen! What an honour! Old man, pour the tea! Xiao Li, wipe the table properly!
+- n: 13
+  speaker: 小李爷
+  hanzi: 陈师母 ， 坐 坐 坐 。 阿拉 碰着 歇过 个 ， 辣 城隍庙 。
+  en: Do sit down, Mrs Chen. We've met before, at the City God Temple.
+- n: 14
+  speaker: 陈师母
+  hanzi: 是 个呀 ， 搿 个 辰光 勿 晓得 是 自家 人 ！ 搿 盒 松糕 ， 一眼 小 意思 。
+  en: So I have, and I didn't know then that we were family! This cake's just a little something.
+- n: 15
+  speaker: 小李姆妈
+  hanzi: 忒 客气 了 ！ 小李 ， 拿 去 摆 好 。 小林 呢 ？ 几时 来 ？
+  en: You're too kind! Xiao Li, put it away safely. And Xiao Lin? When's she coming?
+- n: 16
+  speaker: 小李
+  hanzi: 到快了 。 姆妈 ， 等 一歇 侬 覅 问 伊 ……
+  en: She's nearly here. Mum, when she comes, please don't ask her…
+- n: 17
+  speaker: 小李姆妈
+  hanzi: 我 懂 个 ， 我 懂 个 ！ 我 看看叫 讲 。
+  en: I know, I know! I'll mind what I say.
+- n: 18
+  speaker: Sam
+  hanzi: 我 转去 了 ， 还要 去 看 老王 。 小李 ， 侬 勿 去 啊 ？
+  en: I'm off, I've still got to see Old Wang. Aren't you going, Xiao Li?
+- n: 19
+  speaker: 小李
+  hanzi: 我 今朝 呒没 空 …… 侬 帮 我 带 眼 物事 拨 伊 。 喏 ， 搿 盒 松糕 ！
+  en: 'I''ve no time today… Take something to him from me. Here: this box of cake!'
+- n: 20
+  speaker: Sam
+  hanzi: 又 是 伊 ！ …… 好 个 ， 我 帮 侬 送 到 。
+  en: That one again! … All right, I'll deliver it.
+- n: 21
+  speaker: 老王
+  hanzi: Sam 啊 ， 新年好 ！ 来 ， 侬 看 ， 阿姨 屋里 搿 只[ʦᴀʔ55] 钟 ， 我 修 过 了 。
+  en: 'Ah, Sam, happy New Year! Come and look: the auntie''s clock, I''ve gone over it.'
+- n: 22
+  speaker: Sam
+  hanzi: 走 了 ！ 王 师傅 ， 侬 真 是 老法师 ！
+  en: It's going! Master Wang, you really are a master!
+- n: 23
+  speaker: 老王
+  hanzi: 停 了 十几 年 ， 灰尘 揩脱 ， 就 又 走 了 。 走 ， 阿拉 一道 去 送拨 伊 。
+  en: It had stood still for years. I cleaned out the dust, and off it went again. Come on, let's take it to her together.
+- n: 24
+  speaker: 老王
+  hanzi: 空 仔 手 勿 好看 …… 搿 盒 松糕 ， 我 也 吃勿光 ， 一道 带 去 ！
+  en: 'It doesn''t look right to go empty-handed… This box of cake: I can''t finish it on my own, we''ll take it along!'
+- n: 25
+  speaker: 阿姨
+  hanzi: 老王 ， Sam ， 侬 哪能 又 …… （ 看见 钟 ， 勿响 了 ）
+  en: Old Wang, Sam, why are you back… (sees the clock, and falls silent)
+- n: 26
+  speaker: 老王
+  hanzi: 听 听 看 。 声音 还 搭 老早 一样 伐 ？
+  en: Listen. Does it still sound the way it used to?
+- n: 27
+  speaker: 阿姨
+  hanzi: …… 一样 个 。 一眼 也 勿 错 。 坐 ， 侪 坐 下来 ， 吃 杯 茶 。
+  en: …It does. Exactly the same. Sit down, both of you, and have some tea.
+- n: 28
+  speaker: 外孙
+  hanzi: 外婆 ， 搿 盒 松糕 哪能 又 转来 了 ？ 走 了 一 圈 ！
+  en: Grandma, how come that box of cake's back again? It's been all the way round!
+- n: 29
+  speaker: 阿姨
+  hanzi: 转来 好 呀 ！ 今朝 人 侪 辣海 ， 松糕 也 转来 了 。 拿 刀 来 ， 切 ！
+  en: All the better! Everyone's here today, and now the cake's come home too. Bring a knife, let's cut it!
+notes:
+- ref: 1
+  topic: grammar
+  text: 'Watch 拨 through the lesson: 送拨 "give to" (lines 1, 23), 借拨 "lend to" (10), 拨伊拉拜年 "pay them a New Year call" (6).'
+- ref: 2
+  topic: grammar
+  text: '摆辣海 "put it down (and leave it there)": 辣海 for the state that lasts (进修 17).'
+- ref: 3
+  topic: grammar
+  text: '开快了, and 到快了 in line 16: verb + 快了 (进修 20).'
+- ref: 7
+  topic: grammar
+  text: '空仔手 "empty-handed": 仔 (lesson 66) lives on in this phrase in every mouth.'
+- ref: 13
+  topic: grammar
+  text: 碰着歇过 "have met before" (进修 18). 看看叫 in line 17 is from 进修 19.
+- ref: 14
+  topic: vocab
+  text: '小意思 "a little something": what the giver calls his present.'
+- ref: 21
+  topic: grammar
+  text: 修过了 "gone over once and done" (进修 18).
+- ref: 28
+  topic: culture
+  text: Presents that go round and come back are an old Shanghai story, told of cakes, hams and wine. Opening the box is
+    the only way to stop it.
+new_words: []
+exercises:
+  translate:
+  - hanzi: 搿 盒 松糕 是 啥人 送拨 侬 个 ？
+    en: Who gave you this box of cake?
+  - hanzi: 圆子 开快了 ， 侬 再 坐 一歇 。
+    en: 'The dumplings are nearly ready: stay a bit longer.'
+  - hanzi: 我 搭 伊 碰着 歇过 个 ， 就是 名字 忘记脱 了 。
+    en: I've met him before, only I've forgotten his name.
+  - hanzi: 书 叠叠好 ， 覅 厾 得 一天世界 ！
+    en: Stack your books properly, don't leave them all over the place!
+  - hanzi: 台子 揩揩清爽 ， 客人 到快了 。
+    en: Wipe the table clean, the guests are nearly here.
+  fill:
+  - hanzi: 搿 本 书 侬 ＿ 我 看看 ， 下个礼拜 还 拨 侬 。
+    en: 'Lend me this book: I''ll give it back next week.'
+    answer: 借拨
+  - hanzi: 人家 两家头 讲 闲话 ， 侬 覅 去 ＿ 。
+    en: 'Those two are talking: don''t butt in.'
+    answer: 轧一脚
+  - hanzi: ＿ ， 覅 踏 辣 水 里 ！
+    en: Careful, don't step in the water!
+    answer: 看看叫
+  - hanzi: 伊 修 手表 四十 年 ， 真 是 ＿ 。
+    en: 'He''s been repairing watches for forty years: a true master.'
+    answer: 老法师
+  - hanzi: 搿 点 物事 ， 我 一家头 ＿ 个 。
+    en: I can't finish all this by myself.
+    answer: 吃勿光
+  say:
+  - hanzi: 祝 侬 身体 健康 ！
+    en: I wish you good health!
+  - hanzi: 一眼 小 意思 。
+    en: It's just a little something.
+  - hanzi: 空 仔 手 哪能 去 ？
+    en: How can I go empty-handed?

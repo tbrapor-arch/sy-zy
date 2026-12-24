@@ -1,0 +1,234 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 73
+title:
+  en: Book sound, street sound
+  hanzi: 文读 ， 白读
+genre: dialogue
+review: false
+setting: Early June, the auntie's flat. The little book is to have a recording, and Sam has been chosen to read the preface.
+  Mrs Chen corrects him, and the grandson keeps the score.
+dialogue:
+- n: 1
+  speaker: Sam
+  hanzi: 我 开始 读 了 。 “ 弄堂 旁边 ， 就是 人民[ȵin13_min13] 公园 。 ”
+  en: I'm starting. "Beside the lane is Nin-min Park."
+- n: 2
+  speaker: 陈师母
+  hanzi: 停 ！ 人民[zən13_min13] 公园 ， 勿 是 人民[ȵin13_min13] 公园 。
+  en: Stop! It's Zen-min Park, not Nin-min.
+- n: 3
+  speaker: Sam
+  hanzi: 我 讲 “ 上海人 ” ， “ 大人 ” ， “ 人头 ” ， 侪 是 ȵin 呀 ， 哪能 搿搭 又 勿 是 了 ？
+  en: I say 上海人, 大人, 人头, all with nin. Why not here?
+- n: 4
+  speaker: 陈师母
+  hanzi: 一 个 字 ， 两 个 声音 。 一 个 是 讲 个 ， 叫 白读 ； 一 个 是 读 书 读 出来 个 ， 叫 文读 。
+  en: One character, two sounds. One is spoken, and is called 白读; the other comes from reading books, and is called 文读.
+- n: 5
+  speaker: 外孙
+  hanzi: 赛过 一 个 人 有 两 件 衣裳 ？
+  en: As if somebody had two sets of clothes?
+- n: 6
+  speaker: 陈师母
+  hanzi: 对 呀 ！ 屋里 着 个 是 白读 ， 出客 着 个 是 文读 。
+  en: Exactly! The spoken sound is for wearing at home, the reading sound for going out.
+- n: 7
+  speaker: 阿姨
+  hanzi: 我 从来 勿 晓得 ， 讲 是 侪 会得 讲 。 “ 大人[du13_ȵin13] ” 是 du ， “ 大学[dᴀ13_ɦoʔ12] ” 是 dᴀ ， 好像 是 天生 个 。
+  en: I never knew that, though I can say them all. 大人 is du, 大学 is dᴀ. It seems to come by itself.
+- n: 8
+  speaker: Sam
+  hanzi: 我 来 试 一 试 。 “ 生日[sã53_ȵiɪʔ12] ” ， sã ； “ 生活[sən53_ɦuəʔ12] ” ， sən 。
+  en: Let me try. 生日 is sã; 生活 is sən.
+- n: 9
+  speaker: 陈师母
+  hanzi: 对 个 。 生手 ， 熟手 ， 生 个 熟 个 ， 是 屋里 个 衣裳 ； 生性 ， 人生[zən13_sən53] ， 是 出客 个 。
+  en: That's it. 生手 "new hand", 熟手 "old hand", raw and cooked, are home clothes; 生性 "temperament" and 人生 "life" are for
+    going out.
+- n: 10
+  speaker: 阿姨
+  hanzi: “ 问 ” 呢 ？ 我 问[mən13] 侬 一 桩 事体 ， 侬 讲 呒没 问题[vən13_di13] 。
+  en: And 问? "I ask you something" is mən, and "no problem" is vən.
+- n: 11
+  speaker: 外孙
+  hanzi: 味道[mi13_dɔ13] ， 口味[kʰɤ34_vi13] ！ 大家[dᴀ13_kᴀ53] ， 国家[koʔ55_ʨiᴀ53] ！ 我 寻着 四 个 了 ！
+  en: 味道 and 口味! 大家 and 国家! That's four I've found!
+- n: 12
+  speaker: 阿姨
+  hanzi: 搿个 小囡 ， 脑子 日长夜大 ！
+  en: That child's mind grows by the day!
+- n: 13
+  speaker: Sam
+  hanzi: 葛末 有 啥 办法 好 记牢 伐 ？ 我 忘记心 大 。
+  en: Is there a trick for remembering them? I'm so forgetful.
+- n: 14
+  speaker: 陈师母
+  hanzi: 呒没 办法 ， 靠 听 。 日里 听 得 多 ， 夜里 做 梦 也 勿 会得 错 。
+  en: There isn't. You have to listen. Hear them enough in the daytime, and you won't get them wrong even in your dreams.
+- n: 15
+  speaker: 陈师母
+  hanzi: 不过 有 一 眼 好 晓得 个 ： 吃 个 ， 着 个 ， 用 个 ， 总归 是 白读 ； 报纸 浪 来 个 ， 作兴 是 文读 。
+  en: 'One thing is worth knowing, though: what you eat, wear and use has the spoken sound; what comes out of newspapers
+    may have the reading one.'
+- n: 16
+  speaker: 阿姨
+  hanzi: 就是 讲 ， 家常便饭 是 白读 。
+  en: In other words, home cooking takes the spoken sound.
+- n: 17
+  speaker: Sam
+  hanzi: 懂 了 。 我 再 来 。 “ 弄堂 旁边 ， 就是 人民[zən13_min13] 公园 。 春天 ， 老人[lɔ13_ȵin13] 坐 辣 树 下头 …… ”
+  en: I see. Once more. "Beside the lane is People's Park. In spring old people sit under the trees…"
+- n: 18
+  speaker: 外孙
+  hanzi: 对 ！ 一 分 ！
+  en: Right! One point!
+- n: 19
+  speaker: Sam
+  hanzi: “ 有 辰光 ， 两 个 陌生人 为仔 一 步 棋 ， 吵 得 像 人性命[ȵin13_ɕin34_min13] 交关[ʨiɔ53_kuᴇ53] 。 ”
+  en: '"Sometimes two strangers quarrel over a move at chess as if their lives depended on it."'
+- n: 20
+  speaker: 陈师母
+  hanzi: 好 ！ 人性命 ， 交关 ， 侪 对 。 搿 句 是 啥人 写 个 ？
+  en: Good! Both right. Who wrote that sentence?
+- n: 21
+  speaker: Sam
+  hanzi: 我 写 个 。 是 看 仔 老王 写 个 。
+  en: I did. I was looking at Old Wang when I wrote it.
+- n: 22
+  speaker: 外孙
+  hanzi: 哈哈 ！ 老王 爷爷 一 输 ， 面孔 就 像 旧年 个 年历 ！
+  en: Ha ha! When Grandpa Wang loses he looks like last year's calendar!
+- n: 23
+  speaker: 阿姨
+  hanzi: 覅 笑 伊 。 伊 人心 好 ， 就是 棋 看 得 重 。
+  en: Don't laugh at him. He's a good man. He just takes his chess seriously.
+- n: 24
+  speaker: 陈师母
+  hanzi: 阿姐 ， “ 人心[ȵin13_ɕin53] ” ， 侬 讲 得 真 准 。
+  en: Dear, how perfectly you said 人心.
+- n: 25
+  speaker: 阿姨
+  hanzi: …… 吃 茶 ， 吃 茶 ！
+  en: …Have some tea, have some tea!
+notes:
+- ref: 1
+  topic: culture
+  text: 人民公园 stands on the old racecourse in the middle of the city.
+- ref: 2
+  topic: grammar
+  text: '人: spoken {人}, reading zən. 人民 {人民} came from the written language and kept its reading sound.'
+- ref: 4
+  topic: vocab
+  text: 白读 "plain reading" and 文读 "literary reading". The reading sounds came down from the north, many of them with the
+    Song court in Hangzhou.
+- ref: 6
+  topic: vocab
+  text: '出客 "fit for company": of clothes, of a dish.'
+- ref: 7
+  topic: grammar
+  text: '大: du in 大人 {大人}, 大楼, 大路; dᴀ in 大学 {大学} and 大家 {大家}. Even everyday words may have the reading sound.'
+- ref: 8
+  topic: grammar
+  text: '生: sã "to be born, raw"; sən in 生活 "life" and 生性 {生性} "temperament".'
+- ref: 9
+  topic: vocab
+  text: 生手 {生手} "novice", 熟手 {熟手} "practised hand".
+- ref: 10
+  topic: grammar
+  text: '问: mən "to ask"; vən in 问题 {问题}. The pair m / v returns in 味: mi in 味道, vi in 口味.'
+- ref: 11
+  topic: grammar
+  text: '家: kᴀ in 大家, ʨiᴀ in 国家 {国家} and 专家.'
+- ref: 12
+  topic: vocab
+  text: '日长夜大 {日长夜大} "to grow by day and by night": of children, usually.'
+- ref: 13
+  topic: vocab
+  text: 忘记心 {忘记心} "forgetfulness", which can be 大.
+- ref: 14
+  topic: vocab
+  text: 日里 {日里} "by day".
+- ref: 16
+  topic: vocab
+  text: 家常便饭 {家常便饭} "home cooking"; also "an everyday event".
+- ref: 19
+  topic: vocab
+  text: 人性命 {人性命} "a human life"; 人性命交关 "a matter of life and death".
+- ref: 22
+  topic: vocab
+  text: 年历 {年历} "a year's calendar on one sheet", worthless once the year is over.
+- ref: 23
+  topic: vocab
+  text: 人心 {人心} "a person's heart". She says it without thinking of the lesson.
+new_words:
+- hanzi: 人民
+  en: the people
+- hanzi: 人心
+  en: a person's heart
+- hanzi: 年历
+  en: calendar
+- hanzi: 忘记心
+  en: forgetfulness
+- hanzi: 日里
+  en: by day
+- hanzi: 人性命
+  en: human life
+- hanzi: 日长夜大
+  en: to grow fast
+- hanzi: 家常便饭
+  en: home cooking
+- hanzi: 生手
+  en: novice
+- hanzi: 熟手
+  en: practised hand
+- hanzi: 生性
+  en: temperament
+- hanzi: 出客
+  en: fit for company
+- hanzi: 天生
+  en: inborn
+- hanzi: 人生
+  en: (human) life
+- hanzi: 口味
+  en: taste
+- hanzi: 国家
+  en: country
+- hanzi: 试
+  en: to try
+- hanzi: 梦
+  en: dream
+exercises:
+  translate:
+  - hanzi: 伊 修 手表 是 熟手 ， 我 是 生手 。
+    en: He's a practised hand at repairing watches, and I'm a novice.
+  - hanzi: 今朝 呒没 啥 小菜 ， 家常便饭 。
+    en: There's nothing special today, just home cooking.
+  - hanzi: 搿个 小囡 日长夜大 ， 衣裳 又 短 了 。
+    en: That child's growing so fast that his clothes are too short again.
+  - hanzi: 我 忘记心 大 ， 侬 再 讲 一 遍 好 伐 ？
+    en: I'm forgetful. Could you say it again?
+  - hanzi: 吃 小菜 ， 各 人 个 口味 两样 。
+    en: When it comes to food everyone's taste is different.
+  fill:
+  - hanzi: 伊 ＿ 急 ， 等 一 分钟 也 勿 肯 。
+    en: He's impatient by temperament, and won't wait a minute.
+    answer: 生性
+  - hanzi: 过 马路 当心 ， ＿ 交关 个 事体 ！
+    en: Be careful crossing the road, it's a matter of life and death!
+    answer: 人性命
+  - hanzi: 墙头 浪 挂 了 一 张 旧 ＿ 。
+    en: There's an old calendar hanging on the wall.
+    answer: 年历
+  - hanzi: 搿眼 新 词 ， 看 三 遍 就 ＿ 了 。
+    en: Read these new words three times and you'll remember them.
+    answer: 记牢
+  - hanzi: 搿 件 衣裳 ＿ 着 个 ， 平常 勿 舍得 着 。
+    en: That dress is for going out; I wouldn't wear it every day.
+    answer: 出客
+  say:
+  - hanzi: 我 再 来 一 遍 。
+    en: I'll do it once more.
+  - hanzi: 有 啥 办法 好 记牢 ？
+    en: Is there a trick for remembering it?
+  - hanzi: 哪能 又 勿 是 了 ？
+    en: How come it isn't, now?

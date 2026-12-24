@@ -1,0 +1,242 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 74
+title:
+  en: How they used to ask
+  hanzi: 阿曾
+genre: play
+review: false
+setting: 'The lane''s amateur company rehearses in the neighbourhood hall: a sketch set in 1935, for the summer evening.
+  A-Qiang is the young master, Xiao Zhang the maid, the auntie the landlady, Sam a lodger who is behind with his rent. Old
+  Wang is the director.'
+dialogue:
+- n: 1
+  speaker: 老王
+  hanzi: 好 ， 开始 ！ 三五 年 ， 冬天 ， 客堂间 。 娘姨 先 上 ， 手 里 拿 洋蜡烛 。
+  en: Ready, begin! 1935, winter, the front room. The maid comes on first, with a candle in her hand.
+- n: 2
+  speaker: 小张
+  hanzi: （ 做 娘姨 ） 少爷 ， 侬 夜饭 吃 过 了 伐 ？
+  en: (as the maid) Have you had your supper, sir?
+- n: 3
+  speaker: 老王
+  hanzi: 停 ！ 三五 年 个 人 勿 是 搿能 问 个 。 要 问 ： “ 少爷 ， 夜饭 阿曾 吃 ？ ”
+  en: 'Stop! People in 1935 didn''t ask like that. You say: "少爷，夜饭阿曾吃?"'
+- n: 4
+  speaker: 小张
+  hanzi: “ 阿曾 吃 ” ？ 啥 意思 ？
+  en: 阿曾吃? What does that mean?
+- n: 5
+  speaker: 老王
+  hanzi: “ 阿曾 ” 就是 “ 有 呒没 ” 。 阿曾 吃 ， 阿曾 来 ， 阿曾 困 。 勿 用 “ 伐 ” 个 。
+  en: 阿曾 is "have you or haven't you". 阿曾吃, 阿曾来, 阿曾困. There's no 伐.
+- n: 6
+  speaker: 阿强
+  hanzi: （ 做 少爷 ） 吃 是 吃 了 。 娘姨 ， 外头 哪能 介 闹猛 ？
+  en: (as the young master) I have. What's all that noise outside?
+- n: 7
+  speaker: 小张
+  hanzi: 回 少爷 ， 是 老虎灶 门口 。 人 行情行市 ， 侪 辣 买 开水 。
+  en: It's in front of the hot-water shop, sir. There are crowds of people, all buying boiled water.
+- n: 8
+  speaker: 老王
+  hanzi: 好 ！ 搿个 “ 行情行市 ” 讲 得 好 。 老板娘 上 ！
+  en: Good! You said 行情行市 very well. The landlady, please!
+- n: 9
+  speaker: 阿姨
+  hanzi: （ 做 老板娘 ） 楼浪 个 房客 呢 ？ 三 个 号头 个 房钿 ， 阿曾 付 ？
+  en: '(as the landlady) Where''s the lodger from upstairs? Three months'' rent: has he paid?'
+- n: 10
+  speaker: 外孙
+  hanzi: 外婆 ， 侬 像 真个 一样 ！
+  en: Grandma, you're just like a real one!
+- n: 11
+  speaker: 阿姨
+  hanzi: 我 屋里 个 阿娘 就 是 搿 副 腔调 ！
+  en: My own grandmother sounded like that!
+- n: 12
+  speaker: Sam
+  hanzi: （ 做 房客 ） 老板娘 ， 我 下个礼拜 一定 拨 侬 钞票 。
+  en: (as the lodger) I'll give you the money next week without fail, ma'am.
+- n: 13
+  speaker: 老王
+  hanzi: 又 勿 对 ！ 老 讲法 ， 物事 辣 前头 ， 人 辣 后头 ： “ 下个礼拜 拨 钞票 拉 侬 。 ”
+  en: 'Wrong again! In the old way the thing comes first and the person after: "下个礼拜拨钞票拉侬."'
+- n: 14
+  speaker: Sam
+  hanzi: 拨 钞票 拉 侬 …… 听 起来 赛过 钞票 自家 会得 走 路 。
+  en: 拨钞票拉侬… It sounds as if the money could walk by itself.
+- n: 15
+  speaker: 阿姨
+  hanzi: 侬 日日 讲 “ 下个礼拜 ” ！ 侬 个 “ 下个礼拜 ” ， 比 黄包车 兜 得 还 要 远 ！
+  en: It's always "next week" with you! Your next week goes further round than a rickshaw!
+- n: 16
+  speaker: Sam
+  hanzi: 老板娘 ， 我 罪过相 呀 ！ 我 东家 逃脱 了 ， 袋袋 里 只 有 两 只[ʦᴀʔ55] 铜板 。
+  en: Have pity on me, ma'am! My employer's run off, and I've only two coppers in my pocket.
+- n: 17
+  speaker: 外孙
+  hanzi: 爷叔 ， 侬 要 哭出乌拉 ！ 侬 现在 像 辣 笑 ！
+  en: You have to look tearful, Uncle! You look as if you're laughing!
+- n: 18
+  speaker: 老王
+  hanzi: 接 下去 ， 白相人 上 ！ …… 白相人 呢 ？ 小李 ！
+  en: Next, the gangster! …Where's the gangster? Xiao Li!
+- n: 19
+  speaker: 小李
+  hanzi: 来 了 来 了 ！ 我 行头 着勿进 ， 旧年 个 长衫 ， 肚皮 扣勿牢 。
+  en: Coming! I can't get into my costume. It's last year's gown, and it won't button over my stomach.
+- n: 20
+  speaker: 老王
+  hanzi: 啥人 见 过 胖墩墩 个 白相人 ！ …… 算 了 ， 搿个 脚色 ， 我 来 。
+  en: Who's ever seen a tubby gangster! …Never mind, I'll take the part.
+- n: 21
+  speaker: Text
+  hanzi: 老王 拿 帽子 朝 眼睛 浪 一 拉 ， 慢慢叫 走 上来 。 大家 着生头里 勿 笑 了 。
+  en: Old Wang pulls his hat down over his eyes and walks on slowly. All at once nobody's laughing.
+- n: 22
+  speaker: 老王
+  hanzi: 老板娘 …… 搿 位 朋友 个 房钿 ， 我 来 付 。 侬 阿[ᴀʔ55] 答应 ？
+  en: Landlady… This gentleman's rent is on me. Do you agree?
+- n: 23
+  speaker: 阿姨
+  hanzi: …… 侬 是 啥人 ？
+  en: …And who are you?
+- n: 24
+  speaker: 老王
+  hanzi: 我 啊 ？ 我 辣 侬 楼下 立 了 三 年 了 ， 侬 勿曾 看见 过 我 。
+  en: I? I've been standing downstairs for three years. You've never noticed me.
+- n: 25
+  speaker: 外孙
+  hanzi: （ 翻 本子 ） 老王 爷爷 ， 搿 句 闲话 ， 本子 里 呒没 个 呀 ！
+  en: (leafing through the script) That line isn't in the script, Grandpa Wang!
+- n: 26
+  speaker: 老王
+  hanzi: …… 我 加 个 。 做 戏 末 ， 要 活络 。 锣鼓 ！ 敲 锣鼓 ！ 休息 十 分钟 ！
+  en: …I added it. One has to be flexible on stage. Drums! Strike up! Ten minutes' break!
+notes:
+- ref: 1
+  topic: vocab
+  text: 客堂间 {客堂间} "front room" of a lane house, where guests were received. 娘姨 {娘姨} "maid". 洋蜡烛 {洋蜡烛} "foreign candle".
+- ref: 3
+  topic: grammar
+  text: '阿曾 {阿曾} + verb: "have you… yet?" 阿 asks, 曾 is "ever, already". The answer was 吃哉 or 勿曾.'
+- ref: 3
+  topic: vocab
+  text: 少爷 {少爷} "young master"; today a spoilt young man.
+- ref: 7
+  topic: vocab
+  text: '老虎灶 {老虎灶} "tiger stove": a shop that sold boiled water by the ladle until the eighties. 行情行市 {行情行市} "in crowds,
+    any amount".'
+- ref: 9
+  topic: vocab
+  text: 老板娘 {老板娘} "boss's wife", and any woman who runs a business. 房客 {房客} "lodger".
+- ref: 13
+  topic: grammar
+  text: '拨 + thing + 拉 + person: the older order. Modern speech puts the person at once after 拨: 拨侬钞票. To be recognised
+    only.'
+- ref: 15
+  topic: vocab
+  text: 黄包车 {黄包车} "rickshaw", painted yellow. 兜远路 was the rickshaw man's old trick.
+- ref: 16
+  topic: vocab
+  text: 罪过相 {罪过相} "pitiful sight" (罪过 进修 71). 东家 {东家} "employer".
+- ref: 19
+  topic: vocab
+  text: 行头 {行头} "costume"; also one's best clothes. 着勿进 "can't get into it".
+- ref: 20
+  topic: vocab
+  text: '白相人 {白相人}: not "someone who plays" but a man of the underworld. 脚色 {脚色} "part, role"; a sharp customer.'
+- ref: 22
+  topic: grammar
+  text: '阿 + verb: 侬阿答应? "do you agree?" (进修 6).'
+- ref: 24
+  topic: grammar
+  text: 勿曾 "have not", the negative of 阿曾. 勿曾看见过 is today 呒没看见过.
+- ref: 25
+  topic: vocab
+  text: 本子 "script, notebook". 锣鼓 {锣鼓} "gongs and drums".
+- ref: 26
+  topic: culture
+  text: He is seventy-nine and has known her for half a century (进修 69).
+new_words:
+- hanzi: 阿曾
+  en: (older) have you…?
+- hanzi: 行头
+  en: costume
+- hanzi: 少爷
+  en: young master
+- hanzi: 娘姨
+  en: maid
+- hanzi: 东家
+  en: employer
+- hanzi: 房客
+  en: lodger
+- hanzi: 老虎灶
+  en: hot-water shop
+- hanzi: 洋蜡烛
+  en: candle
+- hanzi: 行情行市
+  en: in crowds
+- hanzi: 黄包车
+  en: rickshaw
+- hanzi: 罪过相
+  en: pitiful sight
+- hanzi: 客堂间
+  en: front room
+- hanzi: 脚色
+  en: role
+- hanzi: 白相人
+  en: gangster
+- hanzi: 锣鼓
+  en: gongs and drums
+- hanzi: 老板娘
+  en: landlady, boss's wife
+- hanzi: 铜板
+  en: copper coin
+- hanzi: 着勿进
+  en: cannot get into (clothes)
+- hanzi: 长衫
+  en: long gown
+- hanzi: 扣勿牢
+  en: won't button
+- hanzi: 勿曾
+  en: (older) have not
+- hanzi: 本子
+  en: script
+- hanzi: 上
+  en: to come on (stage)
+exercises:
+  translate:
+  - hanzi: 从前 烧 开水 勿 便当 ， 要 到 老虎灶 去 买 。
+    en: 'Boiling water wasn''t easy in the old days: you bought it at the hot-water shop.'
+  - hanzi: 今朝 我 做 老板娘 ， 侬 做 房客 。
+    en: Today I play the landlady and you play the lodger.
+  - hanzi: 礼拜天 南京路 浪 ， 人 行情行市 。
+    en: On Sundays there are crowds on Nanjing Road.
+  - hanzi: 搿 条 裤子 忒 小 ， 我 着勿进 。
+    en: These trousers are too small, I can't get into them.
+  - hanzi: 看 伊 罪过相 ， 我 拨 了 伊 十 块 洋钿 。
+    en: She looked so pitiful that I gave her ten yuan.
+  fill:
+  - hanzi: 戏 要 开始 了 ， 侬 ＿ 换 好 了 伐 ？
+    en: The play's about to begin. Have you changed into your costume?
+    answer: 行头
+  - hanzi: 搿个 小囡 勿 肯 做 事体 ， 赛过 一 只[ʦᴀʔ55] 小 ＿ 。
+    en: 'That child won''t do a thing: he''s like a little lord.'
+    answer: 少爷
+  - hanzi: 电灯 坏脱 了 ， 点 一 根 ＿ 。
+    en: 'The light''s gone out: light a candle.'
+    answer: 洋蜡烛
+  - hanzi: 衬衫 忒 紧 ， 纽子 ＿ 。
+    en: The shirt's too tight, and the button won't do up.
+    answer: 扣勿牢
+  - hanzi: 过年 搿 日天 ， 外头 ＿ 敲 得 响 得来 。
+    en: At New Year there was such a noise of gongs and drums outside.
+    answer: 锣鼓
+  say:
+  - hanzi: 搿个 脚色 ， 我 来 ！
+    en: I'll take that part!
+  - hanzi: 休息 十 分钟 ！
+    en: Ten minutes' break!
+  - hanzi: 我 一定 拨 侬 钞票 。
+    en: I'll certainly give you the money.

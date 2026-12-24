@@ -1,0 +1,255 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 88
+title:
+  en: What the old people say
+  hanzi: 老 闲话
+genre: quiz
+review: false
+setting: 'Mid-September. The fourth and last radio quiz. The presenter begins a saying, the player finishes it. In the final:
+  Old Wang, eighty this month, against the grandson, twelve.'
+dialogue:
+- n: 1
+  speaker: 主持人
+  hanzi: 各 位 听众 ， 着末脚 一 趟 比赛 ！ 我 讲 前半句 ， 㑚 讲 后半句 。 老王 对 小囡 ， 开始 ！
+  en: Listeners, the last contest! I say the first half, and you say the second. Old Wang against the boy. Go!
+- n: 2
+  speaker: 主持人
+  hanzi: 第 一 题 ： 呒没 看见 物事 脏 ， 就 吃得落 ， 叫 啥 ？ 眼勿见 ——
+  en: 'One: if you don''t see the dirt you can eat it. "What the eye doesn''t see…"'
+- n: 3
+  speaker: 老王
+  hanzi: 眼勿见为净 ！ 我 老婆 从前 勿 许 我 看 厨房间 。
+  en: '"…is clean!" My wife never let me look into the kitchen.'
+- n: 4
+  speaker: 主持人
+  hanzi: 一 分 ！ 第 二 题 ： 样子 换 了 ， 里向 一样 。 换汤 ——
+  en: 'One point! Two: it looks different, and inside it''s the same. "Change the broth…"'
+- n: 5
+  speaker: 外孙
+  hanzi: 换汤勿换药 ！ 阿拉 学堂 个 午饭 ！
+  en: '"…but not the medicine!" Our school lunches!'
+- n: 6
+  speaker: 主持人
+  hanzi: 第 三 题 ： 两 个 人 侪 凶 ， 啥人 也 勿 让 啥人 。 钉头 ——
+  en: 'Three: two hard people, and neither gives way. "The nail''s head…"'
+- n: 7
+  speaker: 老王
+  hanzi: 钉头碰铁头 ！ 上个号头 弄堂 里 就 有 两 只[ʦᴀʔ55] ！
+  en: '"…meets an iron head!" We had two of those in the lane last month!'
+- n: 8
+  speaker: 主持人
+  hanzi: 第 四 题 ： 做 了 好 事体 ， 总归 有 好 结果 。 好心 ——
+  en: 'Four: do good, and good will come of it. "A good heart…"'
+- n: 9
+  speaker: 外孙
+  hanzi: 好心有好报 ！
+  en: '"…has its good reward!"'
+- n: 10
+  speaker: 主持人
+  hanzi: 两 比 两 ！ 第 五 题 ： 介入 一 桩 事体 ， 揩 也 揩勿脱 。 湿手 ——
+  en: 'Two all! Five: you''ve got yourself into something and can''t shake it off. "A wet hand…"'
+- n: 11
+  speaker: 阿姨
+  hanzi: （ 下头 ） 湿手搭面粉 ！
+  en: (from the audience) "…in flour!"
+- n: 12
+  speaker: 主持人
+  hanzi: 观众 勿 许 讲 ！ 搿 题 勿 算 。
+  en: No help from the audience! That one doesn't count.
+- n: 13
+  speaker: 主持人
+  hanzi: 第 六 题 ： 一 趟 可以 ， 两 趟 可以 ， 第 三 趟 勿 来三 。
+  en: 'Six: once will do, twice will do, but not a third time.'
+- n: 14
+  speaker: 老王
+  hanzi: 过二勿过三 ！
+  en: '"Two, but never three!"'
+- n: 15
+  speaker: 主持人
+  hanzi: 第 七 题 ： 想 得 忒 好 ， 根本 勿 可能 。 捏鼻头 ——
+  en: 'Seven: a hope that''s too good and quite impossible. "Pinch your nose…"'
+- n: 16
+  speaker: 外孙
+  hanzi: 捏鼻头做梦 ！ 外婆 日日 讲 我 ： 想 勿 做 功课 ， 捏鼻头做梦 ！
+  en: '"…and dream!" Grandma tells me every day: "No homework? Pinch your nose and dream!"'
+- n: 17
+  speaker: 主持人
+  hanzi: 三 比 三 ！ 第 八 题 ： 啥人 立 出来 ， 啥人 倒霉 。
+  en: 'Three all! Eight: whoever steps forward is the one who suffers.'
+- n: 18
+  speaker: 老王
+  hanzi: …… 枪打出头鸟 。 我 勿 欢喜 搿 句 。
+  en: …"The gun shoots the bird that leads." I don't like that one.
+- n: 19
+  speaker: 主持人
+  hanzi: 为啥 ？
+  en: Why not?
+- n: 20
+  speaker: 老王
+  hanzi: 弄堂 里 有 事体 ， 总归 要 有 一 只[ʦᴀʔ55] 鸟 飞 出来 个 。
+  en: When something happens in a lane, there's always got to be a bird who'll fly out.
+- n: 21
+  speaker: Text
+  hanzi: 下头 有 人 拍手 。 老娘舅 立 起来 ， 又 坐 下去 了 。
+  en: Someone in the audience claps. The 老娘舅 stands up, and sits down again.
+- n: 22
+  speaker: 主持人
+  hanzi: 四 比 三 ！ 第 九 题 ： 两 样 物事 ， 差 得 远 。
+  en: 'Four–three! Nine: two things that are nowhere near each other.'
+- n: 23
+  speaker: 外孙
+  hanzi: 远开八只脚 ！
+  en: '"Eight feet apart!"'
+- n: 24
+  speaker: 主持人
+  hanzi: 四 比 四 ！ 着末脚 一 题 。 一 个 人 有 仔 好 事体 ， 勿 讲 ， 自家 开心 。 闷声 ——
+  en: Four all! And the last. A man has had a stroke of luck, says nothing, and is happy by himself. "Without a sound…"
+- n: 25
+  speaker: Text
+  hanzi: 老王 嘴巴 动 了 一 动 ， 朝 下头 看 了 一眼 ， 勿响 了 。
+  en: Old Wang's lips move. He glances down at the audience, and says nothing.
+- n: 26
+  speaker: 外孙
+  hanzi: 闷声大发财 ！ ！
+  en: '"…he makes his fortune!"'
+- n: 27
+  speaker: 主持人
+  hanzi: 五 比 四 ！ 小朋友 赢 了 ！ ！
+  en: Five–four! The boy wins!!
+- n: 28
+  speaker: 外孙
+  hanzi: 我 赢 了 ！ …… 老王 爷爷 ， 搿 句 侬 勿 会得 啊 ？
+  en: I've won! …Didn't you know that one, Grandpa Wang?
+- n: 29
+  speaker: 老王
+  hanzi: 会得 个 。 不过 搿 句 末 ， 讲 出来 ， 就 勿 灵 了 。
+  en: I did. But if you say that one aloud it stops working.
+notes:
+- ref: 2
+  topic: vocab
+  text: '眼勿见为净 {眼勿见为净}: 为 "is" survives in sayings.'
+- ref: 4
+  topic: vocab
+  text: '换汤勿换药 {换汤勿换药}: of reforms that change the label.'
+- ref: 6
+  topic: vocab
+  text: '钉头碰铁头 {钉头碰铁头}: diamond cut diamond.'
+- ref: 7
+  topic: culture
+  text: The two drivers of 进修 80.
+- ref: 8
+  topic: vocab
+  text: '好心有好报 {好心有好报}: said to thank, and to console.'
+- ref: 10
+  topic: vocab
+  text: '湿手搭面粉 {湿手搭面粉}: the more you rub, the more it sticks. 揩勿脱 "won''t wipe off".'
+- ref: 14
+  topic: vocab
+  text: '过二勿过三 {过二勿过三}: a warning before the third time.'
+- ref: 15
+  topic: vocab
+  text: '捏鼻头做梦 {捏鼻头做梦}: "in your dreams!".'
+- ref: 16
+  topic: grammar
+  text: 'A two-part saying can be broken off: the listener finishes it. This is how it is most often used in talk.'
+- ref: 18
+  topic: vocab
+  text: '枪打出头鸟 {枪打出头鸟}: advice that is as common as it is sad.'
+- ref: 21
+  topic: culture
+  text: The 老娘舅 has been that bird for thirty years.
+- ref: 23
+  topic: vocab
+  text: '远开八只脚 {远开八只脚}: "miles apart" (R20).'
+- ref: 25
+  topic: vocab
+  text: '闷声大发财 {闷声大发财} "to get rich without a sound": to keep one''s luck to oneself.'
+- ref: 29
+  topic: culture
+  text: What his luck is he doesn't say. See line 25.
+new_words:
+- hanzi: 眼勿见为净
+  en: what the eye doesn't see is clean
+- hanzi: 换汤勿换药
+  en: a change in name only
+- hanzi: 钉头碰铁头
+  en: diamond cut diamond
+- hanzi: 好心有好报
+  en: kindness is rewarded
+- hanzi: 湿手搭面粉
+  en: stuck with it
+- hanzi: 过二勿过三
+  en: twice but never thrice
+- hanzi: 捏鼻头做梦
+  en: in your dreams
+- hanzi: 枪打出头鸟
+  en: the leading bird gets shot
+- hanzi: 远开八只脚
+  en: miles apart
+- hanzi: 闷声大发财
+  en: to keep one's luck to oneself
+- hanzi: 前半句
+  en: first half of a sentence
+- hanzi: 后半句
+  en: second half of a sentence
+- hanzi: 脏
+  en: dirty
+- hanzi: 吃得落
+  en: able to eat
+- hanzi: 午饭
+  en: lunch
+- hanzi: 介入
+  en: to get involved
+- hanzi: 揩勿脱
+  en: won't wipe off
+- hanzi: 鸟
+  en: bird
+- hanzi: 换汤
+  en: to change the broth
+- hanzi: 钉头
+  en: head of a nail
+- hanzi: 好心
+  en: good heart
+- hanzi: 湿手
+  en: wet hand
+- hanzi: 捏鼻头
+  en: to pinch one's nose
+- hanzi: 闷声
+  en: without a sound
+- hanzi: 眼勿见
+  en: what one doesn't see
+exercises:
+  translate:
+  - hanzi: 厨房间 侬 覅 去 看 ， 眼勿见为净 ！
+    en: 'Don''t go and look in the kitchen: what the eye doesn''t see is clean!'
+  - hanzi: 搿 桩 事体 ， 侬 覅 介入 ， 湿手搭面粉 ！
+    en: Don't get involved in that, you'll never get your hands clean!
+  - hanzi: 侬 已经 迟到 两 趟 了 ， 过二勿过三 ！
+    en: 'You''ve been late twice already: twice, but never three times!'
+  - hanzi: 伊拉 两 兄弟 ， 脾气 远开八只脚 。
+    en: The two brothers are miles apart in temper.
+  - hanzi: 伊 中 了 头奖 ， 勿 讲 ， 闷声大发财 。
+    en: 'He''s won first prize and doesn''t say so: he keeps his luck to himself.'
+  fill:
+  - hanzi: 店 名字 改 了 ， 小菜 还是 老样子 ： ＿ ！
+    en: 'They''ve changed the name of the restaurant and the food''s just the same: old wine in a new bottle!'
+    answer: 换汤勿换药
+  - hanzi: 侬 想 勿 做 生活 就 发财 ？ ＿ ！
+    en: You want to get rich without working? In your dreams!
+    answer: 捏鼻头做梦
+  - hanzi: 侬 帮 了 人家 ， 人家 也 帮 侬 ： ＿ 。
+    en: 'You helped them, and now they help you: kindness is rewarded.'
+    answer: 好心有好报
+  - hanzi: 两 个 人 侪 勿 肯 让 ， 真 是 ＿ 。
+    en: 'Neither will give way: diamond cut diamond.'
+    answer: 钉头碰铁头
+  - hanzi: 今朝 真 ＿ ， 鞋子 踏 辣 水荡 里 了 。
+    en: I'm out of luck today, I stepped in a puddle.
+    answer: 倒霉
+  say:
+  - hanzi: 搿 题 勿 算 ！
+    en: That one doesn't count!
+  - hanzi: 我 勿 欢喜 搿 句 。
+    en: I don't like that one.
+  - hanzi: 啥人 也 勿 让 啥人 。
+    en: Neither gives way.

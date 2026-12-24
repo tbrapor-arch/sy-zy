@@ -1,0 +1,224 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 97
+title:
+  en: The lane in words
+  hanzi: 弄堂小书
+genre: document
+review: false
+setting: 'December. The little book itself: a preface, eight entries out of a hundred and twenty, and the thanks. Each entry
+  is signed by the one who told it.'
+dialogue:
+- n: 1
+  speaker: Text
+  hanzi: 《 弄堂小书 》 。 弄堂 里 个 人 讲 ， Sam 记 。
+  en: The Little Book of the Lane. Told by the people of the lane, written down by Sam.
+- n: 2
+  speaker: Text
+  hanzi: 开头 。 搿 本 书 ， 勿 是 词典 ， 也 勿 是 小说 。 是 四十二 幢 房子 里 个 人 ， 一 人 一 句 ， 凑 起来 个 。
+  en: Preface. This book is neither a dictionary nor a novel. It was put together by the people of forty-two houses, a sentence
+    from each.
+- n: 3
+  speaker: Text
+  hanzi: 侬 要是 看 到 一半 ， 想 讲 “ 勿 对 ， 阿拉 屋里 勿 是 搿能 讲 个 ” ， 搿 本 书 就 写 对 了 。
+  en: If halfway through you feel like saying "That's wrong, we never said it like that", then the book's as it should be.
+- n: 4
+  speaker: Text
+  hanzi: 揩身 。 呒没 浴间 个 日脚 ， 一 盆 热水 ， 一 块 毛巾 ， 从 上头 揩 到 下头 。 夏天 门 一 关 ， 冬天 揩 得 快 。 （ 邻舍 ）
+  en: 'Sponge bath. In the days without bathrooms: a basin of hot water, a towel, and wipe from top to bottom. In summer
+    you just shut the door; in winter you wiped fast. (The fifth floor)'
+- n: 5
+  speaker: Text
+  hanzi: 马桶间 。 伊 勿 是 一 间 房间 ， 是 一 块 布帘 。 布帘 后头 有 人 ， 要 咳嗽 。 （ 陈师母 ）
+  en: The closet. It wasn't a room, it was a curtain. If there was somebody behind it he had to cough. (Mrs Chen)
+- n: 6
+  speaker: Text
+  hanzi: 爆炒米花 。 一 只[ʦᴀʔ55] 黑 个 铁 罐头 ， 辣 火 浪 转 。 老头 喊 “ 响 了 —— ！ ” ， 小囡 耳朵 揿牢 ， “ 嘭 ！ ” ， 一 条 弄堂 侪 香 。 （ 小李 爷 ）
+  en: Popped rice. A black iron pot turned over a fire. The old man shouted "Bang!", the children held their ears, boom,
+    and the whole lane smelt good. (Xiao Li's father)
+- n: 7
+  speaker: Text
+  hanzi: 跳橡皮筋 。 两 个 人 拉 ， 一 个 人 跳 。 人 勿 够 ， 一 头 缚 辣 电线木头 浪 。 电线木头 顶 好 ， 从来 勿 吵 相骂 。 （ 房东 阿姨 ）
+  en: 'Elastic skipping. Two hold the elastic and one jumps. If there aren''t enough of you, tie one end to a lamp post.
+    Lamp posts are best: they never quarrel. (The landlady)'
+- n: 8
+  speaker: Text
+  hanzi: 弹皮弓 。 树枝 一 根 ， 皮筋 一 根 。 打 鸟 打勿着 ， 打 玻璃 一 打 就 着 。 （ 邻舍 ， 搿 趟 认账 了 ）
+  en: Catapult. One forked twig, one rubber band. You never hit a bird with it, and always a window. (The fifth floor, who
+    owns up at last)
+- n: 9
+  speaker: Text
+  hanzi: 洋囡囡 。 我 五 岁 有 过 一 只[ʦᴀʔ55] ， 眼睛 会得 闭 。 六 岁 送 拨 隔壁 个 毛毛 ， 伊 生 毛病 。 毛毛 走 仔 ， 洋囡囡 跟 伊 一道 去 了 。 （ 阿姨 ）
+  en: Doll. When I was five I had one whose eyes would close. When I was six I gave it to Maomao next door, who was ill.
+    When Maomao went, the doll went with her. (The auntie)
+- n: 10
+  speaker: Text
+  hanzi: 猜谜谜子 。 夏天 夜里 ， 大人 讲 ， 小囡 猜 ： “ 千 条 线 ， 万 条 线 ， 落 到 水 里 看勿见 。 ” （ 老娘舅 ）
+  en: 'Riddles. On summer nights the grown-ups asked and the children guessed: "A thousand threads, ten thousand threads,
+    and once in the water they can''t be seen." (The 老娘舅)'
+- n: 11
+  speaker: Text
+  hanzi: 放鹞子 。 要 有 风 ， 要 有 地方 ， 还要 有 一 个 人 帮 侬 捏 牢 ， 喊 “ 放 ！ ” 。 晒台 小 ， 鹞子 倒 飞 得 蛮 高 。 （ 老王 ）
+  en: Flying a kite. You need wind, you need room, and you need someone to hold it for you till you shout "Let go!". The
+    roof terrace is small, but the kite flew quite high. (Old Wang)
+- n: 12
+  speaker: Text
+  hanzi: 竖蜻蜓 。 头 朝 下头 ， 脚 朝 上头 ， 靠 牢 墙头 。 看 出去 ， 弄堂 是 倒 个 ， 人 侪 辣 天花板 浪 走 。 （ 外孙 ， 现在 还 会 ）
+  en: Handstand. Head down, feet up, against the wall. Look out, and the lane's upside down, and everybody's walking on
+    the ceiling. (The grandson, who still can)
+- n: 13
+  speaker: Text
+  hanzi: 搭头 。 从前 买 肉 ， 侬 要 好 肉 ， 师傅 搭 侬 一 块 勿 好 个 ， 就 叫 搭头 。 Sam 讲 ： “ 我 来 上海 ， 是 为仔 工作 ； 弄堂 是 搭头 。 ” 后首来 伊 讲 ： “ 讲 反 了
+    。 ” （ 小张 记 ）
+  en: 'Makeweight. When you used to ask for good meat, the butcher put in a bad piece as well: that was the makeweight.
+    Sam said: "I came to Shanghai for the job; the lane was the makeweight." Later he said: "I had it the wrong way round."
+    (Noted by Xiao Zhang)'
+- n: 14
+  speaker: Text
+  hanzi: 记性 。 有个 人 记性 好 ， 有个 人 记性 推板 。 弄堂 个 记性 ， 是 大家 拼 起来 个 ： 侬 记得 前头 ， 我 记得 后头 。 （ 四十二 家 人家 ）
+  en: 'Memory. Some have a good one, some a poor one. A lane''s memory is pieced together from everyone''s: you remember
+    the beginning, and I remember the end. (Forty-two households)'
+- n: 15
+  speaker: Text
+  hanzi: 谢谢 。 谢谢 顾 主任 跑 了 四 趟 。 谢谢 蒋 教练 ， 伊 讲 覅 写 伊 。 谢谢 陆长根 师傅 ， 祝 侬 长寿 。
+  en: 'Thanks. To Mrs Gu, who made four journeys. To Mr Jiang, who asked not to be mentioned. To Master Lu Changgen: may
+    you live long.'
+- n: 16
+  speaker: Text
+  hanzi: 谢谢 一 只[ʦᴀʔ55] 轮盘 。
+  en: To a wheel.
+- n: 17
+  speaker: Text
+  hanzi: 搿 本 书 里 还有 交关 空 个 地方 ， 是 特为 留 个 。 侬 想着 啥 ， 自家 写 上去 。
+  en: There are many blank spaces in this book. They've been left on purpose. Whatever comes to your mind, write it in.
+notes:
+- ref: 2
+  topic: grammar
+  text: 'The language of the little book: no 因为…所以, no adjectives of praise, short main clauses (进修 95). 凑起来 "to scrape
+    together".'
+- ref: 4
+  topic: vocab
+  text: 揩身 {揩身} "to wash oneself down with a towel".
+- ref: 5
+  topic: vocab
+  text: 马桶间 {马桶间} "place where the chamber pot stands"; today simply "toilet".
+- ref: 6
+  topic: vocab
+  text: '爆炒米花 {爆炒米花} "to pop rice": the sound of winter afternoons.'
+- ref: 7
+  topic: vocab
+  text: '跳橡皮筋 {跳橡皮筋}: a girls'' game with a long elastic. 电线木头 "electricity pole".'
+- ref: 8
+  topic: vocab
+  text: '弹皮弓 {弹皮弓} "catapult". 打勿着 "can''t hit". The uncle''s confession: 进修 79.'
+- ref: 9
+  topic: vocab
+  text: '洋囡囡 {洋囡囡} "foreign child": a doll.'
+- ref: 10
+  topic: vocab
+  text: 猜谜谜子 {猜谜谜子} "to guess riddles". The answer is rain (长脚雨 进修 76).
+- ref: 11
+  topic: vocab
+  text: '放鹞子 {放鹞子} "to fly a kite": 鹞 is the sparrow hawk.'
+- ref: 12
+  topic: vocab
+  text: '竖蜻蜓 {竖蜻蜓} "to stand the dragonfly up": a handstand.'
+- ref: 13
+  topic: vocab
+  text: 搭头 {搭头} "makeweight".
+- ref: 14
+  topic: vocab
+  text: 记性 (进修 22). 拼起来 "pieced together".
+- ref: 15
+  topic: vocab
+  text: 长寿 "long life".
+- ref: 16
+  topic: culture
+  text: The wheel of 进修 94.
+new_words:
+- hanzi: 马桶间
+  en: closet, toilet
+- hanzi: 跳橡皮筋
+  en: elastic skipping
+- hanzi: 爆炒米花
+  en: popped rice
+- hanzi: 揩身
+  en: to wash with a towel
+- hanzi: 洋囡囡
+  en: doll
+- hanzi: 弹皮弓
+  en: catapult
+- hanzi: 竖蜻蜓
+  en: handstand
+- hanzi: 猜谜谜子
+  en: to guess riddles
+- hanzi: 放鹞子
+  en: to fly a kite
+- hanzi: 鹞子
+  en: kite
+- hanzi: 搭头
+  en: makeweight
+- hanzi: 弄堂小书
+  en: The Little Book of the Lane
+- hanzi: 词典
+  en: dictionary
+- hanzi: 凑
+  en: to scrape together
+- hanzi: 布帘
+  en: cloth curtain
+- hanzi: 缚
+  en: to tie
+- hanzi: 电线木头
+  en: electricity pole
+- hanzi: 树枝
+  en: twig
+- hanzi: 皮筋
+  en: rubber band
+- hanzi: 打勿着
+  en: cannot hit
+- hanzi: 毛毛
+  en: Maomao
+- hanzi: 反
+  en: the wrong way round
+- hanzi: 拼
+  en: to piece together
+- hanzi: 长寿
+  en: long life
+- hanzi: 陆长根
+  en: Lu Changgen
+- hanzi: 想着
+  en: to think of
+exercises:
+  translate:
+  - hanzi: 从前 呒没 浴间 ， 只好 揩身 。
+    en: There were no bathrooms in the old days, so one washed with a towel.
+  - hanzi: 春天 风 大 ， 阿拉 去 放鹞子 ！
+    en: There's a good wind in spring, let's go and fly a kite!
+  - hanzi: 侬 记得 前头 ， 我 记得 后头 ， 拼 起来 就 好 了 。
+    en: 'You remember the beginning and I the end: put together, it''s all there.'
+  - hanzi: 我 勿 会得 竖蜻蜓 ， 头 要 痛 个 。
+    en: I can't do a handstand, it makes my head ache.
+  - hanzi: 侬 想着 啥 ， 就 写 啥 。
+    en: Write whatever comes to your mind.
+  fill:
+  - hanzi: 小姑娘 抱牢 一 只[ʦᴀʔ55] ＿ 困觉 。
+    en: The little girl sleeps with a doll in her arms.
+    answer: 洋囡囡
+  - hanzi: 看勿懂 个 字 ， 查 ＿ 。
+    en: Look up the characters you can't read in the dictionary.
+    answer: 词典
+  - hanzi: 羊毛衫 着 ＿ 了 ， 前头 辣 后头 ！
+    en: Your jumper's on the wrong way round, the front's at the back!
+    answer: 反
+  - hanzi: 买 一 只[ʦᴀʔ55] 茶壶 ， 师傅 送 侬 两 只[ʦᴀʔ55] 坏 杯子 ， 搿 叫 ＿ 。
+    en: 'You buy a teapot and he gives you two bad cups: that''s called a makeweight.'
+    answer: 搭头
+  - hanzi: 用 棉纱线 拿 两 只[ʦᴀʔ55] 箱子 ＿ 牢 。
+    en: Tie the two cases together with cotton thread.
+    answer: 缚
+  say:
+  - hanzi: 讲 反 了 ！
+    en: I had it the wrong way round!
+  - hanzi: 祝 侬 长寿 ！
+    en: May you live long!
+  - hanzi: 阿拉 屋里 勿 是 搿能 讲 个 。
+    en: We don't say it like that at home.

@@ -1,0 +1,258 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 71
+title:
+  en: Grandmother's tape
+  hanzi: 哉
+genre: interview
+review: false
+setting: May. Clearing a drawer at his parents', Xiao Li finds a cassette marked "'85, Mother". His father, a young man
+  then, had bought a tape recorder and asked his own mother about her day. She is ninety-four now.
+dialogue:
+- n: 1
+  speaker: 小李
+  hanzi: 爷 ， 侬 看 我 寻着 啥 ？ 一 盘 磁带 ， 高头 写 仔 ： “ 八五 年 ， 姆妈 。 ”
+  en: 'Dad, look what I''ve found! A cassette, and on it: "''85, Mother."'
+- n: 2
+  speaker: 小李爷
+  hanzi: 喔唷 ！ 搿 是 我 录 个 ！ 我 买 仔 录音机 ， 头 一 个 就 录 侬 阿娘 。
+  en: Goodness! I recorded that! When I bought the machine, the first person I recorded was your grandmother.
+- n: 3
+  speaker: 小林
+  hanzi: 还 放 得 出 伐 ？ 放 一 句 ， 停 一 停 ， 让 我 写 下来 。
+  en: Does it still play? Play one sentence, then stop, so that I can write it down.
+- n: 4
+  speaker: 录音
+  hanzi: 讲 啥 呢 ？ …… 我 大清老早 起来 ， 先 生 煤炉 。 自来火 潮脱 仔 ， 划[ɦuᴀʔ12] 三 根 也 划勿着 。
+  en: What shall I say? …I get up at crack of dawn and light the stove first. The matches had got damp. I struck three and
+    not one would light.
+- n: 5
+  speaker: 小李
+  hanzi: 等 一 等 ！ 自来火 是 啥 ？ 自家 会得 来 个 火 ？
+  en: Wait! What's 自来火? A fire that comes by itself?
+- n: 6
+  speaker: 小李爷
+  hanzi: 就是 火柴 。 侬 阿娘 从来 勿 讲 “ 火柴 ” 个 。
+  en: Matches. Your grandmother never says 火柴.
+- n: 7
+  speaker: 录音
+  hanzi: 煤炉 生 好 ， 粥 烧 好 ， 天亮 哉 。 三 个 小囡 叫 起来 ， 吃 粥 个 吃 粥 ， 寻 袜子 个 寻 袜子 。
+  en: By the time the stove's lit and the porridge is done, it's light. I wake the three children. Some eat, some look for
+    their socks.
+- n: 8
+  speaker: 小林
+  hanzi: “ 天亮 哉 ” ， 就是 “ 天亮 了 ” ， 对 伐 ？
+  en: 天亮哉 is the same as 天亮了, isn't it?
+- n: 9
+  speaker: 小李爷
+  hanzi: 对 个 。 姆妈 讲 “ 哉 ” ， 我 讲 “ 了 ” ， 小李 讲 得 快 ， 听 也 听勿出 了 。
+  en: Yes. Mother says 哉, I say 了, and Xiao Li says it so fast that you can't hear it at all.
+- n: 10
+  speaker: 录音
+  hanzi: 日里向 末 ， 垃拉 厂 里 做 生活 ， 立 八 个 钟头 。 黄昏头 转来 ， 还 要 汏 衣裳 。
+  en: In the daytime I'm at the factory, eight hours on my feet. When I get home at dusk there's the washing.
+- n: 11
+  speaker: 录音
+  hanzi: 起早落夜 ， 日日 一样 个 。 礼拜天 末 ， 汏 被单 。
+  en: Up early, late to bed, every day the same. And on Sundays I do the sheets.
+- n: 12
+  speaker: 小李
+  hanzi: 阿娘 介 苦 啊 ！
+  en: What a hard life Granny had!
+- n: 13
+  speaker: 录音
+  hanzi: 苦 啥 ！ 大家 侪 搿能 。 从前头 伲 乡下头 还 要 苦 ， 腊月里 汏 菜 ， 手 也 冻 开 。
+  en: 'Hard, nothing! Everybody lives like this. Where we come from in the country it used to be harder: washing vegetables
+    in the twelfth month, your hands would split with cold.'
+- n: 14
+  speaker: Text
+  hanzi: 录音 里 有 个 小伙子 问 ： “ 姆妈 ， 夜里 被头 里 冷 伐 ？ ”
+  en: 'On the tape a young man asks: "Is it cold in bed at night, Mother?"'
+- n: 15
+  speaker: 小林
+  hanzi: 爷叔 ， 搿个 是 侬 啊 ？ 声音 搭 小李 一样 ！
+  en: Is that you, Uncle? You sound just like Xiao Li!
+- n: 16
+  speaker: 录音
+  hanzi: 冷 个 呀 。 不过 有 汤婆子 ， 有 脚炉 ， 一 条 被头 里 六 只[ʦᴀʔ55] 脚 ， 焐 焐 就 热 哉 。
+  en: Of course it's cold. But there's the hot-water bottle, and the foot stove, and six feet under one quilt. They soon
+    warm each other.
+- n: 17
+  speaker: 小林
+  hanzi: 汤婆子 我 外婆 也 有 一 只[ʦᴀʔ55] ， 铜 做 个 ， 夏天 摆 花 。
+  en: My grandmother's got one of those bottles too, a brass one. She puts flowers in it in summer.
+- n: 18
+  speaker: 录音
+  hanzi: 㑚 爹爹 末 ， 熬辛吃苦 三十 年 ， 一 句 闲话 也 呒没 。 隔壁 人家 有 事体 ， 伊 总归 去 相帮 。
+  en: As for your father, he's worked himself hard for thirty years without a word. And whenever the neighbours need something
+    he goes to lend a hand.
+- n: 19
+  speaker: 录音
+  hanzi: 伊 个 人 罪过 ， 好 物事 勿 舍得 吃 ， 总归 讲 ： 拨 小囡 吃 。
+  en: 'I feel for him. He won''t eat anything good himself. He always says: "Give it to the children."'
+- n: 20
+  speaker: Text
+  hanzi: 磁带 沙沙沙 响 。 远远叫 ， 有 人 咳嗽 了 一 声 。
+  en: The tape hisses. Some way off, somebody coughs.
+- n: 21
+  speaker: 小李
+  hanzi: 搿个 是 啥人 ？
+  en: Who's that?
+- n: 22
+  speaker: 小李爷
+  hanzi: …… 是 㑚 爷爷 。
+  en: …That's your grandfather.
+- n: 23
+  speaker: 老爹
+  hanzi: 饭 好 哉 ， 来 吃 饭 ！
+  en: Dinner's ready, come and eat!
+- n: 24
+  speaker: 录音
+  hanzi: 来 哉 来 哉 ！ …… 好 了 ， 覅 录 了 ， 费 电 个 ！
+  en: Coming, coming! …That's enough, stop recording, it uses electricity!
+- n: 25
+  speaker: Text
+  hanzi: “ 嗒 ” 一 声 ， 呒没 声音 了 。 三 个 人 侪 勿响 。
+  en: A click, and then nothing. None of the three speaks.
+- n: 26
+  speaker: 小林
+  hanzi: …… 我 一共 写 了 十二 行 。 着末脚 搿 句 ， 要 写 伐 ？
+  en: …I've got twelve lines in all. Shall I write down that last one?
+- n: 27
+  speaker: 小李爷
+  hanzi: 要 写 个 。 端午 带 到 松江 去 ， 放 拨 姆妈 听 。
+  en: You must. We'll take it to Songjiang for the Dragon Boat Festival and play it to Mother.
+notes:
+- ref: 1
+  topic: grammar
+  text: '写仔 "has written on it": 仔 is the older 了 after a verb. The recording is full of it.'
+- ref: 4
+  topic: vocab
+  text: 大清老早 {大清老早} "at crack of dawn". 自来火 {自来火} "matches", literally "fire that comes by itself".
+- ref: 4
+  topic: vocab
+  text: '划勿着 "won''t light": 着 here is "to catch fire".'
+- ref: 7
+  topic: grammar
+  text: '哉 {哉} at the end of a sentence: something has changed. The speech of today has 了 in the same place (进修 50). To
+    be recognised, not imitated.'
+- ref: 7
+  topic: grammar
+  text: '吃粥个吃粥，寻袜子个寻袜子: V个V, "those who… do, and…".'
+- ref: 10
+  topic: vocab
+  text: 日里向 {日里向} "in the daytime"; 黄昏头 {黄昏头} "at dusk". 垃拉 is the older sound of 辣辣.
+- ref: 11
+  topic: vocab
+  text: 起早落夜 {起早落夜} "early to rise and late to bed", of work.
+- ref: 13
+  topic: vocab
+  text: '从前头 {从前头} "formerly"; 腊月里 {腊月里} "in the twelfth month". 伲 {伲} "we": the next lesson is about it.'
+- ref: 16
+  topic: vocab
+  text: '汤婆子 {汤婆子} "soup granny": a flat brass bottle for hot water. 脚炉 {脚炉} "foot stove": a brass box of hot ash with holes
+    in the lid.'
+- ref: 18
+  topic: vocab
+  text: 爹爹 {爹爹} "father". 熬辛吃苦 {熬辛吃苦} "to bear hardship". 相帮 {相帮} "to help", older than 帮忙.
+- ref: 19
+  topic: vocab
+  text: 罪过 {罪过} "poor thing, one feels for him"; old people also say it for "thank you, you shouldn't have".
+- ref: 23
+  topic: culture
+  text: The only sentence that is left of his voice (进修 28, 62).
+- ref: 25
+  topic: vocab
+  text: '嗒: the click of the button. 着末脚搿句 "that last one".'
+- ref: 27
+  topic: culture
+  text: '端午, the fifth of the fifth month: the review of this batch.'
+new_words:
+- hanzi: 大清老早
+  en: at crack of dawn
+- hanzi: 从前头
+  en: formerly
+- hanzi: 黄昏头
+  en: dusk
+- hanzi: 日里向
+  en: in the daytime
+- hanzi: 腊月里
+  en: in the twelfth month
+- hanzi: 起早落夜
+  en: early up and late to bed
+- hanzi: 熬辛吃苦
+  en: to bear hardship
+- hanzi: 相帮
+  en: to help
+- hanzi: 爹爹
+  en: father
+- hanzi: 自来火
+  en: matches
+- hanzi: 汤婆子
+  en: brass hot-water bottle
+- hanzi: 脚炉
+  en: foot stove
+- hanzi: 罪过
+  en: poor thing
+- hanzi: 磁带
+  en: cassette
+- hanzi: 录
+  en: to record
+- hanzi: 录音机
+  en: tape recorder
+- hanzi: 录音
+  en: recording
+- hanzi: 煤炉
+  en: coal stove
+- hanzi: 潮脱
+  en: to get damp
+- hanzi: 划勿着
+  en: won't light
+- hanzi: 火柴
+  en: match
+- hanzi: 听勿出
+  en: cannot hear, cannot make out
+- hanzi: 冻
+  en: to freeze
+- hanzi: 伲
+  en: (older) we
+- hanzi: 费
+  en: to use up
+- hanzi: 嗒
+  en: click
+- hanzi: 铜
+  en: brass, copper
+exercises:
+  translate:
+  - hanzi: 阿娘 大清老早 就 起来 生 煤炉 。
+    en: Granny gets up at crack of dawn to light the stove.
+  - hanzi: 从前头 呒没 空调 ， 冬天 靠 汤婆子 。
+    en: 'There was no air conditioning in the old days: in winter one relied on the hot-water bottle.'
+  - hanzi: 爷娘 熬辛吃苦 ， 养 大 了 三 个 小囡 。
+    en: The parents worked hard and brought up three children.
+  - hanzi: 隔壁 搬场 ， 阿拉 侪 去 相帮 。
+    en: The neighbours were moving, and we all went to help.
+  - hanzi: 搿 盘 磁带 还 放 得 出 声音 。
+    en: This cassette still plays.
+  fill:
+  - hanzi: 电灯 坏脱 了 ， 拿 ＿ 来 点 蜡烛 。
+    en: The light's gone. Bring the matches and light a candle.
+    answer: 自来火
+  - hanzi: 伊 ＿ 上班 ， 夜里 还 要 读 书 。
+    en: In the daytime she goes to work, and at night she has to study.
+    answer: 日里向
+  - hanzi: 夏天 ＿ ， 大家 坐 辣 弄堂 里 乘风凉 。
+    en: In summer, at dusk, everyone sits in the lane to enjoy the cool.
+    answer: 黄昏头
+  - hanzi: 伊 一家头 蹲 辣 医院 里 ， 真 ＿ 。
+    en: He's all alone in hospital, poor thing.
+    answer: 罪过
+  - hanzi: 电话 里 声音 忒 轻 ， 我 ＿ 是 啥人 。
+    en: The voice on the phone was too soft, and I couldn't make out who it was.
+    answer: 听勿出
+  say:
+  - hanzi: 让 我 写 下来 。
+    en: Let me write it down.
+  - hanzi: 放 一 句 ， 停 一 停 。
+    en: Play one sentence, then stop.
+  - hanzi: 声音 搭 侬 一样 ！
+    en: It sounds just like you!

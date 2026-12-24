@@ -1,0 +1,276 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 90
+title:
+  en: Moving out
+  hanzi: 念头
+genre: news
+review: false
+setting: 'The first days of October. For a week there has been a rumour; now there is a notice at the mouth of the lane,
+  and a radio report. The same fact is told twice: once by the notice, once by the lane.'
+dialogue:
+- n: 1
+  speaker: 楼浪娘
+  hanzi: 听说 伐 ？ 阿拉 弄堂 要 拆 了 ！ 我 听 四 楼 讲 个 ！
+  en: Have you heard? Our lane's going to be pulled down! I had it from the fourth floor!
+- n: 2
+  speaker: 邻舍
+  hanzi: 拆 ？ ！ 我 听 个 是 造 地铁 ！
+  en: Pulled down?! What I heard was that they're building an underground line!
+- n: 3
+  speaker: 小胖
+  hanzi: 我 听 个 是 造 游乐场 ！
+  en: I heard it was a funfair!
+- n: 4
+  speaker: 阿姨
+  hanzi: 三 个 人 ， 三 种 讲法 。 覅 急 ， 弄堂 口 贴 出来 了 ， Sam ， 侬 去 读 ！
+  en: Three people, three stories. Don't panic, it's up on the wall in the gateway. Go and read it, Sam!
+- n: 5
+  speaker: Sam
+  hanzi: “ 通知 。 本 弄堂 建 于 一九二八 年 ， 新式里弄 ， 四十二 幢 。 ”
+  en: '"Notice. This lane was built in 1928: a new-style lane of forty-two houses."'
+- n: 6
+  speaker: Sam
+  hanzi: “ 明年 四月 开始 修缮 ， 工期 两 年 。 ”
+  en: '"Renovation will begin next April. Duration of works: two years."'
+- n: 7
+  speaker: 邻舍
+  hanzi: “ 修缮 ” 是 啥 ？ 是 拆 ， 还是 勿 拆 ？
+  en: What's "renovation"? Will it be pulled down or won't it?
+- n: 8
+  speaker: Sam
+  hanzi: 是 修 ， 勿 拆 。 外头 勿 动 ， 里向 重新 做 。
+  en: They're repairing it, not pulling it down. The outside stays, and the inside's done again.
+- n: 9
+  speaker: 小张
+  hanzi: 葛末 人 呢 ？
+  en: And the people?
+- n: 10
+  speaker: Sam
+  hanzi: “ 修缮 期间 ， 居民 须 全部 搬离 。 两 年 以后 ， 可 回搬 ， 亦 可 选择 新 房子 。 ”
+  en: '"During the works all residents must move out. After two years they may return, or else choose a new flat."'
+- n: 11
+  speaker: Text
+  hanzi: 大家 勿响 。 搿 种 闲话 ， 一 个 字 一 个 字 侪 懂 ， 连 起来 听 仔 心里 荡法荡法 。
+  en: Nobody speaks. One understands each word of such language, and put together it leaves you hanging in the air.
+- n: 12
+  speaker: 老娘舅
+  hanzi: 好 ， 我 来 翻译 。 明年 四月 ， 大家 出去 ； 后年 四月 …… 大后年 四月 ， 要 转来 个 转来 ， 勿 要 转来 个 ， 拿 新 房子 。
+  en: Right, I'll translate. Next April everybody goes. Two years later those who want to come back come back, and those
+    who don't get a new flat.
+- n: 13
+  speaker: 主持人
+  hanzi: （ 收音机 ） 听众 朋友 ， 静安区 一 条 百年 弄堂 要 修缮 了 ， 每 户 侪 有 自家 个 浴间 搭 灶头 。
+  en: (on the radio) Listeners, a century-old lane in Jing'an is to be renovated. Every household will have a bathroom and
+    a kitchen of its own.
+- n: 14
+  speaker: 邻舍
+  hanzi: 有 浴间 啊 ！ 好 个 呀 ！ 我 倒 马桶 倒 了 四十 年 ！
+  en: A bathroom! That's good! I emptied a chamber pot for forty years!
+- n: 15
+  speaker: 楼浪娘
+  hanzi: 我 勿 转来 了 。 八 月 半 还 呒没 过 ， 月饼 也 吃勿落 了 。 新 工房 有 电梯 ， 毛头 上 学堂 也 近 。
+  en: I shan't come back. It isn't even Mid-Autumn yet, and I've no appetite for mooncakes. The new blocks have lifts, and
+    it's nearer to a school for Maotou.
+- n: 16
+  speaker: 陈师母
+  hanzi: 我 两 年 以后 几 岁 了 ？ 七十九 。 …… 我 要 转来 个 。
+  en: How old shall I be in two years? Seventy-nine. …I'm coming back.
+- n: 17
+  speaker: 外孙
+  hanzi: 阁楼 呢 ？ 晒台 呢 ？ 晒台 还 有 伐 ？
+  en: What about the attic? And the roof terrace? Will there still be a roof terrace?
+- n: 18
+  speaker: 小李爷
+  hanzi: 毛坯房 我 看 得 多 了 ， 要 紧 个 是 问 清爽 ： 几 个 平方 ， 朝 南 还是 朝 北 。
+  en: 'I''ve seen plenty of bare shells. The thing is to ask exactly: how many square metres, and does it face south or
+    north.'
+- n: 19
+  speaker: 邻舍
+  hanzi: 我 只 有 一 个 念头 ： 面店 哪能 办 ？ ！ 刚刚 开 了 十 日天 ！
+  en: 'I''ve only one thing on my mind: what about the noodle shop?! It''s been open for ten days!'
+- n: 20
+  speaker: Text
+  hanzi: 只 有 阿姨 勿 讲 闲话 。 伊 坐 辣 后门 口 个 阶沿石 浪 ， 手 摸 牢 墙脚跟 一 块 砖头 。
+  en: Only the auntie doesn't speak. She's sitting on the stone step at the back door, with her hand on a brick at the foot
+    of the wall.
+- n: 21
+  speaker: Sam
+  hanzi: 阿姨 ？
+  en: Auntie?
+- n: 22
+  speaker: 阿姨
+  hanzi: 搿 块 砖头 ， 是 松 个 。 我 六 岁 ， 辣 后头 囥 过 一 粒 糖 。
+  en: This brick's loose. When I was six I hid a sweet behind it.
+- n: 23
+  speaker: Sam
+  hanzi: 还 辣海 伐 ？
+  en: Is it still there?
+- n: 24
+  speaker: 阿姨
+  hanzi: 戆 ！ 拨 蚂蚁 吃脱 了 呀 。 …… 不过 糖纸头 ， 作兴 还 辣海 。
+  en: Silly! The ants ate it. …But the paper may still be there.
+- n: 25
+  speaker: 老王
+  hanzi: 阿姐 ， 侬 转来 伐 ？
+  en: Are you coming back, my dear?
+- n: 26
+  speaker: 阿姨
+  hanzi: …… 我 从来 呒没 出去 过 ， 哪能 叫 转来 ？
+  en: …I've never been away. How can I come back?
+notes:
+- ref: 1
+  topic: vocab
+  text: '拆 "to pull down": the word that is painted on condemned walls.'
+- ref: 5
+  topic: grammar
+  text: 'The language of notices: 本 "this", 建于 "built in". It''s Mandarin, in Shanghainese sounds.'
+- ref: 5
+  topic: culture
+  text: '新式里弄 {新式里弄}: lanes of the twenties and thirties, with better light and plumbing than the older stone-gate houses.'
+- ref: 6
+  topic: vocab
+  text: '修缮 "to renovate", 工期 "duration of works": words that nobody in the lane says.'
+- ref: 8
+  topic: grammar
+  text: 'Sam gives the spoken version: 修, 勿拆, 勿动, 重新做.'
+- ref: 10
+  topic: grammar
+  text: '须 "must", 可 "may", 亦 "also": bookish. Speech has 要, 好, 也.'
+- ref: 11
+  topic: vocab
+  text: '荡法荡法 "dangling": verb + 法 + verb + 法 for something that swings to and fro (V发V发 R20).'
+- ref: 12
+  topic: vocab
+  text: 大后年 "the year after the year after next".
+- ref: 13
+  topic: vocab
+  text: 浴间 {浴间} "bathroom"; 灶头 {灶头} "stove, kitchen".
+- ref: 14
+  topic: culture
+  text: In many lane houses four families still share a kitchen.
+- ref: 15
+  topic: vocab
+  text: 工房 {工房} "housing block", first built for workers from the fifties on.
+- ref: 17
+  topic: vocab
+  text: 阁楼 {阁楼} "loft"; 晒台 {晒台} "roof terrace for drying clothes".
+- ref: 18
+  topic: vocab
+  text: 毛坯房 {毛坯房} "flat sold as a bare shell".
+- ref: 19
+  topic: vocab
+  text: 念头 {念头} "thought, idea"; also "craving".
+- ref: 20
+  topic: vocab
+  text: 阶沿石 {阶沿石} "stone doorstep"; 墙脚跟 {墙脚跟} "foot of the wall"; 后门 {后门} "back door", the one that everybody uses.
+- ref: 26
+  topic: culture
+  text: She was born here. The whole question is in that sentence.
+new_words:
+- hanzi: 工房
+  en: housing block
+- hanzi: 新式里弄
+  en: new-style lane
+- hanzi: 阁楼
+  en: loft
+- hanzi: 晒台
+  en: roof terrace
+- hanzi: 阶沿石
+  en: stone doorstep
+- hanzi: 通知
+  en: notice
+- hanzi: 念头
+  en: thought
+- hanzi: 浴间
+  en: bathroom
+- hanzi: 灶头
+  en: stove, kitchen
+- hanzi: 后门
+  en: back door
+- hanzi: 墙脚跟
+  en: foot of a wall
+- hanzi: 毛坯房
+  en: bare flat
+- hanzi: 游乐场
+  en: funfair
+- hanzi: 建
+  en: to build
+- hanzi: 于
+  en: in (bookish)
+- hanzi: 修缮
+  en: to renovate
+- hanzi: 工期
+  en: duration of works
+- hanzi: 期间
+  en: during
+- hanzi: 须
+  en: must (bookish)
+- hanzi: 搬离
+  en: to move out
+- hanzi: 回搬
+  en: to move back
+- hanzi: 亦
+  en: also (bookish)
+- hanzi: 选择
+  en: to choose
+- hanzi: 连
+  en: to join
+- hanzi: 荡法荡法
+  en: dangling
+- hanzi: 后年
+  en: the year after next
+- hanzi: 大后年
+  en: in three years
+- hanzi: 静安区
+  en: Jing'an district
+- hanzi: 百年
+  en: a hundred years
+- hanzi: 户
+  en: household
+- hanzi: 面店
+  en: noodle shop
+- hanzi: 砖头
+  en: brick
+- hanzi: 蚂蚁
+  en: ant
+- hanzi: 糖纸头
+  en: sweet wrapper
+- hanzi: 可
+  en: may (bookish)
+- hanzi: 月饼
+  en: mooncake
+exercises:
+  translate:
+  - hanzi: 弄堂 口 贴 了 一 张 通知 ， 大家 侪 去 看 。
+    en: A notice has been put up in the gateway, and everybody's gone to look.
+  - hanzi: 房子 外头 勿 动 ， 里向 重新 做 。
+    en: The outside of the house stays, and the inside's done again.
+  - hanzi: 夏天 夜里 ， 阿拉 坐 辣 晒台 浪 乘风凉 。
+    en: On summer nights we sit on the roof terrace in the cool.
+  - hanzi: 伊 只 有 一 个 念头 ： 早点 转去 。
+    en: 'He has only one thought: to go home early.'
+  - hanzi: 大 门 锁 辣海 ， 侬 走 后门 。
+    en: The front door's locked, use the back door.
+  fill:
+  - hanzi: 从前 一 间 ＿ 要 四 家 人家 用 。
+    en: In the old days four families shared one kitchen.
+    answer: 灶头
+  - hanzi: 伊 坐 辣 门口 个 ＿ 浪 剥 毛豆 。
+    en: She's sitting on the doorstep shelling beans.
+    answer: 阶沿石
+  - hanzi: 伊 买 个 是 ＿ ， 里向 啥 也 呒没 。
+    en: What he's bought is a bare shell, there's nothing in it.
+    answer: 毛坯房
+  - hanzi: 天花板 下头 有 一 只[ʦᴀʔ55] ＿ ， 好 困 一 个 人 。
+    en: Under the ceiling there's a loft where one person can sleep.
+    answer: 阁楼
+  - hanzi: 新 屋里 有 自家 个 ＿ ， 汏浴 便当 了 。
+    en: The new flat has its own bathroom, so washing's easy.
+    answer: 浴间
+  say:
+  - hanzi: 是 拆 ， 还是 勿 拆 ？
+    en: Will it be pulled down or won't it?
+  - hanzi: 朝 南 还是 朝 北 ？
+    en: Does it face south or north?
+  - hanzi: 我 要 转来 个 。
+    en: I'm coming back.

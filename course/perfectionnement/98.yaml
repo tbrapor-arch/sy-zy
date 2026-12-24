@@ -1,0 +1,185 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 98
+title:
+  en: One mistake
+  hanzi: 一 个 错字
+genre: review
+review: true
+setting: The last evening of December. Tomorrow the printer starts. The proof sheets lie on the square table, and at nine
+  o'clock Old Wang puts on his glasses once more.
+dialogue:
+- n: 1
+  speaker: 老王
+  hanzi: 等 一 等 ！ 第 八十八 页 ， 有 错字 ！
+  en: Wait! Page eighty-eight, there's a mistake!
+- n: 2
+  speaker: Sam
+  hanzi: 勿 会得 个 ！ 阿拉 看 了 五 遍 ！
+  en: Impossible! We've read it five times!
+- n: 3
+  speaker: 老王
+  hanzi: 侬 自家 看 。 “ 放鹞子 …… （ 老黄 ） ” 。 又 是 老黄 ！ ！
+  en: Look for yourself. "Flying a kite… (Old Huang)." Old Huang again!!
+- n: 4
+  speaker: 阿姨
+  hanzi: 哈哈哈 ！ 三 横 王 又 是 草头 黄 ！ 我 笑勿动 了 ！
+  en: Ha ha ha! Three-stroke Wang's grass-top Huang again! I can't laugh any more!
+- n: 5
+  speaker: 小张
+  hanzi: 印 刷 厂 几 点钟 开始 ？
+  en: When does the printer start?
+- n: 6
+  speaker: Sam
+  hanzi: 明朝 早浪 六 点钟 。 我 马上 打 电话 ！ …… 呒没 人 接 。
+  en: At six in the morning. I'll ring at once! …Nobody answers.
+- n: 7
+  speaker: 阿强
+  hanzi: 我 开 车子 去 ！ 印 刷 厂 辣 啥 地方 ？
+  en: I'll drive there! Where's the printer's?
+- n: 8
+  speaker: Sam
+  hanzi: 辣 松江 。
+  en: In Songjiang.
+- n: 9
+  speaker: 陈师母
+  hanzi: 我 来 开 ！ 夜里 路 空 ， 我 牢靠 个 ！
+  en: I'll drive! The roads are empty at night, and I'm a safe driver!
+- n: 10
+  speaker: Text
+  hanzi: 大家 侪 看 牢 伊 。 呒没 人 讲 好 ， 也 呒没 人 敢 讲 勿 好 。
+  en: Everyone looks at her. Nobody says yes, and nobody dares to say no.
+- n: 11
+  speaker: 老王
+  hanzi: …… 算 了 ， 覅 去 。
+  en: …Never mind. Don't go.
+- n: 12
+  speaker: Sam
+  hanzi: 老王 ， 哪能 好 算 了 ！ 搿 是 侬 个 名字 呀 ！
+  en: We can't just leave it, Old Wang! It's your name!
+- n: 13
+  speaker: 老王
+  hanzi: 我 想 想 ， 无所谓 个 。 王 也 好 ， 黄 也 好 ， 叫 起来 一样 。 弄堂 里 个 人 看 仔 ， 侪 晓得 是 我 。
+  en: When I think about it, it doesn't matter to me. Wang or Huang, it sounds the same. The people of the lane will all
+    know it's me.
+- n: 14
+  speaker: 外孙
+  hanzi: 老王 爷爷 ， 侬 上趟 为仔 搿个 字 ， 气 了 三 日天 ！
+  en: Last time you were cross about that for three days, Grandpa Wang!
+- n: 15
+  speaker: 老王
+  hanzi: 上趟 是 上趟 。
+  en: Last time was last time.
+- n: 16
+  speaker: 小李
+  hanzi: 一 本 书 ， 总归 要 有 一 个 错字 。 呒没 错字 个 书 ， 是 机器 写 个 。
+  en: A book ought to have one mistake in it. A book without mistakes was written by a machine.
+- n: 17
+  speaker: 阿姨
+  hanzi: 对 。 罐头 也 有 一 只[ʦᴀʔ55] 角 齾脱 辣海 。
+  en: True. A tin has a chipped corner too.
+- n: 18
+  speaker: 小林
+  hanzi: 葛末 就 搿能 ？ 五百 本 ， 本 本 侪 是 “ 老黄 ” ？
+  en: So we leave it? Five hundred copies, and "Old Huang" in every one of them?
+- n: 19
+  speaker: 阿姨
+  hanzi: 我 有 一 个 念头 。 印 好 仔 ， 送 到 阿拉 搿搭 ， 大家 坐 辣 一道 ， 用 红笔 ， 一 本 一 本 改 。
+  en: I've an idea. When they're printed and delivered here we'll all sit down together with the red pen, and correct them
+    one by one.
+- n: 20
+  speaker: 外孙
+  hanzi: 五百 本 ？ ！
+  en: Five hundred?!
+- n: 21
+  speaker: 阿姨
+  hanzi: 五百 只[ʦᴀʔ55] 圈 。 老王 顶 欢喜 画 圈 。
+  en: Five hundred circles. Old Wang loves drawing circles.
+- n: 22
+  speaker: Text
+  hanzi: 老王 拿 眼镜 脱 下来 ， 揩 了 揩 。
+  en: Old Wang takes off his glasses and wipes them.
+- n: 23
+  speaker: 老王
+  hanzi: …… 阿姐 ， 亏得 是 错 辣 我 身浪 。
+  en: …Lucky that the mistake was on me, my dear.
+- n: 24
+  speaker: 阿姨
+  hanzi: 为啥 ？
+  en: Why?
+- n: 25
+  speaker: 老王
+  hanzi: 错 辣 人家 身浪 ， 就 要 重新 印 了 。
+  en: If it had been on anyone else they'd have had to print it again.
+- n: 26
+  speaker: Text
+  hanzi: 外头 “ 嘭 嘭 ” 响 ， 远远叫 有 人 放 炮仗 。 新 年 到 了 。
+  en: 'Outside there''s a bang, and another: far off someone''s letting off fireworks. It''s the New Year.'
+- n: 27
+  speaker: Sam
+  hanzi: 大家 ， 新年好 ！
+  en: Happy New Year, everyone!
+- n: 28
+  speaker: 外孙
+  hanzi: 新年好 ！ 外婆 ， 炒冷饭头 还 有 伐 ？ 我 讲 个 是 真个 冷 饭 ！
+  en: Happy New Year! Is there any fried rice left, Grandma? And I mean real rice!
+notes:
+- ref: 3
+  topic: culture
+  text: 'The confusion of 进修 51 is back: 王 and 黄 are one sound.'
+- ref: 4
+  topic: vocab
+  text: 笑勿动 (进修 96).
+- ref: 9
+  topic: culture
+  text: She passed her test in August (进修 84).
+- ref: 13
+  topic: vocab
+  text: '无所谓 (进修 92). 王也好，黄也好 "whether Wang or Huang": …也好，…也好.'
+- ref: 15
+  topic: grammar
+  text: '上趟是上趟 "that was then": X是X.'
+- ref: 17
+  topic: vocab
+  text: '齾脱: the biscuit tin (进修 93).'
+- ref: 23
+  topic: grammar
+  text: '亏得 before a piece of bad luck: Old Wang has read 进修 94 with care.'
+- ref: 28
+  topic: vocab
+  text: 炒冷饭头 (进修 95), taken at its word.
+new_words: []
+exercises:
+  translate:
+  - hanzi: 王 也 好 ， 黄 也 好 ， 叫 起来 一样 。
+    en: Wang or Huang, it sounds the same.
+  - hanzi: 印 好 仔 ， 阿拉 一 本 一 本 改 。
+    en: When they're printed we'll correct them one by one.
+  - hanzi: 亏得 今朝 看 出来 ， 明朝 就 来勿及 了 。
+    en: Lucky we saw it today, tomorrow would have been too late.
+  - hanzi: 上趟 是 上趟 ， 今朝 是 今朝 。
+    en: Last time was last time, and today's today.
+  - hanzi: 我 有 一 个 念头 ， 㑚 听听看 。
+    en: I've an idea. Listen.
+  fill:
+  - hanzi: 碗 ＿ 了 一 块 ， 还 好 用 。
+    en: The bowl's chipped, but it can still be used.
+    answer: 齾脱
+  - hanzi: 侬 去 还是 我 去 ， 我 ＿ 。
+    en: Whether you go or I go is all the same to me.
+    answer: 无所谓
+  - hanzi: 伊 样样 自家 做 ， 从来 勿 ＿ 人家 。
+    en: She does everything herself and never asks a favour of anyone.
+    answer: 拜托
+  - hanzi: 电脑 又 ＿ 了 ， 明朝 请 师傅 来 看 。
+    en: The computer's gone wrong again. We'll have someone look at it tomorrow.
+    answer: 出毛病
+  - hanzi: 搿 篇 文章 侪 是 人家 讲 过 个 ， ＿ ！
+    en: 'Everything in that article''s been said before: warmed-up rice!'
+    answer: 炒冷饭头
+  say:
+  - hanzi: 本 本 侪 是 ？
+    en: In every one of them?
+  - hanzi: 无所谓 个 。
+    en: It doesn't matter to me.
+  - hanzi: 看 了 五 遍 ！
+    en: We've read it five times!

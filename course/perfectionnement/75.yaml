@@ -1,0 +1,253 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 75
+title:
+  en: From 野 to 瞎
+  hanzi: 邪气
+genre: speech
+review: false
+setting: 'Mid-June, the community school. Mrs Chen, in the qipao of 1975, gives a ten-minute talk to thirty listeners, half
+  of them schoolchildren: how Shanghai has said "very" in the last hundred and eighty years.'
+dialogue:
+- n: 1
+  speaker: 陈师母
+  hanzi: 各 位 老 朋友 ， 各 位 小朋友 ， 今朝 我 只 讲 一 个 字 ： “ very ” 。
+  en: 'Old friends, young friends, today I shall talk about one word only: "very".'
+- n: 2
+  speaker: 陈师母
+  hanzi: 一百八十 年 前头 ， 上海人 讲 “ 野 ” 。 “ 风 大 得 野 ” ， 就是 风 大 得 勿得了 。
+  en: A hundred and eighty years ago Shanghai people said 野, "wild". "The wind's big to the point of wild" meant that it
+    blew terribly.
+- n: 3
+  speaker: 外孙
+  hanzi: 陈师母 ， 侬 哪能 晓得 个 ？ 侬 又 呒没 介 老 ！
+  en: How do you know, Mrs Chen? You're not as old as that!
+- n: 4
+  speaker: 陈师母
+  hanzi: 哈哈 ！ 有 个 英国人 写 了 一 本 书 ， 拿 搿个 辰光 个 闲话 侪 记 下来 了 。
+  en: Ha ha! An Englishman wrote a book, and noted down everything that was said in those days.
+- n: 5
+  speaker: 陈师母
+  hanzi: 后首来 ， “ 野 ” 呒没 人 讲 了 ， 换 了 “ 邪气 ” 。 “ 邪气 好 ” ， 就是 “ 老 好 ” 。
+  en: Later nobody said 野 any more. It gave way to 邪气, "evil airs". 邪气好 is the same as 老好.
+- n: 6
+  speaker: 陈师母
+  hanzi: 我 姆妈 一 辈 个 人 ， 样样 侪 是 “ 邪气 ” 。 小菜 邪气 鲜 ， 女婿 邪气 登样 。
+  en: 'With my mother''s generation everything was 邪气: the food was 邪气 tasty, the son-in-law was 邪气 handsome.'
+- n: 7
+  speaker: 陈师母
+  hanzi: 到 了 我 搿 一 辈 ， 讲 “ 老 ” ： 老 灵 个 ， 老 嗲 个 。
+  en: 'When it came to my generation we said 老: 老灵个, 老嗲个.'
+- n: 8
+  speaker: 外孙
+  hanzi: 我 讲 “ 瞎 ” ！ 瞎 好 ， 瞎 灵 ！
+  en: I say 瞎! 瞎好, 瞎灵!
+- n: 9
+  speaker: 陈师母
+  hanzi: 侬 看 ： 野 个 ， 邪 个 ， 老 个 ， 瞎 个 。 上海人 要 讲 一 样 物事 好 ， 用 个 侪 是 坏 字 眼 ！
+  en: 'You see: wild, evil, old, blind. When Shanghai people want to call a thing good, all the words they use are bad ones!'
+- n: 10
+  speaker: 学生
+  hanzi: 普通话 也 有 搿 种 事体 伐 ？
+  en: Does that happen in Mandarin too?
+- n: 11
+  speaker: 陈师母
+  hanzi: 有 个 。 “ 非常 ” 是 “ 勿 平常 ” ， “ 极 ” 是 “ 到 底 了 ” 。 全 世界 侪 一样 ： 英国人 讲 “ awfully good ” 。
+  en: 'It does. 非常 is "not ordinary", and 极 is "at the very end". It''s the same all over the world: the English say "awfully
+    good".'
+- n: 12
+  speaker: Sam
+  hanzi: 法国 小囡 也 讲 “ trop bien ” ， 好 过头 了 。
+  en: 'French children say "trop bien": too good.'
+- n: 13
+  speaker: 陈师母
+  hanzi: 不过 上海 闲话 还有 一 样 本事 ： 勿 用 “ 老 ” ， 也 勿 用 “ 瞎 ” ， 画 一 幅 图 拨 侬 看 。
+  en: 'But Shanghainese can do something else as well: without 老 and without 瞎 it paints you a picture.'
+- n: 14
+  speaker: 陈师母
+  hanzi: 天 黑 ， 讲 “ 墨黑 ” 。 馒头 硬 ， 讲 “ 石骨挺硬 ” 。
+  en: A dark night is "ink-black". A hard bun is "stone-and-bone stiff".
+- n: 15
+  speaker: 陈师母
+  hanzi: 皮鞋 新 ， 讲 “ 赤刮辣新 ” 。 被头 叠 得 “ 的角四方 ” 。 当兵 个 立 得 “ 笔立势直 ” 。
+  en: New shoes are "crackling new". A quilt is folded "square at every corner". Soldiers stand "straight as a brush".
+- n: 16
+  speaker: 陈师母
+  hanzi: 小毛头 养 得 好 ， 讲 “ 雪白滚壮 ” 。
+  en: A baby that thrives is "snow-white and rolling fat".
+- n: 17
+  speaker: 外孙
+  hanzi: 爷叔 刚刚 来 个 辰光 ， 外婆 讲 伊 “ 瘦刮刮 ” ， 现在 ……
+  en: When Uncle Sam first came Grandma called him skin and bones. And now…
+- n: 18
+  speaker: Sam
+  hanzi: 覅 讲 下去 ！
+  en: Don't go on!
+- n: 19
+  speaker: 陈师母
+  hanzi: 还有 讲 人 个 。 做 生活 有 力气 ， 叫 “ 杀搏 ” 。 做 事体 牢靠 ， 叫 “ 着实 ” 。 样样 第 一 ， 叫 “ 头挑 ” 。
+  en: And there are words for people. Someone who works with a will is 杀搏. Someone who does a job soundly is 着实. The best
+    at everything is 头挑, "first pick".
+- n: 20
+  speaker: 学生
+  hanzi: 陈 老师 ， 侬 顶 欢喜 阿里 个 一 个 ？
+  en: Which one do you like best, Mrs Chen?
+- n: 21
+  speaker: 陈师母
+  hanzi: …… 我 姆妈 搿个 。 伊 旧年 走 之前 ， 我 拎 仔 一 碗 汤 去 ， 伊 吃 了 一 口 ， 讲 ： 邪气 好吃 。
+  en: '…My mother''s. Before she went I brought her a bowl of soup. She took one mouthful and said: 邪气好吃.'
+- n: 22
+  speaker: Text
+  hanzi: 下头 静 得 一眼 声音 也 呒没 。
+  en: There isn't a sound in the hall.
+- n: 23
+  speaker: 陈师母
+  hanzi: 一 个 词 呒没 人 讲 了 ， 勿 是 词 老 了 ， 是 讲 伊 个 人 走 了 。
+  en: When a word is no longer said, it isn't that the word has grown old. The people who said it have gone.
+- n: 24
+  speaker: 陈师母
+  hanzi: 所以 小朋友 ， 㑚 今朝 转去 ， 问 问 外婆 ： 侬 小 辰光 ， “ 好 ” 哪能 讲 ？ 写 下来 ， 下个礼拜 带 来 。
+  en: 'So when you go home today, children, ask your grandmothers: "How did you say ''good'' when you were small?" Write
+    it down, and bring it next week.'
+- n: 25
+  speaker: Text
+  hanzi: 大家 拍手 ， 拍 得 要命 。 小囡 喊 ： “ 陈 老师 ， 侬 讲 得 瞎 好 ！ ”
+  en: 'Everybody claps like mad. The children shout: "Mrs Chen, that was 瞎 good!"'
+- n: 26
+  speaker: 陈师母
+  hanzi: …… 谢谢 㑚 。 邪气 开心 。
+  en: …Thank you all. I'm 邪气 happy.
+notes:
+- ref: 2
+  topic: vocab
+  text: '野 {野} "wild": the commonest word for "very" when the port was opened in the 1840s, placed after the adjective.
+    勿得了 "terribly".'
+- ref: 4
+  topic: culture
+  text: The first grammar of Shanghainese was written by the missionary Joseph Edkins and printed in 1853.
+- ref: 5
+  topic: vocab
+  text: '邪气 {邪气} "very": the word of the 1930s and 40s. It can still be heard from the old, and in local opera.'
+- ref: 7
+  topic: grammar
+  text: 老 took over from the 1960s on. It's said on a long rising tone of its own, not joined to the next word.
+- ref: 9
+  topic: vocab
+  text: 瞎 (进修 36), the word of the young. 字眼 "wording".
+- ref: 11
+  topic: vocab
+  text: 极 {极} "the extreme". 非常 {非常} "not ordinary".
+- ref: 14
+  topic: vocab
+  text: '墨黑 {墨黑}, 石骨挺硬 {石骨挺硬}: the picture stands for the degree, so no "very" can be added (R.: compare 进修 38).'
+- ref: 15
+  topic: vocab
+  text: '赤刮辣新 {赤刮辣新}, 的角四方 {的角四方}, 笔立势直 {笔立势直}: new, square, straight.'
+- ref: 16
+  topic: vocab
+  text: '雪白滚壮 {雪白滚壮}: of babies, a compliment.'
+- ref: 19
+  topic: vocab
+  text: 杀搏 {杀搏} "vigorous, thorough"; 着实 {着实} "sound, solid"; 头挑 {头挑} "the best".
+- ref: 21
+  topic: culture
+  text: 走 "to go" for "to die", as with Fatty Sun (进修 26).
+- ref: 21
+  topic: grammar
+  text: '拎仔一碗汤去: 仔 comes to her tongue when she speaks of her mother.'
+- ref: 23
+  topic: grammar
+  text: '勿是…，是…: she corrects the common idea with the plainest of sentences (进修 59).'
+- ref: 25
+  topic: grammar
+  text: '拍得要命 "clapped like mad": 得要命 after a verb (进修 23).'
+- ref: 26
+  topic: vocab
+  text: '邪气开心: her mother''s word, once more.'
+new_words:
+- hanzi: 野
+  en: wild; (old) very
+- hanzi: 杀搏
+  en: vigorous
+- hanzi: 着实
+  en: sound, solid
+- hanzi: 极
+  en: extremely
+- hanzi: 赤刮辣新
+  en: brand new
+- hanzi: 笔立势直
+  en: bolt upright
+- hanzi: 石骨挺硬
+  en: hard as stone
+- hanzi: 墨黑
+  en: pitch-black
+- hanzi: 的角四方
+  en: perfectly square
+- hanzi: 雪白滚壮
+  en: white and plump
+- hanzi: 头挑
+  en: the best
+- hanzi: 非常
+  en: very (bookish)
+- hanzi: 英国人
+  en: English person
+- hanzi: 一百八十
+  en: a hundred and eighty
+- hanzi: 全
+  en: whole
+- hanzi: 幅
+  en: (measure for pictures)
+- hanzi: 图
+  en: picture
+- hanzi: 当兵
+  en: to be a soldier
+- hanzi: 小毛头
+  en: baby
+- hanzi: 力气
+  en: strength
+- hanzi: 牢靠
+  en: reliable
+- hanzi: 叠
+  en: to fold
+- hanzi: 辈
+  en: generation
+- hanzi: 邪
+  en: evil
+- hanzi: 陈
+  en: Chen
+- hanzi: 馒头
+  en: steamed bun
+exercises:
+  translate:
+  - hanzi: 馒头 摆 了 三 日天 ， 石骨挺硬 。
+    en: The buns have been lying for three days and are hard as stone.
+  - hanzi: 伊 被头 叠 得 的角四方 。
+    en: He folds his quilt perfectly square.
+  - hanzi: 搿个 小毛头 雪白滚壮 ， 真 惹劲 ！
+    en: What a sweet baby, so white and plump!
+  - hanzi: 外婆 讲 小菜 “ 邪气 鲜 ” ， 我 讲 “ 瞎 鲜 ” 。
+    en: Grandma says the food's 邪气 tasty; I say 瞎 tasty.
+  - hanzi: 楼梯 浪 墨黑 ， 看勿见 路 。
+    en: It's pitch-black on the stairs, you can't see your way.
+  fill:
+  - hanzi: 伊 买 了 一 部 ＿ 个 脚踏车 。
+    en: He's bought a brand new bicycle.
+    answer: 赤刮辣新
+  - hanzi: 覅 弯腰 ， 立 得 ＿ ！
+    en: 'Don''t stoop: stand bolt upright!'
+    answer: 笔立势直
+  - hanzi: 阿拉 班级 里 ， 伊 数学 是 ＿ 。
+    en: In our class she's the best at maths.
+    answer: 头挑
+  - hanzi: 伊 做 事体 蛮 ＿ ， 侬 放心 。
+    en: He does a sound job, you can rely on him.
+    answer: 着实
+  - hanzi: 唱 得 好 ， 大家 ＿ 。
+    en: She sang well, and everybody clapped.
+    answer: 拍手
+  say:
+  - hanzi: 我 只 讲 一 个 字 。
+    en: I'll talk about one word only.
+  - hanzi: 侬 又 呒没 介 老 ！
+    en: You're not as old as that!
+  - hanzi: 侬 顶 欢喜 阿里个 ？
+    en: Which one do you like best?

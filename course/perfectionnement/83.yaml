@@ -1,0 +1,243 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 83
+title:
+  en: Reading aloud
+  hanzi: 朗读
+genre: quiz
+review: false
+setting: 'Late August, two days before the summer reading evening. Rehearsal in the courtyard: tongue twisters, a rhyme,
+  a story. The grandson is the judge and has a bell, a whistle and no mercy.'
+dialogue:
+- n: 1
+  speaker: 外孙
+  hanzi: 开始 ！ 我 是 老师 。 读 得 好 ， 一 记 铃 ； 读 得 勿 好 ， 吹 哨子 ！
+  en: Begin! I'm the teacher. Good reading gets the bell, bad reading gets the whistle!
+- n: 2
+  speaker: 阿姨
+  hanzi: 侬 看 伊 搿 副 腔势 ， 神气活现 ！
+  en: Just look at the airs he's giving himself!
+- n: 3
+  speaker: 外孙
+  hanzi: 第 一 项 ， 绕口令 。 Sam 爷叔 先 来 ！
+  en: 'First item: tongue twisters. You first, Uncle Sam!'
+- n: 4
+  speaker: Sam
+  hanzi: “ 八 只[ʦᴀʔ55] 白 鸭 ， 踏 白 石 ， 拍 白 翼 。 ”
+  en: '"Eight white ducks tread white stones and flap white wings."'
+- n: 5
+  speaker: 外孙
+  hanzi: 哨子 ！ 侬 读 成 “ 百 只[ʦᴀʔ55] 八 鸭 ” 了 ！
+  en: Whistle! You said "a hundred eight ducks"!
+- n: 6
+  speaker: Sam
+  hanzi: 搿个 侬 自家 来 读 读 看 ！
+  en: You try it, then!
+- n: 7
+  speaker: 外孙
+  hanzi: 八 只 白 鸭 踏 白 石 拍 白 翼 ！
+  en: Eightwhiteduckstreadwhitestonesandflapwhitewings!
+- n: 8
+  speaker: 陈师母
+  hanzi: 快 是 快 ， 一口气 读 光 ， 人家 听勿出 啥 意思 。 朗读 勿 是 赛跑 。
+  en: 'Fast it certainly is, but all in one breath: nobody can tell what it means. Reading aloud isn''t a race.'
+- n: 9
+  speaker: 外孙
+  hanzi: 葛末 啥 地方 好 停 ？
+  en: Where may I stop, then?
+- n: 10
+  speaker: 陈师母
+  hanzi: 搿个 是 顶 要紧 个 。 “ 八 只 白 鸭 ／ 踏 白 石 ／ 拍 白 翼 ” ， 三 段 ， 停 两 停 。
+  en: 'That''s the most important thing. "Eight white ducks / tread white stones / flap white wings": three groups, two
+    stops.'
+- n: 11
+  speaker: 陈师母
+  hanzi: 上海 闲话 是 两 个 字 ， 三 个 字 ， 结 辣 一道 个 。 一 段 里 ， 头 一 个 字 顶 要紧 ， 后头 个 跟 伊 走 。
+  en: In Shanghainese two or three syllables are tied together. In a group the first one matters most, and the rest follow
+    it.
+- n: 12
+  speaker: 老王
+  hanzi: 赛过 火车头 。
+  en: Like a railway engine.
+- n: 13
+  speaker: 陈师母
+  hanzi: 对 个 ！ 停错 地方 ， 意思 也 错 了 。
+  en: Exactly! Stop in the wrong place and the sense goes wrong too.
+- n: 14
+  speaker: 外孙
+  hanzi: 第 二 项 ， 儿歌 。 外婆 ！
+  en: 'Second item: a rhyme. Grandma!'
+- n: 15
+  speaker: 阿姨
+  hanzi: “ 落雨 哉 ／ 打烊 哉 ／ 小八腊子 ／ 开会 哉 。 ”
+  en: '"It''s raining, / we''re closing, / small fry, / come to the meeting."'
+- n: 16
+  speaker: 外孙
+  hanzi: 铃 ！ 外婆 顶 嗲 ！
+  en: Bell! Grandma's the best!
+- n: 17
+  speaker: 阿姨
+  hanzi: 搿个 我 五 岁 就 会得 了 。 奶声奶气 ， 立 辣 门口 喊 。
+  en: I could do that when I was five. I used to stand at the door and call it out in my baby voice.
+- n: 18
+  speaker: 外孙
+  hanzi: 第 三 项 ， 讲 故事 。 阿强 爷叔 ！
+  en: 'Third item: a story. Uncle A-Qiang!'
+- n: 19
+  speaker: 阿强
+  hanzi: （ 阴阳怪气 ） “ 从前 …… 有 一 个 …… 小姑娘 …… ”
+  en: (in a creepy voice) "Once… there was… a girl…"
+- n: 20
+  speaker: 外孙
+  hanzi: 哨子 ！ 侬 是 讲 故事 ， 还是 吓 人 啊 ？
+  en: Whistle! Are you telling a story, or frightening people?
+- n: 21
+  speaker: 阿强
+  hanzi: 我 紧张 呀 ！ 上 台 要 有 功架 ， 我 呒没 。
+  en: I'm nervous! You need presence on a stage, and I haven't any.
+- n: 22
+  speaker: 小张
+  hanzi: 侬 覅 看 人 ， 就 看 我 。
+  en: Don't look at the audience. Just look at me.
+- n: 23
+  speaker: 阿强
+  hanzi: （ 看 小张 ） …… “ 从前 有 一 个 小姑娘 ， 坐 仔 飞机 ， 飞 到 老 远 个 地方 去 了 。 ”
+  en: (looking at Xiao Zhang) …"Once there was a girl who took a plane and flew to a place far, far away."
+- n: 24
+  speaker: 阿强
+  hanzi: “ 伊 讲 要 九月 里 再 转来 。 有 个 戆大 ， 日日 坐 辣 弄堂 口 等 。 ”
+  en: '"She said she''d be back in September. And there was a fool who sat in the gateway every day and waited."'
+- n: 25
+  speaker: 外孙
+  hanzi: 铃 铃 铃 ！ 爷叔 ， 侬 读 得 好 ！ …… 小张 阿姐 ， 侬 哪能 眼睛 红 了 ？
+  en: Bell, bell, bell! That was good, Uncle! …Xiao Zhang, why are your eyes red?
+- n: 26
+  speaker: 老王
+  hanzi: 小囡 ， 覅 问 。 第 四 项 是 啥 ？
+  en: Don't ask, boy. What's the fourth item?
+- n: 27
+  speaker: 外孙
+  hanzi: 第 四 项 ， 是 侬 ， 老王 爷爷 。 单子 浪 写 ： “ 老王 ， 一 只[ʦᴀʔ55] 歌 。 ”
+  en: 'The fourth is you, Grandpa Wang. The list says: "Old Wang, a song."'
+- n: 28
+  speaker: 老王
+  hanzi: 我 ？ ！ 啥人 写 个 ？ ！
+  en: Me?! Who wrote that?!
+- n: 29
+  speaker: 阿姨
+  hanzi: …… 天 勿 早 了 ， 大家 转去 吃 饭 。
+  en: …It's getting late. Everybody home for dinner.
+notes:
+- ref: 2
+  topic: vocab
+  text: 腔势 {腔势} "manner, pose"; 神气活现 {神气活现} "cocky, full of oneself".
+- ref: 4
+  topic: grammar
+  text: 'All the words but one end in ʔ: 八 pᴀʔ, 只 ʦᴀʔ, 白 bᴀʔ, 鸭 ᴀʔ, 踏 dᴀʔ, 石 zᴀʔ, 拍 pʰᴀʔ, 翼 ɦiɪʔ. A game with the short
+    syllables.'
+- ref: 5
+  topic: grammar
+  text: '八 pᴀʔ, 百 pᴀʔ and 白 bᴀʔ: eight, hundred, white. The first two are the same.'
+- ref: 8
+  topic: vocab
+  text: 朗读 {朗读} "to read aloud". 一口气 "in one breath".
+- ref: 10
+  topic: grammar
+  text: 'Reading groups: the voice may stop at the slashes and nowhere else. The spaces in these lessons show the smaller
+    units.'
+- ref: 11
+  topic: grammar
+  text: The first syllable of a group keeps its tone, and the others take theirs from it. This is why one learns words,
+    not characters.
+- ref: 15
+  topic: culture
+  text: A street rhyme known to every child of the city. 打烊 "to put up the shutters".
+- ref: 17
+  topic: vocab
+  text: 奶声奶气 {奶声奶气} "in a baby voice".
+- ref: 19
+  topic: vocab
+  text: 阴阳怪气 {阴阳怪气} "in a strange, mocking or creepy way".
+- ref: 21
+  topic: vocab
+  text: 功架 {功架} "stage presence, bearing", from the opera.
+- ref: 24
+  topic: culture
+  text: The summer of 进修 41 and 42.
+- ref: 27
+  topic: vocab
+  text: 单子 "list" (进修 61).
+- ref: 28
+  topic: grammar
+  text: 啥人写个? The answer is in the next line, for those who can hear it.
+new_words:
+- hanzi: 朗读
+  en: to read aloud
+- hanzi: 奶声奶气
+  en: in a baby voice
+- hanzi: 阴阳怪气
+  en: in a creepy way
+- hanzi: 腔势
+  en: manner
+- hanzi: 功架
+  en: stage presence
+- hanzi: 神气活现
+  en: cocky
+- hanzi: 哨子
+  en: whistle
+- hanzi: 项
+  en: item
+- hanzi: 绕口令
+  en: tongue twister
+- hanzi: 翼
+  en: wing
+- hanzi: 石
+  en: stone
+- hanzi: 赛跑
+  en: race
+- hanzi: 火车头
+  en: railway engine
+- hanzi: 停错
+  en: to stop in the wrong place
+- hanzi: 儿歌
+  en: children's rhyme
+- hanzi: 百
+  en: hundred
+- hanzi: 成
+  en: (turned) into
+- hanzi: 一口气
+  en: in one breath
+exercises:
+  translate:
+  - hanzi: 读 书 覅 忒 快 ， 有 辰光 要 停 一 停 。
+    en: Don't read too fast. Stop now and then.
+  - hanzi: 伊 考 了 第 一 ， 神气活现 个 。
+    en: She came first in the exam and is terribly cocky about it.
+  - hanzi: 有 闲话 就 讲 ， 覅 阴阳怪气 。
+    en: If you've something to say, say it, and don't be so peculiar.
+  - hanzi: 夜里 九 点钟 ， 店 侪 打烊 了 。
+    en: By nine in the evening the shops are all closed.
+  - hanzi: 我 一口气 跑 到 五 楼 ， 讲勿出 闲话 了 。
+    en: I ran up to the fifth floor in one go, and couldn't speak.
+  fill:
+  - hanzi: 伊 三十 岁 了 ， 讲 闲话 还 ＿ 。
+    en: She's thirty and still talks in a baby voice.
+    answer: 奶声奶气
+  - hanzi: 老师 叫 我 立 起来 ＿ 搿 篇 文章 。
+    en: The teacher told me to stand up and read the piece aloud.
+    answer: 朗读
+  - hanzi: 裁判 吹 ＿ 了 ， 覅 踢 了 ！
+    en: The referee's blown his whistle, stop playing!
+    answer: 哨子
+  - hanzi: 外婆 教 我 一 只[ʦᴀʔ55] ＿ ， 我 到 现在 还 记得 。
+    en: Grandma taught me a rhyme that I still remember.
+    answer: 儿歌
+  - hanzi: 老法师 一 上 台 ， 就 有 ＿ 。
+    en: The moment an old hand walks on stage he has presence.
+    answer: 功架
+  say:
+  - hanzi: 啥 地方 好 停 ？
+    en: Where may I stop?
+  - hanzi: 侬 自家 来 读 读 看 ！
+    en: You try reading it!
+  - hanzi: 停错 地方 了 。
+    en: You stopped in the wrong place.

@@ -1,0 +1,272 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 95
+title:
+  en: Two hands, one page
+  hanzi: 改稿
+genre: dialogue
+review: false
+setting: 'A week later at the square table. The auntie, Xiao Zhang and Old Wang go through Sam''s manuscript: here it''s
+  too Mandarin, there it''s too old, and nobody agrees where the line runs.'
+dialogue:
+- n: 1
+  speaker: 小张
+  hanzi: 第 一 页 。 “ 我 非常 高兴 地 走 进 了 弄堂 。 ” …… Sam ， 搿 是 上海 闲话 啊 ？
+  en: First page. "I walked into the lane with very great joy." …Sam, is that Shanghainese?
+- n: 2
+  speaker: Sam
+  hanzi: 勿 是 伐 ？ 每 个 字 我 侪 查 过 个 呀 ！
+  en: Isn't it? I looked up every word!
+- n: 3
+  speaker: 阿姨
+  hanzi: 字 是 对 个 ， 人 勿 对 。 啥人 会得 搿能 讲 ！ 讲 ： “ 我 走 进 弄堂 ， 开心 煞 了 。 ”
+  en: 'The words are right, but not the person. Who''d ever talk like that! Say: "I walked into the lane, 开心煞了."'
+- n: 4
+  speaker: 老王
+  hanzi: 开心 摆 辣 后头 。 先 走 ， 再 开心 。
+  en: Put the joy at the end. First you walk, then you're happy.
+- n: 5
+  speaker: 小张
+  hanzi: 第 二 句 ： “ 我 把 箱子 放 在 了 地 上 。 ”
+  en: 'Second sentence: "I 把 my suitcase put 在 the ground."'
+- n: 6
+  speaker: 阿姨
+  hanzi: 喔唷 ， 电视台 啊 ？ “ 箱子 我 朝 地浪 一 摆 。 ”
+  en: Goodness, is this the television? "箱子我朝地浪一摆."
+- n: 7
+  speaker: Sam
+  hanzi: 箱子 辣 前头 ？
+  en: The suitcase first?
+- n: 8
+  speaker: 阿姨
+  hanzi: 讲 啥 ， 啥 就 辣 前头 。 侬 立 辣 门口 听 仔 四 年 ， 还 勿 晓得 啊 ？
+  en: What you're talking about comes first. You've sat at the door for four years and you still don't know?
+- n: 9
+  speaker: Sam
+  hanzi: 听 是 听得懂 ， 一 拿 笔 ， 就 端正 起来 了 。
+  en: I hear it all right. But the moment I pick up a pen I go stiff.
+- n: 10
+  speaker: 老王
+  hanzi: 写 字 覅 着 西装 。 着 汗衫 写 。
+  en: Don't write in a suit. Write in your vest.
+- n: 11
+  speaker: 小张
+  hanzi: 哈哈 ！ 第 三 页 倒 相反 ： “ 其 时 天 色 已 晚 ， 余 甚 惶恐 。 ” Sam ！
+  en: 'Ha ha! Page three''s the opposite: "Whereupon night did fall, and I waxed sore afraid." Sam!'
+- n: 12
+  speaker: Sam
+  hanzi: 搿 句 是 老王 教 我 个 ……
+  en: Old Wang taught me that one…
+- n: 13
+  speaker: 老王
+  hanzi: …… 我 是 想 ， 书 末 ， 要 有 眼 样子 。
+  en: …I thought a book ought to look like something.
+- n: 14
+  speaker: 阿姨
+  hanzi: 样子 点 啥 ！ 又 勿 是 唱 京戏 。 “ 天 暗 了 ， 我 有 眼 吓 。 ” 好 了 。
+  en: Look like something, indeed! It isn't an opera. "天暗了，我有眼吓." There.
+- n: 15
+  speaker: 小张
+  hanzi: 本色 。 蛮 贴肉 。
+  en: Plain. It fits like a second skin.
+- n: 16
+  speaker: 阿姨
+  hanzi: 第 四 页 我 来 读 。 “ 阿姨 是 一 位 热情 善良 个 老年 妇女 。 ” …… 搿 是 啥人 ？ ！
+  en: I'll read page four. "The auntie is a warm-hearted, kindly elderly woman." …Who's that?!
+- n: 17
+  speaker: Sam
+  hanzi: …… 是 侬 呀 。
+  en: …It's you.
+- n: 18
+  speaker: 阿姨
+  hanzi: 我 又 勿 是 居委会 发 奖状 ！ 揩脱 ！
+  en: Is this a certificate from the residents' committee? Rub it out!
+- n: 19
+  speaker: Sam
+  hanzi: 葛末 哪能 写 ？
+  en: Then how shall I put it?
+- n: 20
+  speaker: 小张
+  hanzi: 侬 覅 讲 伊 哪能 好 。 侬 写 ， 伊 做 了 点 啥 。
+  en: Don't say how good she is. Write what she did.
+- n: 21
+  speaker: Sam
+  hanzi: （ 写 ） “ 我 发寒热 ， 门口 摆 了 一 碗 粥 。 敲 门 个 人 ， 已经 下 楼 了 。 ”
+  en: (writes) "I had a fever. There was a bowl of porridge at my door. Whoever had knocked was already on the way down."
+- n: 22
+  speaker: Text
+  hanzi: 阿姨 拿 过来 看 ， 看 了 蛮 长远 。
+  en: The auntie takes the page and looks at it for quite a time.
+- n: 23
+  speaker: 阿姨
+  hanzi: …… 盐 摆 得 忒 多 了 ， 搿 趟 。
+  en: …I put in too much salt, that time.
+- n: 24
+  speaker: 老王
+  hanzi: 搿 句 好 ， 覅 动 。 标点符号 也 覅 动 。
+  en: That's good. Leave it alone. Don't touch a comma.
+- n: 25
+  speaker: 小张
+  hanzi: 第 五 页 。 “ 弄堂 是 上海 个 灵魂 。 ”
+  en: Page five. "The lane is the soul of Shanghai."
+- n: 26
+  speaker: 大家
+  hanzi: 揩脱 ！
+  en: Rub it out!
+- n: 27
+  speaker: Sam
+  hanzi: 我 自家 也 觉着 是 炒冷饭头 。 人家 侪 写 过 了 。
+  en: I felt myself that it was warmed-up rice. Everybody's written that.
+- n: 28
+  speaker: 阿姨
+  hanzi: Sam ， 侬 个 毛病 我 晓得 了 。 侬 怕 人家 看勿懂 ， 样样 要 讲 光 。
+  en: I know what's wrong with you, Sam. You're afraid people won't understand, so you say everything.
+- n: 29
+  speaker: 阿姨
+  hanzi: 讲 一半 。 还有 一半 ， 让 人家 自家 舀 。
+  en: Say half. Let people ladle out the other half themselves.
+- n: 30
+  speaker: 老王
+  hanzi: （ 翻 簿子 ） 第 六 页 呢 ？ 第 六 页 哪能 是 空 个 ？
+  en: (turning over the notebook) And page six? Why's page six blank?
+- n: 31
+  speaker: Sam
+  hanzi: 第 六 页 是 写 侬 搭 阿姨 个 。 我 勿 敢 写 。
+  en: Page six is about you and the auntie. I didn't dare.
+- n: 32
+  speaker: Text
+  hanzi: 呒没 人 响 。 着末脚 ， 阿姨 拿 笔 盖头 盖 好 。
+  en: Nobody speaks. At last the auntie puts the cap back on the pen.
+- n: 33
+  speaker: 阿姨
+  hanzi: 空 辣海 好唻 。 搿 页 ， 写 得 顶 好 。
+  en: Leave it blank. That's the best page you've written.
+notes:
+- ref: 1
+  topic: grammar
+  text: '非常高兴地 is Mandarin twice over: 非常, and 地 for the adverb. Shanghainese puts the feeling after the act and lets 煞了
+    do the work.'
+- ref: 5
+  topic: grammar
+  text: '把…放在…上: the 把 of Mandarin. Shanghainese takes the thing out in front (箱子我…) or uses 拿; the place comes with 朝 or
+    辣, and the verb is short: 一摆.'
+- ref: 7
+  topic: vocab
+  text: '电视台 "television station": the home of correct speech.'
+- ref: 8
+  topic: grammar
+  text: '讲啥，啥就辣前头: the topic first. It''s the whole grammar of the lane in one sentence (进修 8).'
+- ref: 9
+  topic: vocab
+  text: 端正 {端正} "upright, proper"; as a verb, "to prepare".
+- ref: 11
+  topic: vocab
+  text: 其时…余甚惶恐 is classical Chinese, the other danger.
+- ref: 15
+  topic: vocab
+  text: '本色 {本色} "undyed, plain". 贴肉 {贴肉} "next to the skin": close, dear.'
+- ref: 16
+  topic: culture
+  text: '热情善良: the adjectives of official praise. 奖状 "certificate of merit".'
+- ref: 20
+  topic: grammar
+  text: 'The lesson of the evening: verbs, not adjectives.'
+- ref: 23
+  topic: culture
+  text: Her comment on being moved.
+- ref: 24
+  topic: vocab
+  text: 标点符号 {标点符号} "punctuation".
+- ref: 27
+  topic: vocab
+  text: '炒冷饭头 {炒冷饭头} "to fry up cold rice": to serve again what has been served before.'
+- ref: 28
+  topic: grammar
+  text: '看勿懂, 讲光: the first is what he fears, the second what he does about it.'
+- ref: 30
+  topic: vocab
+  text: 簿子 {簿子} "notebook".
+- ref: 33
+  topic: culture
+  text: 'Say half: she applies her own rule.'
+new_words:
+- hanzi: 端正
+  en: upright, proper
+- hanzi: 贴肉
+  en: close, like a second skin
+- hanzi: 本色
+  en: plain, undyed
+- hanzi: 炒冷饭头
+  en: to serve up again
+- hanzi: 标点符号
+  en: punctuation
+- hanzi: 簿子
+  en: notebook
+- hanzi: 改稿
+  en: to revise a manuscript
+- hanzi: 地
+  en: (Mandarin adverb marker)
+- hanzi: 在
+  en: at (Mandarin)
+- hanzi: 电视台
+  en: television station
+- hanzi: 其
+  en: that (classical)
+- hanzi: 时
+  en: time (classical)
+- hanzi: 色
+  en: colour (classical)
+- hanzi: 已
+  en: already (classical)
+- hanzi: 晚
+  en: late (classical)
+- hanzi: 甚
+  en: very (classical)
+- hanzi: 惶恐
+  en: in fear (classical)
+- hanzi: 善良
+  en: kind
+- hanzi: 老年
+  en: elderly
+- hanzi: 妇女
+  en: woman
+- hanzi: 奖状
+  en: certificate of merit
+- hanzi: 灵魂
+  en: soul
+- hanzi: 盖
+  en: to put the lid on
+exercises:
+  translate:
+  - hanzi: 侬 写 得 忒 端正 了 ， 覅 着 西装 写 。
+    en: You write too stiffly. Don't write in a suit.
+  - hanzi: 覅 讲 伊 哪能 好 ， 讲 伊 做 了 点 啥 。
+    en: Don't say how good he is, say what he did.
+  - hanzi: 搿 种 闲话 人家 讲 过 一百 遍 了 ， 炒冷饭头 ！
+    en: That's been said a hundred times. Warmed-up rice!
+  - hanzi: 箱子 侬 朝 门口 一 摆 就 好 了 。
+    en: Just put the case down by the door.
+  - hanzi: 听 是 听得懂 ， 讲 就 讲勿出 。
+    en: I understand it all right, but I can't say it.
+  fill:
+  - hanzi: 买 一 本 ＿ ， 新 词 侪 写 下来 。
+    en: Buy a notebook and write down all the new words.
+    answer: 簿子
+  - hanzi: 帽子 戴 得 ＿ 一眼 ， 要 拍照片 了 。
+    en: Put your hat on straight, we're taking a picture.
+    answer: 端正
+  - hanzi: 伊 写 信 勿 用 ＿ ， 我 看 得 头 大 。
+    en: He uses no punctuation in his letters, and it makes my head swim.
+    answer: 标点符号
+  - hanzi: 搿 件 衬衫 是 ＿ 个 ， 呒没 颜色 个 。
+    en: This shirt is undyed.
+    answer: 本色
+  - hanzi: 汤 自家 ＿ ， 覅 客气 。
+    en: Ladle out the soup yourself, don't be polite.
+    answer: 舀
+  say:
+  - hanzi: 搿 句 好 ， 覅 动 。
+    en: That's good, leave it alone.
+  - hanzi: 啥人 会得 搿能 讲 ！
+    en: Who'd ever talk like that!
+  - hanzi: 讲 一半 就 好 。
+    en: Say half, that'll do.

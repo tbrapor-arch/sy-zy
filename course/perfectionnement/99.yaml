@@ -1,0 +1,196 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 99
+title:
+  en: The first copy
+  hanzi: 一 本 书
+genre: story
+review: false
+setting: January. Sam tells how the first copy came to the lane, and what the auntie took out of the fifth drawer.
+dialogue:
+- n: 1
+  speaker: Text
+  hanzi: 书 是 礼拜二 下半日 送 来 个 。 外头 落 雪珠 ， 窗门 浪 嘀嘀嗒嗒 响 。
+  en: The books came on a Tuesday afternoon. It was sleeting, and the pellets pattered on the window.
+- n: 2
+  speaker: Text
+  hanzi: Sam 拆 开 第 一 包 ， 拿 顶 高头 一 本 ， 两 只[ʦᴀʔ55] 手 递 拨 阿姨 。
+  en: Sam opened the first parcel, took the copy on top, and handed it to the auntie with both hands.
+- n: 3
+  speaker: Text
+  hanzi: 阿姨 先 汏 手 ， 揩 干 ， 再 接 过来 。 伊 呒没 翻 ， 先 闻 了 一 闻 。
+  en: She washed her hands first, dried them, and then took it. She didn't open it. First she smelt it.
+- n: 4
+  speaker: 阿姨
+  hanzi: 香 个 。
+  en: It smells good.
+- n: 5
+  speaker: Text
+  hanzi: 伊 戴 好 眼镜 ， 坐 辣 八仙桌 旁边 ， 一 页 一 页 看 。 老王 坐 辣 对面 ， 手 里 捏 仔 红笔 ， 也 勿响 。
+  en: She put on her glasses, sat down at the square table and read, page by page. Old Wang sat opposite with the red pen
+    in his hand, and said nothing either.
+- n: 6
+  speaker: Text
+  hanzi: 看 到 “ 庎橱 ” ， 伊 笑 了 。 看 到 “ 小苏北 陆长根 ” ， 伊 用 手 摸 了 摸 搿 三 个 字 。
+  en: At "food cupboard" she smiled. At "Little Subei, Lu Changgen" she passed her hand over the three characters.
+- n: 7
+  speaker: Text
+  hanzi: 看 到 写 伊 自家 搿 一 页 ， 伊 看 得 顶 慢 。
+  en: The page about herself she read most slowly of all.
+- n: 8
+  speaker: Text
+  hanzi: 搿 一 页 蛮 短 ： “ 我 发寒热 ， 门口 摆 了 一 碗 粥 。 敲 门 个 人 ， 已经 下 楼 了 。 ”
+  en: 'It was very short: "I had a fever. There was a bowl of porridge at my door. Whoever had knocked was already on the
+    way down."'
+- n: 9
+  speaker: 阿姨
+  hanzi: …… 就 搿眼 ？
+  en: …Is that all?
+- n: 10
+  speaker: Sam
+  hanzi: 就 搿眼 。
+  en: That's all.
+- n: 11
+  speaker: 阿姨
+  hanzi: 够 了 。
+  en: It's enough.
+- n: 12
+  speaker: Text
+  hanzi: 伊 拿 书 合拢 ， 坐 了 一歇 。 乃末 立 起来 ， 走 到 五斗橱 前头 ， 拉 第 五 只[ʦᴀʔ55] 抽斗 。
+  en: She shut the book and sat for a while. Then she stood up, went to the chest of drawers, and pulled at the fifth drawer.
+- n: 13
+  speaker: Text
+  hanzi: 抽斗 紧 ， 老王 去 帮 伊 拉 。 “ 咔 ” 一 声 ， 开 了 。
+  en: It was stuck, and Old Wang helped her. It gave with a crack.
+- n: 14
+  speaker: Text
+  hanzi: 里向 呒没 啥 物事 。 只 有 一 叠 报纸 ， 剪 成 脚 个 样子 。
+  en: There wasn't much in it. Only a pile of newspaper, cut into the shape of feet.
+- n: 15
+  speaker: Text
+  hanzi: 一共 十二 只[ʦᴀʔ55] 。 高头 用 铅笔 写 ： “ 左 一 ” ， “ 右 二 ” ， “ 左 三 ” ， “ 并拢 ” 。
+  en: 'There were twelve, with pencil marks on them: "left one", "right two", "left three", "close".'
+- n: 16
+  speaker: Sam
+  hanzi: 搿 是 …… 跳 舞 个 步子 ？
+  en: Are these… dance steps?
+- n: 17
+  speaker: 阿姨
+  hanzi: 阿拉 老头子 剪 个 。
+  en: My husband cut them out.
+- n: 18
+  speaker: 阿姨
+  hanzi: 我 跳 了 三 年 舞 ， 伊 坐 辣 边头 看 大衣 ， 看 了 三 年 。 我 日日 讲 伊 ： 木头 ！
+  en: I went dancing for three years, and for three years he sat at the side and minded my coat. Every day I called him
+    a block of wood.
+- n: 19
+  speaker: 阿姨
+  hanzi: 伊 走 仔 以后 ， 我 收作 物事 ， 辣 床 下头 寻着 搿 一 叠 。 伊 一家头 辣 屋里 ， 照 仔 报纸 ， 辣 地板 浪 练 过 个 。
+  en: After he'd gone I was tidying up, and under the bed I found this pile. He'd been practising on the floor, at home
+    by himself, with the newspapers.
+- n: 20
+  speaker: 阿姨
+  hanzi: 练 仔 几化 辰光 ， 练 得 哪能 ， 我 勿 晓得 。 伊 呒没 讲 。
+  en: How long he'd practised, and how well, I don't know. He never said.
+- n: 21
+  speaker: 阿姨
+  hanzi: 搿 只[ʦᴀʔ55] 歌 ， 就 是 伊 练 个 搿 只[ʦᴀʔ55] 。 唱片 是 伊 买 个 ， 伊 讲 是 买 拨 我 个 。
+  en: That song's the one he practised to. It was he who bought the record. He said he'd bought it for me.
+- n: 22
+  speaker: Text
+  hanzi: 屋里 静 得 听得见 钟 走 。 是 搿 只[ʦᴀʔ55] 老 钟 。
+  en: The room was so quiet that you could hear the clock. It was that old clock.
+- n: 23
+  speaker: Text
+  hanzi: 老王 蹲 下来 ， 拿 报纸 脚 一 只[ʦᴀʔ55] 一 只[ʦᴀʔ55] 摆 辣 地板 浪 ： 左 一 ， 右 二 ， 左 三 。 摆 得 准准足足 ， 像 辣 修 手表 。
+  en: 'Old Wang squatted down and laid the paper feet on the floor one by one: left one, right two, left three. He laid
+    them down exactly, as if he were repairing a watch.'
+- n: 24
+  speaker: Text
+  hanzi: 伊 立 起来 ， 退 到 墙头 旁边 。
+  en: He stood up and stepped back to the wall.
+- n: 25
+  speaker: 老王
+  hanzi: 阿姐 ， 侬 走 走 看 。 大衣 拨 我 。
+  en: Try walking them, my dear. Give me your coat.
+- n: 26
+  speaker: Text
+  hanzi: 阿姨 看 了 伊 一眼 ， 拿 大衣 脱 下来 ， 递 拨 伊 。
+  en: The auntie glanced at him, took off her coat and handed it to him.
+- n: 27
+  speaker: Text
+  hanzi: 唱片 沙沙沙 响 了 一歇 ， 乃末 音乐 来 了 。
+  en: The record crackled for a moment, and then the music came.
+- n: 28
+  speaker: Text
+  hanzi: Sam 拿 门 轻轻叫 关 好 ， 坐 辣 楼梯 浪 。 雪珠 停 了 ， 开始 落雪 。
+  en: Sam closed the door softly and sat down on the stairs. The sleet had stopped, and it began to snow.
+notes:
+- ref: 1
+  topic: vocab
+  text: 雪珠, 嘀嘀嗒嗒 (进修 76).
+- ref: 6
+  topic: culture
+  text: '庎橱 was the first entry (进修 57, 63). 陆长根: 进修 85 and 96.'
+- ref: 8
+  topic: culture
+  text: The two sentences of 进修 95.
+- ref: 12
+  topic: culture
+  text: The fifth drawer, shut since 进修 57, with a blank slip on it since 进修 63.
+- ref: 15
+  topic: grammar
+  text: '左, 右, 并拢: the steps that she taught Xiao Zhang (进修 66).'
+- ref: 18
+  topic: culture
+  text: '"He couldn''t dance. He''d sit at the side and mind my coat" (进修 66).'
+- ref: 21
+  topic: culture
+  text: 'The song of lesson 88: 我听一趟，就想起来一趟.'
+- ref: 22
+  topic: culture
+  text: The clock that Old Wang mended (进修 19, 21).
+- ref: 25
+  topic: culture
+  text: 大衣，我也会得看个 (进修 66). This is the whole of his declaration.
+new_words:
+- hanzi: 合拢
+  en: to close
+- hanzi: 左
+  en: left
+- hanzi: 步子
+  en: step
+exercises:
+  translate:
+  - hanzi: 伊 拿 大衣 脱 下来 ， 递 拨 我 。
+    en: She took off her coat and handed it to me.
+  - hanzi: 伊 练 了 几化 辰光 ， 从来 呒没 讲 过 。
+    en: He never said how long he'd practised.
+  - hanzi: 屋里 静 得 听得见 钟 走 。
+    en: The room was so quiet that you could hear the clock.
+  - hanzi: 先 汏 手 ， 揩 干 ， 再 翻 书 。
+    en: Wash your hands first and dry them, then open the book.
+  - hanzi: 就 搿眼 ， 够 了 。
+    en: That's all, and it's enough.
+  fill:
+  - hanzi: 抽斗 忒 紧 ， 我 ＿ 。
+    en: The drawer's stuck, I can't pull it open.
+    answer: 拉勿开
+  - hanzi: 伊 ＿ 眼镜 ， 一 页 一 页 看 。
+    en: She put on her glasses and read page by page.
+    answer: 戴 好
+  - hanzi: 走 仔 一 步 ， 再 ＿ ， 转 过来 。
+    en: Take one step, then close, and turn.
+    answer: 并拢
+  - hanzi: 雪 落 下来 之前 ， 先 落 ＿ 。
+    en: Before the snow come the snow pellets.
+    answer: 雪珠
+  - hanzi: 伊 摆 得 ＿ ， 一 寸 也 勿 差 。
+    en: He laid them down exactly, not an inch out.
+    answer: 准准足足
+  say:
+  - hanzi: 侬 走 走 看 ！
+    en: Try walking!
+  - hanzi: 大衣 拨 我 ！
+    en: Give me your coat!
+  - hanzi: 侬 自家 看 ！
+    en: Look for yourself!

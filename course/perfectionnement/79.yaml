@@ -1,0 +1,234 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 79
+title:
+  en: Who broke the flowerpot?
+  hanzi: 假痴假呆
+genre: dialogue
+review: false
+setting: July. The fifth-floor uncle's best flowerpot lies in pieces in the lane, and beside it a football. The 老娘舅 holds
+  an inquiry on the spot. Three witnesses, three versions.
+dialogue:
+- n: 1
+  speaker: 邻舍
+  hanzi: 啥人 掼 个 ？ ！ 搿 只[ʦᴀʔ55] 花盆 跟 了 我 廿 年 ！ 啥人 掼 个 ， 自家 立 出来 ！
+  en: Who did this?! I've had that pot for twenty years! Whoever did it, step forward!
+- n: 2
+  speaker: 老娘舅
+  hanzi: 覅 急 ， 覅 急 。 我 一 个 一 个 问 。 小胖 ， 侬 先 讲 ！
+  en: Easy, easy. I'll ask them one by one. You first, Little Fatty!
+- n: 3
+  speaker: 小胖
+  hanzi: 又 勿 是 我 ！ 我 木知木觉 ， 立 辣 旁边 吃 棒冰 ， 听见 “ 啪 ” 一 声 ， 就 碎 了 。
+  en: It wasn't me! I'd no idea what was going on. I was standing there with my ice lolly, heard a smash, and it was broken.
+- n: 4
+  speaker: 老娘舅
+  hanzi: 球 是 啥人 踢 个 ？
+  en: Who kicked the ball?
+- n: 5
+  speaker: 小胖
+  hanzi: 搿个 …… 我 讲大勿出 。
+  en: Well… I couldn't quite say.
+- n: 6
+  speaker: 老娘舅
+  hanzi: 讲大勿出 ， 就是 晓得 ， 勿 肯 讲 。
+  en: '"Couldn''t quite say" means you know and won''t tell.'
+- n: 7
+  speaker: 外孙
+  hanzi: （ 贼塌嘻嘻 ） 老娘舅 ， 今朝 天气 蛮 好 噢 ？
+  en: (with a cheeky grin) Nice weather today, isn't it, sir?
+- n: 8
+  speaker: 老娘舅
+  hanzi: 侬 覅 假痴假呆 ！ 我 问 侬 ， 球 是 啥人 个 ？
+  en: 'Don''t you play the innocent! I''m asking you: whose ball is it?'
+- n: 9
+  speaker: 外孙
+  hanzi: 球 啊 ？ 啥 个 球 ？ 喔 ， 搿 只[ʦᴀʔ55] 啊 ！ 有 眼 面熟 。
+  en: Ball? What ball? Oh, that one! It does look a bit familiar.
+- n: 10
+  speaker: 邻舍
+  hanzi: 侬 看 ， 侬 看 ， 装腔作死 ！ 球 浪 写 仔 伊 个 名字 ！
+  en: Look at him putting it on! His name's written on the ball!
+- n: 11
+  speaker: 外孙
+  hanzi: 名字 是 我 个 ， 脚 勿 是 我 个 呀 ！
+  en: The name's mine, but the foot wasn't!
+- n: 12
+  speaker: 老娘舅
+  hanzi: 葛末 是 啥人 个 脚 ？
+  en: Whose foot was it, then?
+- n: 13
+  speaker: 外孙
+  hanzi: …… 啥人 立 得 顶 近 ， 就是 啥人 。
+  en: …Whoever was standing nearest.
+- n: 14
+  speaker: 小胖
+  hanzi: 侬 勿作兴 个 ！ 踢 个 辰光 ， 侬 还 掼浪头 ， 讲 “ 看 我 一 脚 踢 到 五 楼 ” ！
+  en: 'That''s not fair! When you kicked it you were showing off: "Watch me kick it up to the fifth floor!"'
+- n: 15
+  speaker: 外孙
+  hanzi: 小胖 ！ ！ 侬 答应 过 勿 讲 个 ！
+  en: Fatty!! You promised not to tell!
+- n: 16
+  speaker: 老娘舅
+  hanzi: 哈哈 ！ 西洋镜 拆穿 了 ！
+  en: Ha ha! The game's up!
+- n: 17
+  speaker: 外孙
+  hanzi: …… 是 我 踢 个 。 不过 勿 好 全部 怪 我 ！ 花盆 摆 辣 窗口 ， 本来 就 危险 ！
+  en: …I kicked it. But it isn't all my fault! It's dangerous to put a flowerpot on a windowsill in the first place!
+- n: 18
+  speaker: 邻舍
+  hanzi: 嚎 ？ 侬 踢碎 我 个 花盆 ， 倒 还 是 我 勿 好 ？ 小赖皮 ！
+  en: What? You smash my pot, and I'm the one to blame? You little cheat!
+- n: 19
+  speaker: 阿姨
+  hanzi: （ 走 过来 ） 啥 事体 ？ …… 喔 。 侬 又 来 了 。 搿 是 老吃老做 了 。
+  en: (coming up) What's going on? …Oh. You again. You make a habit of this.
+- n: 20
+  speaker: 外孙
+  hanzi: 外婆 ， 伊拉 几 个 人 讲 我 一 个 ！
+  en: They're all ganging up on me, Grandma!
+- n: 21
+  speaker: 阿姨
+  hanzi: 立 立 好 ， 头 覅 犟头倔脑 。 花盆 是 侬 踢碎 个 ， 是 伐 ？ 讲 一 个 字 就 好 ， 覅 牵丝扳藤 。
+  en: Stand up straight, and don't be so pig-headed. You broke the pot, didn't you? One word will do, and don't drag it
+    out.
+- n: 22
+  speaker: 外孙
+  hanzi: …… 是 。
+  en: …Yes.
+- n: 23
+  speaker: 阿姨
+  hanzi: 做错 仔 事体 勿 现世 ， 做错 仔 赖 ， 再 现世 。 去 ， 搭 爷叔 讲 。
+  en: There's no shame in doing something wrong. The shame's in denying it. Go on, tell him.
+- n: 24
+  speaker: 外孙
+  hanzi: 爷叔 …… 对勿起 。 我 个 压岁钿 ， 赔 拨 侬 。
+  en: Uncle… I'm sorry. I'll pay you out of my New Year money.
+- n: 25
+  speaker: 邻舍
+  hanzi: …… 算 了 。 压岁钿 侬 自家 囥 好 。 我 小 辰光 ， 踢碎 过 人家 三 块 玻璃 ， 赖 到 今朝 ， 也 呒没 讲 过 。
+  en: …Never mind. Keep your money. When I was a boy I broke three of my neighbour's windows, and I've never owned up to
+    this day.
+- n: 26
+  speaker: 外孙
+  hanzi: 真个 啊 ？ ！ 啥人 家 个 玻璃 ？
+  en: Really?! Whose windows?
+- n: 27
+  speaker: 邻舍
+  hanzi: （ 看 了 老王 一眼 ） …… 今朝 天气 ， 倒 是 蛮 好 。
+  en: (with a glance at Old Wang) …It is nice weather today.
+notes:
+- ref: 1
+  topic: grammar
+  text: '啥人掼个? "who was it that threw it?": 个 at the end asks for the one responsible.'
+- ref: 3
+  topic: grammar
+  text: '又勿是我! "it wasn''t me!": 又 for indignation, not for "again". 木知木觉 {木知木觉} "without noticing a thing".'
+- ref: 5
+  topic: vocab
+  text: '讲大勿出 {讲大勿出} "can''t quite say": either one doesn''t know or one would rather not tell.'
+- ref: 7
+  topic: vocab
+  text: 贼塌嘻嘻 {贼塌嘻嘻} "with a cheeky grin".
+- ref: 8
+  topic: vocab
+  text: 假痴假呆 {假痴假呆} "to play the fool, to pretend not to know".
+- ref: 10
+  topic: vocab
+  text: 装腔作死 {装腔作死} "to put on an act".
+- ref: 14
+  topic: vocab
+  text: '掼浪头 {掼浪头} "to throw waves": to boast of what one can do.'
+- ref: 16
+  topic: vocab
+  text: '西洋镜 "Western mirror": the peep-show box of the old fairs. 拆穿西洋镜 "to show how the trick works".'
+- ref: 18
+  topic: vocab
+  text: 赖皮 {赖皮} "one who won't admit it, a cheat"; 赖 (line 23) "to deny".
+- ref: 19
+  topic: vocab
+  text: '老吃老做 {老吃老做} "an old hand at this": never a compliment.'
+- ref: 21
+  topic: vocab
+  text: 犟头倔脑 {犟头倔脑} "stubborn as a mule". 牵丝扳藤 {牵丝扳藤} "to drag things out with threads and creepers".
+- ref: 23
+  topic: vocab
+  text: 现世 {现世} "to disgrace oneself, shame!".
+- ref: 23
+  topic: grammar
+  text: '做错仔…，做错仔赖…: the older 仔 comes naturally in proverbs and in telling off.'
+- ref: 25
+  topic: culture
+  text: 'Compare 进修 13: the lane forgives what it has done itself.'
+- ref: 27
+  topic: grammar
+  text: '倒是 "it is, though": he takes up the boy''s own sentence of line 7.'
+new_words:
+- hanzi: 假痴假呆
+  en: to play the fool
+- hanzi: 贼塌嘻嘻
+  en: with a cheeky grin
+- hanzi: 装腔作死
+  en: to put on an act
+- hanzi: 木知木觉
+  en: unaware
+- hanzi: 赖
+  en: to deny
+- hanzi: 小赖皮
+  en: little cheat
+- hanzi: 牵丝扳藤
+  en: to drag things out
+- hanzi: 讲大勿出
+  en: can't quite say
+- hanzi: 现世
+  en: to disgrace oneself
+- hanzi: 犟头倔脑
+  en: pig-headed
+- hanzi: 掼浪头
+  en: to boast
+- hanzi: 西洋镜
+  en: peep show
+- hanzi: 老吃老做
+  en: an old hand (at mischief)
+- hanzi: 面熟
+  en: familiar-looking
+- hanzi: 踢碎
+  en: to smash by kicking
+- hanzi: 做错
+  en: to do wrong
+exercises:
+  translate:
+  - hanzi: 侬 覅 假痴假呆 ， 我 侪 晓得 了 ！
+    en: Don't play the fool, I know everything!
+  - hanzi: 又 勿 是 我 弄坏 个 ， 侬 覅 怪 我 ！
+    en: It wasn't me who broke it, don't blame me!
+  - hanzi: 伊 欢喜 掼浪头 ， 真个 做 起来 就 勿 来三 了 。
+    en: He likes to boast, but when it comes to doing it he's no good.
+  - hanzi: 侬 讲 一 句 ， 去 还是 勿 去 ， 覅 牵丝扳藤 ！
+    en: Just say it, are you going or not? Don't drag it out!
+  - hanzi: 做错 了 就 讲 ， 覅 赖 。
+    en: If you've done wrong, say so, and don't deny it.
+  fill:
+  - hanzi: 搿个 人 蛮 ＿ ， 不过 名字 叫 勿 出 。
+    en: That man looks familiar, but I can't think of his name.
+    answer: 面熟
+  - hanzi: 人家 叫 了 伊 三 趟 ， 伊 还 是 ＿ 。
+    en: They'd called him three times, and he still hadn't noticed.
+    answer: 木知木觉
+  - hanzi: 偷 小囡 个 糖 吃 ， 真 ＿ ！
+    en: 'Stealing a child''s sweets: what a disgrace!'
+    answer: 现世
+  - hanzi: 伊 ＿ ， 啥人 讲 伊 侪 勿 听 。
+    en: He's pig-headed and won't listen to anyone.
+    answer: 犟头倔脑
+  - hanzi: 踢 球 个 辰光 ， 玻璃 拨 伊 ＿ 了 。
+    en: He smashed the window playing football.
+    answer: 踢碎
+  say:
+  - hanzi: 又 勿 是 我 ！
+    en: It wasn't me!
+  - hanzi: 自家 立 出来 ！
+    en: Step forward!
+  - hanzi: 勿 好 全部 怪 我 ！
+    en: It isn't all my fault!

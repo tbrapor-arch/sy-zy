@@ -1,0 +1,267 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 76
+title:
+  en: Five kinds of rain
+  hanzi: 长脚雨
+genre: diary
+review: false
+setting: June, the plum rains. Sam writes his diary at the auntie's window; she supplies the names.
+dialogue:
+- n: 1
+  speaker: Sam
+  hanzi: 六月 十 号 。 落雨 。 阿姨 看看 天 ， 讲 ： 搿 是 长脚雨 ， 要 落 一 个 礼拜 。
+  en: 'The tenth of June. Rain. The auntie looked at the sky and said: "That''s a long-legged rain. It''ll go on for a week."'
+- n: 2
+  speaker: Sam
+  hanzi: 我 讲 雨 哪能 有 脚 ？ 伊 讲 ： 侬 看 呀 ， 一 根 一 根 ， 脚 长 得来 ， 走 也 走勿光 。
+  en: How can rain have legs? I asked. "Look at it," she said, "line after line, with such long legs that it never gets
+    to the end."
+- n: 3
+  speaker: Sam
+  hanzi: 衣裳 㫰 了 三 日天 ， 还 是 湿搭搭 。 墙头 潮搭搭 ， 火柴 也 划勿着 。
+  en: The washing has been hanging for three days and is still damp. The walls are clammy, and the matches won't light.
+- n: 4
+  speaker: Sam
+  hanzi: 六月 十三 号 。 阴势天 ， 勿 落 。 早浪 有 迷雾 ， 对面 搿 幢 楼 只 看得见 一半 。
+  en: 'The thirteenth. Overcast, no rain. Fog this morning: only half of the building opposite could be seen.'
+- n: 5
+  speaker: Sam
+  hanzi: 弄堂 里 侪 是 水荡 。 外孙 着 仔 套鞋 ， 一 只[ʦᴀʔ55] 一 只[ʦᴀʔ55] 踏 过去 。
+  en: The lane's full of puddles. The boy put on his rubber boots and stamped through them one by one.
+- n: 6
+  speaker: Sam
+  hanzi: 着末脚 一 只[ʦᴀʔ55] 蛮 深 ， 伊 坐 辣 里向 了 。 转来 一身 烂污泥 ， 阿姨 骂 了 半 个 钟头 ， 比 雷 还 响 。
+  en: The last was deep, and he sat down in it. He came home covered in mud, and the auntie scolded him for half an hour,
+    louder than thunder.
+- n: 7
+  speaker: Sam
+  hanzi: 六月 十六 号 。 热 。 下半日 天 一记头 暗 下来 ， 先 是 阵头风 ， 花盆 吹脱 两 只[ʦᴀʔ55] 。
+  en: The sixteenth. Hot. In the afternoon the sky suddenly went dark. First came a gust that blew down two flowerpots.
+- n: 8
+  speaker: Sam
+  hanzi: 乃末 雷阵雨 来 了 。 有 一 只[ʦᴀʔ55] 着地雷 ， “ 轰 ” 一 声 ， 我 杯子 也 落脱 了 。
+  en: Then the thunderstorm. One clap struck close to the ground, boom, and I dropped my cup.
+- n: 9
+  speaker: Sam
+  hanzi: 二十 分钟 以后 ， 出 太阳 了 。 地浪 冒 热气 ， 赛过 一 只[ʦᴀʔ55] 大 蒸笼 。
+  en: Twenty minutes later the sun came out. The ground steamed like a big steamer.
+- n: 10
+  speaker: Sam
+  hanzi: 六月 十九 号 。 夜里 打 雷 ， 闪 了 半日天 ， 一 滴 雨 也 呒没 。
+  en: The nineteenth. Thunder at night, and lightning for ages, but not a drop of rain.
+- n: 11
+  speaker: Sam
+  hanzi: 阿姨 讲 ： 搿 叫 空阵头 。 有 种 人 也 是 搿能 ， 闲话 响 得来 ， 事体 勿 做 。
+  en: '"That''s an empty storm," said the auntie. "Some people are like that: a lot of noise, and nothing done."'
+- n: 12
+  speaker: Sam
+  hanzi: 我 讲 ： 侬 是 讲 小李 啊 ？ 伊 讲 ： 我 讲 天气 呀 ！
+  en: '"Do you mean Xiao Li?" I asked. "I''m talking about the weather!" she said.'
+- n: 13
+  speaker: Sam
+  hanzi: 六月 廿二 号 。 又 是 长脚雨 。 大家 坐 辣 荫凉头 剥 毛豆 ， 我 问 阿姨 ， 还有 啥 天气 个 闲话 。
+  en: The twenty-second. A long-legged rain again. We sat in the shade under the eaves shelling beans, and I asked the auntie
+    for more weather words.
+- n: 14
+  speaker: Sam
+  hanzi: 伊 一 样 一 样 讲 ， 从 夏天 讲 到 冬天 。
+  en: She told me them one after another, from summer to winter.
+- n: 15
+  speaker: 阿姨
+  hanzi: 三伏天 顶 热 ， 狗 也 勿 肯 走 路 。 秋天 早浪 有 露水 ， 草 浪 亮晶晶 。
+  en: 'The dog days are the hottest: even dogs won''t walk. On autumn mornings there''s dew, and the grass sparkles.'
+- n: 16
+  speaker: 阿姨
+  hanzi: 十 月 里 忽然 暖热 几 日天 ， 叫 小阳春 。 乃末 发冷汛 ， 一 夜 天 ， 棉袄 就 要 拿 出来 。
+  en: 'In the tenth month it suddenly gets warm for a few days, and that''s called little spring. Then comes the cold wave:
+    overnight you have to get out your padded coat.'
+- n: 17
+  speaker: 阿姨
+  hanzi: 冬天 ， 雪 落 下来 之前 ， 先 落 雪珠 ， 辣 窗门 浪 嘀嘀嗒嗒 响 。 水龙头 结冰 ， 要 用 热水 浇 。
+  en: In winter, before the snow, come the snow pellets, pattering on the window. The tap freezes, and you have to pour
+    hot water on it.
+- n: 18
+  speaker: Sam
+  hanzi: 我 写 了 两 页 。 老王 坐 辣 旁边 ， 一声勿响 ， 着生头里 讲 ： 侬 漏脱 一 样 。
+  en: 'I''d filled two pages. Old Wang, who''d been sitting there without a word, suddenly said: "You''ve left one out."'
+- n: 19
+  speaker: 老王
+  hanzi: 落雨 天 ， 有 人 撑 仔 伞 立 辣 弄堂 口 等 侬 。 搿 种 天气 ， 呒没 名字 个 。
+  en: When it rains, and somebody's standing in the gateway under an umbrella, waiting for you. There's no name for that
+    sort of weather.
+- n: 20
+  speaker: Sam
+  hanzi: 阿姨 只 当 呒没 听见 ， 毛豆 剥 得 蛮 快 。
+  en: The auntie acted as if she hadn't heard, and shelled her beans rather fast.
+- n: 21
+  speaker: Sam
+  hanzi: 我 拿 搿 句 也 写 下来 了 。 小 书 里 ， 天气 搿 一 页 ， 就 用 伊 收尾 。
+  en: I wrote that down too. In the little book the page on the weather will end with it.
+- n: 22
+  speaker: Sam
+  hanzi: 外头 雨 还 辣 落 。 长脚雨 有 长脚雨 个 好处 ： 呒没 人 急 仔 转去 。
+  en: 'Outside it''s still raining. A long-legged rain has its merits: nobody''s in a hurry to go home.'
+- n: 23
+  speaker: Sam
+  hanzi: 夜里 ， 楼浪 铅皮 屋顶 滴滴笃笃 。 我 困 辣海 听 ， 数 伊 个 脚 ， 数 数 就 困着 了 。
+  en: At night it drums on the tin roof upstairs. I lie and listen and count its legs, and counting them I fall asleep.
+- n: 24
+  speaker: Sam
+  hanzi: 六月 廿三 号 。 天 好 了 。 …… 有眼 勿 惯 。
+  en: The twenty-third. Fine weather. …It takes some getting used to.
+notes:
+- ref: 1
+  topic: vocab
+  text: '长脚雨 {长脚雨} "long-legged rain". 落雨 needs no subject: weather simply happens.'
+- ref: 3
+  topic: vocab
+  text: 湿搭搭 {湿搭搭} "damp"; 潮搭搭 {潮搭搭} "clammy".
+- ref: 4
+  topic: vocab
+  text: 阴势天 {阴势天} "overcast"; 迷雾 {迷雾} "fog".
+- ref: 5
+  topic: vocab
+  text: 水荡 {水荡} "puddle"; 套鞋 "rubber overshoes, boots".
+- ref: 6
+  topic: vocab
+  text: '烂污泥 {烂污泥} "mud": 烂污 as in 拆烂污 (进修 25).'
+- ref: 7
+  topic: vocab
+  text: 阵头风 {阵头风} "gust before a storm" (阵头雨 进修 41).
+- ref: 8
+  topic: vocab
+  text: 雷阵雨 {雷阵雨} "thunderstorm"; 着地雷 {着地雷} "thunder that touches the ground".
+- ref: 9
+  topic: grammar
+  text: '出太阳 "the sun comes out": the sun stands after its verb, like the rain in 落雨.'
+- ref: 11
+  topic: vocab
+  text: '空阵头 {空阵头} "empty storm": thunder without rain.'
+- ref: 13
+  topic: vocab
+  text: 荫凉头 {荫凉头} "shady spot".
+- ref: 15
+  topic: vocab
+  text: 三伏天 {三伏天} "the dog days", from mid-July. 露水 {露水} "dew".
+- ref: 16
+  topic: vocab
+  text: '小阳春 {小阳春} "little spring": our Indian summer. 发冷汛 {发冷汛} "a cold wave comes".'
+- ref: 17
+  topic: vocab
+  text: 雪珠 {雪珠} "snow pellets"; 结冰 {结冰} "to freeze".
+- ref: 20
+  topic: grammar
+  text: 只当呒没听见 "acted as if she hadn't heard".
+- ref: 22
+  topic: grammar
+  text: '长脚雨有长脚雨个好处: X有X个…, each thing in its own way (进修 72).'
+new_words:
+- hanzi: 长脚雨
+  en: long steady rain
+- hanzi: 空阵头
+  en: thunder without rain
+- hanzi: 阵头风
+  en: gust
+- hanzi: 雷阵雨
+  en: thunderstorm
+- hanzi: 迷雾
+  en: fog
+- hanzi: 阴势天
+  en: overcast sky
+- hanzi: 荫凉头
+  en: shady spot
+- hanzi: 小阳春
+  en: warm spell in autumn
+- hanzi: 发冷汛
+  en: to turn cold suddenly
+- hanzi: 着地雷
+  en: thunderclap close by
+- hanzi: 三伏天
+  en: dog days
+- hanzi: 雪珠
+  en: snow pellets
+- hanzi: 结冰
+  en: to freeze
+- hanzi: 露水
+  en: dew
+- hanzi: 水荡
+  en: puddle
+- hanzi: 湿搭搭
+  en: damp
+- hanzi: 烂污泥
+  en: mud
+- hanzi: 潮搭搭
+  en: clammy
+- hanzi: 走勿光
+  en: never get to the end
+- hanzi: 套鞋
+  en: rubber boots
+- hanzi: 深
+  en: deep
+- hanzi: 吹脱
+  en: to blow down
+- hanzi: 雷
+  en: thunder
+- hanzi: 蒸笼
+  en: steamer
+- hanzi: 闪
+  en: to flash
+- hanzi: 亮晶晶
+  en: sparkling
+- hanzi: 忽然
+  en: suddenly
+- hanzi: 嘀嘀嗒嗒
+  en: pitter-patter
+- hanzi: 漏脱
+  en: to leave out
+- hanzi: 收尾
+  en: to end
+- hanzi: 铅皮
+  en: tin, zinc
+- hanzi: 滴滴笃笃
+  en: drip-drop
+- hanzi: 六月
+  en: June
+- hanzi: 轰
+  en: boom
+- hanzi: 屋顶
+  en: roof
+- hanzi: 惯
+  en: used to
+- hanzi: 好处
+  en: merit
+exercises:
+  translate:
+  - hanzi: 搿 是 长脚雨 ， 一 歇歇 停 勿 下来 。
+    en: This is a long steady rain, it won't stop soon.
+  - hanzi: 只 打 雷 ， 勿 落雨 ， 叫 空阵头 。
+    en: Thunder without rain is called an empty storm.
+  - hanzi: 当心 ， 前头 有 一 只[ʦᴀʔ55] 水荡 ！
+    en: Careful, there's a puddle in front of you!
+  - hanzi: 太阳 忒 大 ， 阿拉 坐 到 荫凉头 去 。
+    en: The sun's too strong, let's sit in the shade.
+  - hanzi: 黄梅天 ， 衣裳 总归 湿搭搭 。
+    en: In the plum rains clothes are always damp.
+  fill:
+  - hanzi: 早浪 ＿ 大 ， 飞机 飞 勿 出 。
+    en: There was thick fog this morning, and the planes couldn't take off.
+    answer: 迷雾
+  - hanzi: 天 着生头里 冷 ， ＿ 了 ， 棉袄 拿 出来 ！
+    en: 'It''s suddenly cold: the cold wave''s here, get out your padded coat!'
+    answer: 发冷汛
+  - hanzi: 水龙头 ＿ 了 ， 一 滴 水 也 呒没 。
+    en: The tap's frozen, there isn't a drop of water.
+    answer: 结冰
+  - hanzi: 侬 鞋子 浪 侪 是 ＿ ， 覅 踏 进来 ！
+    en: Your shoes are covered in mud, don't come in!
+    answer: 烂污泥
+  - hanzi: 今朝 ＿ ， 太阳 看勿见 。
+    en: It's overcast today, and there's no sun.
+    answer: 阴势天
+  say:
+  - hanzi: 侬 漏脱 一 样 。
+    en: You've left one out.
+  - hanzi: 天 好 了 ！
+    en: The weather's turned fine!
+  - hanzi: 我 讲 天气 呀 ！
+    en: I'm talking about the weather!

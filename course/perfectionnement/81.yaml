@@ -1,0 +1,255 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 81
+title:
+  en: A stroke of luck
+  hanzi: 天晓得
+genre: story
+review: false
+setting: August. The residents' committee held a lottery at the summer fair, and Mrs Chen won first prize. The story of
+  what happened to it, told by Mrs Chen herself at the auntie's table.
+dialogue:
+- n: 1
+  speaker: 陈师母
+  hanzi: 我 从来 呒没 中 过 奖 。 肥皂 也 呒没 中 过 一 块 。
+  en: I'd never won anything in my life. Not so much as a bar of soap.
+- n: 2
+  speaker: 陈师母
+  hanzi: 上个礼拜 摸奖 ， 我 摸 出来 一 张 ， 主任 一 看 ， 叫 起来 ： “ 头奖 ！ ”
+  en: 'Last week at the lottery I drew a ticket, the chairwoman looked at it and shouted: "First prize!"'
+- n: 3
+  speaker: 陈师母
+  hanzi: 我 手 也 抖豁 了 。 头奖 是 啥 ？ 一 只[ʦᴀʔ55] 信封 ， 打开来 …… 学 车子 个 券 ， 五千 块 ！
+  en: My hands were shaking. And what was first prize? An envelope, and in it… a voucher for driving lessons, worth five
+    thousand yuan!
+- n: 4
+  speaker: 阿姨
+  hanzi: 哈哈 ！ 侬 七十六 岁 了 ， 学 车子 ？ 真 是 天晓得 ！
+  en: Ha ha! You're seventy-six, and driving lessons! Heaven only knows!
+- n: 5
+  speaker: 陈师母
+  hanzi: 是 呀 。 我 转念头 ： 自家 用勿着 ， 就 送 人 。 先 拨 外甥囡 小林 。
+  en: 'Exactly. So I thought: it''s no use to me, I''ll give it away. First to my granddaughter.'
+- n: 6
+  speaker: 陈师母
+  hanzi: 小林 讲 ： 外婆 ， 我 有 驾驶证 个 呀 ！ 伊 转 送 拨 小李 。
+  en: '"But I''ve got a licence, Grandma!" said Xiao Lin, and passed it on to Xiao Li.'
+- n: 7
+  speaker: 陈师母
+  hanzi: 小李 也 有 个 。 伊 想 想 ， 公司 里 小金 呒没 ， 就 拨 了 小金 。
+  en: 'Xiao Li''s got one too. He thought about it: Xiao Jin at the office hadn''t, so he gave it to Xiao Jin.'
+- n: 8
+  speaker: Sam
+  hanzi: 小金 拿 着 仔 ， 开心 得 屏勿牢 ， 见 人 就 讲 。
+  en: When Xiao Jin got it he was so happy that he couldn't contain himself. He told everyone he met.
+- n: 9
+  speaker: 陈师母
+  hanzi: 开心 仔 两 日天 。 伊 姆妈 晓得 了 ： “ 侬 早浪 十 点 半 也 爬勿起来 ， 还 学 车子 ！ ”
+  en: 'For two days. Then his mother heard of it: "You can''t even get up by half past ten, and you want to drive!"'
+- n: 10
+  speaker: 陈师母
+  hanzi: 小金 拿 伊 换 了 两 张 电影票 ， 拨 了 公司 楼下 卖 咖啡 个 小姑娘 。
+  en: Xiao Jin traded it for two cinema tickets with the girl who sells coffee downstairs.
+- n: 11
+  speaker: 阿姨
+  hanzi: 喔唷 ， 五千 块 换 两 张 电影票 ！ 搿个 小囡 ， 寿头 ！
+  en: Goodness, five thousand yuan for two cinema tickets! What a simpleton!
+- n: 12
+  speaker: Sam
+  hanzi: 勿 是 寿头 。 伊 是 请 搿个 小姑娘 一道 去 看 个 。
+  en: Not at all. He took the girl to the cinema with them.
+- n: 13
+  speaker: 阿姨
+  hanzi: …… 喔 ！ 葛末 倒 是 笃定泰山 ， 赚 个 。
+  en: …Oh! Then he did very well out of it, safe as Mount Tai.
+- n: 14
+  speaker: 陈师母
+  hanzi: 小姑娘 个 爷 ， 是 开 出租 个 ， 伊 用勿着 ， 就 拨 了 卖 粢饭团 个 爷叔 。
+  en: The girl's father is a taxi driver and had no use for it, so he gave it to the man who sells rice balls.
+- n: 15
+  speaker: 陈师母
+  hanzi: 爷叔 讲 ， 天地良心 ， 我 卖 了 三十 年 粢饭团 ， 脚踏车 也 勿 会得 踏 。
+  en: '"Honestly," said the rice-ball man, "I''ve been selling these for thirty years and I can''t even ride a bicycle."'
+- n: 16
+  speaker: 陈师母
+  hanzi: 伊 拿 券 压 辣 酱瓜 罐头 下头 ， 天天 看 ， 越 看 越 晦气 。
+  en: He put the voucher under his jar of pickles, looked at it every day, and the more he looked the more it seemed bad
+    luck to him.
+- n: 17
+  speaker: 阿姨
+  hanzi: 乃末 呢 ？
+  en: And then?
+- n: 18
+  speaker: 陈师母
+  hanzi: 礼拜四 早浪 ， 我 去 买 早点 。 爷叔 讲 ： 陈师母 ， 侬 千年难板 来 一 趟 ， 我 有 样 好 物事 送 拨 侬 ！
+  en: On Thursday morning I went to buy breakfast. "Mrs Chen," he said, "you come here once in a blue moon. I've got something
+    nice for you!"
+- n: 19
+  speaker: Text
+  hanzi: 陈师母 从 袋袋 里 拿 出来 一 只[ʦᴀʔ55] 信封 ， 高头 有 一 沰 酱瓜 汤 。
+  en: Mrs Chen takes an envelope out of her pocket. There's a spot of pickle juice on it.
+- n: 20
+  speaker: 阿姨
+  hanzi: 就 是 …… 搿 只[ʦᴀʔ55] ？ ！
+  en: Is that… the same one?!
+- n: 21
+  speaker: 陈师母
+  hanzi: 就 是 搿 只[ʦᴀʔ55] ！ 兜 了 一 圈 ， 兜转来 了 ！
+  en: The very same! It's been all the way round and come back!
+- n: 22
+  speaker: Sam
+  hanzi: 像 旧年 搿 盒 松糕 ！
+  en: Like that box of cake at New Year!
+- n: 23
+  speaker: 外孙
+  hanzi: 外婆 ， 陈师母 ， 搿 叫 额角头 ， 还是 叫 晦气 ？
+  en: Grandma, Mrs Chen, is that good luck or bad?
+- n: 24
+  speaker: 陈师母
+  hanzi: 我 昨日 夜里 困勿着 ， 就 想 搿 桩 事体 。 送 是 送勿脱 个 。
+  en: I couldn't sleep last night for thinking about it. It simply won't be given away.
+- n: 25
+  speaker: 陈师母
+  hanzi: 乃末 我 打 只[ʦᴀʔ55] 电话 拨 蒋 教练 。 我 问 ： 七十六 岁 ， 有还价 伐 ？
+  en: 'So I rang Mr Jiang. "Seventy-six," I asked: "is there any room for discussion?"'
+- n: 26
+  speaker: Sam
+  hanzi: 蒋 教练 哪能 讲 ？
+  en: What did he say?
+- n: 27
+  speaker: 陈师母
+  hanzi: 伊 勿响 ， 勿响 了 半日天 ， 讲 ： “ 阿姐 ， 先 考 脑子 ， 再 考 车子 。 脑子 好 就 好 学 。 ”
+  en: 'Not a word, for quite some time. Then: "First they test your head, dear lady, then your driving. If the head''s all
+    right you can learn."'
+- n: 28
+  speaker: 陈师母
+  hanzi: 礼拜一 开始 ， 我 去 学 车子 ！
+  en: I start on Monday!
+notes:
+- ref: 1
+  topic: vocab
+  text: '中奖 "to win a prize": 中 {中} here is "to hit the mark", with the tone of 种, not of 中 "middle".'
+- ref: 3
+  topic: vocab
+  text: 抖豁 {抖豁} "to tremble with excitement or fear". 券 "voucher".
+- ref: 4
+  topic: vocab
+  text: '天晓得 {天晓得} "heaven only knows": something past all explaining.'
+- ref: 5
+  topic: vocab
+  text: 转念头 {转念头} "to turn a thought over". 送人 "to give away".
+- ref: 6
+  topic: grammar
+  text: 转送拨… "pass on to…". The verbs 拨, 送拨, 转送, 换 carry the envelope from hand to hand.
+- ref: 8
+  topic: vocab
+  text: 屏勿牢 {屏勿牢} "unable to hold it in"; 屏 is to hold one's breath.
+- ref: 11
+  topic: vocab
+  text: 寿头 (进修 68). The auntie judges too fast.
+- ref: 13
+  topic: vocab
+  text: 笃定泰山 {笃定泰山} "sure as Mount Tai".
+- ref: 15
+  topic: vocab
+  text: 天地良心 {天地良心} "before heaven and earth, on my conscience".
+- ref: 16
+  topic: vocab
+  text: 晦气 {晦气} "bad luck, inauspicious".
+- ref: 18
+  topic: vocab
+  text: 千年难板 {千年难板} "once in a thousand years" (难板 进修 32).
+- ref: 21
+  topic: grammar
+  text: 兜转来 "to come back after a round" (远兜转 进修 69).
+- ref: 22
+  topic: culture
+  text: The box of cake of 进修 21.
+- ref: 25
+  topic: vocab
+  text: 有还价 {有还价} "open to negotiation". 蒋教练 taught Sam (进修 32).
+- ref: 27
+  topic: culture
+  text: Since 2020 there has been no upper age limit in China for a car licence; those over seventy take a test of memory
+    and reaction first.
+new_words:
+- hanzi: 天晓得
+  en: heaven only knows
+- hanzi: 有还价
+  en: open to negotiation
+- hanzi: 转念头
+  en: to think it over
+- hanzi: 抖豁
+  en: to tremble
+- hanzi: 屏勿牢
+  en: cannot contain oneself
+- hanzi: 笃定泰山
+  en: as sure as can be
+- hanzi: 千年难板
+  en: once in a blue moon
+- hanzi: 晦气
+  en: bad luck
+- hanzi: 天地良心
+  en: honestly
+- hanzi: 摸奖
+  en: lottery
+- hanzi: 头奖
+  en: first prize
+- hanzi: 信封
+  en: envelope
+- hanzi: 券
+  en: voucher
+- hanzi: 五千
+  en: five thousand
+- hanzi: 七十六
+  en: seventy-six
+- hanzi: 出租
+  en: taxi
+- hanzi: 罐头
+  en: jar, tin
+- hanzi: 兜转来
+  en: to come back round
+- hanzi: 送勿脱
+  en: cannot be given away
+- hanzi: 打开来
+  en: to open
+- hanzi: 天天
+  en: every day
+- hanzi: 中
+  en: to win (a draw)
+- hanzi: 奖
+  en: prize
+exercises:
+  translate:
+  - hanzi: 伊 中 奖 了 ， 开心 得 屏勿牢 。
+    en: She's won a prize and can't contain her joy.
+  - hanzi: 搿 桩 事体 呒没 还价 ， 侬 覅 再 讲 了 。
+    en: There's no room for discussion here, say no more.
+  - hanzi: 伊 千年难板 烧 一 趟 饭 ， 还 烧 焦 了 。
+    en: He cooks once in a blue moon, and then he burns it.
+  - hanzi: 我 用勿着 ， 就 送 拨 人家 了 。
+    en: I had no use for it, so I gave it away.
+  - hanzi: 天地良心 ， 我 呒没 讲 过 搿 句 闲话 ！
+    en: Honestly, I never said that!
+  fill:
+  - hanzi: 今朝 落脱 钥匙 ， 又 迟到 ， 真 ＿ ！
+    en: 'Lost my keys, and late as well: what bad luck today!'
+    answer: 晦气
+  - hanzi: 票子 老早 买 好 了 ， 侬 ＿ ！
+    en: I bought the tickets long ago, you can be quite sure!
+    answer: 笃定泰山
+  - hanzi: 钥匙 寻勿着 ， 原来 ＿ 辣 书 下头 。
+    en: I couldn't find my keys; they were under a book all the time.
+    answer: 压
+  - hanzi: 搿 种 事体 哪能 会得 碰着 个 ， ＿ ！
+    en: How can a thing like that happen? Heaven only knows!
+    answer: 天晓得
+  - hanzi: 一 本 旧 书 ， ＿ 了 一 圈 ， 又 辣 我 手 里 了 。
+    en: An old book went all the way round and came back into my hands.
+    answer: 兜
+  say:
+  - hanzi: 我 从来 呒没 中 过 奖 ！
+    en: I've never won anything!
+  - hanzi: 有还价 伐 ？
+    en: Is there room for discussion?
+  - hanzi: 礼拜一 开始 ！
+    en: I start on Monday!

@@ -1,0 +1,235 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 96
+title:
+  en: On air, for real
+  hanzi: 节目
+genre: interview
+review: false
+setting: Early December. The radio has invited the authors of the little book. In 进修 6 Sam sat beside Old Wang at a telephone;
+  this time he is in the studio, without notes, and things happen as they happen in talk.
+dialogue:
+- n: 1
+  speaker: 主持人
+  hanzi: 听众 朋友 ， 搿搭 是 弄堂 节目 。 今朝 直播间 里 来 了 三 位 客人 。 Sam ， 侬 还 记得 我 伐 ？
+  en: Listeners, this is the lane programme. We have three guests in the studio today. Do you remember me, Sam?
+- n: 2
+  speaker: Sam
+  hanzi: 记得 ， 记得 。 我 …… 搿个 …… 头一趟 上 节目 ， 我 吓 得 ， 哪能 讲 呢 ， 赛过 考 驾驶证 。
+  en: I do, I do. I… well… the first time I was on the programme I was so scared, how shall I put it, it was like my driving
+    test.
+- n: 3
+  speaker: 主持人
+  hanzi: 哈哈 ！ 今朝 呢 ？
+  en: Ha ha! And today?
+- n: 4
+  speaker: Sam
+  hanzi: 今朝 …… 今朝 也 吓 。 不过 吓 归 吓 ， 闲话 倒 讲得出 了 。
+  en: Today… today I'm scared too. But scared or not, I can talk.
+- n: 5
+  speaker: 主持人
+  hanzi: 搿 本 小书 ， 讲 点 啥 ？ 侬 用 一 句 闲话 讲讲 看 。
+  en: What's the little book about? Tell us in one sentence.
+- n: 6
+  speaker: Sam
+  hanzi: 一 句 啊 ？ …… 就是 讲 …… 勿 对 ， 让 我 重新 讲 。 弄堂 里 有 眼 物事 ， 有 眼 闲话 ， 要 呒没 了 ， 阿拉 拿 伊 记 下来 。 就 搿能 。
+  en: One sentence? …It's about… no, let me start again. There are things in the lane, and words, that are about to disappear,
+    and we're writing them down. That's all.
+- n: 7
+  speaker: 主持人
+  hanzi: 阿姨 ， 侬 呢 ？ 侬 是 作者 伐 ？
+  en: And you, Auntie? Are you an author?
+- n: 8
+  speaker: 阿姨
+  hanzi: 我 勿 是 作者 ， 我 是 专门 讲 闲话 个 。 伊 写 ， 我 吃 茶 。
+  en: I'm no author. I do the talking. He writes, and I drink tea.
+- n: 9
+  speaker: 主持人
+  hanzi: 哈哈 ！ 我 笑勿动 了 ！ 老王 爷叔 ， 听讲 侬 是 专门 捉 错字 个 ？
+  en: Ha ha, I can't laugh any more! Old Wang, I hear you hunt for the mistakes?
+- n: 10
+  speaker: 老王
+  hanzi: 嚡 ？ 我 呒没 吃 粽子 呀 ！
+  en: Eh? I haven't had any rice dumplings!
+- n: 11
+  speaker: 阿姨
+  hanzi: 伊 问 侬 “ 错字 ” ！ 勿 是 “ 粽子 ” ！
+  en: She said "mistakes", not "rice dumplings"!
+- n: 12
+  speaker: 老王
+  hanzi: 喔 ， 错字 。 错字 有 个 ， 有 一百零三 个 。 侪 改 好 了 。
+  en: Oh, mistakes. There were some. A hundred and three. All corrected.
+- n: 13
+  speaker: 主持人
+  hanzi: Sam ， 写 搿 本 书 ， 碰着 过 难处 伐 ？ 有 呒没 吃搁头 ？
+  en: Did you run into difficulties with the book, Sam? Did you ever get stuck?
+- n: 14
+  speaker: Sam
+  hanzi: 有 ， 有 。 搿个 末 …… 夏天 ， 我 写 到 一半 ， 一 个 字 也 写勿出 了 。 真个 ， 坐 辣海 ， 对 牢 一 张 白 纸头 ， 三 个 礼拜 。
+  en: 'I did, I did. Well… in summer, halfway through, I couldn''t write another word. Really: I sat there in front of a
+    white sheet of paper for three weeks.'
+- n: 15
+  speaker: 主持人
+  hanzi: 乃末 哪能 过去 个 ？
+  en: And how did you get over it?
+- n: 16
+  speaker: Sam
+  hanzi: 我 去 问 阿姨 。 我 讲 ， 我 写勿出 了 。 伊 讲 …… 阿姨 ， 侬 讲 点 啥 ， 侬 记得 伐 ？
+  en: 'I went to the auntie and said: I can''t write any more. And she said… Auntie, do you remember what you said?'
+- n: 17
+  speaker: 阿姨
+  hanzi: 我 讲 ： 写勿出 就 覅 写 ， 来 帮 我 剥 毛豆 。
+  en: 'I said: "If you can''t write, don''t. Come and help me shell the beans."'
+- n: 18
+  speaker: Sam
+  hanzi: 对 ， 对 ！ 剥 仔 三 斤 毛豆 ， 我 脑子 里 …… 咦 ， 就 通 了 ！
+  en: That's it! I shelled three jin of beans, and in my head… all at once it was clear!
+- n: 19
+  speaker: 主持人
+  hanzi: 介 灵 啊 ！ 我 也 要 剥 ！
+  en: Does it work that well? I'll have to try it!
+- n: 20
+  speaker: 主持人
+  hanzi: 有 一 位 听众 打 电话 进来 。 喂 ， 侬 好 ！
+  en: We have a listener on the line. Hello!
+- n: 21
+  speaker: 听众
+  hanzi: 喂 ， 我 …… 我 姓 陆 ， 我 辣 盐城 。 我 爷 从前 辣 上海 修 棕绷 个 。
+  en: Hello, I… my name's Lu, I'm in Yancheng. My father used to mend bed bases in Shanghai.
+- n: 22
+  speaker: Text
+  hanzi: 直播间 里 着生头里 静 下来 。 阿姨 拿 茶杯 放 辣 台子 浪 。
+  en: All at once the studio's quiet. The auntie sets her cup down on the table.
+- n: 23
+  speaker: 听众
+  hanzi: 网浪 有 人 发 了 一 段 ， 讲 有 个 “ 小苏北 ” ， 背 仔 人 从 三 楼 下来 。 我 想 问 问 …… 搿个 人 ， 右 手 阿是 少 一 只[ʦᴀʔ55] 节头 ？
+  en: 'Someone''s put a passage on the net, about a "Little Subei" who carried a man down from the third floor on his back.
+    I wanted to ask… that man: was there a finger missing on his right hand?'
+- n: 24
+  speaker: 阿姨
+  hanzi: …… 是 小 节头 。
+  en: …The little finger.
+- n: 25
+  speaker: 听众
+  hanzi: …… 是 我 爷 。
+  en: …It's my father.
+- n: 26
+  speaker: 阿姨
+  hanzi: 伊 …… 伊 还 辣海 伐 ？
+  en: Is he… is he still alive?
+- n: 27
+  speaker: 听众
+  hanzi: 辣海 ， 八十八 了 ， 就 坐 辣 我 旁边 。 伊 耳朵 勿 灵 ， 伊 叫 我 问 ： 是 三 楼 个 阿嫂 伐 ？
+  en: 'He is, he''s eighty-eight, and he''s sitting beside me. He''s hard of hearing. He tells me to ask: is it the sister
+    from the third floor?'
+- n: 28
+  speaker: 阿姨
+  hanzi: 是 我 ， 是 我 ！ …… 侬 问 伊 ， 伊 …… 伊 名字 叫 啥 ？
+  en: It is, it is! …Ask him… what's his first name?
+- n: 29
+  speaker: 听众
+  hanzi: 陆 长根 。
+  en: Lu Changgen.
+- n: 30
+  speaker: Text
+  hanzi: 主持人 勿响 。 收音机 里 静 了 五 秒钟 。 Sam 拿 笔 ， 写 了 三 个 字 。
+  en: The presenter says nothing. For five seconds there's silence on the radio. Sam takes a pen and writes three characters.
+notes:
+- ref: 2
+  topic: grammar
+  text: 'Speech without notes: 搿个… "well", 哪能讲呢 "how shall I put it", a word said twice. They give the speaker time, and
+    a listener doesn''t notice them.'
+- ref: 4
+  topic: grammar
+  text: '吓归吓，闲话倒讲得出了: X归X (进修 80).'
+- ref: 6
+  topic: grammar
+  text: '勿对，让我重新讲: one may start again. 就搿能 "that''s it" closes.'
+- ref: 8
+  topic: vocab
+  text: 专门 "specially, by profession".
+- ref: 9
+  topic: vocab
+  text: '笑勿动 {笑勿动} "unable to laugh any more": to find something very funny.'
+- ref: 10
+  topic: culture
+  text: '错字 ʦʰu zɿ and 粽子 ʦoŋ ʦɿ: Old Wang''s ears have their hours (进修 63).'
+- ref: 13
+  topic: vocab
+  text: 吃搁头 {吃搁头} "to run aground, to suffer a setback".
+- ref: 14
+  topic: vocab
+  text: 对牢 "facing, staring at".
+- ref: 16
+  topic: grammar
+  text: 'He hands the word to someone else: 侬讲点啥, 侬记得伐? This too is a way of gaining time.'
+- ref: 18
+  topic: vocab
+  text: '通 "to get through": the pipe is clear.'
+- ref: 21
+  topic: culture
+  text: The bed mender of 进修 85, whose first name she had never asked.
+- ref: 23
+  topic: vocab
+  text: 网浪 "on the net". 节头 "finger".
+- ref: 27
+  topic: vocab
+  text: '阿嫂: he called her that when he refused the cigarettes.'
+- ref: 30
+  topic: culture
+  text: She has waited forty years for these two characters. The entry in the book is complete.
+new_words:
+- hanzi: 吃搁头
+  en: to get stuck
+- hanzi: 笑勿动
+  en: unable to laugh any more
+- hanzi: 直播间
+  en: studio
+- hanzi: 专门
+  en: specially
+- hanzi: 难处
+  en: difficulty
+- hanzi: 一百零三
+  en: a hundred and three
+- hanzi: 节头
+  en: finger
+- hanzi: 八十八
+  en: eighty-eight
+- hanzi: 秒钟
+  en: second
+- hanzi: 长根
+  en: Changgen
+exercises:
+  translate:
+  - hanzi: 我 …… 哪能 讲 呢 ， 有 眼 勿好意思 。
+    en: I… how shall I put it, I'm a little embarrassed.
+  - hanzi: 勿 对 ， 让 我 重新 讲 。
+    en: No, let me start again.
+  - hanzi: 搿 桩 事体 吃搁头 了 ， 只好 等 一 等 。
+    en: We're stuck on this, and we'll just have to wait.
+  - hanzi: 伊 讲 笑话 ， 阿拉 侪 笑勿动 了 。
+    en: He told jokes till we couldn't laugh any more.
+  - hanzi: 伊 名字 叫 啥 ， 我 一直 呒没 问 过 。
+    en: I never asked what his first name was.
+  fill:
+  - hanzi: 搿 家 店 ＿ 修 手表 ， 勿 修 手机 。
+    en: That shop repairs only watches, not telephones.
+    answer: 专门
+  - hanzi: 屋里 有 ＿ 来 ， 阿姨 烧 了 八 只[ʦᴀʔ55] 小菜 。
+    en: There are guests coming, and the auntie's cooked eight dishes.
+    answer: 客人
+  - hanzi: 伊 一家头 养 两 个 小囡 ， ＿ 勿 少 。
+    en: She's bringing up two children by herself, and has plenty of difficulties.
+    answer: 难处
+  - hanzi: 讲错 了 勿碍啥 ， ＿ 来 一 遍 。
+    en: It doesn't matter if you make a mistake, do it again from the start.
+    answer: 重新
+  - hanzi: ＿ 地铁站 门口 又 开 了 一 家 面店 。
+    en: I hear that another noodle shop's opened by the underground station.
+    answer: 听讲
+  say:
+  - hanzi: 侬 还 记得 我 伐 ？
+    en: Do you remember me?
+  - hanzi: 让 我 重新 讲 ！
+    en: Let me start again!
+  - hanzi: 侬 名字 叫 啥 ？
+    en: What's your first name?

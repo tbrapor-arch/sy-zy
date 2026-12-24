@@ -1,0 +1,183 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 84
+title:
+  en: The summer evening
+  hanzi: 夏天 夜里
+genre: review
+review: true
+setting: The last Saturday of August. In the courtyard there are sixty chairs, two lamps and a microphone; the whole lane
+  has come to the reading evening. The sketch of 1935 has just been played.
+dialogue:
+- n: 1
+  speaker: 外孙
+  hanzi: 各 位 ， 下头 一 项 ， 吓人倒怪 个 故事 ！ 大家 坐 坐 好 ， 灯 关脱 ！
+  en: Ladies and gentlemen, the next item is a scary story! Sit tight, lights out!
+- n: 2
+  speaker: Text
+  hanzi: 灯 暗 了 。 煞煞静 。 着生头里 ， 后头 “ 踢力沓蜡 ， 踢力沓蜡 ” ……
+  en: 'The lights go down. Dead quiet. All of a sudden, from behind: shuffle, shuffle…'
+- n: 3
+  speaker: 楼浪囡
+  hanzi: 啊 —— ！ 姆妈 ！
+  en: Aah! Mummy!
+- n: 4
+  speaker: Text
+  hanzi: 灯 亮 了 。 立 辣 后头 个 ， 是 夜神仙 ， 手 里 一 只[ʦᴀʔ55] 凳子 。
+  en: The lights go on. At the back stands the Night Owl with a stool in his hand.
+- n: 5
+  speaker: 夜神仙
+  hanzi: …… 勿好意思 ， 我 刚刚 困醒 。 开始 了 伐 ？
+  en: …Sorry, I've only just woken up. Has it started?
+- n: 6
+  speaker: 小胖
+  hanzi: 哈哈 ！ 我 搿 趟 呒没 吓 ！
+  en: Ha ha! I wasn't scared this time!
+- n: 7
+  speaker: 外孙
+  hanzi: 侬 裤子 摸 摸 看 ！
+  en: Feel your trousers!
+- n: 8
+  speaker: 小胖
+  hanzi: 外孙 ！ 侬 答应 过 勿 讲 个 ！
+  en: You promised not to tell!
+- n: 9
+  speaker: 老娘舅
+  hanzi: 覅 吵 ， 覅 吵 ！ 五斤吼六斤 ， 像 啥 样子 ！ 下头 一 个 ！
+  en: No quarrelling, no bellowing! What a sight! Next!
+- n: 10
+  speaker: 阿强
+  hanzi: …… “ 有 个 戆大 ， 日日 坐 辣 弄堂 口 等 。 有 一 日天 ， 飞机 提早 飞 转来 了 。 ”
+  en: …"And there was a fool who sat in the gateway every day and waited. One day the plane came back early."
+- n: 11
+  speaker: Text
+  hanzi: 大家 拍手 。 阿强 面孔 红 得来 ， 朝 小张 看 。
+  en: Applause. A-Qiang, very red, looks at Xiao Zhang.
+- n: 12
+  speaker: 房东阿姨
+  hanzi: 我 勿 是 要 讲 人家 噢 ， 搿个 戆大 ， 电费 还 呒没 付 ！
+  en: Not that I want to talk about anyone, but that fool still owes me for the electricity!
+- n: 13
+  speaker: 陈师母
+  hanzi: 各 位 ， 我 有 一 桩 事体 要 讲 。 我 …… 昨日 考 出 了 ！
+  en: I've an announcement to make. Yesterday… I passed!
+- n: 14
+  speaker: 小林
+  hanzi: 外婆 ！ 真个 啊 ？ ！ 侬 会得 开 车子 了 ？ ！
+  en: Grandma! Really?! You can drive?!
+- n: 15
+  speaker: 陈师母
+  hanzi: 蒋 教练 讲 ， 三十 年 里 ， 我 顶 牢靠 。 鸽子 ， 我 也 让 个 。
+  en: Mr Jiang says that in thirty years I'm the safest he's had. I give way to pigeons too.
+- n: 16
+  speaker: Sam
+  hanzi: 陈师母 ， 侬 真 是 头挑 ！
+  en: Mrs Chen, you really are the best!
+- n: 17
+  speaker: 外孙
+  hanzi: 着末脚 一 项 ： 老王 爷爷 ， 一 只[ʦᴀʔ55] 歌 ！
+  en: 'Last item: Grandpa Wang, a song!'
+- n: 18
+  speaker: 老王
+  hanzi: 啥人 讲 个 ？ 我 勿 会得 唱 。 …… 小囡 ， 侬 覅 假痴假呆 ， 单子 是 侬 写 个 ！
+  en: Who says so? I can't sing. …Don't you play the innocent, boy, you wrote that list!
+- n: 19
+  speaker: 外孙
+  hanzi: 又 勿 是 我 ！ 我 字 呒没 介 好 ！
+  en: It wasn't me! My handwriting's not that good!
+- n: 20
+  speaker: Text
+  hanzi: 老王 拿 单子 看 了 半日天 。 字 是 圆 个 ， 蛮 登样 ， 赛过 贴 辣 Sam 门口 个 搿 张 纸头 。
+  en: Old Wang studies the list for a long time. The characters are round and well formed, just like those on the note on
+    Sam's door.
+- n: 21
+  speaker: Text
+  hanzi: 伊 勿响 了 。 帽子 脱 下来 ， 慢慢叫 走 到 话筒 前头 。
+  en: He says no more. He takes off his hat and walks slowly to the microphone.
+- n: 22
+  speaker: 老王
+  hanzi: …… 我 唱 勿 好 。 我 哼 一 段 。
+  en: …I can't sing properly. I'll hum a bit.
+- n: 23
+  speaker: Text
+  hanzi: 伊 哼 个 ， 是 阿姨 唱片 浪 搿 只[ʦᴀʔ55] 华尔兹舞 。 蓬拆拆 ， 蓬拆拆 。
+  en: What he hums is the waltz from the auntie's record. One-two-three, one-two-three.
+- n: 24
+  speaker: Text
+  hanzi: 呒没 人 笑 。 弄堂 里 个 风 停 了 ， 连得 宝贝 也 勿响 。
+  en: Nobody laughs. The wind in the lane's dropped, and even Baobei the cat is silent.
+- n: 25
+  speaker: 小张
+  hanzi: （ 轻轻 ） Sam ， 侬 看 阿姨 。
+  en: (softly) Look at the auntie, Sam.
+- n: 26
+  speaker: Sam
+  hanzi: （ 轻轻 ） 我 看见 了 。 覅 看 。
+  en: (softly) I've seen. Don't look.
+- n: 27
+  speaker: Text
+  hanzi: 阿姨 坐 辣 第 一 排 。 伊 只[ʦᴀʔ55] 手 辣 膝馒头 浪 ， 轻轻叫 打 拍子 。
+  en: The auntie's sitting in the front row. Her hand lies on her knee and softly beats time.
+notes:
+- ref: 1
+  topic: vocab
+  text: 吓人倒怪 (进修 78).
+- ref: 2
+  topic: grammar
+  text: '着生头里: the interruption of every ghost story.'
+- ref: 9
+  topic: vocab
+  text: 五斤吼六斤 (进修 80).
+- ref: 12
+  topic: grammar
+  text: '我勿是要讲人家噢: the landlady''s opening (进修 82).'
+- ref: 13
+  topic: culture
+  text: The voucher that nobody could give away (进修 81). The pigeons are Sam's (进修 32).
+- ref: 16
+  topic: vocab
+  text: 头挑, 牢靠 (进修 75).
+- ref: 18
+  topic: vocab
+  text: 假痴假呆 (进修 79).
+- ref: 20
+  topic: culture
+  text: The auntie's note on Sam's door, of which he wrote in 进修 50.
+- ref: 23
+  topic: vocab
+  text: '华尔兹舞, 蓬拆拆 (进修 66): he had been listening downstairs.'
+new_words: []
+exercises:
+  translate:
+  - hanzi: 大家 坐 坐 好 ， 要 开始 了 ！
+    en: Sit tight, everybody, it's about to begin!
+  - hanzi: 单子 勿 是 我 写 个 ， 我 字 呒没 介 好 。
+    en: I didn't write the list, my handwriting isn't that good.
+  - hanzi: 伊 一声勿响 ， 慢慢叫 走 到 话筒 前头 。
+    en: Without a word he walked slowly to the microphone.
+  - hanzi: 飞机 提早 半 个 钟头 到 。
+    en: The plane's arriving half an hour early.
+  - hanzi: 我 勿 会得 唱 ， 我 哼 一 段 拨 侬 听 。
+    en: I can't sing. I'll hum you a bit.
+  fill:
+  - hanzi: 灯 一 暗 ， 屋里 ＿ ， 啥人 也 勿 讲 闲话 。
+    en: When the light went out the room was dead quiet, and nobody spoke.
+    answer: 煞煞静
+  - hanzi: 伊 七十六 岁 开 车子 ， 比 年纪 轻 个 人 还 ＿ 。
+    en: At seventy-six she's a safer driver than the young.
+    answer: 牢靠
+  - hanzi: 侬 覅 ＿ ， 物事 是 侬 拿 个 ！
+    en: Don't play the innocent, you're the one who took it!
+    answer: 假痴假呆
+  - hanzi: 天 热 ， 开 车子 个 人 侪 有 眼 ＿ 。
+    en: It's hot, and all the drivers are a bit out of sorts.
+    answer: 吼势
+  - hanzi: 勿瞒 侬 讲 ， 我 有 眼 ＿ 伊 。
+    en: To be frank with you, I envy him a little.
+    answer: 眼热
+  say:
+  - hanzi: 下头 一 个 ！
+    en: Next!
+  - hanzi: 开始 了 伐 ？
+    en: Has it started?
+  - hanzi: 我 看见 了 。
+    en: I've seen.

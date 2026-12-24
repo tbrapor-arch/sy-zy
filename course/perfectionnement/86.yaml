@@ -1,0 +1,254 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 86
+title:
+  en: Not so good
+  hanzi: 精刮
+genre: dialogue
+review: false
+setting: The same evening. Sam has closed his notebook. The auntie pours tea, Mrs Chen has dropped in, and now come the
+  neighbours whom nobody wants in the book.
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: Sam ， 笔 摆 好 。 下头 个 闲话 ， 一 个 字 也 勿 许 写 。
+  en: Put your pen down, Sam. Not a word of what comes next is to be written.
+- n: 2
+  speaker: 陈师母
+  hanzi: 哈哈 ！ 要 讲 啥人 了 ， 我 晓得 。 对面 个 “ 算盘 先生 ” ！
+  en: Ha ha! I know whom you're going to talk about. Mr Abacus from across the way!
+- n: 3
+  speaker: 阿姨
+  hanzi: 勿 是 我 要 讲 伊 。 伊 个 人 ， 精刮 是 真 精刮 ！
+  en: Not that I want to talk about him. But close-fisted he certainly was!
+- n: 4
+  speaker: 阿姨
+  hanzi: 请 侬 吃 花生米 ， 伊 数 好 个 ： 侬 十 粒 ， 伊 十二 粒 。
+  en: 'If he offered you peanuts he''d counted them: ten for you, twelve for him.'
+- n: 5
+  speaker: 陈师母
+  hanzi: 伊 还要 奸刁 ！ 公用 个 电灯 ， 伊 迓迓叫 换 了 一 只[ʦᴀʔ55] 小 个 ， 自家 囥脱 大 个 。
+  en: And sly with it! On the stairs he secretly put in a small bulb and kept the big one for himself.
+- n: 6
+  speaker: Sam
+  hanzi: 旧年 小林 讲 过 个 “ 十二 只[ʦᴀʔ55] 电灯 ” ， 就 是 搿能 来 个 ？
+  en: Is that how the twelve lamps on the staircase came about?
+- n: 7
+  speaker: 阿姨
+  hanzi: 差勿多 ！ 有 一 个 人 小家败气 ， 大家 侪 要 学 伊 。
+  en: More or less! One person's petty, and everyone has to follow.
+- n: 8
+  speaker: 陈师母
+  hanzi: 小家败气 还 勿 算 啥 。 二 楼 搿个 “ 老茄 ” ， 侬 记得 伐 ？
+  en: Pettiness is nothing. Do you remember "Know-all" on the second floor?
+- n: 9
+  speaker: 阿姨
+  hanzi: 哪能 勿 记得 ！ 样样 伊 懂 ， 样样 伊 要 管 ， 做 起来 末 ， 懒扑 得 要命 。
+  en: How could I forget! He knew everything and meddled in everything, and when it came to work he was bone idle.
+- n: 10
+  speaker: 阿姨
+  hanzi: 叫 伊 扫 一 趟 楼梯 ， 牵丝 牵 到 过年 。
+  en: Ask him to sweep the stairs once, and he'd put it off till New Year.
+- n: 11
+  speaker: 陈师母
+  hanzi: 看见 登样 个 小姑娘 ， 骨头轻 得 呒没 四 两 重 。
+  en: And at the sight of a pretty girl his bones weighed less than four ounces.
+- n: 12
+  speaker: 阿姨
+  hanzi: 对 了 对 了 ！ 立 辣 楼梯 口 ， 搿 副 贼腔 ！
+  en: That's him! Standing at the top of the stairs, with that awful leer!
+- n: 13
+  speaker: Sam
+  hanzi: 伊 讲 点 啥 呢 ？
+  en: What did he say?
+- n: 14
+  speaker: 阿姨
+  hanzi: 勿 讲 拨 侬 听 。 下作 闲话 ， 弄脏 我 只[ʦᴀʔ55] 茶壶 。
+  en: I shan't tell you. Dirty talk. It would soil my teapot.
+- n: 15
+  speaker: 陈师母
+  hanzi: 后首来 是 沈 小姐 收作 伊 个 。
+  en: It was Miss Shen who dealt with him in the end.
+- n: 16
+  speaker: Sam
+  hanzi: 沈 小姐 ？ ！ 搿个 弹 披耶那 个 ？
+  en: Miss Shen?! The one who played the piano?
+- n: 17
+  speaker: 陈师母
+  hanzi: 伊 搭 伊 讲 了 一 句 英文 。 “ 老茄 ” 勿 懂 ， 又 勿 好意思 问 ， 从此 看见 伊 就 逃 。
+  en: She said one sentence to him in English. Know-all didn't understand it and was ashamed to ask. After that he ran whenever
+    he saw her.
+- n: 18
+  speaker: Sam
+  hanzi: 讲 啥 呢 ？ ！
+  en: What did she say?!
+- n: 19
+  speaker: 陈师母
+  hanzi: 我 问 过 伊 。 伊 讲 ： “ 我 问 伊 几 点钟 。 ”
+  en: 'I asked her. She said: "I asked him what time it was."'
+- n: 20
+  speaker: 阿姨
+  hanzi: 哈哈哈 ！ 死腔 ！ 介 许多 年 ， 我 到 今朝 刚刚 晓得 ！
+  en: Ha ha ha! The wretch! All these years, and I only hear of it today!
+- n: 21
+  speaker: Sam
+  hanzi: 还有 第 三 个 呢 ？
+  en: And the third?
+- n: 22
+  speaker: 阿姨
+  hanzi: 第 三 个 …… 恶掐 。 搿个 人 勿 好 笑 个 。
+  en: The third… was malicious. There's nothing funny about that one.
+- n: 23
+  speaker: 阿姨
+  hanzi: 阴损 人家 ， 勿 是 用 闲话 ， 是 用 纸头 。 写 一 张 ， 交 上去 ， 人家 一 家 人 就 ……
+  en: He harmed people behind their backs, and not with words but with paper. He'd write a page and hand it in, and a whole
+    family would…
+- n: 24
+  speaker: Text
+  hanzi: 陈师母 拿 茶杯 放 下来 。 两 个 人 侪 勿响 。
+  en: Mrs Chen puts down her cup. Neither of them speaks.
+- n: 25
+  speaker: Sam
+  hanzi: …… 是 啥人 ？
+  en: …Who was it?
+- n: 26
+  speaker: 陈师母
+  hanzi: 伊 走 了 廿 年 了 。 小囡 还 住 辣 搿搭 ， 人 蛮 好 。
+  en: He's been dead for twenty years. His children still live here, and they're good people.
+- n: 27
+  speaker: 阿姨
+  hanzi: 所以 讲 ， 勿 写 。 坏 个 事体 要 记牢 ， 坏 个 人 末 ， 名字 忘记脱 好唻 。
+  en: And that's why we don't write it. Bad things should be remembered. As for bad people, let their names be forgotten.
+- n: 28
+  speaker: Sam
+  hanzi: 我 笔 呒没 拿 过 。
+  en: I haven't touched my pen.
+- n: 29
+  speaker: 阿姨
+  hanzi: …… 茶 冷 了 ， 我 去 换 一 壶 。
+  en: …The tea's cold. I'll make another pot.
+notes:
+- ref: 2
+  topic: vocab
+  text: '算盘 "abacus": of a man who reckons everything.'
+- ref: 3
+  topic: grammar
+  text: '勿是我要讲伊 "not that I want to run him down": the opening of every such talk (进修 82). 精刮 {精刮} "sharp about money".'
+- ref: 5
+  topic: vocab
+  text: 奸刁 {奸刁} "sly, crafty". 公用 "for common use".
+- ref: 6
+  topic: culture
+  text: The twelve lamps of 进修 70. It was A-Qiang who spoke of them; Sam remembers wrongly.
+- ref: 7
+  topic: vocab
+  text: 小家败气 {小家败气} "petty, mean".
+- ref: 8
+  topic: vocab
+  text: '老茄 {老茄} "know-all": one who talks like his elders and betters (老茄三千 进修 13).'
+- ref: 9
+  topic: vocab
+  text: 懒扑 {懒扑} "bone idle".
+- ref: 10
+  topic: vocab
+  text: 牵丝 {牵丝} "to dawdle, to put off" (牵丝扳藤 进修 79).
+- ref: 11
+  topic: vocab
+  text: '骨头轻 {骨头轻} "light in the bones": frivolous, giddy.'
+- ref: 12
+  topic: vocab
+  text: '贼腔 {贼腔} "thief''s manners": of repulsive looks or talk.'
+- ref: 14
+  topic: vocab
+  text: 下作 {下作} "vulgar, dirty".
+- ref: 15
+  topic: vocab
+  text: 收作 "to tidy up", and also "to put someone in his place".
+- ref: 20
+  topic: vocab
+  text: '死腔 {死腔} "you wretch!": here with affection, for a dead friend.'
+- ref: 22
+  topic: vocab
+  text: 恶掐 {恶掐} "malicious". 勿好笑 "not funny".
+- ref: 23
+  topic: vocab
+  text: 阴损 {阴损} "to harm behind someone's back".
+- ref: 23
+  topic: culture
+  text: Written denunciations cost many families dear between the fifties and the seventies. She doesn't finish the sentence.
+- ref: 26
+  topic: culture
+  text: The children aren't blamed. It is Mrs Chen who says it.
+new_words:
+- hanzi: 精刮
+  en: sharp about money
+- hanzi: 奸刁
+  en: sly
+- hanzi: 小家败气
+  en: petty
+- hanzi: 懒扑
+  en: bone idle
+- hanzi: 牵丝
+  en: to dawdle
+- hanzi: 骨头轻
+  en: frivolous
+- hanzi: 贼腔
+  en: repulsive manner
+- hanzi: 下作
+  en: vulgar
+- hanzi: 死腔
+  en: wretch!
+- hanzi: 恶掐
+  en: malicious
+- hanzi: 阴损
+  en: to harm behind one's back
+- hanzi: 老茄
+  en: know-all
+- hanzi: 算盘
+  en: abacus
+- hanzi: 公用
+  en: shared
+- hanzi: 囥脱
+  en: to hide away
+- hanzi: 弄脏
+  en: to soil
+- hanzi: 从此
+  en: from then on
+- hanzi: 茶杯
+  en: teacup
+- hanzi: 牵
+  en: to pull
+exercises:
+  translate:
+  - hanzi: 勿 是 我 要 讲 伊 ， 伊 真个 有 眼 小家败气 。
+    en: Not that I want to run him down, but he really is a bit petty.
+  - hanzi: 伊 做 生意 精刮 ， 一 分 也 勿 肯 便宜 。
+    en: He's sharp in business and won't come down by a cent.
+  - hanzi: 听见 人家 讲 伊 好看 ， 伊 骨头轻 得来 ！
+    en: When people say he's handsome he gets quite silly!
+  - hanzi: 一 桩 小 事体 ， 牵丝 牵 了 两 个 礼拜 。
+    en: A small thing, and it's been dragging on for two weeks.
+  - hanzi: 坏 个 事体 要 记牢 ， 好 个 事体 也 要 记牢 。
+    en: Remember the bad things, and remember the good ones too.
+  fill:
+  - hanzi: 侬 搿个 人 真 ＿ ， 碗 摆 了 三 日天 也 勿 汏 ！
+    en: 'You''re bone idle: those bowls have been standing there for three days!'
+    answer: 懒扑
+  - hanzi: 当面 勿 讲 ， 背后头 ＿ 人家 ， 勿作兴 个 。
+    en: To say nothing to someone's face and harm him behind his back is wrong.
+    answer: 阴损
+  - hanzi: 小囡 辣 旁边 ， 覅 讲 ＿ 闲话 。
+    en: There's a child here, no dirty talk.
+    answer: 下作
+  - hanzi: 搿 间 厨房间 是 ＿ 个 ， 大家 侪 要 收作 。
+    en: This kitchen's shared, so everyone has to clean it.
+    answer: 公用
+  - hanzi: 伊 吃 了 一 趟 亏 ， ＿ 再 也 勿 敢 了 。
+    en: He came off badly once, and from then on he never dared again.
+    answer: 从此
+  say:
+  - hanzi: 勿 是 我 要 讲 伊 。
+    en: Not that I want to talk about him.
+  - hanzi: 我 到 今朝 刚刚 晓得 ！
+    en: I only hear of it today!
+  - hanzi: 名字 忘记脱 好唻 。
+    en: Let the name be forgotten.

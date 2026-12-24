@@ -241,3 +241,30 @@ his first Shanghainese novel (100).
 - **P68** Radio quiz, third edition: four boat tickets, for Sam, Old Wang, the auntie and the boy.
 - **P69** Spring 1978: Old Wang moves from Hongkou by goods tricycle; the young woman at the gateway (the auntie, newly married).
 - **P70** (review) End of April: Sam's cousin Claire visits. Remember: she sees that he isn't leaving soon.
+- **P71** The 1985 cassette of Xiao Li's grandmother (94), with her late husband's voice: "饭好哉".
+- **P72** 伲 / 我伲 / 阿拉: three ways to say "we". **P73** Literary and colloquial readings; Sam reads the book's preface aloud.
+- **P74** Rehearsal of the 1935 sketch: Old Wang plays the 白相人 and adds a line of his own for the auntie.
+- **P75** Mrs Chen's talk on "very": 野 → 邪气 → 老 → 瞎. Remember: her mother died the year before.
+- **P76** Sam's rain diary. **P77** (review) Dragon Boat Festival in Songjiang: the grandmother hears the tape.
+- **P78** The "ghost" on the fourth floor is Sam, writing the book at night with Baobei the cat.
+- **P79** The boy breaks the fifth-floor uncle's flowerpot. **P80** Two drivers quarrel; Old Wang sets up a chessboard between them.
+- **P81** Mrs Chen (76) wins a driving-lesson voucher; it goes round the lane and comes back to her.
+- **P82** Xiao Zhang's letter to Claire: why everyone knows everything. Remember: the auntie and Old Wang share peanuts by the creek.
+- **P83** Rehearsal with tongue twisters and rhymes; A-Qiang's story.
+- **P84** (review) Summer evening: Mrs Chen has passed her test; Old Wang hums the auntie's waltz.
+- **P85** Three good neighbours: 宁波阿娘, 小苏北 (surnamed 陆, from Yancheng), 沈小姐, who taught the auntie piano on keys
+  drawn on the square table. Remember: the auntie was 10 in 1961.
+- **P86** Three bad neighbours, off the record. **P87** Xiao Li's father on contracts: the noodle shop of 老周 and the
+  fifth-floor uncle, 老陆.
+- **P88** The last radio quiz: Old Wang (80) loses 4–5 to the boy (12) on purpose.
+- **P89** The wedding of Xiao Li and Xiao Lin, last Saturday of September.
+- **P90** Notice: the lane (built 1928, 42 houses) will be renovated from next April, for two years.
+- **P91** (review) Mid-Autumn on the roof terrace: the book must be finished before April.
+- **P92** Sam's letter to 顾主任. **P93** The biscuit tin. **P94** 亏得: the suitcase wheel and the auntie's "two syllables".
+- **P95** The friends edit Sam's page that sounds like Mandarin.
+- **P96** Live on the radio: 小苏北 is 陆长根, 88, and calls in. **P97** The little book itself.
+- **P98** (review) "老黄" is misprinted again; corrected by hand in 500 copies.
+- **P99** The first copy. The fifth drawer holds newspaper footprints: the auntie's husband was secretly practising the waltz.
+  Old Wang holds her coat.
+- **P100** Last Sunday of March: Sam reads his chapter; a girl with a suitcase comes into the lane, and Sam says 侬早.
+  The course ends here.

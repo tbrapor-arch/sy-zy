@@ -1,0 +1,176 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 91
+title:
+  en: On the roof terrace
+  hanzi: 八 月 半
+genre: review
+review: true
+setting: Mid-Autumn. The whole house is on the roof terrace with mooncakes and tea; below them the lane, above them a moon
+  as round as the auntie's table-top.
+dialogue:
+- n: 1
+  speaker: 阿姨
+  hanzi: 月亮 出来 了 ！ 月饼 切 好 ， 大家 自家 拿 ， 覅 客气 。
+  en: The moon's up! The mooncakes are cut. Help yourselves, don't be polite.
+- n: 2
+  speaker: 小李爷
+  hanzi: 老周 搭 老陆 个 面店 哪能 ？ 纸头 写 了 ， 账 清爽 伐 ？
+  en: How's the noodle shop? You've signed your paper. Are the books in order?
+- n: 3
+  speaker: 老周
+  hanzi: 清爽 清爽 ！ 我 老婆 管账 ， 一 分 洋钿 也 逃 勿 脱 。
+  en: Perfectly! My wife keeps them, and not a cent escapes her.
+- n: 4
+  speaker: 邻舍
+  hanzi: 就 是 通知 来 得 勿 是 辰光 。 刚刚 开 ， 就 要 搬 。 真 倒霉 ！
+  en: It's just that the notice came at the wrong time. We've hardly opened, and we've got to move. Just our luck!
+- n: 5
+  speaker: 小张
+  hanzi: 爷叔 ， 我 帮 侬 看 过 了 ， 斜对面 有 门面 空 辣海 ， 房钿 还 便宜 眼 。
+  en: I've had a look round for you, Uncle. There's a shop front empty diagonally opposite, and the rent's even a bit lower.
+- n: 6
+  speaker: 邻舍
+  hanzi: 真个 啊 ？ ！ 好心有好报 ！ 明朝 来 吃 面 ， 浇头 随便 加 ！
+  en: Really?! Kindness is rewarded! Come and have noodles tomorrow, with all the toppings you like!
+- n: 7
+  speaker: 楼浪娘
+  hanzi: 我 勿瞒 大家 讲 ， 我 签 了 。 阿拉 搬 到 新 工房 去 ， 勿 转来 了 。
+  en: 'I won''t hide it from you: I''ve signed. We''re moving to one of the new blocks, and we shan''t be back.'
+- n: 8
+  speaker: Text
+  hanzi: 大家 静 了 一歇 。
+  en: Everyone's quiet for a moment.
+- n: 9
+  speaker: 楼浪囡
+  hanzi: 宝贝 也 去 ？
+  en: Is Baobei coming too?
+- n: 10
+  speaker: 楼浪娘
+  hanzi: 宝贝 当然 去 。
+  en: Of course he is.
+- n: 11
+  speaker: 外孙
+  hanzi: 葛末 夜里 啥人 陪 爷叔 写 书 ？ ！
+  en: Then who'll keep Uncle Sam company at night while he's writing?!
+- n: 12
+  speaker: 小林
+  hanzi: 阿拉 倒 想 搬 进来 。 小李 讲 ， 两 年 以后 有 浴间 有 灶头 ， 离 外婆 又 近 。
+  en: We've been thinking of moving in. Xiao Li says that in two years there'll be a bathroom and a kitchen, and it's near
+    Grandma.
+- n: 13
+  speaker: 陈师母
+  hanzi: 好 呀 ！ 我 开 车子 接 㑚 ！
+  en: Lovely! I'll fetch you in the car!
+- n: 14
+  speaker: 小李
+  hanzi: …… 外婆 ， 阿拉 走 来 好唻 。
+  en: …We can walk, Grandma.
+- n: 15
+  speaker: 老娘舅
+  hanzi: 有个 人家 走 ， 有个 人家 来 。 弄堂 末 ， 从来 就 是 搿能 。
+  en: Some families go, and others come. It's always been like that in a lane.
+- n: 16
+  speaker: 阿强
+  hanzi: 房东 阿姨 ， 侬 呢 ？
+  en: And you, landlady?
+- n: 17
+  speaker: 房东阿姨
+  hanzi: 我 啊 ？ 桥归桥 ， 路归路 ： 房子 修 归 修 ， 房钿 照 收 ！
+  en: 'Me? A bridge is a bridge: they may renovate as they like, the rent''s still due!'
+- n: 18
+  speaker: Text
+  hanzi: 大家 笑 。 只 有 老王 勿响 ， 伊 辣 看 阿姨 。
+  en: Everyone laughs. Only Old Wang says nothing. He's looking at the auntie.
+- n: 19
+  speaker: 老王
+  hanzi: 阿姐 ， 侬 想 好 了 伐 ？
+  en: Have you made up your mind?
+- n: 20
+  speaker: 阿姨
+  hanzi: 想 了 三 日天 。 我 有 一 个 念头 ， 讲 出来 㑚 覅 笑 。
+  en: I've been thinking for three days. I've got an idea. You mustn't laugh.
+- n: 21
+  speaker: 阿姨
+  hanzi: 四月 之前 ， 阿拉 拿 搿 本 小书 做 好 。 弄堂 里 个 物事 ， 弄堂 里 个 人 ， 侪 写 进去 。
+  en: Before April we'll finish the little book. The things of the lane, the people of the lane, all of it goes in.
+- n: 22
+  speaker: 阿姨
+  hanzi: 乃末 我 拎 仔 搿 本 书 出去 。 弄堂 末 ， 就 辣 我 袋袋 里 了 。
+  en: And then I'll walk out with it under my arm. And I'll have the lane in my pocket.
+- n: 23
+  speaker: Text
+  hanzi: 呒没 人 笑 。
+  en: Nobody laughs.
+- n: 24
+  speaker: Sam
+  hanzi: …… 阿姨 ， 我 还有 三十 页 呒没 写 。
+  en: …Auntie, I've thirty pages still to write.
+- n: 25
+  speaker: 阿姨
+  hanzi: 葛末 侬 坐 辣 搿搭 做啥 ？ ！ 月饼 带 两 只[ʦᴀʔ55] ， 去 写 ！
+  en: Then what are you doing sitting here?! Take two mooncakes and go and write!
+notes:
+- ref: 1
+  topic: culture
+  text: '八月半 "the middle of the eighth month": the festival of the full moon and of families together. 月饼 is the round cake
+    that goes with it.'
+- ref: 3
+  topic: vocab
+  text: 管账 (进修 87). 逃勿脱 "cannot escape".
+- ref: 4
+  topic: vocab
+  text: 倒霉 (进修 88).
+- ref: 6
+  topic: vocab
+  text: 好心有好报 (进修 88).
+- ref: 7
+  topic: vocab
+  text: 勿瞒大家讲 (进修 82); 工房 (进修 90).
+- ref: 12
+  topic: vocab
+  text: 浴间, 灶头 (进修 90).
+- ref: 17
+  topic: grammar
+  text: '修归修，房钿照收: X归X (进修 87) + 照 "all the same".'
+- ref: 20
+  topic: vocab
+  text: 念头 (进修 90).
+- ref: 22
+  topic: culture
+  text: The book began as sixty slips of paper on the furniture (进修 57, 63).
+new_words: []
+exercises:
+  translate:
+  - hanzi: 月亮 出来 了 ， 大家 到 晒台 浪 去 看 。
+    en: The moon's up, let's all go and look from the roof terrace.
+  - hanzi: 我 勿瞒 侬 讲 ， 我 勿 想 搬 。
+    en: To be frank with you, I don't want to move.
+  - hanzi: 修 归 修 ， 房钿 还 是 要 付 。
+    en: Renovation or not, the rent has to be paid.
+  - hanzi: 伊 有 一 个 念头 ， 勿 敢 讲 出来 。
+    en: He has an idea and doesn't dare say it.
+  - hanzi: 有个 人 走 了 ， 有个 人 刚刚 来 。
+    en: Some have gone, and some have only just come.
+  fill:
+  - hanzi: 斜对面 ＿ 空 辣海 ， 正好 开 店 。
+    en: The shop front diagonally opposite is empty, just right for a shop.
+    answer: 门面
+  - hanzi: 楼梯 浪 个 灯 是 ＿ 个 ， 大家 付 电费 。
+    en: The light on the stairs is shared, and everyone pays for the electricity.
+    answer: 公用
+  - hanzi: 外婆 顶 ＿ ， 一 分 洋钿 也 勿 浪费 。
+    en: Grandma's the best of housekeepers and doesn't waste a cent.
+    answer: 把家
+  - hanzi: 伊拉 两家头 ， 一 个 急 ， 一 个 慢 ， ＿ 。
+    en: 'One''s hasty and the other''s slow: the two of them are miles apart.'
+    answer: 远开八只脚
+  - hanzi: 侬 弄坏 个 ， 侬 要 ＿ ！
+    en: You broke it, and you must own up!
+    answer: 认账
+  say:
+  - hanzi: 侬 想 好 了 伐 ？
+    en: Have you made up your mind?
+  - hanzi: 㑚 覅 笑 ！
+    en: You mustn't laugh!
+  - hanzi: 月饼 自家 拿 ！
+    en: Help yourself to a mooncake!

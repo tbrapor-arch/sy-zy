@@ -1,0 +1,250 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 78
+title:
+  en: Scared stiff
+  hanzi: 吓人倒怪
+genre: story
+review: false
+setting: July, half past ten at night. The flat on the fourth floor has stood empty for a month, but the grandson swears
+  that someone walks about in it at night. He goes to look, with Little Fatty and Maotou's big sister; he tells the story
+  himself.
+dialogue:
+- n: 1
+  speaker: 外孙
+  hanzi: 四 楼 搿 间 房子 空 了 一 个 号头 了 。 不过 夜里 ， 我 困 辣海 ， 听见 有 人 走 路 。
+  en: The flat on the fourth floor had been empty for a month. But at night, lying in bed, I heard someone walking.
+- n: 2
+  speaker: 外孙
+  hanzi: 踢力沓蜡 ， 踢力沓蜡 ， 走 到 窗口 ， 停 一 停 ， 再 走 转去 。
+  en: Shuffle, shuffle, to the window; a pause; and back again.
+- n: 3
+  speaker: 外孙
+  hanzi: 我 讲 拨 小胖 听 。 小胖 讲 ： “ 作兴 是 魂灵 ！ ” 伊 讲 好 ， 自家 先 索索抖 。
+  en: I told Little Fatty. "Maybe it's a ghost!" he said, and then he was the first to tremble.
+- n: 4
+  speaker: 外孙
+  hanzi: 礼拜六 夜里 十 点 半 ， 阿拉 三 个 人 ， 一 只[ʦᴀʔ55] 电筒 ， 迓迓叫 上 楼 。
+  en: On Saturday, at half past ten at night, the three of us crept upstairs with a torch.
+- n: 5
+  speaker: 外孙
+  hanzi: 楼梯 浪 黑骨隆冬 。 小胖 跔头缩颈 ， 跟 辣 后头 ， 一 只[ʦᴀʔ55] 手 拉牢 我 个 衣裳 。
+  en: The staircase was pitch-dark. Little Fatty came behind with his head between his shoulders, holding on to my shirt.
+- n: 6
+  speaker: 外孙
+  hanzi: 门 呒没 锁 。 我 一 推 ， 门 响 了 一 声 ， 我 寒毛凛凛 ， 心 别别跳 。
+  en: The door wasn't locked. I pushed it, and it creaked. My hair stood on end and my heart was pounding.
+- n: 7
+  speaker: 外孙
+  hanzi: 里向 煞煞静 。 窗帘 动 了 一 动 。
+  en: Inside it was dead quiet. The curtain stirred.
+- n: 8
+  speaker: 小胖
+  hanzi: （ 轻轻 ） 阿拉 转去 伐 ， 我 要 撒尿 ！
+  en: (whispering) Let's go home, I need to pee!
+- n: 9
+  speaker: 外孙
+  hanzi: 覅 响 ！ 侬 看 ， 地板 浪 有 脚印 ！
+  en: Quiet! Look, there are footprints on the floor!
+- n: 10
+  speaker: 外孙
+  hanzi: 我 拿 电筒 照 过去 ， 照 着 照 着 ， 着生头里 ， 角 落 里 有 两 只[ʦᴀʔ55] 眼睛 ， 绿 个 ！
+  en: I shone the torch along the floor, and further along, and all of a sudden there were two eyes in the corner. Green
+    ones!
+- n: 11
+  speaker: 外孙
+  hanzi: 小胖 极喊 一 声 ， 转身 就 逃 ， 魂灵三圣 也 呒没 了 ， 一 头 撞 辣 门 浪 。
+  en: Little Fatty screamed, turned and ran, frightened out of his wits, and banged his head on the door.
+- n: 12
+  speaker: 外孙
+  hanzi: 乃末 电筒 落脱 ， 暗 了 。 我 眼花落花 ， 啥 也 看勿见 ， 只 听见 踢力沓蜡 ， 踢力沓蜡 ……
+  en: 'Then the torch fell and went out. There were spots before my eyes, I couldn''t see a thing. I only heard: shuffle,
+    shuffle…'
+- n: 13
+  speaker: 外孙
+  hanzi: 朝 阿拉 搿面 来 了 ！
+  en: It was coming towards us!
+- n: 14
+  speaker: 外孙
+  hanzi: 我 想 喊 ， 又 喊勿出 。 平常 辣 学堂 里 ， 老师 讲 我 闲话 忒 多 。
+  en: I wanted to shout, and couldn't. At school the teacher says I talk too much.
+- n: 15
+  speaker: 外孙
+  hanzi: “ 啥人 ？ ！ ” 灯 着生头里 亮 了 。
+  en: '"Who''s there?!" All at once the light went on.'
+- n: 16
+  speaker: Text
+  hanzi: 门口 立 辣海 个 ， 是 Sam ， 身浪 一 件 旧 汗衫 ， 脚 浪 一 双 拖鞋 ， 手 里 捏 仔 一 张 纸头 。
+  en: In the doorway stood Sam, in an old vest and slippers, with a sheet of paper in his hand.
+- n: 17
+  speaker: 外孙
+  hanzi: 爷叔 ？ ！ 是 侬 啊 ？ ！ 侬 辣 做啥 ？ ！
+  en: Uncle?! It's you?! What are you doing?!
+- n: 18
+  speaker: Sam
+  hanzi: 我 辣 写 书 呀 ！ 我 房间 里 忒 热 ， 房东 阿姨 讲 四 楼 空 辣海 ， 有 风 ， 叫 我 夜里 来 写 。
+  en: I'm writing the book! It's too hot in my room. The landlady said the fourth floor was empty and had a breeze, and
+    told me to come and write here at night.
+- n: 19
+  speaker: 外孙
+  hanzi: 葛末 侬 走来走去 做啥 ？ ！
+  en: Then why do you walk up and down?!
+- n: 20
+  speaker: Sam
+  hanzi: 写勿出 末 ， 就 走 走 。
+  en: When I can't write, I walk.
+- n: 21
+  speaker: 外孙
+  hanzi: 搿 两 只[ʦᴀʔ55] 眼睛 呢 ？ ！
+  en: And the two eyes?!
+- n: 22
+  speaker: Text
+  hanzi: 角 落 里 有 声音 。 宝贝 跳 出来 ， 困痴懵懂 个 ， 打 了 一 只[ʦᴀʔ55] 呵唏 。
+  en: Something moved in the corner. Baobei jumped out, half asleep, and yawned.
+- n: 23
+  speaker: Sam
+  hanzi: 伊 是 来 陪 我 个 。 …… 㑚 三 个 ， 半夜三更 ， 贼头狗脑 ， 上来 捉 魂灵 啊 ？
+  en: 'He keeps me company. …And you three, in the dead of night, creeping about like thieves: were you hunting ghosts?'
+- n: 24
+  speaker: 小胖
+  hanzi: 我 呒没 吓 ！ 我 是 …… 我 是 去 开 灯 ！
+  en: I wasn't scared! I was… I was going to turn the light on!
+- n: 25
+  speaker: 外孙
+  hanzi: 伊 裤子 也 湿脱 了 ！
+  en: His trousers are wet!
+- n: 26
+  speaker: 小胖
+  hanzi: 是 汗 ！
+  en: That's sweat!
+- n: 27
+  speaker: Text
+  hanzi: 楼下 个 门 开 了 。 “ 啥人 辣 楼浪 极出乌拉 ？ ！ 几 点钟 了 ？ ！ ”
+  en: A door opened downstairs. "Who's making that din up there?! Do you know what time it is?!"
+- n: 28
+  speaker: 外孙
+  hanzi: …… 魂灵 是 假 个 ， 外婆 是 真 个 。 快点 逃 ！
+  en: …The ghost was false, but Grandma's real. Run!
+notes:
+- ref: 1
+  topic: grammar
+  text: 'The story begins with the place, then the time, then a sound: the usual way to tell a frightening story in the
+    lane.'
+- ref: 3
+  topic: vocab
+  text: 魂灵 {魂灵} "soul, ghost". 索索抖 {索索抖} "to tremble all over".
+- ref: 5
+  topic: vocab
+  text: 黑骨隆冬 {黑骨隆冬} "pitch-dark"; 跔头缩颈 {跔头缩颈} "with one's head drawn in".
+- ref: 6
+  topic: vocab
+  text: 寒毛凛凛 {寒毛凛凛} "one's hair stands on end"; 别别跳 {别别跳} "thumping", of the heart.
+- ref: 7
+  topic: vocab
+  text: '煞煞静 {煞煞静} "dead quiet": 煞煞 + adjective (煞煞清爽 进修 2).'
+- ref: 10
+  topic: grammar
+  text: '照着照着，着生头里…: a verb with 着 said twice for something going on, then the interruption.'
+- ref: 11
+  topic: vocab
+  text: '极喊 {极喊} "to scream"; 魂灵三圣 {魂灵三圣}: the soul, in mock solemnity.'
+- ref: 12
+  topic: vocab
+  text: 眼花落花 {眼花落花} "with spots before one's eyes".
+- ref: 16
+  topic: grammar
+  text: '立辣海个，是Sam: the sentence keeps him for the end.'
+- ref: 19
+  topic: grammar
+  text: 走来走去 "up and down" (游来游去 进修 61).
+- ref: 22
+  topic: vocab
+  text: 困痴懵懂 {困痴懵懂} "half asleep".
+- ref: 23
+  topic: vocab
+  text: 贼头狗脑 {贼头狗脑} "furtive, like a thief". 半夜三更 "in the dead of night".
+- ref: 27
+  topic: vocab
+  text: 极出乌拉 {极出乌拉} "frantic, making a fuss".
+- ref: 28
+  topic: vocab
+  text: '吓人倒怪 {吓人倒怪}, the title: "frightening", often of what isn''t.'
+new_words:
+- hanzi: 吓人倒怪
+  en: scary
+- hanzi: 别别跳
+  en: thumping
+- hanzi: 寒毛凛凛
+  en: with one's hair on end
+- hanzi: 黑骨隆冬
+  en: pitch-dark
+- hanzi: 跔头缩颈
+  en: with head drawn in
+- hanzi: 索索抖
+  en: trembling all over
+- hanzi: 魂灵
+  en: soul, ghost
+- hanzi: 魂灵三圣
+  en: one's very soul
+- hanzi: 困痴懵懂
+  en: half asleep
+- hanzi: 眼花落花
+  en: with spots before one's eyes
+- hanzi: 贼头狗脑
+  en: furtive
+- hanzi: 煞煞静
+  en: dead quiet
+- hanzi: 极喊
+  en: to scream
+- hanzi: 极出乌拉
+  en: frantic
+- hanzi: 撒尿
+  en: to pee
+- hanzi: 脚印
+  en: footprint
+- hanzi: 转身
+  en: to turn round
+- hanzi: 汗衫
+  en: vest
+- hanzi: 走来走去
+  en: to walk up and down
+- hanzi: 喊勿出
+  en: cannot shout
+- hanzi: 窗口
+  en: window
+- hanzi: 半夜三更
+  en: in the dead of night
+exercises:
+  translate:
+  - hanzi: 楼梯 浪 黑骨隆冬 ， 电筒 拿 好 。
+    en: It's pitch-dark on the stairs, take the torch.
+  - hanzi: 伊 吓 得 索索抖 ， 一 句 闲话 也 讲勿出 。
+    en: He was trembling all over and couldn't say a word.
+  - hanzi: 侬 走来走去 ， 看 得 我 头 也 大 了 ！
+    en: You're walking up and down so much that it makes me dizzy!
+  - hanzi: 半夜三更 ， 啥人 辣 敲 门 ？
+    en: Who's knocking at this time of night?
+  - hanzi: 覅 贼头狗脑 ， 要 拿 就 拿 ！
+    en: Don't be so furtive. If you want it, take it!
+  fill:
+  - hanzi: 听见 一 声 响 ， 我 心 ＿ 。
+    en: I heard a bang, and my heart was pounding.
+    answer: 别别跳
+  - hanzi: 早浪 六 点钟 ， 伊 ＿ 去 开 门 。
+    en: At six in the morning he went half asleep to open the door.
+    answer: 困痴懵懂
+  - hanzi: 屋里 ＿ ， 大家 侪 辣 写 字 。
+    en: The room was dead quiet, everyone was writing.
+    answer: 煞煞静
+  - hanzi: 雪 地浪 有 一 只[ʦᴀʔ55] 猫 个 ＿ 。
+    en: There were a cat's footprints in the snow.
+    answer: 脚印
+  - hanzi: 天 冷 得来 ， 大家 侪 ＿ 。
+    en: It was so cold that everyone walked with their heads drawn in.
+    answer: 跔头缩颈
+  say:
+  - hanzi: 覅 响 ！ 侬 听 ！
+    en: Quiet! Listen!
+  - hanzi: 快点 逃 ！
+    en: Run!
+  - hanzi: 原来 是 侬 啊 ！
+    en: So it was you!

@@ -20,7 +20,8 @@ def lesson_files(root):
     whose lesson N has the app id 100 + N."""
     root = pathlib.Path(root)
     return [(int(p.stem), p) for p in sorted((root / 'course/lessons').glob('[0-9][0-9][0-9].yaml'))] + \
-           [(100 + int(p.stem), p) for p in sorted((root / 'course/perfectionnement').glob('[0-9]*.yaml'))]
+           [(100 + int(p.stem), p) for p in sorted((root / 'course/perfectionnement').glob('[0-9]*.yaml'),
+                                                        key=lambda p: int(p.stem))]
 
 
 def split(src):

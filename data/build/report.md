@@ -1,8 +1,8 @@
 # Build report (2026-12-24)
 
-- lexicon: 96655 words · app dictionary: 8116 words · lessons: 170 · bridge: 220 characters
+- lexicon: 96850 words · app dictionary: 8542 words · lessons: 200 · bridge: 220 characters
 
-## composed (96)
+## composed (102)
 
 - 有名 → yeu-min (lesson 8 line 3)
 - 米饭 → mi-ve (lesson 8 line 7)
@@ -100,8 +100,14 @@
 - 廿七 → gnie-chiq (lesson 161 line 8)
 - 四十八 → sy-zeq-paq (lesson 165 line 15)
 - 九二 → cieu-gni (lesson 167 line 9)
+- 八五 → paq-ng (lesson 171 line 1)
+- 名气 → min-chi (lesson 185 line 24)
+- 一九二八 → iq-cieu-gni-paq (lesson 190 line 5)
+- 四十二 → sy-zeq-gni (lesson 190 line 5)
+- 一九六 → iq-cieu-loq (lesson 193 line 8)
+- 一百廿 → iq-paq-gnie (lesson 200 line 2)
 
-## no gloss (16)
+## no gloss (20)
 
 - 六七十 (lesson 104 line 9)
 - 两百五 (lesson 104 line 20)
@@ -109,7 +115,6 @@
 - 八十一 (lesson 122 line 11)
 - 三千 (lesson 123 line 15)
 - 五十八 (lesson 124 line 24)
-- 五百 (lesson 126 line 14)
 - 九十二 (lesson 128 line 22)
 - 六百 (lesson 133 line 4)
 - 三十六 (lesson 144 line 8)
@@ -119,22 +124,9 @@
 - 廿七 (lesson 161 line 8)
 - 四十八 (lesson 165 line 15)
 - 九二 (lesson 167 line 9)
-
-## stale audio (15)
-
-- lesson 107 line 16 (run tools/tts.py)
-- lesson 109 line 16 (run tools/tts.py)
-- lesson 113 line 16 (run tools/tts.py)
-- lesson 122 line 5 (run tools/tts.py)
-- lesson 122 line 14 (run tools/tts.py)
-- lesson 124 line 8 (run tools/tts.py)
-- lesson 124 line 22 (run tools/tts.py)
-- lesson 127 line 1 (run tools/tts.py)
-- lesson 127 line 9 (run tools/tts.py)
-- lesson 132 line 20 (run tools/tts.py)
-- lesson 134 line 21 (run tools/tts.py)
-- lesson 137 line 1 (run tools/tts.py)
-- lesson 137 line 29 (run tools/tts.py)
-- lesson 139 line 6 (run tools/tts.py)
-- lesson 145 line 22 (run tools/tts.py)
+- 八五 (lesson 171 line 1)
+- 一九二八 (lesson 190 line 5)
+- 四十二 (lesson 190 line 5)
+- 一九六 (lesson 193 line 8)
+- 一百廿 (lesson 200 line 2)
 

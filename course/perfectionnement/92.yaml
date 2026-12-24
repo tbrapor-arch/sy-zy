@@ -1,0 +1,245 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 92
+title:
+  en: A letter of thanks
+  hanzi: 费心
+genre: letter
+review: false
+setting: Late October. The residents' committee has found the money to print the little book. Sam writes to its chairwoman,
+  Mrs Gu, and the auntie has looked the letter over.
+dialogue:
+- n: 1
+  speaker: Sam
+  hanzi: 顾 主任 ， 侬 好 ！
+  en: Dear Mrs Gu,
+- n: 2
+  speaker: Sam
+  hanzi: 昨日 接着 侬 个 电话 ， 讲 印 书 个 钞票 批 下来 了 ， 我 开心 得 一 夜 呒没 困 好 。
+  en: When you telephoned yesterday to say that the money for the book had been granted, I was so happy that I hardly slept.
+- n: 3
+  speaker: Sam
+  hanzi: 搿 桩 事体 ， 侬 费心 了 。
+  en: You've gone to a great deal of trouble over this.
+- n: 4
+  speaker: Sam
+  hanzi: 我 晓得 ， 侬 为仔 阿拉 搿 本 小书 ， 区 里 跑 了 四 趟 ， 还 要 自家 出面 去 讲 。
+  en: I know that for the sake of our little book you went to the district office four times, and spoke up for it yourself.
+- n: 5
+  speaker: Sam
+  hanzi: 老娘舅 讲 ， 有 一 趟 人家 勿 大 相信 ， 问 ： “ 一 个 法国人 写 弄堂 ， 有介事 伐 ？ ”
+  en: 'The 老娘舅 tells me that once they weren''t convinced and asked: "A Frenchman writing about a lane? Is that really so?"'
+- n: 6
+  speaker: Sam
+  hanzi: 是 侬 帮 我 帮腔 ： “ 伊 字 写 得 比 阿拉 儿子 好 。 ”
+  en: 'It was you who took my part: "He writes a better hand than my son."'
+- n: 7
+  speaker: Sam
+  hanzi: 搿 句 闲话 ， 我 听 仔 ， 真个 过意勿去 。
+  en: When I heard that I was truly overwhelmed.
+- n: 8
+  speaker: Sam
+  hanzi: 上趟 侬 来 看 稿子 ， 正好 碰着 阿拉 五 个 人 辣 吵 一 个 字 ， 茶 也 呒没 倒 一 杯 ， 怠慢 侬 了 。
+  en: Last time, when you came to see the manuscript, you found five of us quarrelling over one character, and nobody even
+    poured you a cup of tea. We treated you badly.
+- n: 9
+  speaker: Sam
+  hanzi: 阿姨 讲 ， 下趟 侬 来 ， 伊 烧 蹄髈 赔礼 。
+  en: The auntie says that next time you come she'll make amends with a leg of pork.
+- n: 10
+  speaker: Sam
+  hanzi: 我 还有 两 桩 事体 ， 要 拜托 侬 。
+  en: I've two more things to ask of you.
+- n: 11
+  speaker: Sam
+  hanzi: 第 一 ， 印 几 本 。 我 本来 忸忸怩怩 ， 勿 敢 开口 ， 阿姨 叮嘱 我 ， 一定 要 讲 。
+  en: The first is the number of copies. I was too shy to mention it, but the auntie insisted that I must.
+- n: 12
+  speaker: Sam
+  hanzi: 弄堂 里 有 四十二 幢 房子 ， 一 家 一 本 ， 搬 出去 个 人家 也 要 寄 。 五百 本 ， 作兴 勿 够 。
+  en: There are forty-two houses in the lane. Each family should have one, and those who've moved away should get one by
+    post. Five hundred may not be enough.
+- n: 13
+  speaker: Sam
+  hanzi: 第 二 ， 书 浪 个 名字 。 侬 讲 要 写 “ 作者 ： Sam ” 。
+  en: 'The second is the name on the book. You suggested "Author: Sam".'
+- n: 14
+  speaker: Sam
+  hanzi: 名气 勿 名气 ， 我 无所谓 个 。 不过 写 我 一 个 人 ， 勿 对 。
+  en: Fame or no fame, that's all one to me. But my name alone would be wrong.
+- n: 15
+  speaker: Sam
+  hanzi: 字 是 我 写 个 ， 闲话 是 大家 讲 个 。 我 只 是 坐 辣 门口 ， 听 仔 四 年 。
+  en: I wrote the characters, but the words are everybody's. All I did was sit at the door and listen for four years.
+- n: 16
+  speaker: Sam
+  hanzi: 阿拉 商量 下来 ， 想 写 ： “ 弄堂 里 个 人 讲 ， Sam 记 。 ”
+  en: 'We talked it over and would like to put: "Told by the people of the lane, written down by Sam."'
+- n: 17
+  speaker: Sam
+  hanzi: 要是 规矩 勿 可以 ， 就 照 侬 个 意思 办 。
+  en: If the rules don't allow that, then let it be as you think best.
+- n: 18
+  speaker: Sam
+  hanzi: 稿子 十二月 初 交 拨 侬 。 里向 作兴 还有 错字 ， 老王 个 红笔 ， 阿拉 又 寻着 了 。
+  en: You'll have the manuscript at the beginning of December. There may still be mistakes in it; we've found Old Wang's
+    red pen again.
+- n: 19
+  speaker: Sam
+  hanzi: 添侬麻烦 了 。
+  en: I'm sorry to give you so much trouble.
+- n: 20
+  speaker: Sam
+  hanzi: 主任 ， 我 刚刚 来 个 辰光 ， 居委会 个 门 朝 南 朝 北 也 勿 晓得 。
+  en: When I first came here, Mrs Gu, I didn't even know which way the committee's door faced.
+- n: 21
+  speaker: Sam
+  hanzi: 登记 搿 日天 ， 侬 问 我 ： 蹲 几 个 号头 ？ 我 讲 ： 三 个 。
+  en: 'On the day I registered you asked me: "How many months are you staying?" "Three," I said.'
+- n: 22
+  speaker: Sam
+  hanzi: 侬 写 了 “ 三 个 月 ” ， 旁边 又 用 铅笔 写 了 一 个 小 字 ： “ 哦 。 ”
+  en: 'You wrote down "three months", and beside it, in pencil, you wrote one small word: "Oh."'
+- n: 23
+  speaker: Sam
+  hanzi: 搿个 “ 哦 ” ， 我 到 今朝 刚刚 看懂 。
+  en: 'That "Oh": only today do I understand it.'
+- n: 24
+  speaker: Sam
+  hanzi: 天 冷 了 ， 自家 当心 身体 。
+  en: It's getting cold. Look after yourself.
+- n: 25
+  speaker: Sam
+  hanzi: Sam ， 十月 廿八 号
+  en: Sam, 28 October
+notes:
+- ref: 3
+  topic: vocab
+  text: '费心 {费心} "to take trouble": 侬费心了 is the polite thanks for an effort.'
+- ref: 4
+  topic: vocab
+  text: 出面 {出面} "to come forward, to act in one's own name". 区 "district".
+- ref: 5
+  topic: vocab
+  text: 有介事 {有介事} "is it really so?", the opposite of 呒介事 (进修 10).
+- ref: 6
+  topic: vocab
+  text: 帮腔 {帮腔} "to back someone up in talk".
+- ref: 7
+  topic: vocab
+  text: 过意勿去 {过意勿去} "to feel that one has received too much".
+- ref: 8
+  topic: vocab
+  text: '怠慢 {怠慢} "to treat a guest with too little attention": the host says it of himself.'
+- ref: 9
+  topic: vocab
+  text: 赔礼 "to make amends".
+- ref: 10
+  topic: grammar
+  text: 'The body of a polite letter: thanks, apology, then 还有…要拜托侬 {拜托} for the request.'
+- ref: 11
+  topic: vocab
+  text: 忸忸怩怩 {忸忸怩怩} "bashful, coy". 叮嘱 {叮嘱} "to urge, to impress upon".
+- ref: 14
+  topic: vocab
+  text: '无所谓 {无所谓} "it doesn''t matter to me". 名气勿名气: noun + 勿 + noun, "fame or no fame" (迷信勿迷信 进修 33).'
+- ref: 16
+  topic: vocab
+  text: '商量下来 "after talking it over": 下来 for the outcome.'
+- ref: 17
+  topic: grammar
+  text: '照侬个意思办 "let it be done as you think": a request ends by giving the other person the last word.'
+- ref: 19
+  topic: vocab
+  text: '添侬麻烦 {添侬麻烦} "I''m giving you trouble": the closing formula.'
+- ref: 21
+  topic: culture
+  text: Foreigners must register their address. Sam came for three months (lesson 99 tells how he stayed).
+- ref: 25
+  topic: culture
+  text: A date without a year is enough between neighbours.
+new_words:
+- hanzi: 费心
+  en: to take trouble
+- hanzi: 过意勿去
+  en: overwhelmed (by kindness)
+- hanzi: 拜托
+  en: to ask a favour
+- hanzi: 怠慢
+  en: to neglect (a guest)
+- hanzi: 无所谓
+  en: indifferent
+- hanzi: 有介事
+  en: really so
+- hanzi: 帮腔
+  en: to back someone up
+- hanzi: 忸忸怩怩
+  en: bashful
+- hanzi: 叮嘱
+  en: to urge
+- hanzi: 添侬麻烦
+  en: to give you trouble
+- hanzi: 出面
+  en: to come forward
+- hanzi: 顾
+  en: Gu
+- hanzi: 批
+  en: to grant
+- hanzi: 区
+  en: district
+- hanzi: 稿子
+  en: manuscript
+- hanzi: 赔礼
+  en: to make amends
+- hanzi: 作者
+  en: author
+- hanzi: 五百
+  en: five hundred
+- hanzi: 登记
+  en: to register
+- hanzi: 铅笔
+  en: pencil
+- hanzi: 哦
+  en: oh
+- hanzi: 十二月
+  en: December
+- hanzi: 十月
+  en: October
+- hanzi: 初
+  en: beginning (of a month)
+- hanzi: 看懂
+  en: to understand (by reading)
+exercises:
+  translate:
+  - hanzi: 搿 桩 事体 ， 侬 费心 了 ， 谢谢 侬 ！
+    en: You've gone to such trouble over this. Thank you!
+  - hanzi: 侬 介 客气 ， 我 真个 过意勿去 。
+    en: You're so kind that I'm quite overwhelmed.
+  - hanzi: 今朝 呒没 啥 小菜 ， 怠慢 了 。
+    en: There's not much to eat today, I'm a poor host.
+  - hanzi: 去 勿 去 ， 我 无所谓 个 。
+    en: Go or don't go, it's all the same to me.
+  - hanzi: 我 有 一 桩 事体 ， 要 拜托 侬 。
+    en: There's something I should like to ask of you.
+  fill:
+  - hanzi: 人家 讲 侬 要 结婚 了 ， ＿ 伐 ？
+    en: They say you're getting married. Is it so?
+    answer: 有介事
+  - hanzi: 小姑娘 ＿ ， 立 辣 门口 勿 肯 进来 。
+    en: The girl's bashful and stands at the door and won't come in.
+    answer: 忸忸怩怩
+  - hanzi: 出 门 个 辰光 ， 姆妈 ＿ 我 三 遍 ： 路 浪 当心 ！
+    en: 'When I left, my mother urged me three times: take care on the way!'
+    answer: 叮嘱
+  - hanzi: 伊拉 两家头 吵 相骂 ， 侬 覅 帮 啥人 ＿ 。
+    en: When those two quarrel, don't take anyone's side.
+    answer: 帮腔
+  - hanzi: 主任 自家 ＿ 去 讲 ， 事体 就 办 好 了 。
+    en: The director went and spoke up herself, and it was settled.
+    answer: 出面
+  say:
+  - hanzi: 第 二 桩 事体 呢 ？
+    en: And the second thing?
+  - hanzi: 照 侬 个 意思 办 。
+    en: Let it be as you think best.
+  - hanzi: 侬 费心 了 ！
+    en: You've gone to a lot of trouble!

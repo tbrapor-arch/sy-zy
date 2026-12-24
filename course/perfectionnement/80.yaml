@@ -1,0 +1,254 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 80
+title:
+  en: The great argument
+  hanzi: 五斤吼六斤
+genre: play
+review: false
+setting: A Sunday afternoon at the end of July, thirty-seven degrees. Two cars have met nose to nose in the lane. Behind
+  each wheel sits a man who has all the time in the world and no reverse gear.
+dialogue:
+- n: 1
+  speaker: 男人
+  hanzi: 侬 倒 出去 呀 ！ 我 先 进来 个 ！
+  en: Back out, will you! I was in here first!
+- n: 2
+  speaker: 小伙子
+  hanzi: 侬 先 进来 ？ 我 住 辣 搿搭 个 ！ 侬 倒 ！
+  en: You were first? I live here! You back out!
+- n: 3
+  speaker: 男人
+  hanzi: 住 辣 搿搭 稀奇 点 啥 ！ 弄堂 是 侬 屋里 开 个 啊 ？
+  en: So you live here, big deal! Does the lane belong to your family?
+- n: 4
+  speaker: 小伙子
+  hanzi: 侬 眼睛 弹 点 啥 ！ 当 我 怕 侬 啊 ？
+  en: What are you glaring at! Think I'm afraid of you?
+- n: 5
+  speaker: Text
+  hanzi: 两 部 车子 一道 揿 喇叭 。 楼浪 窗门 一 扇 一 扇 开开来 。
+  en: Both cars hoot at once. Upstairs one window after another opens.
+- n: 6
+  speaker: 阿姨
+  hanzi: 喔唷 ， 吵 得来 ！ 天 介 热 ， 肝火 介 旺 ！
+  en: Goodness, what a racket! So hot out, and such hot tempers!
+- n: 7
+  speaker: 外孙
+  hanzi: 外婆 ， 有得 看 了 ！ 我 去 掇 凳子 ！
+  en: There's something to see, Grandma! I'll fetch a stool!
+- n: 8
+  speaker: 男人
+  hanzi: （ 下 车 ， 板面孔 ） 侬 再 揿 一 记 看看 ！
+  en: (getting out, stony-faced) Hoot once more and see what happens!
+- n: 9
+  speaker: 小伙子
+  hanzi: （ 也 下 车 ， 袖子管 一 卷 ） 揿 了 哪能 ？ ！ 侬 狠三狠四 做啥 ！
+  en: (getting out too, rolling up his sleeves) So what if I do?! Who do you think you're bullying!
+- n: 10
+  speaker: 男人
+  hanzi: 侬 覅 揎拳捋臂 ， 我 当 过 兵 个 ！
+  en: Don't you shake your fists, I was in the army!
+- n: 11
+  speaker: 小伙子
+  hanzi: 当 过 兵 就 好 强凶霸道 啊 ？
+  en: And that gives you the right to push people around?
+- n: 12
+  speaker: 老娘舅
+  hanzi: 哎 哎 哎 ！ 讲 归 讲 ， 覅 动手动脚 ！ 五斤吼六斤 ， 像 啥 样子 ！
+  en: 'Now, now, now! Talk if you like, but keep your hands down! Five pounds roaring at six: what a sight!'
+- n: 13
+  speaker: 男人
+  hanzi: 老伯伯 ， 侬 评 评 看 ， 啥人 勿 讲 道理 ？
+  en: 'You be the judge, sir: who''s being unreasonable?'
+- n: 14
+  speaker: 小伙子
+  hanzi: 对 ， 侬 评 ！
+  en: Yes, you judge!
+- n: 15
+  speaker: 老娘舅
+  hanzi: 我 看 ， 㑚 两 个 人 侪 勿 是 坏 人 ， 就是 有 眼 吼势 。 今朝 礼拜天 ， 本来 想 困 中觉 ， 对 伐 ？
+  en: As I see it, neither of you is a bad man. You're just out of sorts. It's Sunday, and you'd wanted a nap, right?
+- n: 16
+  speaker: 男人
+  hanzi: …… 我 是 来 看 丈姆娘 个 。 西瓜 还 辣 车子 里 ， 要 热煞 了 。
+  en: …I've come to see my mother-in-law. There's a watermelon in the car, and it's cooking.
+- n: 17
+  speaker: 小伙子
+  hanzi: …… 我 老婆 要 养 了 ， 我 要 去 医院 拿 单子 。
+  en: …My wife's about to have a baby. I've got to fetch a paper from the hospital.
+- n: 18
+  speaker: 老娘舅
+  hanzi: 侬 看 ， 侪 是 好 事体 ， 哪能 吵 起来 个 ？
+  en: 'You see: both are happy errands. How did you come to quarrel?'
+- n: 19
+  speaker: 小伙子
+  hanzi: 伊 先 光火 个 ！
+  en: He lost his temper first!
+- n: 20
+  speaker: 男人
+  hanzi: 侬 先 揿 喇叭 个 ！
+  en: You hooted first!
+- n: 21
+  speaker: 阿姨
+  hanzi: 乃 又 来 了 。 天亮 也 吵勿好 。
+  en: There they go again. They won't have finished by morning.
+- n: 22
+  speaker: Text
+  hanzi: 老王 从 屋里 出来 ， 一声勿响 ， 拿 一 只[ʦᴀʔ55] 小 台子 朝 两 部 车子 当中 一 摆 ， 棋盘 摊开来 。
+  en: Old Wang comes out of his flat without a word, puts a little table between the two cars, and unfolds a chessboard.
+- n: 23
+  speaker: 老王
+  hanzi: 㑚 慢慢叫 吵 ， 勿 急 。 Sam ， 来 ， 阿拉 着 一 盘 。
+  en: Take your time, there's no hurry. Come on, Sam, let's have a game.
+- n: 24
+  speaker: 男人
+  hanzi: 老伯伯 ！ 侬 坐 辣 搿搭 ， 我 哪能 开 ？ ！
+  en: Sir! How can I drive with you sitting there?!
+- n: 25
+  speaker: 老王
+  hanzi: 侬 反正 勿 开 呀 。 …… 将军 ！
+  en: You're not driving anyway. …Check!
+- n: 26
+  speaker: Text
+  hanzi: 楼浪 笑 起来 了 。 两 个 男人 侬 看看 我 ， 我 看看 侬 ， 自家 也 笑 了 。
+  en: Laughter from the windows. The two men look at each other, and can't help laughing too.
+- n: 27
+  speaker: 小伙子
+  hanzi: …… 算 了 算 了 ， 拉倒 ！ 我 倒 出去 。 侬 西瓜 要紧 。
+  en: …All right, all right, forget it! I'll back out. Your melon can't wait.
+- n: 28
+  speaker: 男人
+  hanzi: 哪能 好 叫 侬 倒 ！ 养 小囡 要紧 ！ 我 来 ， 我 来 ！
+  en: I can't let you do that! The baby comes first! Let me, let me!
+- n: 29
+  speaker: 小伙子
+  hanzi: 我 来 ！ 我 熟 ！
+  en: No, me! I know the place!
+- n: 30
+  speaker: 男人
+  hanzi: 我 来 ！ 我 技术 好 ！
+  en: No, me! I'm the better driver!
+- n: 31
+  speaker: 阿姨
+  hanzi: …… 乃 又 要 吵 了 。
+  en: …Now they'll quarrel about that.
+notes:
+- ref: 1
+  topic: grammar
+  text: '倒 "to reverse". 我先进来个: 个 insists on the fact.'
+- ref: 3
+  topic: grammar
+  text: '稀奇点啥 "what''s so special about it?"; 眼睛弹点啥 (line 4) "what are you glaring for?": verb or adjective + 点啥 (进修 51).'
+- ref: 6
+  topic: vocab
+  text: '肝火旺 "with a hot liver": 肝火 {肝火} "quick temper".'
+- ref: 8
+  topic: vocab
+  text: '板面孔 {板面孔} "to put on a stony face". 再揿一记看看 is a threat: "try it!".'
+- ref: 9
+  topic: vocab
+  text: 狠三狠四 {狠三狠四} "in a bullying manner".
+- ref: 10
+  topic: vocab
+  text: 揎拳捋臂 {揎拳捋臂} "to roll up one's sleeves for a fight".
+- ref: 11
+  topic: vocab
+  text: 强凶霸道 {强凶霸道} "to ride roughshod over others".
+- ref: 12
+  topic: vocab
+  text: '五斤吼六斤 {五斤吼六斤}: a lightweight roars at a heavier one. Nobody is dangerous.'
+- ref: 12
+  topic: grammar
+  text: '讲归讲，覅动手: X归X, "X is all very well, but…".'
+- ref: 15
+  topic: vocab
+  text: '吼势 {吼势} "out of sorts, in a bad mood": of a person or a sultry day.'
+- ref: 17
+  topic: vocab
+  text: 养 (进修 52) for giving birth. 单子 "form".
+- ref: 19
+  topic: vocab
+  text: 光火 {光火} "to lose one's temper" (火冒 进修 40).
+- ref: 21
+  topic: grammar
+  text: '吵勿好 "won''t get finished quarrelling": 好 for finishing (进修 9).'
+- ref: 25
+  topic: vocab
+  text: '将军 "check!": literally "general".'
+- ref: 27
+  topic: vocab
+  text: 拉倒 {拉倒} "forget it, let's leave it".
+new_words:
+- hanzi: 五斤吼六斤
+  en: to bellow at each other
+- hanzi: 揎拳捋臂
+  en: to roll up one's sleeves
+- hanzi: 板面孔
+  en: to look stony
+- hanzi: 狠三狠四
+  en: in a bullying manner
+- hanzi: 强凶霸道
+  en: high-handed
+- hanzi: 吼势
+  en: out of sorts
+- hanzi: 光火
+  en: to lose one's temper
+- hanzi: 肝火
+  en: quick temper
+- hanzi: 拉倒
+  en: forget it
+- hanzi: 旺
+  en: (of fire) strong
+- hanzi: 吵勿好
+  en: never finish quarrelling
+- hanzi: 棋盘
+  en: chessboard
+- hanzi: 摊开来
+  en: to unfold
+- hanzi: 将军
+  en: check!
+- hanzi: 老婆
+  en: wife
+- hanzi: 兵
+  en: soldier
+- hanzi: 归
+  en: (X归X) as for X
+- hanzi: 稀奇
+  en: special
+- hanzi: 车
+  en: vehicle
+exercises:
+  translate:
+  - hanzi: 有 闲话 好好叫 讲 ， 覅 五斤吼六斤 ！
+    en: Talk it over properly, don't bellow!
+  - hanzi: 天 忒 热 ， 大家 侪 有 眼 吼势 。
+    en: It's too hot, and everyone's a bit out of sorts.
+  - hanzi: 侬 狠三狠四 做啥 ？ 我 又 勿 怕 侬 ！
+    en: Who are you trying to bully? I'm not afraid of you!
+  - hanzi: 讲 归 讲 ， 覅 动手动脚 。
+    en: Talk if you like, but keep your hands down.
+  - hanzi: 算 了 ， 拉倒 ， 我 来 倒 出去 。
+    en: All right, forget it, I'll back out.
+  fill:
+  - hanzi: 阿姐 ＿ ， 一 日天 勿 搭 我 讲 闲话 。
+    en: My sister put on a stony face and didn't speak to me all day.
+    answer: 板面孔
+  - hanzi: 小囡 又 迟到 ， 老师 ＿ 了 。
+    en: The child was late again, and the teacher lost her temper.
+    answer: 光火
+  - hanzi: 侬 去 也 好 ， 勿 去 也 好 ， ＿ 我 要 去 个 。
+    en: 'Go or don''t go: I''m going anyway.'
+    answer: 反正
+  - hanzi: 吃 点 绿豆汤 ， 降[kɑ̃34] 降[kɑ̃34] ＿ 。
+    en: Have some mung bean soup to cool your temper.
+    answer: 肝火
+  - hanzi: 爷叔 开 车子 ＿ 好 ， 地方 再 小 也 停 得 进 。
+    en: 'Uncle''s a skilful driver: he can park in the smallest space.'
+    answer: 技术
+  say:
+  - hanzi: 伊 先 动手 个 ！
+    en: He started the fight!
+  - hanzi: 侬 评 评 看 ！
+    en: You be the judge!
+  - hanzi: 像 啥 样子 ！
+    en: What a sight!

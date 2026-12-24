@@ -1,0 +1,216 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 94
+title:
+  en: Lucky that…
+  hanzi: 亏得
+genre: story
+review: false
+setting: 'Mid-November. Sam''s first attempt at a lane story of the old kind: a whole page built round one word. It goes
+  back to the September morning when he first stood in the gateway.'
+dialogue:
+- n: 1
+  speaker: Sam
+  hanzi: “ 亏得 ” ， 是 上海人 日日 讲 个 一 个 词 。
+  en: 亏得 is a word that Shanghai people say every day.
+- n: 2
+  speaker: Sam
+  hanzi: 落雨 了 ， 袋袋 里 有 伞 ， 讲 ： “ 亏得 带 了 ！ ” 车子 开 了 ， 后头 还有 一 部 ， 讲 ： “ 亏得 ！ ”
+  en: 'It rains and you''ve an umbrella in your bag: "亏得, I brought it!" The bus leaves and there''s another behind: "亏得!"'
+- n: 3
+  speaker: Sam
+  hanzi: 本来 要 出毛病 ， 结果 呒没 出 ， 就 叫 “ 亏得 ” 。
+  en: When things were about to go wrong and didn't, that's 亏得.
+- n: 4
+  speaker: Sam
+  hanzi: 我 要 讲 个 “ 亏得 ” ， 两样 眼 。 我 搿 趟 ， 毛病 是 真个 出 了 。
+  en: The 亏得 I want to tell of is a bit different. In my case things really did go wrong.
+- n: 5
+  speaker: Sam
+  hanzi: 四 年 前头 个 九月 ， 早浪 七 点钟 。 我 拖 仔 一 只[ʦᴀʔ55] 箱子 ， 寻 我 租 个 房子 。
+  en: Four years ago, in September, seven in the morning. I was dragging a suitcase and looking for the room I'd rented.
+- n: 6
+  speaker: Sam
+  hanzi: 中介 讲 好 辣 弄堂 口 等 我 ， 人 呒没 来 ， 电话 也 勿 接 。
+  en: The agent was to meet me in the gateway. He wasn't there, and didn't answer his phone.
+- n: 7
+  speaker: Sam
+  hanzi: 我 心里 想 ， 搿 种 场面 ， 真 尴里勿尴尬 。 索性 叫 部 出租车 ， 去 住 酒店 。
+  en: What an awkward spot to be in, I thought. I might as well call a taxi and go to a hotel.
+- n: 8
+  speaker: Sam
+  hanzi: 我 拉 起 箱子 ， 转身 就 走 。 走 了 三 步 ， “ 咔 ” 一 声 ， 轮盘 落脱 了 。
+  en: 'I picked up my case, turned round and walked off. After three steps, crack: a wheel had come off.'
+- n: 9
+  speaker: Sam
+  hanzi: 轮盘 滚 呀 滚 ， 滚 进 弄堂 ， 滚 到 一 只[ʦᴀʔ55] 矮凳 旁边 ， 停 了 。
+  en: It rolled and rolled, into the lane, up to a low stool, and there it stopped.
+- n: 10
+  speaker: Sam
+  hanzi: 矮凳 只 有 三 只[ʦᴀʔ55] 脚 ， 靠 辣 墙头 浪 。 高头 坐 了 一 个 阿姨 ， 辣 拣 菜 。
+  en: The stool had only three legs and leaned against the wall. On it sat a woman cleaning vegetables.
+- n: 11
+  speaker: Sam
+  hanzi: 伊 拿 轮盘 拾 起来 ， 看 看 轮盘 ， 看 看 箱子 ， 再 看 看 我 。
+  en: She picked up the wheel, looked at it, looked at the case, and looked at me.
+- n: 12
+  speaker: Sam
+  hanzi: 书 浪 学 个 中文 ， 我 当时 侪 吓 光 了 ， 只 剩 三 句 。
+  en: The Chinese that I'd learnt from books had been frightened out of me. At that moment I had three sentences left.
+- n: 13
+  speaker: Sam
+  hanzi: 伊 讲 了 两 个 字 。
+  en: She said two syllables.
+- n: 14
+  speaker: Sam
+  hanzi: 搿 两 个 字 ， 书 浪 呒没 ， 录音 里 也 呒没 。 我 勿 懂 ， 不过 我 记认 得 牢 ： 伊 个 面孔 ， 是 笑 个 。
+  en: 'They weren''t in my book, and they weren''t on my recordings. I didn''t understand them, but one thing I marked:
+    her face was smiling.'
+- n: 15
+  speaker: Sam
+  hanzi: 我 跟 仔 伊 讲 了 一 遍 。 伊 笑 得 更加 结棍 了 。
+  en: I said them after her. She laughed all the harder.
+- n: 16
+  speaker: Sam
+  hanzi: 后首来 个 事体 ， 㑚 侪 晓得 了 。 中介 来 了 ， 箱子 是 老王 修 个 ， 我 蹲 了 四 年 。
+  en: The rest you all know. The agent came, Old Wang mended the case, and I stayed for four years.
+- n: 17
+  speaker: Sam
+  hanzi: 我 日日 走 过 弄堂 口 ， 日日 想 ： 亏得 。
+  en: 'Every day I walk through the gateway, and every day I think: 亏得.'
+- n: 18
+  speaker: Sam
+  hanzi: 亏得 中介 迟到 。 亏得 电话 勿 通 。 亏得 搿 只[ʦᴀʔ55] 箱子 ， 是 便宜货 。
+  en: Lucky that the agent was late. Lucky that he didn't answer. Lucky that the case was a cheap one.
+- n: 19
+  speaker: Sam
+  hanzi: 要是 轮盘 勿 落脱 ， 我 就 住 酒店 去 了 ， 三 个 号头 以后 转 法国 ， 上海 闲话 一 句 也 勿 会得 。
+  en: If the wheel hadn't come off I'd have gone to a hotel, and three months later back to France, without a word of Shanghainese.
+- n: 20
+  speaker: Sam
+  hanzi: 所以 我 拨 “ 亏得 ” 再 加 一 个 意思 ： 毛病 出 得 来得正好 。
+  en: 'And so I add one more meaning to 亏得: when things go wrong at just the right moment.'
+- n: 21
+  speaker: Sam
+  hanzi: 轮盘 我 到 今朝 还 囥 辣海 。 老王 换 了 一 只[ʦᴀʔ55] 新 个 ， 旧 个 ， 我 问 伊 讨 来 了 。
+  en: I still have the wheel. Old Wang put on a new one, and I asked him for the old.
+- n: 22
+  speaker: Sam
+  hanzi: 搿 两 个 字 是 啥 ， 我 勿 讲 。 卖 一 只[ʦᴀʔ55] 关子 ， 着末脚 一 页 再 讲 。
+  en: I shan't say what the two syllables were. I'll keep you guessing until the last page.
+- n: 23
+  speaker: Sam
+  hanzi: 不过 弄堂 里 个 人 ， 勿 用 猜 。
+  en: Though the people of the lane needn't guess.
+notes:
+- ref: 1
+  topic: grammar
+  text: '亏得 "luckily, thanks to the fact that" (进修 32) stands before the whole sentence. The story follows the plan of the
+    lane stories: a word, what it means, a scene, a turn, and back to the word.'
+- ref: 3
+  topic: vocab
+  text: 出毛病 {出毛病} "to go wrong, to break down".
+- ref: 5
+  topic: culture
+  text: 'Lesson 1: 侬是新来个伐?'
+- ref: 6
+  topic: vocab
+  text: 中介 "agent".
+- ref: 7
+  topic: vocab
+  text: 尴里勿尴尬 {尴里勿尴尬} "in an awkward position, neither one thing nor the other" (R12).
+- ref: 8
+  topic: vocab
+  text: 轮盘 "wheel".
+- ref: 10
+  topic: culture
+  text: 'The three-legged stool: 进修 57 and 58.'
+- ref: 11
+  topic: vocab
+  text: 拾起来 "to pick up".
+- ref: 13
+  topic: grammar
+  text: 'A short sentence of its own: the reader is made to wait.'
+- ref: 14
+  topic: vocab
+  text: 记认 {记认} "a mark by which one knows a thing again"; as a verb, "to mark".
+- ref: 18
+  topic: grammar
+  text: '亏得 three times over: each piece of bad luck is counted as luck.'
+- ref: 19
+  topic: grammar
+  text: '要是勿…, 就…了: what would have happened.'
+- ref: 20
+  topic: vocab
+  text: 来得正好 {来得正好} "to come at just the right moment".
+- ref: 21
+  topic: vocab
+  text: 讨 "to ask for" (讨新妇 进修 5).
+- ref: 22
+  topic: vocab
+  text: '关子 {关子} "the suspense in a story": 卖关子 (进修 44).'
+new_words:
+- hanzi: 出毛病
+  en: to go wrong
+- hanzi: 尴里勿尴尬
+  en: in an awkward position
+- hanzi: 记认
+  en: to mark, to know again
+- hanzi: 来得正好
+  en: at just the right moment
+- hanzi: 关子
+  en: suspense
+- hanzi: 中介
+  en: agent
+- hanzi: 场面
+  en: scene
+- hanzi: 出租车
+  en: taxi
+- hanzi: 咔
+  en: crack!
+- hanzi: 轮盘
+  en: wheel
+- hanzi: 拾
+  en: to pick up
+- hanzi: 中文
+  en: Chinese
+- hanzi: 便宜货
+  en: cheap goods
+- hanzi: 猜
+  en: to guess
+- hanzi: 通
+  en: to get through
+exercises:
+  translate:
+  - hanzi: 亏得 侬 来 了 ， 我 一家头 搬 勿 动 。
+    en: Lucky you came, I can't move it by myself.
+  - hanzi: 空调 又 出毛病 了 ， 要 请 师傅 来 看 。
+    en: The air conditioner's gone wrong again, we'll have to call the repairman.
+  - hanzi: 侬 来得正好 ， 阿拉 要 吃 饭 了 。
+    en: You've come at just the right moment, we're about to eat.
+  - hanzi: 侬 覅 卖 关子 ， 快点 讲 ！
+    en: Don't keep us guessing, tell us!
+  - hanzi: 去 也 勿 好 ， 勿 去 也 勿 好 ， 真 尴里勿尴尬 。
+    en: 'Going''s wrong, and not going''s wrong: what an awkward position.'
+  fill:
+  - hanzi: 球 ＿ 到 床 下头 去 了 。
+    en: The ball's rolled under the bed.
+    answer: 滚
+  - hanzi: 箱子 个 ＿ 坏脱 了 ， 只好 拎 。
+    en: The case has a broken wheel, so you'll have to carry it.
+    answer: 轮盘
+  - hanzi: 地浪 有 一 只[ʦᴀʔ55] 皮夹子 ， 伊 ＿ 起来 ， 交 拨 警察 。
+    en: There was a wallet on the ground. He picked it up and gave it to the police.
+    answer: 拾
+  - hanzi: 天 要 落雨 ， ＿ 带 了 伞 。
+    en: 'It''s going to rain: lucky I''ve brought an umbrella.'
+    answer: 亏得
+  - hanzi: 小囡 问 外婆 ＿ 糖 吃 。
+    en: The child asks Grandma for a sweet.
+    answer: 讨
+  say:
+  - hanzi: 亏得 带 了 ！
+    en: Lucky I brought it!
+  - hanzi: 着末脚 再 讲 。
+    en: I'll tell you at the end.
+  - hanzi: 勿 用 猜 ！
+    en: You needn't guess!

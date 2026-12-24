@@ -1,0 +1,192 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 77
+title:
+  en: Her own voice
+  hanzi: 听 录音
+genre: review
+review: true
+setting: The Dragon Boat Festival, at the grandmother's in Songjiang. The rain has just stopped. Xiao Lin has brought twelve
+  lines of writing, Xiao Li's father the old recorder, and Sam a bag of rice dumplings.
+dialogue:
+- n: 1
+  speaker: 小林
+  hanzi: 阿娘 ， 阿拉 来 了 ！ 粽子 阿曾 吃 ？
+  en: Here we are, Granny! 粽子阿曾吃?
+- n: 2
+  speaker: 阿娘
+  hanzi: 喔唷 ！ 侬 哪能 会得 讲 搿 种 闲话 ？ 搿 是 我 姆妈 讲 个 呀 ！ 勿曾 吃 ， 等 㑚 哉 。
+  en: Goodness, where did you learn to talk like that? That's how my mother spoke! I haven't. I've been waiting for you.
+- n: 3
+  speaker: Sam
+  hanzi: 阿娘 ， 外头 侪 是 水荡 ， 我 套鞋 脱 辣 门口 。
+  en: The place is full of puddles, Granny. I've left my boots at the door.
+- n: 4
+  speaker: 阿娘
+  hanzi: 小法国 啊 ！ 侬 瘦 了 …… 勿 对 ， 侬 胖 了 ， 雪白滚壮 ！
+  en: 'Little Frenchman! You''re thinner… No, you''re fatter: white and plump!'
+- n: 5
+  speaker: 小李
+  hanzi: 哈哈 ！ 阿娘 ， 侬 坐 坐 好 ， 阿拉 有 一 样 物事 放 拨 侬 听 。
+  en: Ha ha! Sit comfortably, Granny. We've something to play to you.
+- n: 6
+  speaker: 阿娘
+  hanzi: 放 啥 ？ 沪剧 啊 ？
+  en: What is it? An opera?
+- n: 7
+  speaker: 小李爷
+  hanzi: 姆妈 ， 勿 是 沪剧 。 侬 听 仔 就 晓得 。
+  en: It isn't an opera, Mother. You'll know when you hear it.
+- n: 8
+  speaker: 录音
+  hanzi: …… 我 大清老早 起来 ， 先 生 煤炉 。 自来火 潮脱 仔 ， 划[ɦuᴀʔ12] 三 根 也 划勿着 。
+  en: …I get up at crack of dawn and light the stove first. The matches had got damp. I struck three and not one would light.
+- n: 9
+  speaker: 阿娘
+  hanzi: 搿个 老太 是 啥人 ？ 声音 介 年纪 轻 。
+  en: Who's that old woman? She has such a young voice.
+- n: 10
+  speaker: 小李爷
+  hanzi: 姆妈 ， 是 侬 呀 。 八五 年 。
+  en: It's you, Mother. 1985.
+- n: 11
+  speaker: 阿娘
+  hanzi: 是 我 啊 ？ …… 潮脱 仔 ， 是 个 ， 搿 日天 落 长脚雨 。
+  en: Me? …Damp, that's right. It was a long-legged rain that day.
+- n: 12
+  speaker: 小林
+  hanzi: 阿娘 ， 侬 讲 “ 天亮 哉 ” ， 我 侪 写 下来 了 。 侬 看 ， 十二 行 。
+  en: You say 天亮哉, Granny. I've written it all down. Look, twelve lines.
+- n: 13
+  speaker: 阿娘
+  hanzi: 我 勿 认得 字 个 。 侬 读 拨 我 听 。
+  en: I can't read. Read it to me.
+- n: 14
+  speaker: 小林
+  hanzi: “ 日里向 末 ， 垃拉 厂 里 做 生活 。 黄昏头 转来 ， 还 要 汏 衣裳 。 ”
+  en: '"In the daytime I''m at the factory. When I get home at dusk there''s the washing."'
+- n: 15
+  speaker: 阿娘
+  hanzi: 读 得 准 ！ 比 小李 准 ！ 小李 讲 “ 伲 ” 也 勿 会得 讲 。
+  en: You read it perfectly! Better than Xiao Li! He can't even say 伲.
+- n: 16
+  speaker: 小李
+  hanzi: 我 会得 讲 个 ！ 伲 阿娘 ， 邪气 好 ！
+  en: I can! 伲阿娘，邪气好!
+- n: 17
+  speaker: 阿娘
+  hanzi: 嘴巴 倒 甜 ！
+  en: What a flatterer!
+- n: 18
+  speaker: 录音
+  hanzi: 㑚 爹爹 末 ， 熬辛吃苦 三十 年 ， 一 句 闲话 也 呒没 。
+  en: As for your father, he's worked himself hard for thirty years without a word.
+- n: 19
+  speaker: Text
+  hanzi: 阿娘 勿 笑 了 。 伊 手 摆 辣 台子 浪 ， 一 动 也 勿 动 。
+  en: The grandmother's stopped smiling. Her hands lie on the table and don't move.
+- n: 20
+  speaker: 小李爷
+  hanzi: 姆妈 ， 要 停 伐 ？
+  en: Shall I stop it, Mother?
+- n: 21
+  speaker: 阿娘
+  hanzi: 覅 停 。
+  en: Don't stop.
+- n: 22
+  speaker: 老爹
+  hanzi: 饭 好 哉 ， 来 吃 饭 ！
+  en: Dinner's ready, come and eat!
+- n: 23
+  speaker: 阿娘
+  hanzi: …… 来 哉 。
+  en: …Coming.
+- n: 24
+  speaker: Text
+  hanzi: 呒没 人 讲 闲话 。 外头 出 太阳 了 ， 水荡 里 亮晶晶 。
+  en: Nobody speaks. Outside the sun's come out, and the puddles sparkle.
+- n: 25
+  speaker: 阿娘
+  hanzi: 伊 就 讲 搿 句 闲话 ， 日日 讲 ， 讲 了 五十 年 。 我 当仔 再 也 听 勿 着 了 。
+  en: That was the only thing he ever said, every day, for fifty years. I thought I'd never hear it again.
+- n: 26
+  speaker: 阿娘
+  hanzi: 小林 ， 搿 句 侬 阿曾 写 ？
+  en: Xiao Lin, have you written that one down?
+- n: 27
+  speaker: 小林
+  hanzi: 写 了 ， 阿娘 。 写 辣 着末脚 。
+  en: I have, Granny. It's at the end.
+- n: 28
+  speaker: 阿娘
+  hanzi: 好 。 …… 粽子 热 辣海 ， 大家 来 吃 ！
+  en: Good. …The dumplings are hot. Come and eat, all of you!
+notes:
+- ref: 1
+  topic: grammar
+  text: '阿曾吃 (进修 74): Xiao Lin has learnt it for the occasion.'
+- ref: 2
+  topic: grammar
+  text: '勿曾吃，等㑚哉: the old answer to the old question, with 哉 at the end (进修 71).'
+- ref: 4
+  topic: vocab
+  text: 雪白滚壮 (进修 75), otherwise said of babies.
+- ref: 9
+  topic: culture
+  text: 'She doesn''t know her own voice: she was fifty then.'
+- ref: 11
+  topic: vocab
+  text: 长脚雨 (进修 76).
+- ref: 13
+  topic: vocab
+  text: '勿认得字 "cannot read": many women of her age never went to school.'
+- ref: 15
+  topic: vocab
+  text: 伲 (进修 72).
+- ref: 16
+  topic: vocab
+  text: 邪气 (进修 75).
+- ref: 23
+  topic: grammar
+  text: '来哉: she gives the answer that she gave on the tape.'
+- ref: 25
+  topic: grammar
+  text: '再也听勿着 "will never hear again": 再也 + a negative (进修 18).'
+- ref: 26
+  topic: grammar
+  text: 侬阿曾写? "have you written it?".
+new_words: []
+exercises:
+  translate:
+  - hanzi: 小菜 侪 热 辣海 ， 大家 来 吃 ！
+    en: The food's hot. Come and eat, everyone!
+  - hanzi: 侬 听 仔 就 晓得 是 啥人 。
+    en: You'll know who it is when you hear it.
+  - hanzi: 外婆 勿 认得 字 ， 我 读 拨 伊 听 。
+    en: Grandma can't read, so I read to her.
+  - hanzi: 我 当仔 再 也 看勿见 伊 了 。
+    en: I thought I'd never see him again.
+  - hanzi: 长脚雨 停 了 ， 出 太阳 了 。
+    en: The long rain's stopped, and the sun's come out.
+  fill:
+  - hanzi: 阿娘 从前 ＿ 就 起来 ， 夜里 十 点钟 再 困 。
+    en: Granny used to get up at crack of dawn and go to bed at ten.
+    answer: 大清老早
+  - hanzi: 小毛头 ＿ ， 大家 侪 要 抱 。
+    en: The baby's white and plump, and everyone wants to hold him.
+    answer: 雪白滚壮
+  - hanzi: 弄堂 里 有 ＿ ， 当心 踏 下去 ！
+    en: There are puddles in the lane, mind you don't step in one!
+    answer: 水荡
+  - hanzi: 伊 一 只[ʦᴀʔ55] 歌 唱 好 ， 大家 侪 ＿ 。
+    en: When she'd finished her song everybody clapped.
+    answer: 拍手
+  - hanzi: 伊 十六 岁 就 做 生活 ， ＿ 三十 年 。
+    en: He started work at sixteen, and has toiled for thirty years.
+    answer: 熬辛吃苦
+  say:
+  - hanzi: 侬 读 拨 我 听 。
+    en: Read it to me.
+  - hanzi: 声音 介 年纪 轻 ！
+    en: Such a young voice!
+  - hanzi: 等 㑚 哉 ！
+    en: We've been waiting for you!

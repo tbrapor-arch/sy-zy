@@ -1,0 +1,230 @@
+# 进修 (part 2): see course/README.md. hanzi = words separated by spaces (one space = one sandhi domain).
+id: 72
+title:
+  en: Three words for "we"
+  hanzi: 伲
+genre: essay
+review: false
+setting: 'Sam''s column in the newsletter, late May. After the tape he has been asking everybody the same question: which
+  word do you use for "we"?'
+dialogue:
+- n: 1
+  speaker: Sam
+  hanzi: 上海 闲话 里 ， “ we ” 有 三 种 讲法 ： 伲 ， 我伲 ， 阿拉 。
+  en: 'Shanghainese has three words for "we": 伲, 我伲 and 阿拉.'
+- n: 2
+  speaker: Sam
+  hanzi: 小李 个 阿娘 九十四 岁 ， 讲 “ 伲 ” 。 “ 伲 乡下头 ” ， “ 伲 男小囡 ” 。
+  en: 'Xiao Li''s grandmother is ninety-four and says 伲: "our village", "our boy".'
+- n: 3
+  speaker: Sam
+  hanzi: 我 问 ： 阿娘 ， 侬 为啥 勿 讲 “ 阿拉 ” ？ 伊 讲 ： “ 阿拉 ” 是 宁波人 个 闲话 呀 ！
+  en: 'I asked: "Why don''t you say 阿拉, Granny?" "But that''s Ningbo talk!" she said.'
+- n: 4
+  speaker: Sam
+  hanzi: 本地人 老底子 讲 “ 我伲 ” 。 侬 到 落乡 去 ， 八十 岁 个 老头 老太 ， 还 是 搿能 讲 。
+  en: The old local people said 我伲. Go out to the edge of town, and old men and women of eighty still do.
+- n: 5
+  speaker: Sam
+  hanzi: 后首来 ， 宁波人 坐 仔 船 来 了 。 做生意 个 ， 开 店 个 ， 做 裁缝 个 ， 有 交关 是 伊拉 。
+  en: Then the Ningbo people came by boat. Among the traders, the shopkeepers and the tailors there were a great many of
+    them.
+- n: 6
+  speaker: Sam
+  hanzi: 宁波人 讲 “ 阿拉 ” ， 声音 响 ， 熟人 多 。
+  en: Ningbo people said 阿拉. They had loud voices, and they knew everybody.
+- n: 7
+  speaker: Sam
+  hanzi: 小囡 辣 弄堂 里 一道 白相 ， 今朝 讲 “ 伲 ” ， 明朝 听 仔 人家 ， 也 讲 “ 阿拉 ” 了 。
+  en: Children played together in the lanes. One said 伲 today, heard the others, and tomorrow was saying 阿拉 too.
+- n: 8
+  speaker: Sam
+  hanzi: 陈师母 讲 ， 伊 小 辰光 ， 弄堂 里 有 宁波 阿娘 ， 苏州 好婆 ， 还有 本地 老太 ， 叫 起来 侪 两样 。
+  en: Mrs Chen says that when she was small there were Ningbo grannies in the lane, Suzhou grannies and local ones, and
+    each had a different title.
+- n: 9
+  speaker: Sam
+  hanzi: 女小囡 有 女小囡 个 道伴 ， 男小囡 有 男小囡 个 道伴 ， 啥人 也 勿管 户口 。
+  en: Girls had their girl companions, boys had theirs, and nobody cared about anyone's papers.
+- n: 10
+  speaker: Sam
+  hanzi: 大人 倒 要 管 个 。 着 得 红 一眼 ， 就 讲 人家 乡气 ； 勿 会得 乘 车子 ， 就 讲 人家 巴子 。
+  en: It was the grown-ups who cared. Dress a little too red, and you were called countrified; not know how to take the
+    bus, and you were called a yokel.
+- n: 11
+  speaker: Sam
+  hanzi: 啥人 是 巴子 ？ 我 问 了 一 圈 ， 总算 懂 了 ： 昨日 来 个 人 ， 笑 今朝 来 个 人 。
+  en: 'Who was a yokel, then? I asked all round, and finally understood: it''s what those who came yesterday call those
+    who come today.'
+- n: 12
+  speaker: Sam
+  hanzi: 楼浪 个 小朋友 叫 毛头 ， 三 岁 。 爷 是 宁波人 ， 娘 是 四川人 ， 伊 自家 讲 普通话 。
+  en: The little boy upstairs is called Maotou, and he's three. His father's from Ningbo, his mother's from Sichuan, and
+    he himself speaks Mandarin.
+- n: 13
+  speaker: Sam
+  hanzi: 礼拜天 大姨姆妈 来 ， 小姨姆妈 也 来 ， 姐妹道里 讲 四川 闲话 ， 毛头 坐 辣 当中 听 。
+  en: On Sundays his mother's elder sister comes, and the younger one too. The sisters speak Sichuanese together, and Maotou
+    sits in the middle and listens.
+- n: 14
+  speaker: Sam
+  hanzi: 有 一 日天 ， 伊 着生头里 对 我 讲 ： “ 阿拉 毛头 要 吃 糖 ！ ”
+  en: 'One day he suddenly said to me: "阿拉毛头 want a sweet!"'
+- n: 15
+  speaker: Sam
+  hanzi: 搿 是 伊 第 一 句 上海 闲话 。 我 拨 了 伊 两 粒 。
+  en: It was his first sentence of Shanghainese. I gave him two.
+- n: 16
+  speaker: Sam
+  hanzi: 我 自家 呢 ？ 我 头 一 个 礼拜 就 学会 “ 阿拉 ” 了 。
+  en: And I? I learnt 阿拉 in my very first week.
+- n: 17
+  speaker: Sam
+  hanzi: 我 跑 到 小菜场 ， 讲 ： “ 阿拉 法国人 欢喜 吃 面包 ！ ” 旁边 个 人 侪 笑 得 弯腰 。
+  en: 'I went to the market and said: "阿拉法国人 like bread!" Everyone round me doubled up with laughter.'
+- n: 18
+  speaker: Sam
+  hanzi: 阿姨 讲 ： 侬 搿能 一 讲 ， 赛过 宁波 旁边 有 个 地方 ， 名字 叫 法国 。
+  en: '"The way you say it," said the auntie, "you''d think there was a place near Ningbo called France."'
+- n: 19
+  speaker: Sam
+  hanzi: 三 年 过去 了 。 上个礼拜 ， 有 个 陌生人 来 问 路 ， 我 讲 ： “ 阿拉 弄堂 走勿通 个 ， 侬 要 兜 过去 。 ”
+  en: 'Three years have passed. Last week a stranger asked me the way, and I said: "阿拉弄堂 has no way through. You''ll have
+    to go round."'
+- n: 20
+  speaker: Sam
+  hanzi: 讲 好 ， 我 立 辣海 等 人家 笑 。 呒没 人 笑 。
+  en: When I'd said it I stood waiting for someone to laugh. Nobody laughed.
+- n: 21
+  speaker: Sam
+  hanzi: 阿姨 个 小姐妹 ， 八十 岁 ， 坐 辣 门口 剥 毛豆 ， 头 也 勿 抬 ， 讲 ： 小法国 ， 今朝 转来 早 嘛 。
+  en: 'A friend of the auntie''s, eighty years old, was sitting at the door shelling beans. Without looking up she said:
+    "You''re home early today, little Frenchman."'
+- n: 22
+  speaker: Sam
+  hanzi: 所以 我 想 ， “ 阿拉 ” 勿 是 一 个 词 ， 是 一 只[ʦᴀʔ55] 圆台面 ： 有 人 来 ， 大家 就 轧 一 轧 。
+  en: 'So I think 阿拉 isn''t a word, it''s a round table-top: when somebody comes, everyone moves up a little.'
+notes:
+- ref: 1
+  topic: vocab
+  text: '伲 {伲} and 我伲 {我伲}: the older forms.'
+- ref: 2
+  topic: vocab
+  text: '男小囡 {男小囡} "boy"; 女小囡 {女小囡} (line 9) "girl": the order is male/female + small + child.'
+- ref: 4
+  topic: culture
+  text: '本地人 (进修 64): the families of the old county and the villages. 老头, 老太 are plain words, not rude ones.'
+- ref: 5
+  topic: culture
+  text: People from Ningbo, across the bay, were for a long time among the largest and richest groups of incomers. 阿拉 is
+    their word, and it won.
+- ref: 8
+  topic: vocab
+  text: 好婆 is a Suzhou grandmother, 阿娘 a Ningbo one.
+- ref: 9
+  topic: vocab
+  text: '道伴 {道伴} "companion". 户口 {户口} "registration": it says where one belongs on paper.'
+- ref: 10
+  topic: vocab
+  text: 乡气 {乡气} "countrified, in loud colours". 巴子 {巴子} "yokel". Both are unkind, and are here to be understood.
+- ref: 12
+  topic: vocab
+  text: '毛头 {毛头} "downy head": a common pet name.'
+- ref: 13
+  topic: vocab
+  text: '大姨姆妈 {大姨姆妈}, 小姨姆妈 {小姨姆妈}: the mother''s elder and younger sisters (姨妈 进修 62). 姐妹道里 {姐妹道里} "among sisters".'
+- ref: 14
+  topic: grammar
+  text: '阿拉毛头: before a name or a kin word 阿拉 is "our"; a small child says it of himself.'
+- ref: 19
+  topic: grammar
+  text: 走勿通 "no way through"; 兜过去 "go round".
+- ref: 21
+  topic: vocab
+  text: 小姐妹 {小姐妹} "girl friend", at eighty as at eight.
+- ref: 21
+  topic: grammar
+  text: '头也勿抬 "without even raising her head": object + 也 + 勿 + verb.'
+- ref: 22
+  topic: culture
+  text: '轧一轧 "to squeeze up": the round table of 进修 57 can always seat one more.'
+new_words:
+- hanzi: 我伲
+  en: (older) we
+- hanzi: 男小囡
+  en: boy
+- hanzi: 女小囡
+  en: girl
+- hanzi: 毛头
+  en: Maotou (pet name)
+- hanzi: 小姐妹
+  en: girl friend
+- hanzi: 道伴
+  en: companion
+- hanzi: 姐妹道里
+  en: among sisters
+- hanzi: 乡气
+  en: countrified
+- hanzi: 户口
+  en: registration
+- hanzi: 宁波人
+  en: person from Ningbo
+- hanzi: 巴子
+  en: yokel
+- hanzi: 熟人
+  en: acquaintance
+- hanzi: 老太
+  en: old woman
+- hanzi: 老头
+  en: old man
+- hanzi: 大姨姆妈
+  en: mother's elder sister
+- hanzi: 小姨姆妈
+  en: mother's younger sister
+- hanzi: 好婆
+  en: grandmother (Suzhou)
+- hanzi: 四川人
+  en: person from Sichuan
+- hanzi: 娘
+  en: mother
+- hanzi: 弯腰
+  en: to bend double
+- hanzi: 走勿通
+  en: no way through
+- hanzi: 九十四
+  en: ninety-four
+exercises:
+  translate:
+  - hanzi: 伊拉 屋里 有 两 个 男小囡 ， 一 个 女小囡 。
+    en: They have two boys and a girl.
+  - hanzi: 外婆 搭 小姐妹 去 公园 白相 了 。
+    en: Grandma's gone to the park with a friend.
+  - hanzi: 搿 条 弄堂 走勿通 ， 侬 要 兜 过去 。
+    en: There's no way through this lane, you'll have to go round.
+  - hanzi: 搿 件 衣裳 红 是 红 得来 ， 有 眼 乡气 。
+    en: That dress is awfully red, a bit loud.
+  - hanzi: 大姨姆妈 住 辣 宁波 ， 一 年 来 两 趟 。
+    en: My mother's elder sister lives in Ningbo and comes twice a year.
+  fill:
+  - hanzi: 伊 住 了 三 年 ， 弄堂 里 侪 是 ＿ 。
+    en: She's lived here three years, and knows everybody in the lane.
+    answer: 熟人
+  - hanzi: 小囡 去 学堂 ， 总归 要 寻 个 ＿ 一道 走 。
+    en: Children going to school always look for a companion to walk with.
+    answer: 道伴
+  - hanzi: 一 个 意思 ， 有 三 种 ＿ 。
+    en: One meaning, and three ways of saying it.
+    answer: 讲法
+  - hanzi: 橘子 ＿ 好 了 ， 侬 吃 一 瓣 。
+    en: The orange is peeled. Have a piece.
+    answer: 剥
+  - hanzi: 伊 笑 得 ＿ ， 立 也 立勿牢 。
+    en: She laughed so much that she bent double and couldn't stand.
+    answer: 弯腰
+  say:
+  - hanzi: 大家 轧 一 轧 ！
+    en: Move up a little, everyone!
+  - hanzi: 侬 今朝 转来 早 嘛 。
+    en: You're home early today.
+  - hanzi: 啥人 也 勿管 。
+    en: Nobody cared.
